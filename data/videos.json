@@ -372,5 +372,113 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2012-10-19"
+  },
+  {
+    "id": "sm1085336",
+    "songId": "anata-no-utahime",
+    "platform": "niconico",
+    "videoId": "sm1085336",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2007-09-18"
+  },
+  {
+    "id": "sm1136355",
+    "songId": "packaged",
+    "platform": "niconico",
+    "videoId": "sm1136355",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2007-09-25"
+  },
+  {
+    "id": "sm1204327",
+    "songId": "celluloid",
+    "platform": "niconico",
+    "videoId": "sm1204327",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2007-10-05"
+  },
+  {
+    "id": "sm1340413",
+    "songId": "watashi-no-jikan",
+    "platform": "niconico",
+    "videoId": "sm1340413",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2007-10-22"
+  },
+  {
+    "id": "sm1588476",
+    "songId": "miracle-paint",
+    "platform": "niconico",
+    "videoId": "sm1588476",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2007-11-22"
+  },
+  {
+    "id": "sm2053548",
+    "songId": "saihate",
+    "platform": "niconico",
+    "videoId": "sm2053548",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-01-16"
+  },
+  {
+    "id": "sm2393562",
+    "songId": "cantarella",
+    "platform": "niconico",
+    "videoId": "sm2393562",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-02-21"
+  },
+  {
+    "id": "sm2406770",
+    "songId": "sakura-no-ame",
+    "platform": "niconico",
+    "videoId": "sm2406770",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-02-23"
+  },
+  {
+    "id": "sm2500648",
+    "songId": "kokoro",
+    "platform": "niconico",
+    "videoId": "sm2500648",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-03-03"
+  },
+  {
+    "id": "sm3133304",
+    "songId": "aku-no-meshitsukai",
+    "platform": "niconico",
+    "videoId": "sm3133304",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-04-29"
+  },
+  {
+    "id": "sm4410647",
+    "songId": "cendrillon",
+    "platform": "niconico",
+    "videoId": "sm4410647",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-08-25"
+  },
+  {
+    "id": "sm5524166",
+    "songId": "hajimete-no-koi",
+    "platform": "niconico",
+    "videoId": "sm5524166",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-12-12"
   }
 ]

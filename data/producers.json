@@ -215,5 +215,54 @@
     "profile": "kz によるユニット。2007年から初音ミクを用いた楽曲を発表し、2012年には Google Chrome のCMに「Tell Your World」が起用された。",
     "activeFrom": 2007,
     "relatedProducerIds": ["ryo"]
+  },
+  {
+    "id": "azuma",
+    "name": "azuma",
+    "profile": "「あなたの歌姫」の作者。初音ミク発売直後から楽曲を発表し、黎明期のバラード曲を代表するクリエイターの一人。",
+    "activeFrom": 2007,
+    "relatedProducerIds": ["malo"]
+  },
+  {
+    "id": "baker",
+    "name": "baker",
+    "profile": "「celluloid」の作者。2007年から初音ミクを用いたオリジナル曲を発表した黎明期のクリエイター。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kuchibashi-p",
+    "name": "くちばしP",
+    "profile": "「私の時間」の作者。黎明期に初音ミク自身を主人公にしたキャラクターソングを発表した。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kobayashi-onyx",
+    "name": "小林オニキス",
+    "profile": "「サイハテ」の作者。楽曲だけでなくアニメ風のPVも自作し、同曲は多くの派生作品を生んだ。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "halyosy",
+    "name": "halyosy",
+    "profile": "「桜ノ雨」の作者。歌い手としても活動し、同曲は合唱曲として学校の卒業式でも歌われるようになった。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "travolta-p",
+    "name": "トラボルタP",
+    "profile": "「ココロ」の作者。ロボットの少女を描いた同曲は物語性の高さで支持を集め、小説化された。",
+    "activeFrom": 2008,
+    "relatedProducerIds": ["mothy"]
+  },
+  {
+    "id": "signal-p",
+    "name": "シグナルP",
+    "profile": "「サンドリヨン」の作編曲者。作詞の orange とともに、初音ミクと KAITO のデュエット曲を発表した。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
   }
 ]

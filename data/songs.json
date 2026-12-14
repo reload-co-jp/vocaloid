@@ -416,5 +416,137 @@
     "description": "初音ミクとGUMIによるアップテンポなロック。2012年後半を代表するヒット曲。",
     "relatedSongIds": ["ii-aru-fanclub"],
     "featured": false
+  },
+  {
+    "id": "anata-no-utahime",
+    "title": "あなたの歌姫",
+    "producerIds": ["azuma"],
+    "date": "2007-09-18",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "初音ミク発売直後に投稿されたバラード。歌姫としてのミクの想いを綴った歌詞で、黎明期を代表するオリジナル曲の一つとして知られる。",
+    "relatedSongIds": ["hajimete-no-oto"],
+    "featured": false
+  },
+  {
+    "id": "packaged",
+    "title": "Packaged",
+    "producerIds": ["livetune"],
+    "date": "2007-09-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "エレクトロ"],
+    "description": "kz（livetune）が初めて発表した初音ミクのオリジナル曲。爽やかなエレクトロポップで、のちに livetune のメジャーデビューアルバム『Re:package』に収録された。",
+    "relatedSongIds": ["tell-your-world"],
+    "featured": false
+  },
+  {
+    "id": "celluloid",
+    "title": "celluloid",
+    "producerIds": ["baker"],
+    "date": "2007-10-05",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "バラード"],
+    "description": "baker による初期のオリジナル曲。透明感のあるサウンドと切ない歌詞で、多くのカバーやアレンジを生んだ。",
+    "relatedSongIds": ["melt"],
+    "featured": false
+  },
+  {
+    "id": "watashi-no-jikan",
+    "title": "私の時間",
+    "producerIds": ["kuchibashi-p"],
+    "date": "2007-10-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "くちばしP による初期のオリジナル曲。初音ミク自身の視点から歌うキャラクターソングの一つとして親しまれた。",
+    "relatedSongIds": ["hajimete-no-oto"],
+    "featured": false
+  },
+  {
+    "id": "miracle-paint",
+    "title": "ミラクルペイント",
+    "producerIds": ["oster-project"],
+    "date": "2007-11-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "OSTER project が、絵を描いてくれる友人への想いを込めて作ったというポップソング。軽やかなメロディで初期の人気曲となった。",
+    "relatedSongIds": ["koisuru-vocaloid"],
+    "featured": false
+  },
+  {
+    "id": "saihate",
+    "title": "サイハテ",
+    "producerIds": ["kobayashi-onyx"],
+    "date": "2008-01-16",
+    "voicebanks": ["初音ミク"],
+    "genres": ["テクノポップ"],
+    "description": "大切な人との別れ・見送りを、明るく軽快なテクノポップで描いた楽曲。作者自作のアニメ風PVとともに広まり、多くの派生作品を生んだ。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "cantarella",
+    "title": "カンタレラ",
+    "producerIds": ["kurousa-p"],
+    "date": "2008-02-21",
+    "voicebanks": ["KAITO", "初音ミク"],
+    "genres": ["ロック"],
+    "description": "ボルジア家に伝わる毒薬「カンタレラ」を題材にした KAITO と初音ミクのデュエット曲。妖艶な世界観で人気を集めた。",
+    "relatedSongIds": ["senbonzakura"],
+    "featured": false
+  },
+  {
+    "id": "sakura-no-ame",
+    "title": "桜ノ雨",
+    "producerIds": ["halyosy"],
+    "date": "2008-02-23",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "学校生活最後の日を描いた卒業ソング。合唱アレンジが作られ、実際の卒業式でも歌われる楽曲となった。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "kokoro",
+    "title": "ココロ",
+    "producerIds": ["travolta-p"],
+    "date": "2008-03-03",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["物語音楽", "バラード"],
+    "description": "孤独な科学者に作られたロボットが「ココロ」を知るまでを描いた物語性の強い楽曲。のちに小説化もされた。",
+    "relatedSongIds": ["aku-no-musume"],
+    "featured": false
+  },
+  {
+    "id": "aku-no-meshitsukai",
+    "title": "悪ノ召使",
+    "producerIds": ["mothy"],
+    "date": "2008-04-29",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["物語音楽"],
+    "description": "「悪ノ娘」の物語を召使の視点から描いた続編。2曲で一つの物語を成す構成が、物語音楽の人気を広げた。",
+    "relatedSongIds": ["aku-no-musume"],
+    "featured": false
+  },
+  {
+    "id": "cendrillon",
+    "title": "サンドリヨン",
+    "producerIds": ["signal-p"],
+    "date": "2008-08-25",
+    "voicebanks": ["初音ミク", "KAITO"],
+    "genres": ["ポップ"],
+    "description": "フランス語で「シンデレラ」を意味するタイトルを持つ、初音ミクと KAITO のデュエット曲。作詞は orange、作編曲はシグナルP。",
+    "relatedSongIds": ["cantarella"],
+    "featured": false
+  },
+  {
+    "id": "hajimete-no-koi",
+    "title": "初めての恋が終わる時",
+    "producerIds": ["ryo"],
+    "date": "2008-12-12",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "ryo による冬のバラード。言葉にできない想いと恋の終わりを描き、「メルト」とは対照的な切なさで人気を集めた。",
+    "relatedSongIds": ["melt"],
+    "featured": false
   }
 ]
