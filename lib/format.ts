@@ -22,3 +22,9 @@ export const embedUrl = (platform: VideoPlatform, videoId: string): string =>
   platform === "niconico"
     ? `https://embed.nicovideo.jp/watch/${videoId}`
     : `https://www.youtube-nocookie.com/embed/${videoId}`
+
+/** "2007-12-07" → "2007.12.07" */
+export const formatDot = (date: string): string => date.replaceAll("-", ".")
+
+export const youtubeThumbnail = (videoId: string): string =>
+  `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`
