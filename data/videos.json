@@ -480,5 +480,140 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2008-12-12"
+  },
+  {
+    "id": "sm2651288",
+    "songId": "dear",
+    "platform": "niconico",
+    "videoId": "sm2651288",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-03-15"
+  },
+  {
+    "id": "sm2736134",
+    "songId": "yuuhi-zaka",
+    "platform": "niconico",
+    "videoId": "sm2736134",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-03-22"
+  },
+  {
+    "id": "sm3122624",
+    "songId": "sennen-no-dokusoka",
+    "platform": "niconico",
+    "videoId": "sm3122624",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-04-27"
+  },
+  {
+    "id": "sm3143714",
+    "songId": "hitobashira-alice",
+    "platform": "niconico",
+    "videoId": "sm3143714",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-04-30"
+  },
+  {
+    "id": "sm3440324",
+    "songId": "regret-message",
+    "platform": "niconico",
+    "videoId": "sm3440324",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-05-25"
+  },
+  {
+    "id": "sm3771514",
+    "songId": "letter-song",
+    "platform": "niconico",
+    "videoId": "sm3771514",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-06-26"
+  },
+  {
+    "id": "sm4136912",
+    "songId": "dancing-samurai",
+    "platform": "niconico",
+    "videoId": "sm4136912",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-07-31"
+  },
+  {
+    "id": "sm4141643",
+    "songId": "last-night-good-night",
+    "platform": "niconico",
+    "videoId": "sm4141643",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-07-31"
+  },
+  {
+    "id": "sm4153727",
+    "songId": "fire-flower",
+    "platform": "niconico",
+    "videoId": "sm4153727",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-08-02"
+  },
+  {
+    "id": "sm4271779",
+    "songId": "voice",
+    "platform": "niconico",
+    "videoId": "sm4271779",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-08-13"
+  },
+  {
+    "id": "sm4775243",
+    "songId": "len-no-bousou",
+    "platform": "niconico",
+    "videoId": "sm4775243",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-09-29"
+  },
+  {
+    "id": "sm4794708",
+    "songId": "bangarashi",
+    "platform": "niconico",
+    "videoId": "sm4794708",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-10-01"
+  },
+  {
+    "id": "nm4862028",
+    "songId": "boku-mitai-na-kimi",
+    "platform": "niconico",
+    "videoId": "nm4862028",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-10-08"
+  },
+  {
+    "id": "sm4977896",
+    "songId": "soundless-voice",
+    "platform": "niconico",
+    "videoId": "sm4977896",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-10-19"
+  },
+  {
+    "id": "sm5094908",
+    "songId": "trick-and-treat",
+    "platform": "niconico",
+    "videoId": "sm5094908",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-10-30"
   }
 ]

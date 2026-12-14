@@ -548,5 +548,170 @@
     "description": "ryo による冬のバラード。言葉にできない想いと恋の終わりを描き、「メルト」とは対照的な切なさで人気を集めた。",
     "relatedSongIds": ["melt"],
     "featured": false
+  },
+  {
+    "id": "dear",
+    "title": "Dear",
+    "producerIds": ["19-iku"],
+    "date": "2008-03-15",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "初音ミクを主人公にした連作「First Sound Story」の第5話。大切な人を失ったミクの気持ちを描いたバラードで、シリーズ屈指の人気曲となった。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "yuuhi-zaka",
+    "title": "夕日坂",
+    "producerIds": ["doriko"],
+    "date": "2008-03-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "バラード"],
+    "description": "イラストレーター nezuki との初コラボ作。夕暮れの坂道を舞台にした郷愁あふれる楽曲で、後の「letter song」と対になる一曲。",
+    "relatedSongIds": ["letter-song", "uta-ni-katachi"],
+    "featured": false
+  },
+  {
+    "id": "sennen-no-dokusoka",
+    "title": "千年の独奏歌",
+    "producerIds": ["yanagi-p"],
+    "date": "2008-04-27",
+    "voicebanks": ["KAITO"],
+    "genres": ["バラード"],
+    "description": "KAITO の声に合う曲を模索した末に生まれたという壮大なバラード。KAITO の表現力を示した代表曲として知られる。",
+    "relatedSongIds": ["cantarella"],
+    "featured": false
+  },
+  {
+    "id": "hitobashira-alice",
+    "title": "人柱アリス",
+    "producerIds": ["setsuna"],
+    "date": "2008-04-30",
+    "voicebanks": ["初音ミク", "鏡音リン", "鏡音レン", "KAITO", "MEIKO"],
+    "genres": ["物語音楽"],
+    "description": "不思議の国に迷い込んだ5人の「アリス」の顛末を描く歪んだ童話。当時のクリプトン製ボーカロイド全員が歌う、物語音楽の代表曲の一つ。",
+    "relatedSongIds": ["aku-no-musume"],
+    "featured": false
+  },
+  {
+    "id": "regret-message",
+    "title": "リグレットメッセージ",
+    "producerIds": ["mothy"],
+    "date": "2008-05-25",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["物語音楽", "バラード"],
+    "description": "願いを書いた小瓶を海に流すという言い伝えを描いた楽曲。「悪ノ娘」「悪ノ召使」と結び付けて解釈されることも多い。",
+    "relatedSongIds": ["aku-no-meshitsukai", "aku-no-musume"],
+    "featured": false
+  },
+  {
+    "id": "letter-song",
+    "title": "letter song",
+    "producerIds": ["doriko"],
+    "date": "2008-06-26",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "10年後の自分に宛てた手紙をテーマにしたシンプルなバラード。「夕日坂」の壁紙をきっかけに生まれたという。",
+    "relatedSongIds": ["yuuhi-zaka"],
+    "featured": false
+  },
+  {
+    "id": "dancing-samurai",
+    "title": "ダンシング☆サムライ",
+    "producerIds": ["kanimiso-p"],
+    "date": "2008-07-31",
+    "voicebanks": ["神威がくぽ"],
+    "genres": ["ロック", "ネタ曲"],
+    "description": "神威がくぽの発売直後に投稿された、かにみそP のがくぽ第1弾楽曲。ノリの良さとユーモアで、がくぽの人気曲となった。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "last-night-good-night",
+    "title": "Last Night, Good Night",
+    "producerIds": ["livetune"],
+    "date": "2008-07-31",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード", "エレクトロ"],
+    "description": "livetune 初の四つ打ちではない楽曲。静かに語りかけるような長尺のバラードで、redjuice によるイラスト動画も話題となった。",
+    "relatedSongIds": ["packaged"],
+    "featured": false
+  },
+  {
+    "id": "fire-flower",
+    "title": "Fire◎Flower",
+    "producerIds": ["halyosy"],
+    "date": "2008-08-02",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["ロック", "ポップ"],
+    "description": "夏の花火を舞台に、夢と恋に悩む少年の想いを描いた楽曲。鏡音レンの代表曲の一つとして多くの「歌ってみた」を生んだ。",
+    "relatedSongIds": ["sakura-no-ame"],
+    "featured": false
+  },
+  {
+    "id": "voice",
+    "title": "VOiCE",
+    "producerIds": ["lovely-p"],
+    "date": "2008-08-13",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "バラード"],
+    "description": "ラヴリーP による初音ミクのオリジナル曲。透明感のあるメロディで人気を集め、カラオケ配信もされた。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "len-no-bousou",
+    "title": "鏡音レンの暴走",
+    "producerIds": ["cosmo"],
+    "date": "2008-09-29",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["高速曲", "ネタ曲"],
+    "description": "「初音ミクの消失」の cosMo＠暴走P による鏡音レン版の「暴走」曲。早口の歌詞で鏡音レンの滑舌に挑んだ。",
+    "relatedSongIds": ["shoushitsu"],
+    "featured": false
+  },
+  {
+    "id": "bangarashi",
+    "title": "番凩",
+    "producerIds": ["hinayukki"],
+    "date": "2008-10-01",
+    "voicebanks": ["MEIKO", "KAITO"],
+    "genres": ["ロック", "和風"],
+    "description": "秋をテーマにした MEIKO と KAITO のデュエット曲。和の情緒あるメロディで、MEIKO・KAITO の代表曲として親しまれた。",
+    "relatedSongIds": ["cantarella"],
+    "featured": false
+  },
+  {
+    "id": "boku-mitai-na-kimi",
+    "title": "僕みたいな君 君みたいな僕",
+    "producerIds": ["deco27"],
+    "date": "2008-10-08",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "DECO*27 のボカロ初投稿作。のちに「二息歩行」などで人気を確立する DECO*27 の出発点となった。",
+    "relatedSongIds": ["nisoku-hokou"],
+    "featured": false
+  },
+  {
+    "id": "soundless-voice",
+    "title": "soundless voice",
+    "producerIds": ["hitoshizuku-p"],
+    "date": "2008-10-19",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["バラード", "物語音楽"],
+    "description": "降る雪とともに消えていく少女を想う少年の悲しみを描いた楽曲。ひとしずくP の鏡音レン初投稿作で、のちに鏡音リンによるアンサーソングも作られた。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "trick-and-treat",
+    "title": "trick and treat",
+    "producerIds": ["oster-project"],
+    "date": "2008-10-30",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["ポップ", "物語音楽"],
+    "description": "ハロウィンを題材にした鏡音リン・レンのデュエット曲。OSTER project としては珍しいダークな雰囲気の楽曲。",
+    "relatedSongIds": ["miracle-paint"],
+    "featured": false
   }
 ]

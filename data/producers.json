@@ -264,5 +264,54 @@
     "profile": "「サンドリヨン」の作編曲者。作詞の orange とともに、初音ミクと KAITO のデュエット曲を発表した。",
     "activeFrom": 2008,
     "relatedProducerIds": []
+  },
+  {
+    "id": "19-iku",
+    "name": "19's Sound Factory（19 -iku-）",
+    "profile": "初音ミクを主人公にした連作「First Sound Story」の作者。物語仕立てのシリーズで「Dear」などの人気曲を生んだ。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yanagi-p",
+    "name": "yanagiP",
+    "profile": "「千年の独奏歌」の作者。KAITO の声の可能性を追求した楽曲で知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "setsuna",
+    "name": "雪那",
+    "profile": "「人柱アリス」の作者。初投稿の同曲で、クリプトン製ボーカロイド全員が歌う歪んだ童話を描いた。",
+    "activeFrom": 2008,
+    "relatedProducerIds": ["mothy"]
+  },
+  {
+    "id": "kanimiso-p",
+    "name": "かにみそP",
+    "profile": "mathru 名義でも活動。神威がくぽの発売直後に「ダンシング☆サムライ」を発表し、がくぽ人気の火付け役となった。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "lovely-p",
+    "name": "ラヴリーP",
+    "profile": "「VOiCE」の作者。2008年から初音ミクのオリジナル曲を発表した。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "hinayukki",
+    "name": "hinayukki",
+    "profile": "「番凩」の作者。MEIKO と KAITO のデュエット曲で知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "hitoshizuku-p",
+    "name": "ひとしずくP",
+    "profile": "「soundless voice」の作者。鏡音リン・レンを中心とした物語性の強い楽曲で知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
   }
 ]
