@@ -1,14 +1,15 @@
+import { pageMetadata } from "@/lib/seo"
 import type { Metadata } from "next"
 import Link from "next/link"
 import { Breadcrumbs, eraPath, Timeline } from "@/components/archive"
 import { repo } from "@/lib/data"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "歴史年表",
   description:
-    "初音ミク発売から2012年までのボカロ文化の主要な出来事を年表でたどる。関連する楽曲・ボカロPへ移動できます。",
-  alternates: { canonical: "/history/" },
-}
+    "2007年の初音ミク発売から2012年まで、ボカロ文化の主要な出来事を年表でたどる。鏡音リン・レン、巡音ルカ、GUMI、IAの発売や、ライブ・CM・ヒット曲など、関連する楽曲・ボカロPへ移動できます。",
+  path: "/history/",
+})
 
 const Page = () => {
   const eras = repo.getEras()

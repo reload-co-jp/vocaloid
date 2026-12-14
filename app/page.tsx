@@ -1,3 +1,12 @@
+import type { Metadata } from "next"
+import { JsonLd } from "@/components/json-ld"
+import {
+  absoluteUrl,
+  itemListJsonLd,
+  organization,
+  pageMetadata,
+} from "@/lib/seo"
+import { site } from "@/lib/site"
 import Link from "next/link"
 import {
   eraPath,
@@ -13,6 +22,11 @@ import { jacketBackground } from "@/lib/colors"
 import { dataset, repo, yearOf } from "@/lib/data"
 import { formatDot } from "@/lib/format"
 import { getSpecials } from "@/lib/specials"
+
+export const metadata: Metadata = pageMetadata({
+  description: site.description,
+  path: "/",
+})
 
 const Page = async () => {
   const eras = repo.getEras()
@@ -39,6 +53,26 @@ const Page = async () => {
 
   return (
     <>
+      <JsonLd
+        data={[
+          {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            name: site.name,
+            alternateName: "VOCALOID ARCHIVE",
+            url: absoluteUrl("/"),
+            description: site.description,
+            inLanguage: "ja",
+            publisher: organization,
+          },
+          {
+            ...itemListJsonLd(
+              featured.map((s) => ({ name: s.title, path: `/song/${s.id}/` }))
+            ),
+            name: "おすすめ楽曲",
+          },
+        ]}
+      />
       <h1 className="visually-hidden">
         ボカロアーカイブ — 聴いて、たどる。ボカロ文化の歴史
       </h1>

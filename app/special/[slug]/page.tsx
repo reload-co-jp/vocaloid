@@ -1,3 +1,5 @@
+import { absoluteUrl, organization, pageMetadata } from "@/lib/seo"
+import { JsonLd } from "@/components/json-ld"
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import {
@@ -24,12 +26,14 @@ export const generateMetadata = async ({
   const { slug } = await params
   if (!getSpecialSlugs().includes(slug)) return {}
   const { meta } = await loadSpecial(slug)
-  return {
+  return pageMetadata({
     title: meta.title,
     description: meta.description,
-    alternates: { canonical: specialPath(slug) },
-    openGraph: { type: "article" },
-  }
+    path: specialPath(slug),
+    image: `${specialPath(slug)}og.png`,
+    type: "article",
+    publishedTime: meta.date,
+  })
 }
 
 const Page = async ({ params }: Props) => {
@@ -41,6 +45,21 @@ const Page = async ({ params }: Props) => {
 
   return (
     <>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "Article",
+          headline: meta.title,
+          description: meta.description,
+          datePublished: meta.date,
+          dateModified: meta.date,
+          inLanguage: "ja",
+          mainEntityOfPage: absoluteUrl(specialPath(slug)),
+          image: absoluteUrl(`${specialPath(slug)}og.png`),
+          author: organization,
+          publisher: organization,
+        }}
+      />
       <Breadcrumbs
         items={[{ label: "SPECIAL", href: "/special/" }, { label: meta.title }]}
       />

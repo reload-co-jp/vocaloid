@@ -1,12 +1,14 @@
+import { pageMetadata } from "@/lib/seo"
 import type { Metadata } from "next"
 import { Breadcrumbs, ProducerGrid } from "@/components/archive"
 import { repo } from "@/lib/data"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "ボカロP図鑑",
-  description: "2007〜2012年に活躍したボカロPのプロフィールと代表曲。",
-  alternates: { canonical: "/producer/" },
-}
+  description:
+    "ryo（supercell）、ハチ、wowaka、DECO*27、じん など、2007〜2012年に活躍したボカロPのプロフィールと代表曲を紹介するボカロP図鑑。",
+  path: "/producer/",
+})
 
 const Page = () => (
   <>

@@ -18,3 +18,19 @@ export const jacketBackground = (voicebanks: string[]): string => {
   }
   return `linear-gradient(135deg, ${colors.join(", ")})`
 }
+
+/** "#39c5bb" を黒方向に混ぜる（ratio: 0〜1） */
+export const darken = (hex: string, ratio: number): string => {
+  const n = parseInt(hex.slice(1), 16)
+  const mix = (c: number) => Math.round(c * (1 - ratio) + 0x10 * ratio)
+  const [r, g, b] = [(n >> 16) & 255, (n >> 8) & 255, n & 255].map(mix)
+  return `#${((r << 16) | (g << 8) | b).toString(16).padStart(6, "0")}`
+}
+
+/** color-mix を使わない版（OGP 画像生成用） */
+export const plainGradient = (voicebanks: string[]): string => {
+  const colors = voicebanks.map(colorOf)
+  const stops =
+    colors.length === 1 ? [colors[0], darken(colors[0], 0.45)] : colors
+  return `linear-gradient(135deg, ${stops.join(", ")})`
+}

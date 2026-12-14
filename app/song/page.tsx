@@ -1,13 +1,14 @@
+import { pageMetadata } from "@/lib/seo"
 import type { Metadata } from "next"
 import { Breadcrumbs, eraPath, Section, SongGrid } from "@/components/archive"
 import { repo } from "@/lib/data"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "楽曲データベース",
   description:
     "2007〜2012年のボーカロイド代表曲を年代別に一覧。動画・ボカロP・関連楽曲へ移動できます。",
-  alternates: { canonical: "/song/" },
-}
+  path: "/song/",
+})
 
 const Page = () => (
   <>

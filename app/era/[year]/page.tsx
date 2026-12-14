@@ -1,3 +1,5 @@
+import { absoluteUrl, itemListJsonLd, pageMetadata } from "@/lib/seo"
+import { JsonLd } from "@/components/json-ld"
 import type { Metadata } from "next"
 import Link from "next/link"
 import { notFound } from "next/navigation"
@@ -8,6 +10,7 @@ import {
   ProducerGrid,
   Section,
   SongGrid,
+  songPath,
   Tags,
   Timeline,
 } from "@/components/archive"
@@ -25,11 +28,13 @@ export const generateMetadata = async ({
 }: Props): Promise<Metadata> => {
   const era = repo.getEra(Number((await params).year))
   if (!era) return {}
-  return {
-    title: `${era.year}年 ${era.title}`,
-    description: `${era.summary} ${era.year}年の代表曲・ボカロP・出来事を紹介。`,
-    alternates: { canonical: eraPath(era.year) },
-  }
+  const songs = repo.getSongsByYear(era.year).slice(0, 4)
+  return pageMetadata({
+    title: `${era.year}年のボカロ ${era.title}`,
+    description: `${era.summary}${songs.map((s) => `「${s.title}」`).join("")}など${era.year}年の代表曲・ボカロP・出来事を紹介。`,
+    path: eraPath(era.year),
+    image: `${eraPath(era.year)}og.png`,
+  })
 }
 
 const Page = async ({ params }: Props) => {
@@ -41,8 +46,22 @@ const Page = async ({ params }: Props) => {
   const prev = eras[index - 1]
   const next = eras[index + 1]
 
+  const songs = repo.getSongsByYear(year)
   return (
     <>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          name: `${year}年 ${era.title}`,
+          description: era.description,
+          url: absoluteUrl(eraPath(year)),
+          inLanguage: "ja",
+          mainEntity: itemListJsonLd(
+            songs.map((s) => ({ name: s.title, path: songPath(s.id) }))
+          ),
+        }}
+      />
       <Breadcrumbs
         items={[{ label: "ERA", href: "/history/" }, { label: `${year}年` }]}
       />
@@ -57,7 +76,7 @@ const Page = async ({ params }: Props) => {
       </header>
 
       <Section en="SONGS" title="代表楽曲" id="songs">
-        <SongGrid songs={repo.getSongsByYear(year)} />
+        <SongGrid songs={songs} />
       </Section>
 
       <Section en="EVENTS" title="主な出来事" id="events">

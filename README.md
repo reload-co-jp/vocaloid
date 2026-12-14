@@ -117,6 +117,15 @@ export const metadata = {
 本文。`<SongVideo id="melt" />` で楽曲の動画を、`<SongLink id="melt" />` で楽曲カードを埋め込めます。
 ```
 
+## SEO
+
+- **メタデータ**: 全ページで title / description（120字に丸める）/ canonical / OGP / Twitter Card（`summary_large_image`）を `lib/seo.ts` の `pageMetadata()` で統一して出力
+- **OGP 画像**: 各ページの `og.png`（`app/**/og.png/route.tsx`）をビルド時に生成。日本語は Google Fonts から必要な文字だけのサブセットを取得し、取得できない場合は英字のみの画像にフォールバック
+- **構造化データ（JSON-LD）**: WebSite / BreadcrumbList / MusicRecording + VideoObject / ProfilePage + Person / CollectionPage + ItemList / Article
+- **その他**: `sitemap.xml`、`robots.txt`、`manifest.webmanifest`、favicon（`app/icon.svg`）
+
+公開後は Google Search Console にサイトを登録し、`https://vocaloid.reload.co.jp/sitemap.xml` を送信してください。
+
 ## 外部コンテンツの扱い
 
 - 動画は各プラットフォームの公式埋め込み（`embed.nicovideo.jp` / `youtube-nocookie.com`）のみを利用し、動画ファイルやサムネイル画像は保持しません。
