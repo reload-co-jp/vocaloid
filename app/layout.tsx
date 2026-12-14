@@ -25,7 +25,9 @@ export const metadata: Metadata = {
     locale: "ja_JP",
     type: "website",
   },
-  twitter: { card: "summary" },
+  twitter: { card: "summary_large_image" },
+  applicationName: site.name,
+  formatDetection: { telephone: false },
 }
 
 const RootLayout = ({ children }: { children: React.ReactNode }) => {

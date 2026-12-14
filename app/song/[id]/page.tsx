@@ -1,3 +1,5 @@
+import { JsonLd } from "@/components/json-ld"
+import { absoluteUrl, pageMetadata, videoJsonLd } from "@/lib/seo"
 import type { Metadata } from "next"
 import Link from "next/link"
 import { notFound } from "next/navigation"
@@ -6,6 +8,7 @@ import {
   Jacket,
   eraPath,
   ProducerNames,
+  producerPath,
   Section,
   SongGrid,
   songPath,
@@ -32,11 +35,13 @@ export const generateMetadata = async ({
     .getProducersByIds(song.producerIds)
     .map((p) => p.name)
     .join("・")
-  return {
-    title: `${song.title} / ${producers}`,
-    description: `${song.title}（${producers} feat. ${song.voicebanks.join("・")}、${formatDate(song.date)}）。${song.description}`,
-    alternates: { canonical: songPath(song.id) },
-  }
+  return pageMetadata({
+    title: `${song.title} / ${producers} feat. ${song.voicebanks.join("・")}`,
+    description: `${producers}「${song.title}」（${formatDate(song.date)}投稿）の動画と楽曲情報。${song.description}`,
+    path: songPath(song.id),
+    image: `${songPath(song.id)}og.png`,
+    type: "music.song",
+  })
 }
 
 const Page = async ({ params }: Props) => {
@@ -46,8 +51,29 @@ const Page = async ({ params }: Props) => {
   const videos = repo.getVideosBySong(song.id)
   const events = repo.getEventsBySong(song.id)
 
+  const producers = repo.getProducersByIds(song.producerIds)
   return (
     <>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "MusicRecording",
+          name: song.title,
+          url: absoluteUrl(songPath(song.id)),
+          description: song.description,
+          datePublished: song.date,
+          genre: song.genres,
+          inLanguage: "ja",
+          byArtist: producers.map((p) => ({
+            "@type": "Person",
+            name: p.name,
+            url: absoluteUrl(producerPath(p.id)),
+          })),
+          ...(videos.length > 0
+            ? { video: videos.map((v) => videoJsonLd(v, song.title)) }
+            : {}),
+        }}
+      />
       <Breadcrumbs
         items={[
           { label: "SONG", href: "/song/" },

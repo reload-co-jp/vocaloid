@@ -1,3 +1,5 @@
+import { absoluteUrl, itemListJsonLd, pageMetadata } from "@/lib/seo"
+import { JsonLd } from "@/components/json-ld"
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import {
@@ -6,6 +8,7 @@ import {
   producerPath,
   Section,
   SongGrid,
+  songPath,
   Timeline,
 } from "@/components/archive"
 import { repo } from "@/lib/data"
@@ -22,11 +25,13 @@ export const generateMetadata = async ({
 }: Props): Promise<Metadata> => {
   const p = repo.getProducer((await params).id)
   if (!p) return {}
-  return {
-    title: `${p.name}（ボカロP）`,
+  return pageMetadata({
+    title: `${p.name}（ボカロP）のプロフィールと代表曲`,
     description: p.profile,
-    alternates: { canonical: producerPath(p.id) },
-  }
+    path: producerPath(p.id),
+    image: `${producerPath(p.id)}og.png`,
+    type: "profile",
+  })
 }
 
 const Page = async ({ params }: Props) => {
@@ -34,8 +39,27 @@ const Page = async ({ params }: Props) => {
   if (!producer) notFound()
   const events = repo.getEventsByProducer(producer.id)
 
+  const songs = repo.getSongsByProducer(producer.id)
   return (
     <>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "ProfilePage",
+          url: absoluteUrl(producerPath(producer.id)),
+          inLanguage: "ja",
+          mainEntity: {
+            "@type": "Person",
+            name: producer.name,
+            description: producer.profile,
+            url: absoluteUrl(producerPath(producer.id)),
+            jobTitle: "ボカロP",
+          },
+          hasPart: itemListJsonLd(
+            songs.map((s) => ({ name: s.title, path: songPath(s.id) }))
+          ),
+        }}
+      />
       <Breadcrumbs
         items={[
           { label: "PRODUCER", href: "/producer/" },
@@ -50,7 +74,7 @@ const Page = async ({ params }: Props) => {
       </header>
 
       <Section en="SONGS" title="代表楽曲" id="songs">
-        <SongGrid songs={repo.getSongsByProducer(producer.id)} />
+        <SongGrid songs={songs} />
       </Section>
 
       {events.length > 0 && (

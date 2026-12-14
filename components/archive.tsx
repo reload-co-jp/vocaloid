@@ -1,6 +1,8 @@
 import Link from "next/link"
 import { FC, ReactNode } from "react"
+import { JsonLd } from "@/components/json-ld"
 import { repo } from "@/lib/data"
+import { breadcrumbJsonLd } from "@/lib/seo"
 import { jacketBackground } from "@/lib/colors"
 import {
   embedUrl,
@@ -55,6 +57,7 @@ export const Breadcrumbs: FC<{
   items: { href?: string; label: string }[]
 }> = ({ items }) => (
   <nav aria-label="パンくずリスト" className="breadcrumbs">
+    <JsonLd data={breadcrumbJsonLd(items)} />
     <ol>
       <li>
         <Link href="/">TOP</Link>

@@ -1,0 +1,82 @@
+import { describe, expect, it } from "vitest"
+import {
+  breadcrumbJsonLd,
+  pageMetadata,
+  serializeJsonLd,
+  truncate,
+  videoJsonLd,
+} from "./seo"
+
+describe("pageMetadata", () => {
+  it("sets canonical, OGP and Twitter card with the page image", () => {
+    const m = pageMetadata({
+      title: "メルト",
+      description: "説明",
+      path: "/song/melt/",
+      image: "/song/melt/og.png",
+    })
+    expect(m.alternates?.canonical).toBe("/song/melt/")
+    expect(m.openGraph).toMatchObject({
+      url: "/song/melt/",
+      siteName: "ボカロアーカイブ",
+      locale: "ja_JP",
+    })
+    expect(m.twitter).toMatchObject({ card: "summary_large_image" })
+    expect(JSON.stringify(m.openGraph)).toContain("/song/melt/og.png")
+  })
+
+  it("truncates long descriptions", () => {
+    expect(truncate("あ".repeat(200), 120)).toHaveLength(120)
+    expect(truncate("短い", 120)).toBe("短い")
+  })
+})
+
+describe("JSON-LD", () => {
+  it("builds breadcrumbs with absolute URLs starting from TOP", () => {
+    const ld = breadcrumbJsonLd([
+      { label: "SONG", href: "/song/" },
+      { label: "メルト" },
+    ]) as { itemListElement: Record<string, unknown>[] }
+    expect(ld.itemListElement).toEqual([
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "TOP",
+        item: "https://vocaloid.reload.co.jp/",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "SONG",
+        item: "https://vocaloid.reload.co.jp/song/",
+      },
+      { "@type": "ListItem", position: 3, name: "メルト" },
+    ])
+  })
+
+  it("escapes < so the script tag cannot be closed early", () => {
+    expect(serializeJsonLd({ name: "</script>" })).not.toContain("</script>")
+  })
+
+  it("describes niconico videos with thumbnail and embed URL", () => {
+    expect(
+      videoJsonLd(
+        {
+          id: "sm1715919",
+          songId: "melt",
+          platform: "niconico",
+          videoId: "sm1715919",
+          kind: "original",
+          label: "オリジナル投稿",
+          publishedAt: "2007-12-07",
+        },
+        "メルト"
+      )
+    ).toMatchObject({
+      "@type": "VideoObject",
+      thumbnailUrl: "https://nicovideo.cdn.nimg.jp/thumbnails/1715919/1715919",
+      embedUrl: "https://embed.nicovideo.jp/watch/sm1715919",
+      uploadDate: "2007-12-07",
+    })
+  })
+})

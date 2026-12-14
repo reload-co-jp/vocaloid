@@ -1,14 +1,15 @@
+import { pageMetadata } from "@/lib/seo"
 import type { Metadata } from "next"
 import Link from "next/link"
 import { Breadcrumbs, specialPath } from "@/components/archive"
 import { formatDate } from "@/lib/format"
 import { getSpecials } from "@/lib/specials"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "特集",
   description: "テーマ別にボカロ文化の歴史を解説する特集記事。",
-  alternates: { canonical: "/special/" },
-}
+  path: "/special/",
+})
 
 const Page = async () => {
   const specials = await getSpecials()
