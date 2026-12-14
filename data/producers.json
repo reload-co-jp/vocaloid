@@ -1,0 +1,219 @@
+[
+  {
+    "id": "ika",
+    "name": "ika",
+    "profile": "「みくみくにしてあげる♪【してやんよ】」の作者。初音ミク発売直後に投稿された同曲はニコニコ動画で爆発的に広まり、黎明期のボカロ人気を象徴する一曲となった。",
+    "activeFrom": 2007,
+    "relatedProducerIds": ["otomania"]
+  },
+  {
+    "id": "otomania",
+    "name": "Otomania",
+    "profile": "フィンランド民謡「Ievan Polkka」を初音ミクに歌わせた動画を投稿。ネギを振るミクのイメージ（通称ネギ振りミク）とともに広まり、初音ミクのキャラクター像の形成に影響を与えた。",
+    "activeFrom": 2007,
+    "relatedProducerIds": ["ika"]
+  },
+  {
+    "id": "oster-project",
+    "name": "OSTER project",
+    "profile": "「恋スルVOC@LOID」などで知られる作曲家。ジャズやポップスを取り入れた軽快な楽曲で、初期のオリジナル曲シーンを支えた。",
+    "activeFrom": 2007,
+    "relatedProducerIds": ["malo", "yasuo-p"]
+  },
+  {
+    "id": "malo",
+    "name": "malo",
+    "profile": "「ハジメテノオト」の作者。初音ミク自身の視点で「はじめての音」を歌う同曲は、黎明期のミク像を描いた楽曲として長く愛されている。",
+    "activeFrom": 2007,
+    "relatedProducerIds": ["oster-project"]
+  },
+  {
+    "id": "yasuo-p",
+    "name": "ヤスオP",
+    "profile": "「えれくとりっく・えんじぇぅ」の作者。テクノポップ調のキュートなサウンドで、2007年のオリジナル曲ブームを彩った。",
+    "activeFrom": 2007,
+    "relatedProducerIds": ["oster-project"]
+  },
+  {
+    "id": "ryo",
+    "name": "ryo",
+    "profile": "「メルト」「ワールドイズマイン」「ブラック★ロックシューター」などの作者。後にクリエイターユニット supercell を結成しメジャーデビュー。「メルト」はボカロオリジナル曲の流れを決定づけた一曲とされる。",
+    "activeFrom": 2007,
+    "relatedProducerIds": ["livetune", "doriko"]
+  },
+  {
+    "id": "doriko",
+    "name": "doriko",
+    "profile": "「歌に形はないけれど」「ロミオとシンデレラ」の作者。ピアノを軸にした叙情的なメロディで多くのファンを持つ。",
+    "activeFrom": 2008,
+    "relatedProducerIds": ["ryo"]
+  },
+  {
+    "id": "mothy",
+    "name": "mothy（悪ノP）",
+    "profile": "「悪ノ娘」に始まる「悪ノ」シリーズの作者。楽曲同士が一つの物語世界を共有する構成で、のちに小説化もされた「物語音楽」の先駆的存在。",
+    "activeFrom": 2008,
+    "relatedProducerIds": ["jin"]
+  },
+  {
+    "id": "cosmo",
+    "name": "cosMo@暴走P",
+    "profile": "「初音ミクの消失」の作者。人間には歌えないほどの超高速歌唱を前面に押し出し、ボーカロイドならではの表現を開拓した。",
+    "activeFrom": 2007,
+    "relatedProducerIds": ["kurousa-p"]
+  },
+  {
+    "id": "lamaze-p",
+    "name": "ラマーズP",
+    "profile": "「ぽっぴっぽー」などで知られる。中毒性の高いユーモラスな楽曲で、ネタ曲・電波ソングの文脈を代表するクリエイター。",
+    "activeFrom": 2008,
+    "relatedProducerIds": ["samfree"]
+  },
+  {
+    "id": "agoaniki",
+    "name": "アゴアニキ",
+    "profile": "「ダブルラリアット」の作者。巡音ルカ発売直後に投稿された同曲は、ルカの代表曲の一つとして親しまれている。",
+    "activeFrom": 2008,
+    "relatedProducerIds": ["samfree", "minato"]
+  },
+  {
+    "id": "samfree",
+    "name": "Samfree",
+    "profile": "「ルカルカ★ナイトフィーバー」の作者。ダンスミュージック系の楽曲を数多く手がけ、踊ってみた文化とも結びついた。",
+    "activeFrom": 2008,
+    "relatedProducerIds": ["agoaniki", "lamaze-p"]
+  },
+  {
+    "id": "minato",
+    "name": "minato（流星P）",
+    "profile": "「magnet」の作者（作詞はトゥライ）。初音ミクと巡音ルカのデュエットによる同曲は2009年を代表する楽曲の一つ。",
+    "activeFrom": 2008,
+    "relatedProducerIds": ["agoaniki"]
+  },
+  {
+    "id": "nori-p",
+    "name": "のりP",
+    "profile": "「右肩の蝶」の作者。鏡音リン版・鏡音レン版の双方が投稿され、それぞれ人気を集めた。",
+    "activeFrom": 2008,
+    "relatedProducerIds": ["dixie-flatline"]
+  },
+  {
+    "id": "dixie-flatline",
+    "name": "Dixie Flatline",
+    "profile": "「Just Be Friends」の作者。巡音ルカの落ち着いた声質を活かしたエレクトロポップで評価を得た。",
+    "activeFrom": 2008,
+    "relatedProducerIds": ["nori-p"]
+  },
+  {
+    "id": "hachi",
+    "name": "ハチ",
+    "profile": "「結ンデ開イテ羅刹ト骸」「マトリョシカ」「パンダヒーロー」などの作者。自ら手がけるイラスト・PVを含めた独自の世界観で人気を博し、のちに米津玄師としてシンガーソングライター活動を展開。",
+    "activeFrom": 2009,
+    "relatedProducerIds": ["wowaka", "deco27"]
+  },
+  {
+    "id": "deco27",
+    "name": "DECO*27",
+    "profile": "「二息歩行」の作者。キャッチーなメロディと心情を描く歌詞で2009年以降のシーンを牽引した。",
+    "activeFrom": 2008,
+    "relatedProducerIds": ["hachi", "wowaka"]
+  },
+  {
+    "id": "wowaka",
+    "name": "wowaka",
+    "profile": "「裏表ラバーズ」「ローリンガール」の作者。高速で畳み掛けるロックサウンドは「高速ボカロック」の潮流を生み、後続の作り手に大きな影響を与えた。のちにバンド・ヒトリエを結成。",
+    "activeFrom": 2009,
+    "relatedProducerIds": ["hachi", "deco27"]
+  },
+  {
+    "id": "tokup",
+    "name": "とくP",
+    "profile": "「1925」の作者。大正浪漫を思わせる世界観の楽曲で、2009年後半のヒット曲となった。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "junky",
+    "name": "Junky",
+    "profile": "「メランコリック」の作者。鏡音リンの明るい声を活かしたポップな楽曲で人気を得た。",
+    "activeFrom": 2009,
+    "relatedProducerIds": ["neru"]
+  },
+  {
+    "id": "nanou",
+    "name": "ナノウ",
+    "profile": "「ハロ／ハワユ」の作者。静かで内省的な歌詞世界が共感を集めた。",
+    "activeFrom": 2008,
+    "relatedProducerIds": ["yuuyu"]
+  },
+  {
+    "id": "yuuyu",
+    "name": "ゆうゆ",
+    "profile": "「深海少女」の作者。ギターを主体にしたドラマチックなロックサウンドで知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": ["nanou"]
+  },
+  {
+    "id": "164",
+    "name": "164",
+    "profile": "「天ノ弱」の作者。GUMIを用いたギターロックで、2011年を代表するヒット曲を生んだ。",
+    "activeFrom": 2009,
+    "relatedProducerIds": ["40mp"]
+  },
+  {
+    "id": "40mp",
+    "name": "40mP",
+    "profile": "「からくりピエロ」の作者。切なさのあるポップなメロディで幅広い層に支持された。",
+    "activeFrom": 2009,
+    "relatedProducerIds": ["164"]
+  },
+  {
+    "id": "neru",
+    "name": "Neru",
+    "profile": "「東京テディベア」の作者。鏡音リン・レンを用いた攻撃的なロックで、2010年代前半の鏡音曲を代表する作り手の一人。",
+    "activeFrom": 2010,
+    "relatedProducerIds": ["junky", "rerulili"]
+  },
+  {
+    "id": "kurousa-p",
+    "name": "黒うさP",
+    "profile": "「千本桜」の作者（WhiteFlame名義でも活動）。和風ロックの同曲はボカロの枠を超えて広く知られ、のちに舞台化・小説化もされた。",
+    "activeFrom": 2008,
+    "relatedProducerIds": ["cosmo"]
+  },
+  {
+    "id": "jin",
+    "name": "じん（自然の敵P）",
+    "profile": "「カゲロウデイズ」の作者。楽曲群が一つの物語を構成する「カゲロウプロジェクト」を展開し、小説・漫画・アニメへとメディアを広げた。",
+    "activeFrom": 2011,
+    "relatedProducerIds": ["mothy", "kemu"]
+  },
+  {
+    "id": "kemu",
+    "name": "kemu",
+    "profile": "「六兆年と一夜物語」の作者。2012年に IA を用いた楽曲で注目を集め、物語性の強い高速ロックで支持を広げた。",
+    "activeFrom": 2012,
+    "relatedProducerIds": ["jin"]
+  },
+  {
+    "id": "mikito-p",
+    "name": "みきとP",
+    "profile": "「いーあるふぁんくらぶ」の作者。中華風のポップなサウンドと歌詞のユーモアで人気を得た。",
+    "activeFrom": 2011,
+    "relatedProducerIds": ["rerulili"]
+  },
+  {
+    "id": "rerulili",
+    "name": "れるりり",
+    "profile": "「脳漿炸裂ガール」の作者。中毒性のある歌詞とテンポ感で、2012年後半を代表するヒット曲を生んだ。",
+    "activeFrom": 2011,
+    "relatedProducerIds": ["mikito-p", "neru"]
+  },
+  {
+    "id": "livetune",
+    "name": "livetune（kz）",
+    "profile": "kz によるユニット。2007年から初音ミクを用いた楽曲を発表し、2012年には Google Chrome のCMに「Tell Your World」が起用された。",
+    "activeFrom": 2007,
+    "relatedProducerIds": ["ryo"]
+  }
+]

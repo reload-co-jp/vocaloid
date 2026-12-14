@@ -18,5 +18,9 @@ jobs:
       - run: pnpm i
       - name: Run linter
         run: pnpm lint
+      - name: Run type check
+        run: pnpm typecheck
+      - name: Run tests (data integrity included)
+        run: pnpm test
       - name: Run formatter
         run: pnpm format

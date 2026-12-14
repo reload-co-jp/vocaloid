@@ -1,0 +1,97 @@
+import { describe, expect, it } from "vitest"
+import { createRepository, dataset, repo, validateDataset } from "./data"
+import { formatDate } from "./format"
+
+describe("dataset", () => {
+  it("passes referential integrity checks", () => {
+    expect(validateDataset(dataset)).toEqual([])
+  })
+
+  it("covers every year from 2007 to 2012", () => {
+    for (let y = 2007; y <= 2012; y++) {
+      expect(repo.getEra(y)).toBeDefined()
+      expect(repo.getSongsByYear(y).length).toBeGreaterThan(0)
+      expect(repo.getEventsByYear(y).length).toBeGreaterThan(0)
+    }
+  })
+})
+
+describe("validateDataset", () => {
+  it("reports broken references", () => {
+    const broken = {
+      ...dataset,
+      songs: [
+        ...dataset.songs,
+        {
+          id: "broken",
+          title: "x",
+          producerIds: ["nobody"],
+          date: "1999-01-01",
+          voicebanks: [],
+          genres: [],
+          description: "",
+          relatedSongIds: ["missing"],
+        },
+      ],
+    }
+    const errors = validateDataset(broken)
+    expect(errors).toContain('song broken: 未知の producer "nobody"')
+    expect(errors).toContain('song broken: 未知の関連曲 "missing"')
+    expect(errors).toContain("song broken: 1999年の era が未定義")
+    expect(errors).toContain("song broken: 動画が1件もありません")
+  })
+})
+
+describe("repository", () => {
+  it("supports multiple videos per song", () => {
+    expect(repo.getVideosBySong("migikata-no-chou").length).toBe(2)
+    const platforms = repo
+      .getVideosBySong("senbonzakura")
+      .map((v) => v.platform)
+    expect(platforms).toEqual(["niconico", "youtube"])
+  })
+
+  it("returns explicit related songs first, without the song itself", () => {
+    const related = repo.getRelatedSongs("melt").map((s) => s.id)
+    expect(related.slice(0, 2)).toEqual(["world-is-mine", "koi-wa-sensou"])
+    expect(related).not.toContain("melt")
+    expect(new Set(related).size).toBe(related.length)
+  })
+
+  it("makes producer relations bidirectional", () => {
+    const r = createRepository({
+      ...dataset,
+      producers: [
+        {
+          id: "a",
+          name: "A",
+          profile: "",
+          activeFrom: 2007,
+          relatedProducerIds: ["b"],
+        },
+        {
+          id: "b",
+          name: "B",
+          profile: "",
+          activeFrom: 2007,
+          relatedProducerIds: [],
+        },
+      ],
+    })
+    expect(r.getRelatedProducers("b").map((p) => p.id)).toEqual(["a"])
+  })
+
+  it("lists producers active in a year from their songs", () => {
+    const ids = repo.getProducersByYear(2009).map((p) => p.id)
+    expect(ids).toContain("wowaka")
+    expect(ids).not.toContain("kemu")
+  })
+})
+
+describe("formatDate", () => {
+  it("formats partial dates", () => {
+    expect(formatDate("2007-08-31")).toBe("2007年8月31日")
+    expect(formatDate("2012-01")).toBe("2012年1月")
+    expect(formatDate("2010")).toBe("2010年")
+  })
+})

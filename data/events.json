@@ -1,0 +1,155 @@
+[
+  {
+    "id": "hatsune-miku-release",
+    "date": "2007-08-31",
+    "title": "VOCALOID2「初音ミク」発売",
+    "description": "クリプトン・フューチャー・メディアから歌声合成ソフト「初音ミク」が発売。キャラクター性を持たせたパッケージが話題となり、ニコニコ動画を中心に投稿ブームが始まった。",
+    "category": "release",
+    "songIds": ["ievan-polkka", "miku-miku"],
+    "producerIds": []
+  },
+  {
+    "id": "piapro-launch",
+    "date": "2007-12",
+    "title": "投稿サイト「ピアプロ」開設",
+    "description": "クリプトン・フューチャー・メディアが、楽曲・イラスト・歌詞などを投稿・共有できるコンテンツ投稿サイト「ピアプロ」を開設。作り手同士のコラボレーションを支える場となった。",
+    "category": "culture",
+    "songIds": [],
+    "producerIds": []
+  },
+  {
+    "id": "melt-posted",
+    "date": "2007-12-07",
+    "title": "ryo「メルト」投稿",
+    "description": "等身大の恋を描いたオリジナル曲「メルト」が投稿され、多数の「歌ってみた」「演奏してみた」が生まれた。ボカロ楽曲がキャラクターソングからオリジナル楽曲へと広がる転換点とされる。",
+    "category": "song",
+    "songIds": ["melt"],
+    "producerIds": ["ryo"]
+  },
+  {
+    "id": "kagamine-release",
+    "date": "2007-12-27",
+    "title": "VOCALOID2「鏡音リン・レン」発売",
+    "description": "キャラクター・ボーカル・シリーズ第2弾として、少女と少年の2つの声を収録した「鏡音リン・レン」が発売。2人の掛け合いや物語性のある楽曲が生まれるきっかけとなった。",
+    "category": "release",
+    "songIds": ["aku-no-musume", "migikata-no-chou"],
+    "producerIds": []
+  },
+  {
+    "id": "aku-series",
+    "date": "2008-04-06",
+    "title": "「悪ノ娘」投稿、物語音楽の広がり",
+    "description": "mothy による「悪ノ娘」が投稿され、楽曲群で一つの物語を描く「悪ノ」シリーズが始動。後年のカゲロウプロジェクトなどにつながる物語音楽の流れが生まれた。",
+    "category": "culture",
+    "songIds": ["aku-no-musume"],
+    "producerIds": ["mothy"]
+  },
+  {
+    "id": "luka-release",
+    "date": "2009-01-30",
+    "title": "VOCALOID2「巡音ルカ」発売",
+    "description": "キャラクター・ボーカル・シリーズ第3弾として、日本語と英語の2つの声を持つ「巡音ルカ」が発売。発売直後から「ダブルラリアット」「ルカルカ★ナイトフィーバー」などのヒット曲が生まれた。",
+    "category": "release",
+    "songIds": ["double-lariat", "luka-luka", "magnet", "just-be-friends"],
+    "producerIds": ["agoaniki", "samfree"]
+  },
+  {
+    "id": "megpoid-release",
+    "date": "2009-06-26",
+    "title": "VOCALOID2「Megpoid（GUMI）」発売",
+    "description": "インターネット社から「Megpoid」が発売。のちに「マトリョシカ」「天ノ弱」など多くのヒット曲を生み、初音ミクと並ぶ人気ボーカロイドとなった。",
+    "category": "release",
+    "songIds": ["matryoshka", "panda-hero", "amanojaku"],
+    "producerIds": []
+  },
+  {
+    "id": "project-diva",
+    "date": "2009-07-02",
+    "title": "PSP「初音ミク -Project DIVA-」発売",
+    "description": "セガから初音ミクを主役にしたリズムゲームが発売。ニコニコ動画発の楽曲がゲームを通じて新たな層に届くきっかけとなった。",
+    "category": "media",
+    "songIds": ["melt", "world-is-mine"],
+    "producerIds": []
+  },
+  {
+    "id": "high-speed-rock",
+    "date": "2009-08-30",
+    "title": "wowaka「裏表ラバーズ」投稿、高速ボカロックの台頭",
+    "description": "言葉を畳み掛ける高速ロック「裏表ラバーズ」が投稿され、2010年の「ローリンガール」とともに後続の作り手に大きな影響を与えた。",
+    "category": "song",
+    "songIds": ["ura-omote-lovers", "rolling-girl"],
+    "producerIds": ["wowaka"]
+  },
+  {
+    "id": "39s-giving-day",
+    "date": "2010-03-09",
+    "title": "初音ミク初の単独ライブ「ミクの日感謝祭 39's Giving Day」開催",
+    "description": "Zepp Tokyo にて、透過スクリーンに投影された初音ミクがバンドとともに歌う単独ライブが開催された。バーチャルシンガーのライブという新しい形を示した。",
+    "category": "live",
+    "songIds": [],
+    "producerIds": []
+  },
+  {
+    "id": "vocalogenesis",
+    "date": "2010-05",
+    "title": "ボカロ曲コンピがオリコン週間アルバムチャート1位に",
+    "description": "EXIT TUNES のコンピレーションアルバム「Vocalogenesis feat. 初音ミク」がオリコン週間アルバムチャートで1位を獲得。ボカロ楽曲が商業的にも存在感を示した。",
+    "category": "media",
+    "songIds": [],
+    "producerIds": []
+  },
+  {
+    "id": "mikunopolis",
+    "date": "2011-07-02",
+    "title": "海外初ライブ「MIKUNOPOLIS in LOS ANGELES」開催",
+    "description": "米ロサンゼルスで初音ミクの海外初ライブが開催され、ボカロ文化が海外へ広がる契機となった。",
+    "category": "live",
+    "songIds": [],
+    "producerIds": []
+  },
+  {
+    "id": "senbonzakura-posted",
+    "date": "2011-09-17",
+    "title": "黒うさP「千本桜」投稿",
+    "description": "和風ロック「千本桜」が投稿され、カラオケや演奏、舞台化などを通じてボカロの枠を越えて浸透した。",
+    "category": "song",
+    "songIds": ["senbonzakura"],
+    "producerIds": ["kurousa-p"]
+  },
+  {
+    "id": "kagerou-project",
+    "date": "2011-09-30",
+    "title": "じん「カゲロウデイズ」投稿、カゲロウプロジェクト本格始動",
+    "description": "楽曲群で一つの物語を描く「カゲロウプロジェクト」の代表曲が投稿され、小説・漫画・アニメなどメディアミックスへと発展した。",
+    "category": "culture",
+    "songIds": ["kagerou-days"],
+    "producerIds": ["jin"]
+  },
+  {
+    "id": "chrome-cm",
+    "date": "2012-01",
+    "title": "Google Chrome CM に「Tell Your World」起用",
+    "description": "livetune feat. 初音ミク「Tell Your World」を使用した Google Chrome のCMが放映され、初音ミクとそれを取り巻くクリエイター文化が広く一般に紹介された。",
+    "category": "media",
+    "songIds": ["tell-your-world"],
+    "producerIds": ["livetune"]
+  },
+  {
+    "id": "ia-release",
+    "date": "2012-01-27",
+    "title": "VOCALOID3「IA -ARIA ON THE PLANETES-」発売",
+    "description": "1st PLACE から VOCALOID3 ライブラリ「IA」が発売。透明感のある声で、「六兆年と一夜物語」などのヒット曲を生んだ。",
+    "category": "release",
+    "songIds": ["rokuchounen"],
+    "producerIds": ["kemu"]
+  },
+  {
+    "id": "miku-5th",
+    "date": "2012-08-31",
+    "title": "初音ミク発売5周年",
+    "description": "初音ミクの発売から5年。投稿サイト発の文化は、ライブ・ゲーム・CM・書籍など多様なメディアへと広がった。",
+    "category": "culture",
+    "songIds": [],
+    "producerIds": []
+  }
+]

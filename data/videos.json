@@ -1,0 +1,376 @@
+[
+  {
+    "id": "sm982882",
+    "songId": "ievan-polkka",
+    "platform": "niconico",
+    "videoId": "sm982882",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2007-09-04"
+  },
+  {
+    "id": "sm1097445",
+    "songId": "miku-miku",
+    "platform": "niconico",
+    "videoId": "sm1097445",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2007-09-20"
+  },
+  {
+    "id": "sm1050729",
+    "songId": "koisuru-vocaloid",
+    "platform": "niconico",
+    "videoId": "sm1050729",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2007-09-13"
+  },
+  {
+    "id": "sm1249071",
+    "songId": "electric-angel",
+    "platform": "niconico",
+    "videoId": "sm1249071",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2007-10-10"
+  },
+  {
+    "id": "sm1274898",
+    "songId": "hajimete-no-oto",
+    "platform": "niconico",
+    "videoId": "sm1274898",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2007-10-14"
+  },
+  {
+    "id": "sm1715919",
+    "songId": "melt",
+    "platform": "niconico",
+    "videoId": "sm1715919",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2007-12-07"
+  },
+  {
+    "id": "sm2085047",
+    "songId": "uta-ni-katachi",
+    "platform": "niconico",
+    "videoId": "sm2085047",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-01-20"
+  },
+  {
+    "id": "sm2397344",
+    "songId": "koi-wa-sensou",
+    "platform": "niconico",
+    "videoId": "sm2397344",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-02-22"
+  },
+  {
+    "id": "sm2916956",
+    "songId": "aku-no-musume",
+    "platform": "niconico",
+    "videoId": "sm2916956",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-04-06"
+  },
+  {
+    "id": "sm2937784",
+    "songId": "shoushitsu",
+    "platform": "niconico",
+    "videoId": "sm2937784",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-04-08"
+  },
+  {
+    "id": "sm3504435",
+    "songId": "world-is-mine",
+    "platform": "niconico",
+    "videoId": "sm3504435",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-05-31"
+  },
+  {
+    "id": "sm3645817",
+    "songId": "black-rock-shooter",
+    "platform": "niconico",
+    "videoId": "sm3645817",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-06-13"
+  },
+  {
+    "id": "sm5508956",
+    "songId": "poppippo",
+    "platform": "niconico",
+    "videoId": "sm5508956",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-12-11"
+  },
+  {
+    "id": "nm6049209",
+    "songId": "double-lariat",
+    "platform": "niconico",
+    "videoId": "nm6049209",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2009-02-05"
+  },
+  {
+    "id": "sm6119955",
+    "songId": "luka-luka",
+    "platform": "niconico",
+    "videoId": "sm6119955",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2009-02-12"
+  },
+  {
+    "id": "sm6609407",
+    "songId": "migikata-no-chou",
+    "platform": "niconico",
+    "videoId": "sm6609407",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2009-04-01"
+  },
+  {
+    "id": "sm6928368",
+    "songId": "migikata-no-chou",
+    "platform": "niconico",
+    "videoId": "sm6928368",
+    "kind": "alternate",
+    "label": "鏡音レン版",
+    "publishedAt": "2009-05-03"
+  },
+  {
+    "id": "sm6666016",
+    "songId": "romeo-cinderella",
+    "platform": "niconico",
+    "videoId": "sm6666016",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2009-04-06"
+  },
+  {
+    "id": "sm6909505",
+    "songId": "magnet",
+    "platform": "niconico",
+    "videoId": "sm6909505",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2009-05-01"
+  },
+  {
+    "id": "sm7528841",
+    "songId": "just-be-friends",
+    "platform": "niconico",
+    "videoId": "sm7528841",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2009-07-04"
+  },
+  {
+    "id": "sm7550182",
+    "songId": "musunde-hiraite",
+    "platform": "niconico",
+    "videoId": "sm7550182",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2009-07-06"
+  },
+  {
+    "id": "sm8061508",
+    "songId": "nisoku-hokou",
+    "platform": "niconico",
+    "videoId": "sm8061508",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2009-08-28"
+  },
+  {
+    "id": "sm8082467",
+    "songId": "ura-omote-lovers",
+    "platform": "niconico",
+    "videoId": "sm8082467",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2009-08-30"
+  },
+  {
+    "id": "sm8430328",
+    "songId": "1925",
+    "platform": "niconico",
+    "videoId": "sm8430328",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2009-10-05"
+  },
+  {
+    "id": "sm9714351",
+    "songId": "rolling-girl",
+    "platform": "niconico",
+    "videoId": "sm9714351",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-02-14"
+  },
+  {
+    "id": "yt-vnw8zURAxkU",
+    "songId": "rolling-girl",
+    "platform": "youtube",
+    "videoId": "vnw8zURAxkU",
+    "kind": "official",
+    "label": "YouTube公式（ヒトリエチャンネル）"
+  },
+  {
+    "id": "sm10444862",
+    "songId": "melancholic",
+    "platform": "niconico",
+    "videoId": "sm10444862",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-04-19"
+  },
+  {
+    "id": "sm11448603",
+    "songId": "hello-how-are-you",
+    "platform": "niconico",
+    "videoId": "sm11448603",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-07-20"
+  },
+  {
+    "id": "sm11809611",
+    "songId": "matryoshka",
+    "platform": "niconico",
+    "videoId": "sm11809611",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-08-19"
+  },
+  {
+    "id": "yt-HOz-9FzIDf0",
+    "songId": "matryoshka",
+    "platform": "youtube",
+    "videoId": "HOz-9FzIDf0",
+    "kind": "official",
+    "label": "YouTube公式（米津玄師チャンネル）"
+  },
+  {
+    "id": "sm11956364",
+    "songId": "shinkai-shoujo",
+    "platform": "niconico",
+    "videoId": "sm11956364",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-09-01"
+  },
+  {
+    "id": "sm13386216",
+    "songId": "panda-hero",
+    "platform": "niconico",
+    "videoId": "sm13386216",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-01-23"
+  },
+  {
+    "id": "sm14583646",
+    "songId": "amanojaku",
+    "platform": "niconico",
+    "videoId": "sm14583646",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-05-28"
+  },
+  {
+    "id": "sm15022913",
+    "songId": "karakuri-pierrot",
+    "platform": "niconico",
+    "videoId": "sm15022913",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-07-15"
+  },
+  {
+    "id": "sm15308214",
+    "songId": "tokyo-teddy-bear",
+    "platform": "niconico",
+    "videoId": "sm15308214",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-08-14"
+  },
+  {
+    "id": "sm15630734",
+    "songId": "senbonzakura",
+    "platform": "niconico",
+    "videoId": "sm15630734",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-09-17"
+  },
+  {
+    "id": "yt-shs0rAiwsGQ",
+    "songId": "senbonzakura",
+    "platform": "youtube",
+    "videoId": "shs0rAiwsGQ",
+    "kind": "official",
+    "label": "YouTube公式（WhiteFlame official）"
+  },
+  {
+    "id": "sm15751190",
+    "songId": "kagerou-days",
+    "platform": "niconico",
+    "videoId": "sm15751190",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-09-30"
+  },
+  {
+    "id": "yt-PqJNc9KVIZE",
+    "songId": "tell-your-world",
+    "platform": "youtube",
+    "videoId": "PqJNc9KVIZE",
+    "kind": "official",
+    "label": "Music Video（kz-livetune）"
+  },
+  {
+    "id": "sm17520775",
+    "songId": "rokuchounen",
+    "platform": "niconico",
+    "videoId": "sm17520775",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2012-04-11"
+  },
+  {
+    "id": "sm18623327",
+    "songId": "ii-aru-fanclub",
+    "platform": "niconico",
+    "videoId": "sm18623327",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2012-08-15"
+  },
+  {
+    "id": "sm19133907",
+    "songId": "nousho-sakuretsu",
+    "platform": "niconico",
+    "videoId": "sm19133907",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2012-10-19"
+  }
+]
