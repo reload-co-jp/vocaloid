@@ -313,5 +313,68 @@
     "profile": "「soundless voice」の作者。鏡音リン・レンを中心とした物語性の強い楽曲で知られる。",
     "activeFrom": 2008,
     "relatedProducerIds": []
+  },
+  {
+    "id": "iroha",
+    "name": "iroha(sasaki)",
+    "profile": "「炉心融解」の作曲者。作詞の kuma(alfled) とともに、鏡音リンの代表曲を生み出した。",
+    "activeFrom": 2008,
+    "relatedProducerIds": ["cosmo"]
+  },
+  {
+    "id": "otetsu",
+    "name": "otetsu",
+    "profile": "巡音ルカ発売日に投稿した「星屑ユートピア」で知られる。ルカの声を活かしたロック曲を多く発表した。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "sasakure-uk",
+    "name": "sasakure.UK",
+    "profile": "「ワンダーラスト」「ぼくらの16bit戦争」「＊ハロー、プラネット。」などの作者。電子音と独自の世界観で知られ、複数の楽曲が一つの世界観でつながっている。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ginsaku",
+    "name": "銀サク",
+    "profile": "「いろは唄」の作者。初投稿の同曲で、鏡音リンの和風ロックの人気曲を生んだ。",
+    "activeFrom": 2009,
+    "relatedProducerIds": ["yuuyu"]
+  },
+  {
+    "id": "jimmythumb-p",
+    "name": "ジミーサムP",
+    "profile": "「from Y to Y」「No Logic」などの作者。繊細なバラードから軽快な曲まで幅広く手がけた。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "natsu-p",
+    "name": "natsuP",
+    "profile": "「IMITATION BLACK」の作者。男性ボーカロイドによるヴィジュアル系バンド風の楽曲で知られる。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "toku-p",
+    "name": "とくP",
+    "profile": "「SPiCa」の作者。透明感のあるポップスで初音ミクの人気曲を生んだ。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "owata-p",
+    "name": "オワタP（ガルナ）",
+    "profile": "「トルコ行進曲 - オワタ＼(^o^)／」で知られ、「パラジクロロベンゼン」などの鏡音レン曲でも人気を集めた。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "noboru",
+    "name": "のぼる↑",
+    "profile": "「鎖の少女」の作者。テーマ性の強いロック曲で知られる。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
   }
 ]
