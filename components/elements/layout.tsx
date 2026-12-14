@@ -3,16 +3,21 @@ import { ComponentProps, FC, ReactNode } from "react"
 
 export const Title: FC<ComponentProps<"p">> = ({ children, ...props }) => (
   <p className="site-title" {...props}>
-    <Link href="/">{children}</Link>
+    <Link href="/" className="logo">
+      <span className="logo__mark" aria-hidden="true">
+        V
+      </span>
+      <span className="logo__text">{children}</span>
+    </Link>
   </p>
 )
 
 const navItems = [
-  { href: "/history/", label: "HISTORY" },
-  { href: "/era/2007/", label: "ERA" },
-  { href: "/song/", label: "SONG" },
-  { href: "/producer/", label: "PRODUCER" },
-  { href: "/special/", label: "SPECIAL" },
+  { href: "/history/", label: "HISTORY", ja: "年表" },
+  { href: "/era/2007/", label: "ERA", ja: "年代" },
+  { href: "/song/", label: "SONG", ja: "楽曲" },
+  { href: "/producer/", label: "PRODUCER", ja: "ボカロP" },
+  { href: "/special/", label: "SPECIAL", ja: "特集" },
 ]
 
 export const Nav: FC = () => (
@@ -20,7 +25,12 @@ export const Nav: FC = () => (
     <ul>
       {navItems.map((item) => (
         <li key={item.href}>
-          <Link href={item.href}>{item.label}</Link>
+          <Link href={item.href} aria-label={item.label}>
+            <span className="site-nav__en">{item.label}</span>
+            <span className="site-nav__ja" aria-hidden="true">
+              {item.ja}
+            </span>
+          </Link>
         </li>
       ))}
     </ul>
@@ -42,5 +52,6 @@ export const Main: FC<{ children: ReactNode }> = ({ children }) => (
 export const Footer: FC<{ children: ReactNode }> = ({ children }) => (
   <footer className="site-footer">
     <div className="container">{children}</div>
+    <a className="pagetop" href="#top" aria-label="ページの先頭へ" />
   </footer>
 )

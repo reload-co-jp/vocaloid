@@ -1,7 +1,15 @@
 import Link from "next/link"
 import { FC, ReactNode } from "react"
 import { repo } from "@/lib/data"
-import { embedUrl, formatDate, platformLabel, watchUrl } from "@/lib/format"
+import { jacketBackground } from "@/lib/colors"
+import {
+  embedUrl,
+  formatDate,
+  formatDot,
+  platformLabel,
+  watchUrl,
+  youtubeThumbnail,
+} from "@/lib/format"
 import type { HistoryEvent, Producer, Song, Video } from "@/lib/types"
 
 export const songPath = (id: string) => `/song/${id}/`
@@ -11,16 +19,31 @@ export const specialPath = (slug: string) => `/special/${slug}/`
 
 export const Section: FC<{
   title: string
+  /** 英字見出し（指定時は大きく表示し、title はサブ見出しになる） */
+  en?: string
   id?: string
   more?: { href: string; label: string }
   children: ReactNode
-}> = ({ title, id, more, children }) => (
-  <section className="section" aria-labelledby={id}>
+}> = ({ title, en, id, more, children }) => (
+  <section
+    className="section"
+    id={id}
+    aria-labelledby={id ? `${id}-title` : undefined}
+  >
     <div className="section__head">
-      <h2 id={id}>{title}</h2>
+      <h2 id={id ? `${id}-title` : undefined}>
+        {en ? (
+          <>
+            <span className="section__en">{en}</span>
+            <span className="section__ja">{title}</span>
+          </>
+        ) : (
+          <span className="section__plain">{title}</span>
+        )}
+      </h2>
       {more && (
         <Link className="section__more" href={more.href}>
-          {more.label} →
+          {more.label}
         </Link>
       )}
     </div>
@@ -73,20 +96,41 @@ export const ProducerNames: FC<{ ids: string[] }> = ({ ids }) => (
   </>
 )
 
+export const Jacket: FC<{ song: Song; size?: "md" | "lg" }> = ({
+  song,
+  size = "md",
+}) => (
+  <span
+    className={`jacket jacket--${size}`}
+    style={{ background: jacketBackground(song.voicebanks) }}
+    aria-hidden="true"
+  >
+    <span className="jacket__year">{song.date.slice(0, 4)}</span>
+    <span className="jacket__title">{song.title}</span>
+    <span className="jacket__producer">
+      {repo
+        .getProducersByIds(song.producerIds)
+        .map((p) => p.name)
+        .join("・")}
+    </span>
+  </span>
+)
+
 export const SongCard: FC<{ song: Song }> = ({ song }) => {
   const producers = repo.getProducersByIds(song.producerIds)
   return (
-    <article className="card song-card">
-      <p className="card__meta">
-        <time dateTime={song.date}>{formatDate(song.date)}</time>
-      </p>
-      <h3 className="card__title">
-        <Link href={songPath(song.id)}>{song.title}</Link>
-      </h3>
-      <p className="card__sub">
-        {producers.map((p) => p.name).join("・")} feat.{" "}
-        {song.voicebanks.join("・")}
-      </p>
+    <article className="release">
+      <Link href={songPath(song.id)} className="release__link">
+        <Jacket song={song} />
+        <span className="release__meta">
+          <span className="release__label">{song.voicebanks.join("・")}</span>
+          <time dateTime={song.date}>{formatDot(song.date)}</time>
+        </span>
+        <span className="release__title">{song.title}</span>
+        <span className="release__sub">
+          {producers.map((p) => p.name).join("・")}
+        </span>
+      </Link>
     </article>
   )
 }
@@ -95,7 +139,7 @@ export const SongGrid: FC<{ songs: Song[] }> = ({ songs }) =>
   songs.length === 0 ? (
     <p className="muted">該当する楽曲はまだありません。</p>
   ) : (
-    <ul className="grid">
+    <ul className="grid grid--release">
       {songs.map((s) => (
         <li key={s.id}>
           <SongCard song={s} />
@@ -114,11 +158,16 @@ export const ProducerCard: FC<{ producer: Producer }> = ({ producer }) => {
   const songs = repo.getSongsByProducer(producer.id)
   return (
     <article className="card">
-      <p className="card__meta">{producer.activeFrom}年〜</p>
-      <h3 className="card__title">
-        <Link href={producerPath(producer.id)}>{producer.name}</Link>
-      </h3>
-      <p className="card__sub">{songs.map((s) => s.title).join(" / ")}</p>
+      <Link href={producerPath(producer.id)} className="card__link">
+        <span className="card__meta">
+          <span className="release__label">PRODUCER</span>
+          {producer.activeFrom}〜
+        </span>
+        <span className="card__title">{producer.name}</span>
+        <span className="card__sub">
+          {songs.map((s) => `「${s.title}」`).join("")}
+        </span>
+      </Link>
     </article>
   )
 }
@@ -252,4 +301,68 @@ export const EraNav: FC<{ current?: number }> = ({ current }) => (
       ))}
     </ul>
   </nav>
+)
+
+/** サムネイル付きの動画カード（YouTube 公式動画のみ） */
+export const PickupVideo: FC<{ video: Video }> = ({ video }) => {
+  const song = repo.getSong(video.songId)
+  if (!song || video.platform !== "youtube") return null
+  const producers = repo
+    .getProducersByIds(song.producerIds)
+    .map((p) => p.name)
+    .join("・")
+  return (
+    <article className="pickup">
+      <Link href={songPath(song.id)} className="pickup__link">
+        <span className="pickup__thumb">
+          <img
+            src={youtubeThumbnail(video.videoId)}
+            alt=""
+            loading="lazy"
+            width={480}
+            height={360}
+          />
+          <span className="pickup__play" aria-hidden="true" />
+        </span>
+        <span className="pickup__artist">{producers}</span>
+        <span className="pickup__title">
+          <span className="platform platform--youtube">YouTube</span>「
+          {song.title}」{video.label}
+        </span>
+      </Link>
+    </article>
+  )
+}
+
+/** サイドバーの「NEWS」風ボックス */
+export const SideBox: FC<{
+  title: string
+  children: ReactNode
+  more?: { href: string; label: string }
+}> = ({ title, children, more }) => (
+  <section className="sidebox">
+    <h2 className="sidebox__title">{title}</h2>
+    {children}
+    {more && (
+      <Link className="sidebox__more" href={more.href}>
+        {more.label}
+      </Link>
+    )}
+  </section>
+)
+
+export const SideEvents: FC<{ events: HistoryEvent[] }> = ({ events }) => (
+  <ul className="sidebox__list">
+    {events.map((e) => (
+      <li key={e.id}>
+        <Link href={`${eraPath(Number(e.date.slice(0, 4)))}#event-${e.id}`}>
+          <span className="sidebox__head">{categoryLabel[e.category]}</span>
+          <span className="sidebox__text">{e.title}</span>
+          <time className="sidebox__date" dateTime={e.date}>
+            {formatDot(e.date)}
+          </time>
+        </Link>
+      </li>
+    ))}
+  </ul>
 )

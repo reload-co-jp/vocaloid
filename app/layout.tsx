@@ -1,8 +1,17 @@
 import type { Metadata } from "next"
+import { Oswald } from "next/font/google"
+import Link from "next/link"
 import { Footer, Header, Main, Nav, Title } from "@/components/elements/layout"
 import { site } from "@/lib/site"
 import "./reset.css"
 import "./globals.css"
+
+const oswald = Oswald({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  variable: "--font-display",
+  display: "swap",
+})
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -21,18 +30,51 @@ export const metadata: Metadata = {
 
 const RootLayout = ({ children }: { children: React.ReactNode }) => {
   return (
-    <html lang="ja">
-      <body>
+    <html lang="ja" className={oswald.variable}>
+      <body id="top">
         <Header>
-          <Title>{site.name}</Title>
+          <Title>
+            VOCALOID
+            <br />
+            ARCHIVE
+          </Title>
           <Nav />
         </Header>
         <Main>{children}</Main>
         <Footer>
-          <p>
+          <div className="footer__banners">
+            <Link className="banner banner--dark" href="/history/">
+              <span className="banner__ja">ボカロ文化の歩みをたどる</span>
+              <span className="banner__en">HISTORY</span>
+            </Link>
+            <Link className="banner banner--light" href="/producer/">
+              <span className="banner__ja">2007–2012 のクリエイター</span>
+              <span className="banner__en">PRODUCERS</span>
+            </Link>
+          </div>
+          <div className="footer__bottom">
+            <ul className="footer__links">
+              <li>
+                <Link href="/era/2007/">年代別アーカイブ</Link>
+              </li>
+              <li>
+                <Link href="/song/">楽曲データベース</Link>
+              </li>
+              <li>
+                <Link href="/producer/">ボカロP図鑑</Link>
+              </li>
+              <li>
+                <Link href="/history/">歴史年表</Link>
+              </li>
+              <li>
+                <Link href="/special/">特集</Link>
+              </li>
+            </ul>
+            <p className="footer__copy">&copy; {site.name}</p>
+          </div>
+          <p className="footer__note">
             動画は各プラットフォーム（ニコニコ動画・YouTube）の公式埋め込み機能を利用して掲載しています。楽曲・動画の権利は各権利者に帰属します。
           </p>
-          <p>&copy; {site.name}</p>
         </Footer>
       </body>
     </html>

@@ -49,17 +49,17 @@ const Page = async ({ params }: Props) => {
         <p className="lead">{producer.profile}</p>
       </header>
 
-      <Section title="代表楽曲" id="songs">
+      <Section en="SONGS" title="代表楽曲" id="songs">
         <SongGrid songs={repo.getSongsByProducer(producer.id)} />
       </Section>
 
       {events.length > 0 && (
-        <Section title="関連する出来事" id="events">
+        <Section en="EVENTS" title="関連する出来事" id="events">
           <Timeline events={events} />
         </Section>
       )}
 
-      <Section title="関連クリエイター" id="related">
+      <Section en="RELATED" title="関連クリエイター" id="related">
         <ProducerGrid producers={repo.getRelatedProducers(producer.id)} />
       </Section>
     </>

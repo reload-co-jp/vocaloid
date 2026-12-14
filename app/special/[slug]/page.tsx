@@ -57,12 +57,16 @@ const Page = async ({ params }: Props) => {
         </div>
       </article>
       {songs.length > 0 && (
-        <Section title="この特集で紹介した楽曲" id="songs">
+        <Section en="SONGS" title="この特集で紹介した楽曲" id="songs">
           <SongGrid songs={songs} />
         </Section>
       )}
       {producers.length > 0 && (
-        <Section title="この特集に登場したボカロP" id="producers">
+        <Section
+          en="PRODUCERS"
+          title="この特集に登場したボカロP"
+          id="producers"
+        >
           <ProducerGrid producers={producers} />
         </Section>
       )}

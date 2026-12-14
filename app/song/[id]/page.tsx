@@ -3,6 +3,7 @@ import Link from "next/link"
 import { notFound } from "next/navigation"
 import {
   Breadcrumbs,
+  Jacket,
   eraPath,
   ProducerNames,
   Section,
@@ -66,6 +67,7 @@ const Page = async ({ params }: Props) => {
           ))}
         </div>
         <aside className="song-layout__info">
+          <Jacket song={song} />
           <dl className="info">
             <dt>ボカロP</dt>
             <dd>
@@ -89,12 +91,12 @@ const Page = async ({ params }: Props) => {
       </div>
 
       {events.length > 0 && (
-        <Section title="関連する出来事" id="events">
+        <Section en="EVENTS" title="関連する出来事" id="events">
           <Timeline events={events} />
         </Section>
       )}
 
-      <Section title="関連楽曲" id="related">
+      <Section en="RELATED SONGS" title="関連楽曲" id="related">
         <SongGrid songs={repo.getRelatedSongs(song.id)} />
       </Section>
     </>

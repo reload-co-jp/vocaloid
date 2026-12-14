@@ -56,15 +56,15 @@ const Page = async ({ params }: Props) => {
         <Tags items={era.trends} label="この年の流行・ジャンル" />
       </header>
 
-      <Section title="代表楽曲" id="songs">
+      <Section en="SONGS" title="代表楽曲" id="songs">
         <SongGrid songs={repo.getSongsByYear(year)} />
       </Section>
 
-      <Section title="主な出来事" id="events">
+      <Section en="EVENTS" title="主な出来事" id="events">
         <Timeline events={repo.getEventsByYear(year)} />
       </Section>
 
-      <Section title="活躍したボカロP" id="producers">
+      <Section en="PRODUCERS" title="活躍したボカロP" id="producers">
         <ProducerGrid producers={repo.getProducersByYear(year)} />
       </Section>
 

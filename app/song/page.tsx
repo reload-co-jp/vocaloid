@@ -19,7 +19,8 @@ const Page = () => (
     {repo.getEras().map((era) => (
       <Section
         key={era.year}
-        title={`${era.year}年`}
+        en={String(era.year)}
+        title={era.title}
         id={`y${era.year}`}
         more={{ href: eraPath(era.year), label: `${era.year}年のアーカイブ` }}
       >
