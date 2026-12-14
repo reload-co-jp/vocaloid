@@ -1,0 +1,202 @@
+import erasJson from "@/data/eras.json"
+import eventsJson from "@/data/events.json"
+import producersJson from "@/data/producers.json"
+import songsJson from "@/data/songs.json"
+import videosJson from "@/data/videos.json"
+import type { Era, HistoryEvent, Producer, Song, Video } from "./types"
+
+export type Dataset = {
+  songs: Song[]
+  videos: Video[]
+  producers: Producer[]
+  events: HistoryEvent[]
+  eras: Era[]
+}
+
+export const dataset: Dataset = {
+  songs: songsJson as Song[],
+  videos: videosJson as Video[],
+  producers: producersJson as Producer[],
+  events: eventsJson as HistoryEvent[],
+  eras: erasJson as Era[],
+}
+
+export const yearOf = (date: string): number => Number(date.slice(0, 4))
+
+export const compareDate = (a: string, b: string): number =>
+  a < b ? -1 : a > b ? 1 : 0
+
+const byDate = <T extends { date: string }>(items: T[]): T[] =>
+  [...items].sort((a, b) => compareDate(a.date, b.date))
+
+export const createRepository = (data: Dataset) => {
+  const songMap = new Map(data.songs.map((s) => [s.id, s]))
+  const producerMap = new Map(data.producers.map((p) => [p.id, p]))
+  const pick = <T>(map: Map<string, T>, ids: string[]): T[] =>
+    ids.map((id) => map.get(id)).filter((x): x is T => x !== undefined)
+
+  const repo = {
+    getSongs: () => byDate(data.songs),
+    getSong: (id: string) => songMap.get(id),
+    getFeaturedSongs: () => byDate(data.songs.filter((s) => s.featured)),
+    getSongsByYear: (year: number) =>
+      byDate(data.songs.filter((s) => yearOf(s.date) === year)),
+    getSongsByProducer: (producerId: string) =>
+      byDate(data.songs.filter((s) => s.producerIds.includes(producerId))),
+    getSongsByIds: (ids: string[]) => pick(songMap, ids),
+
+    getVideosBySong: (songId: string) =>
+      data.videos.filter((v) => v.songId === songId),
+
+    getProducers: () =>
+      [...data.producers].sort(
+        (a, b) => a.activeFrom - b.activeFrom || a.name.localeCompare(b.name)
+      ),
+    getProducer: (id: string) => producerMap.get(id),
+    getProducersByIds: (ids: string[]) => pick(producerMap, ids),
+    /** その年に楽曲を発表したボカロP */
+    getProducersByYear: (year: number) => {
+      const ids = new Set(
+        repo.getSongsByYear(year).flatMap((s) => s.producerIds)
+      )
+      return repo.getProducers().filter((p) => ids.has(p.id))
+    },
+    /** 明示的な関連 + 相手側から参照されている関連（双方向化） */
+    getRelatedProducers: (id: string) => {
+      const p = producerMap.get(id)
+      if (!p) return []
+      const ids = new Set(p.relatedProducerIds)
+      data.producers
+        .filter((o) => o.relatedProducerIds.includes(id))
+        .forEach((o) => ids.add(o.id))
+      ids.delete(id)
+      return pick(producerMap, [...ids])
+    },
+
+    /** 明示的な関連曲 → 同じボカロPの曲 → 同年の曲 の順で補完 */
+    getRelatedSongs: (id: string, limit = 6) => {
+      const song = songMap.get(id)
+      if (!song) return []
+      const result: Song[] = []
+      const seen = new Set([id])
+      const push = (list: Song[]) =>
+        list.forEach((s) => {
+          if (!seen.has(s.id)) {
+            seen.add(s.id)
+            result.push(s)
+          }
+        })
+      push(pick(songMap, song.relatedSongIds))
+      data.songs
+        .filter((s) => s.relatedSongIds.includes(id))
+        .forEach((s) => push([s]))
+      song.producerIds.forEach((pid) => push(repo.getSongsByProducer(pid)))
+      push(repo.getSongsByYear(yearOf(song.date)))
+      return result.slice(0, limit)
+    },
+
+    getEvents: () => byDate(data.events),
+    getEventsByYear: (year: number) =>
+      byDate(data.events.filter((e) => yearOf(e.date) === year)),
+    getEventsBySong: (songId: string) =>
+      byDate(data.events.filter((e) => e.songIds.includes(songId))),
+    getEventsByProducer: (producerId: string) =>
+      byDate(data.events.filter((e) => e.producerIds.includes(producerId))),
+
+    getEras: () => [...data.eras].sort((a, b) => a.year - b.year),
+    getEra: (year: number) => data.eras.find((e) => e.year === year),
+  }
+  return repo
+}
+
+export const repo = createRepository(dataset)
+
+/** 参照整合性チェック。問題があればメッセージの配列を返す */
+export const validateDataset = (data: Dataset): string[] => {
+  const errors: string[] = []
+  const dateRe = /^\d{4}(-\d{2}(-\d{2})?)?$/
+  const songIds = new Set<string>()
+  const producerIds = new Set(data.producers.map((p) => p.id))
+  const eraYears = new Set(data.eras.map((e) => e.year))
+
+  const unique = (kind: string, ids: string[]) => {
+    const seen = new Set<string>()
+    ids.forEach((id) => {
+      if (seen.has(id)) errors.push(`${kind}: id "${id}" が重複しています`)
+      seen.add(id)
+      if (!/^[a-z0-9-]+$/.test(id))
+        errors.push(
+          `${kind}: id "${id}" は英小文字・数字・ハイフンのみ使用できます`
+        )
+    })
+  }
+  unique(
+    "song",
+    data.songs.map((s) => s.id)
+  )
+  unique(
+    "producer",
+    data.producers.map((p) => p.id)
+  )
+  unique(
+    "event",
+    data.events.map((e) => e.id)
+  )
+  data.songs.forEach((s) => songIds.add(s.id))
+
+  data.songs.forEach((s) => {
+    if (!dateRe.test(s.date))
+      errors.push(`song ${s.id}: 日付形式が不正 "${s.date}"`)
+    if (!eraYears.has(yearOf(s.date)))
+      errors.push(`song ${s.id}: ${yearOf(s.date)}年の era が未定義`)
+    if (s.producerIds.length === 0)
+      errors.push(`song ${s.id}: producerIds が空`)
+    s.producerIds.forEach((p) => {
+      if (!producerIds.has(p))
+        errors.push(`song ${s.id}: 未知の producer "${p}"`)
+    })
+    s.relatedSongIds.forEach((r) => {
+      if (!songIds.has(r)) errors.push(`song ${s.id}: 未知の関連曲 "${r}"`)
+      if (r === s.id) errors.push(`song ${s.id}: 自分自身を関連曲に指定`)
+    })
+    if (!data.videos.some((v) => v.songId === s.id))
+      errors.push(`song ${s.id}: 動画が1件もありません`)
+  })
+
+  const videoIds = new Set<string>()
+  data.videos.forEach((v) => {
+    if (videoIds.has(v.id)) errors.push(`video: id "${v.id}" が重複しています`)
+    videoIds.add(v.id)
+    if (!songIds.has(v.songId))
+      errors.push(`video ${v.id}: 未知の song "${v.songId}"`)
+    if (v.platform === "niconico" && !/^(sm|nm|so)\d+$/.test(v.videoId))
+      errors.push(`video ${v.id}: ニコニコ動画IDの形式が不正 "${v.videoId}"`)
+    if (v.platform === "youtube" && !/^[\w-]{11}$/.test(v.videoId))
+      errors.push(`video ${v.id}: YouTube動画IDの形式が不正 "${v.videoId}"`)
+    if (v.publishedAt && !dateRe.test(v.publishedAt))
+      errors.push(`video ${v.id}: 日付形式が不正 "${v.publishedAt}"`)
+  })
+
+  data.producers.forEach((p) => {
+    p.relatedProducerIds.forEach((r) => {
+      if (!producerIds.has(r))
+        errors.push(`producer ${p.id}: 未知の関連P "${r}"`)
+    })
+  })
+
+  data.events.forEach((e) => {
+    if (!dateRe.test(e.date))
+      errors.push(`event ${e.id}: 日付形式が不正 "${e.date}"`)
+    if (!eraYears.has(yearOf(e.date)))
+      errors.push(`event ${e.id}: ${yearOf(e.date)}年の era が未定義`)
+    e.songIds.forEach((s) => {
+      if (!songIds.has(s)) errors.push(`event ${e.id}: 未知の song "${s}"`)
+    })
+    e.producerIds.forEach((p) => {
+      if (!producerIds.has(p))
+        errors.push(`event ${e.id}: 未知の producer "${p}"`)
+    })
+  })
+
+  return errors
+}

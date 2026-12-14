@@ -1,94 +1,138 @@
-# Next.js Static Site Template
+# ボカロアーカイブ
 
-Next.js 16 + React 19 + TypeScript を使用した静的サイト生成のテンプレートリポジトリです。GitHub Pages へのデプロイが自動化されています。
+ボーカロイド動画を視聴しながら、ボカロ文化の歴史を振り返り、新しい楽曲やクリエイターを発見できるメディア。
+
+- URL: https://vocaloid.reload.co.jp
+- MVP 対象: 2007〜2012年 / VOCALOID 中心 / ニコニコ動画・YouTube の公式埋め込み
 
 ## 技術スタック
 
-- **Next.js** 16 - App Router / Static Export
-- **React** 19
-- **TypeScript** 5
-- **ESLint** 9 - Flat Config
-- **Prettier** 3
+- Next.js 16（App Router / Static Export）+ React 19 + TypeScript
+- データ: JSON（`data/`）、特集記事: MDX（`content/specials/`）
+- テスト: Vitest（データの参照整合性チェックを含む）
 
-## このテンプレートの使い方
+## ページ構成
 
-1. **「Use this template」ボタン**をクリックして新しいリポジトリを作成
-2. リポジトリをクローン
-   ```bash
-   git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-   cd YOUR_REPO
-   ```
-3. 依存関係をインストール
-   ```bash
-   pnpm install
-   ```
-4. 開発サーバーを起動
-   ```bash
-   pnpm dev
-   ```
-
-## セットアップ後にやること
-
-### 1. `next.config.js` の修正
-
-`basePath` をリポジトリ名に変更してください：
-
-```js
-basePath: process.env.NODE_ENV === "production" ? "/YOUR_REPO_NAME" : "",
-```
-
-### 2. `app/layout.tsx` の修正
-
-メタデータとサイト情報を更新してください：
-
-```tsx
-export const metadata: Metadata = {
-  title: "Your Site Title",
-  description: "Your site description",
-}
-```
-
-### 3. GitHub Pages の設定
-
-1. リポジトリの **Settings** → **Pages** へ移動
-2. **Source** を「GitHub Actions」に設定
+| パス                | 内容                                     |
+| ------------------- | ---------------------------------------- |
+| `/`                 | TOP（年代別入口・おすすめ楽曲・特集）    |
+| `/history/`         | 歴史年表                                 |
+| `/era/[year]/`      | 年代ごとの代表曲・出来事・ボカロP・流行  |
+| `/song/`            | 楽曲データベース（年代別一覧）           |
+| `/song/[id]/`       | 楽曲情報・動画・関連する出来事・関連楽曲 |
+| `/producer/`        | ボカロP図鑑                              |
+| `/producer/[id]/`   | プロフィール・代表曲・関連クリエイター   |
+| `/special/`         | 特集一覧                                 |
+| `/special/[slug]/`  | 特集記事（MDX）                          |
+| `/sitemap.xml` ほか | SEO 用のサイトマップ・robots.txt         |
 
 ## ディレクトリ構成
 
 ```
 .
-├── app/
-│   ├── layout.tsx      # ルートレイアウト
-│   ├── page.tsx        # ホームページ
-│   └── reset.css       # CSSリセット
-├── .github/
-│   └── workflows/
-│       ├── lint.yml    # リント自動実行
-│       └── deploy.yml  # GitHub Pages 自動デプロイ
-├── next.config.js      # Next.js 設定
-├── tsconfig.json       # TypeScript 設定
-├── eslint.config.mjs   # ESLint 設定
-└── .prettierrc.json    # Prettier 設定
+├── app/                  # ページ（表示ロジック）
+├── components/           # UI コンポーネント
+├── content/specials/     # 特集記事（MDX）
+├── data/                 # 楽曲・動画・ボカロP・出来事・年代（JSON）
+│   ├── songs.json
+│   ├── videos.json
+│   ├── producers.json
+│   ├── events.json
+│   └── eras.json
+├── lib/
+│   ├── types.ts          # データの型定義
+│   ├── data.ts           # データ取得・相互リンク・整合性チェック
+│   ├── format.ts         # 日付・動画 URL の整形
+│   └── specials.ts       # MDX 特集の読み込み
+└── mdx-components.tsx    # MDX 内で使えるコンポーネント
 ```
+
+## データの追加方法
+
+データを追加するだけでページが自動生成されます。追加後は `pnpm test` で参照整合性（存在しない ID の参照、日付形式、動画の有無など）を確認してください。
+
+- **ID** は英小文字・数字・ハイフンのみ（URL に使われます）
+- **日付** は `YYYY-MM-DD` / `YYYY-MM` / `YYYY` のいずれか
+
+### 楽曲（`data/songs.json`）
+
+```json
+{
+  "id": "melt",
+  "title": "メルト",
+  "producerIds": ["ryo"],
+  "date": "2007-12-07",
+  "voicebanks": ["初音ミク"],
+  "genres": ["ポップ", "ロック"],
+  "description": "楽曲の解説",
+  "relatedSongIds": ["world-is-mine"],
+  "featured": true
+}
+```
+
+`featured: true` の楽曲は TOP の「おすすめ楽曲」に表示されます。関連楽曲は `relatedSongIds` → 他の曲からの参照 → 同じボカロPの曲 → 同年の曲 の順に自動補完されます。
+
+### 動画（`data/videos.json`）
+
+楽曲とは別データで管理し、1曲に複数の動画を紐付けられます（`songId` で参照）。
+
+```json
+{
+  "id": "sm1715919",
+  "songId": "melt",
+  "platform": "niconico",
+  "videoId": "sm1715919",
+  "kind": "original",
+  "label": "オリジナル投稿",
+  "publishedAt": "2007-12-07"
+}
+```
+
+- `platform`: `niconico` | `youtube`
+- `kind`: `original`（本家投稿）| `official`（公式の別アップロード）| `alternate`（別バージョン）
+
+### ボカロP（`data/producers.json`）
+
+`relatedProducerIds` は片方に書けば双方向に表示されます。
+
+### 出来事（`data/events.json`）・年代（`data/eras.json`）
+
+出来事は `songIds` / `producerIds` で楽曲・ボカロPと紐付けます。新しい年代を追加する場合は `eras.json` に年を追加すると、ERA ページ・年表・一覧に反映されます（その年の楽曲・出来事も追加してください）。
+
+### 特集記事（`content/specials/*.mdx`）
+
+ファイル名がそのまま URL（`/special/[ファイル名]/`）になります。メタデータは `export const metadata` で記述します。
+
+```mdx
+export const metadata = {
+  title: "記事タイトル",
+  description: "記事の概要",
+  date: "2026-12-14",
+  relatedSongIds: ["melt"],
+  relatedProducerIds: ["ryo"],
+}
+
+## 見出し
+
+本文。`<SongVideo id="melt" />` で楽曲の動画を、`<SongLink id="melt" />` で楽曲カードを埋め込めます。
+```
+
+## 外部コンテンツの扱い
+
+- 動画は各プラットフォームの公式埋め込み（`embed.nicovideo.jp` / `youtube-nocookie.com`）のみを利用し、動画ファイルやサムネイル画像は保持しません。
+- 掲載する動画は投稿者本人または公式チャンネルによるものを選んでいます。追加時も、埋め込みが許可されている公式投稿かを確認してください。
 
 ## スクリプト
 
-| コマンド         | 説明                                |
-| ---------------- | ----------------------------------- |
-| `pnpm dev`       | 開発サーバーを起動                  |
-| `pnpm build`     | 静的サイトをビルド（`/out` に出力） |
-| `pnpm lint`      | ESLint を実行                       |
-| `pnpm format`    | Prettier でコードをフォーマット     |
-| `pnpm typecheck` | TypeScript の型チェック             |
+| コマンド         | 説明                                 |
+| ---------------- | ------------------------------------ |
+| `pnpm dev`       | 開発サーバーを起動                   |
+| `pnpm build`     | 静的サイトをビルド（`/out` に出力）  |
+| `pnpm test`      | テスト（データ整合性チェックを含む） |
+| `pnpm lint`      | ESLint を実行                        |
+| `pnpm typecheck` | TypeScript の型チェック              |
+| `pnpm format`    | Prettier でコードをフォーマット      |
 
-## 機能
+## デプロイ
 
-- **静的サイト生成** - `next build` で `/out` に HTML を出力
-- **自動デプロイ** - main ブランチへの push で GitHub Pages に自動デプロイ
-- **自動リント** - push 時に ESLint / Prettier チェックを実行
-- **依存関係の自動更新** - Dependabot による週次チェック
-- **エディタ設定** - VS Code での自動フォーマット設定済み
-
-## ライセンス
-
-ISC
+main ブランチへの push で GitHub Pages に自動デプロイされます。独自ドメイン `vocaloid.reload.co.jp` を利用するため `basePath` は設定していません。リポジトリの **Settings → Pages** で Custom domain を設定し、DNS に `CNAME` レコード（`<owner>.github.io`）を追加してください。

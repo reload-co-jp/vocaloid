@@ -1,12 +1,16 @@
-/** @type {import('next').NextConfig} */
+import createMDX from "@next/mdx"
 
+/** @type {import('next').NextConfig} */
 const nextConfig = {
   output: "export",
-  basePath: process.env.NODE_ENV === "production" ? "/page" : "",
+  // 独自ドメイン（vocaloid.reload.co.jp）で配信するため basePath は不要
   trailingSlash: true,
+  pageExtensions: ["js", "jsx", "md", "mdx", "ts", "tsx"],
   images: {
     unoptimized: true,
   },
 }
 
-export default nextConfig
+const withMDX = createMDX({})
+
+export default withMDX(nextConfig)

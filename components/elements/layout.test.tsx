@@ -1,25 +1,22 @@
 import { describe, expect, it } from "vitest"
 import { render, screen } from "@testing-library/react"
-import { Footer, Header, Main, Title } from "./layout"
+import { Footer, Header, Main, Nav, Title } from "./layout"
 
 describe("Title", () => {
-  it("renders children text", () => {
-    render(<Title>Page title</Title>)
-    expect(screen.getByText("Page title")).toBeInTheDocument()
+  it("renders a link to the top page", () => {
+    render(<Title>ボカロアーカイブ</Title>)
+    expect(
+      screen.getByRole("link", { name: "ボカロアーカイブ" })
+    ).toHaveAttribute("href", "/")
   })
+})
 
-  it("renders as h1", () => {
-    render(<Title>Page title</Title>)
-    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
-      "Page title"
-    )
-  })
-
-  it("merges custom style with defaults", () => {
-    render(<Title style={{ color: "red" }}>Styled</Title>)
-    const heading = screen.getByText("Styled")
-    expect(heading.style.fontSize).toBe("1rem")
-    expect(heading.style.color).toBe("red")
+describe("Nav", () => {
+  it("renders links to each section", () => {
+    render(<Nav />)
+    for (const label of ["HISTORY", "ERA", "SONG", "PRODUCER", "SPECIAL"]) {
+      expect(screen.getByRole("link", { name: label })).toBeInTheDocument()
+    }
   })
 })
 
@@ -30,8 +27,7 @@ describe("Header", () => {
         <span>content</span>
       </Header>
     )
-    const header = screen.getByText("content").closest("header")
-    expect(header).not.toBeNull()
+    expect(screen.getByText("content").closest("header")).not.toBeNull()
   })
 })
 
@@ -50,9 +46,9 @@ describe("Footer", () => {
   it("renders children inside a footer element", () => {
     render(
       <Footer>
-        <p>&copy; My organization</p>
+        <p>&copy; RELOAD</p>
       </Footer>
     )
-    expect(screen.getByText("© My organization")).toBeInTheDocument()
+    expect(screen.getByText("© RELOAD")).toBeInTheDocument()
   })
 })
