@@ -474,5 +474,54 @@
     "profile": "「深海シティアンダーグラウンド」の作者。ユーモアのある楽曲で知られる。",
     "activeFrom": 2011,
     "relatedProducerIds": []
+  },
+  {
+    "id": "last-note",
+    "name": "Last Note.",
+    "profile": "「セツナトリップ」の作者。GUMI を用いた疾走感のあるロックで知られる。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "utata-p",
+    "name": "うたたP",
+    "profile": "「こちら、幸福安心委員会です。」の作者。エレクトロとロックを融合したサウンドで知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "niki",
+    "name": "niki",
+    "profile": "「WAVE」の作者。Lily などを用いたロック・エレクトロ系の楽曲で知られる。",
+    "activeFrom": 2011,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "honeyworks",
+    "name": "HoneyWorks",
+    "profile": "「告白予行練習」の作者。青春や恋愛を描いた楽曲で人気を集め、「告白実行委員会」シリーズを展開した。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "umetora",
+    "name": "梅とら",
+    "profile": "「威風堂々」の作者。複数のボーカロイドを起用したスタイリッシュな楽曲で知られる。",
+    "activeFrom": 2011,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "koyori",
+    "name": "koyori（電ポルP）",
+    "profile": "「独りんぼエンヴィー」の作者。ロックとポップを軸にした楽曲で知られる。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "giga",
+    "name": "ギガ（ギガP）",
+    "profile": "「ギガンティックO.T.N」の作者。エレクトロ系のダンスミュージックで知られる。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
   }
 ]
