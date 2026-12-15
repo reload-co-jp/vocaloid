@@ -82,6 +82,9 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
               <li>
                 <Link href="/special/">特集</Link>
               </li>
+              <li>
+                <Link href="/privacy/">プライバシーポリシー</Link>
+              </li>
             </ul>
             <p className="footer__copy">&copy; {site.name}</p>
           </div>

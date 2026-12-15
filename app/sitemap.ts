@@ -12,6 +12,7 @@ const sitemap = (): MetadataRoute.Sitemap => {
     "/song/",
     "/producer/",
     "/special/",
+    "/privacy/",
     ...repo.getEras().map((e) => `/era/${e.year}/`),
     ...repo.getSongs().map((s) => `/song/${s.id}/`),
     ...repo.getProducers().map((p) => `/producer/${p.id}/`),
