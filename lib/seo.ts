@@ -111,15 +111,25 @@ const nicoThumbnail = (videoId: string): string => {
   return `https://nicovideo.cdn.nimg.jp/thumbnails/${num}/${num}`
 }
 
-export const videoJsonLd = (video: Video, songTitle: string): JsonLdValue => ({
-  "@type": "VideoObject",
-  name: `${songTitle}（${video.label}）`,
-  description: `「${songTitle}」の${platformLabel[video.platform]}動画（${video.label}）`,
-  thumbnailUrl:
-    video.platform === "youtube"
-      ? youtubeThumbnail(video.videoId)
-      : nicoThumbnail(video.videoId),
-  embedUrl: embedUrl(video.platform, video.videoId),
-  url: watchUrl(video.platform, video.videoId),
-  ...(video.publishedAt ? { uploadDate: video.publishedAt } : {}),
-})
+/**
+ * Google の構造化データは日時にタイムゾーン付き ISO 8601 を要求する。
+ * 日付まで分かるものだけ日本時間 0 時として返し、年・年月のみは無効値になるため返さない。
+ */
+export const toJstDateTime = (date: string): string | undefined =>
+  /^\d{4}-\d{2}-\d{2}$/.test(date) ? `${date}T00:00:00+09:00` : undefined
+
+export const videoJsonLd = (video: Video, songTitle: string): JsonLdValue => {
+  const uploadDate = video.publishedAt && toJstDateTime(video.publishedAt)
+  return {
+    "@type": "VideoObject",
+    name: `${songTitle}（${video.label}）`,
+    description: `「${songTitle}」の${platformLabel[video.platform]}動画（${video.label}）`,
+    thumbnailUrl:
+      video.platform === "youtube"
+        ? youtubeThumbnail(video.videoId)
+        : nicoThumbnail(video.videoId),
+    embedUrl: embedUrl(video.platform, video.videoId),
+    url: watchUrl(video.platform, video.videoId),
+    ...(uploadDate ? { uploadDate } : {}),
+  }
+}
