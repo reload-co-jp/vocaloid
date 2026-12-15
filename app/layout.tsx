@@ -8,6 +8,7 @@ import "./reset.css"
 import "./globals.css"
 
 const GA_MEASUREMENT_ID = "G-HFT2J26618"
+const ADSENSE_CLIENT_ID = "ca-pub-6542845006087970"
 
 const oswald = Oswald({
   subsets: ["latin"],
@@ -36,6 +37,13 @@ export const metadata: Metadata = {
 const RootLayout = ({ children }: { children: React.ReactNode }) => {
   return (
     <html lang="ja" className={oswald.variable}>
+      <head>
+        <script
+          async
+          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT_ID}`}
+          crossOrigin="anonymous"
+        />
+      </head>
       <body id="top">
         <Header>
           <Title>
