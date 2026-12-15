@@ -76,7 +76,23 @@ describe("JSON-LD", () => {
       "@type": "VideoObject",
       thumbnailUrl: "https://nicovideo.cdn.nimg.jp/thumbnails/1715919/1715919",
       embedUrl: "https://embed.nicovideo.jp/watch/sm1715919",
-      uploadDate: "2007-12-07",
+      uploadDate: "2007-12-07T00:00:00+09:00",
     })
+  })
+
+  it("omits uploadDate when only year or month is known", () => {
+    const video = videoJsonLd(
+      {
+        id: "sm1",
+        songId: "x",
+        platform: "niconico",
+        videoId: "sm1",
+        kind: "original",
+        label: "オリジナル投稿",
+        publishedAt: "2007-12",
+      },
+      "x"
+    )
+    expect(video).not.toHaveProperty("uploadDate")
   })
 })

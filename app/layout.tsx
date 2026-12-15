@@ -1,10 +1,14 @@
 import type { Metadata } from "next"
 import { Oswald } from "next/font/google"
 import Link from "next/link"
+import Script from "next/script"
 import { Footer, Header, Main, Nav, Title } from "@/components/elements/layout"
 import { site } from "@/lib/site"
 import "./reset.css"
 import "./globals.css"
+
+const GA_MEASUREMENT_ID = "G-HFT2J26618"
+const ADSENSE_CLIENT_ID = "ca-pub-6542845006087970"
 
 const oswald = Oswald({
   subsets: ["latin"],
@@ -33,6 +37,13 @@ export const metadata: Metadata = {
 const RootLayout = ({ children }: { children: React.ReactNode }) => {
   return (
     <html lang="ja" className={oswald.variable}>
+      <head>
+        <script
+          async
+          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT_ID}`}
+          crossOrigin="anonymous"
+        />
+      </head>
       <body id="top">
         <Header>
           <Title>
@@ -71,6 +82,9 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
               <li>
                 <Link href="/special/">特集</Link>
               </li>
+              <li>
+                <Link href="/privacy/">プライバシーポリシー</Link>
+              </li>
             </ul>
             <p className="footer__copy">&copy; {site.name}</p>
           </div>
@@ -78,6 +92,18 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
             動画は各プラットフォーム（ニコニコ動画・YouTube）の公式埋め込み機能を利用して掲載しています。楽曲・動画の権利は各権利者に帰属します。
           </p>
         </Footer>
+        <Script
+          src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', '${GA_MEASUREMENT_ID}');
+          `}
+        </Script>
       </body>
     </html>
   )
