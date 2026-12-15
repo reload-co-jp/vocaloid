@@ -28,3 +28,17 @@ export const formatDot = (date: string): string => date.replaceAll("-", ".")
 
 export const youtubeThumbnail = (videoId: string): string =>
   `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`
+
+/** ニコニコ動画のサムネイル（初期の動画は 130×100 の小サイズのみ） */
+export const niconicoThumbnail = (videoId: string): string => {
+  const num = videoId.replace(/^\D+/, "")
+  return `https://nicovideo.cdn.nimg.jp/thumbnails/${num}/${num}`
+}
+
+export const videoThumbnail = (
+  platform: VideoPlatform,
+  videoId: string
+): string =>
+  platform === "youtube"
+    ? youtubeThumbnail(videoId)
+    : niconicoThumbnail(videoId)

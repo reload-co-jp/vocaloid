@@ -27,6 +27,14 @@
     "publishedAt": "2007-09-13"
   },
   {
+    "id": "yt--cT1zaotfuU",
+    "songId": "koisuru-vocaloid",
+    "platform": "youtube",
+    "videoId": "-cT1zaotfuU",
+    "kind": "official",
+    "label": "YouTube公式（OSTER project）"
+  },
+  {
     "id": "sm1249071",
     "songId": "electric-angel",
     "platform": "niconico",
@@ -63,6 +71,14 @@
     "publishedAt": "2008-01-20"
   },
   {
+    "id": "yt-7xEkLsQXONQ",
+    "songId": "uta-ni-katachi",
+    "platform": "youtube",
+    "videoId": "7xEkLsQXONQ",
+    "kind": "official",
+    "label": "YouTube公式（doriko）"
+  },
+  {
     "id": "sm2397344",
     "songId": "koi-wa-sensou",
     "platform": "niconico",
@@ -81,6 +97,14 @@
     "publishedAt": "2008-04-06"
   },
   {
+    "id": "yt-W77q-kK8iA8",
+    "songId": "aku-no-musume",
+    "platform": "youtube",
+    "videoId": "W77q-kK8iA8",
+    "kind": "official",
+    "label": "YouTube公式（mothy akuno）"
+  },
+  {
     "id": "sm2937784",
     "songId": "shoushitsu",
     "platform": "niconico",
@@ -88,6 +112,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2008-04-08"
+  },
+  {
+    "id": "yt-VWVtIg5cdDU",
+    "songId": "shoushitsu",
+    "platform": "youtube",
+    "videoId": "VWVtIg5cdDU",
+    "kind": "official",
+    "label": "YouTube公式（cosMo@暴走P）"
   },
   {
     "id": "sm3504435",
@@ -117,6 +149,14 @@
     "publishedAt": "2008-12-11"
   },
   {
+    "id": "yt-ikgQhG4AlVk",
+    "songId": "poppippo",
+    "platform": "youtube",
+    "videoId": "ikgQhG4AlVk",
+    "kind": "alternate",
+    "label": "YouTube公式・V3 Edition（LamazeP）"
+  },
+  {
     "id": "nm6049209",
     "songId": "double-lariat",
     "platform": "niconico",
@@ -124,6 +164,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2009-02-05"
+  },
+  {
+    "id": "yt-hC8KrIY8qT4",
+    "songId": "double-lariat",
+    "platform": "youtube",
+    "videoId": "hC8KrIY8qT4",
+    "kind": "official",
+    "label": "YouTube公式（アゴアニキ）"
   },
   {
     "id": "sm6119955",
@@ -162,6 +210,14 @@
     "publishedAt": "2009-04-06"
   },
   {
+    "id": "yt-9HrOqmiEsN8",
+    "songId": "romeo-cinderella",
+    "platform": "youtube",
+    "videoId": "9HrOqmiEsN8",
+    "kind": "official",
+    "label": "YouTube公式（doriko）"
+  },
+  {
     "id": "sm6909505",
     "songId": "magnet",
     "platform": "niconico",
@@ -169,6 +225,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2009-05-01"
+  },
+  {
+    "id": "yt-cf1ryWClGpU",
+    "songId": "magnet",
+    "platform": "youtube",
+    "videoId": "cf1ryWClGpU",
+    "kind": "alternate",
+    "label": "YouTube公式・magnet -recall-（湊貴大）"
   },
   {
     "id": "sm7528841",
@@ -180,6 +244,14 @@
     "publishedAt": "2009-07-04"
   },
   {
+    "id": "yt-li1WjKl2boY",
+    "songId": "just-be-friends",
+    "platform": "youtube",
+    "videoId": "li1WjKl2boY",
+    "kind": "official",
+    "label": "YouTube公式（dixie flatline）"
+  },
+  {
     "id": "sm7550182",
     "songId": "musunde-hiraite",
     "platform": "niconico",
@@ -187,6 +259,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2009-07-06"
+  },
+  {
+    "id": "yt-AKffZySqQts",
+    "songId": "musunde-hiraite",
+    "platform": "youtube",
+    "videoId": "AKffZySqQts",
+    "kind": "official",
+    "label": "YouTube公式（米津玄師）"
   },
   {
     "id": "sm8061508",
@@ -198,6 +278,14 @@
     "publishedAt": "2009-08-28"
   },
   {
+    "id": "yt-cFbWl2aPdTk",
+    "songId": "nisoku-hokou",
+    "platform": "youtube",
+    "videoId": "cFbWl2aPdTk",
+    "kind": "official",
+    "label": "YouTube公式（U/M/A/A Inc.）"
+  },
+  {
     "id": "sm8082467",
     "songId": "ura-omote-lovers",
     "platform": "niconico",
@@ -205,6 +293,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2009-08-30"
+  },
+  {
+    "id": "yt-b_cuMcDWwsI",
+    "songId": "ura-omote-lovers",
+    "platform": "youtube",
+    "videoId": "b_cuMcDWwsI",
+    "kind": "official",
+    "label": "YouTube公式（ヒトリエ / wowaka）"
   },
   {
     "id": "sm8430328",
@@ -242,6 +338,14 @@
     "publishedAt": "2010-04-19"
   },
   {
+    "id": "yt-86_kvUqhY-A",
+    "songId": "melancholic",
+    "platform": "youtube",
+    "videoId": "86_kvUqhY-A",
+    "kind": "official",
+    "label": "YouTube公式（Junky）"
+  },
+  {
     "id": "sm11448603",
     "songId": "hello-how-are-you",
     "platform": "niconico",
@@ -277,6 +381,14 @@
     "publishedAt": "2010-09-01"
   },
   {
+    "id": "yt-T6kVa48UbUw",
+    "songId": "shinkai-shoujo",
+    "platform": "youtube",
+    "videoId": "T6kVa48UbUw",
+    "kind": "official",
+    "label": "YouTube公式（ゆうゆ）"
+  },
+  {
     "id": "sm13386216",
     "songId": "panda-hero",
     "platform": "niconico",
@@ -284,6 +396,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2011-01-23"
+  },
+  {
+    "id": "yt-0RU_05zpETo",
+    "songId": "panda-hero",
+    "platform": "youtube",
+    "videoId": "0RU_05zpETo",
+    "kind": "official",
+    "label": "YouTube公式（米津玄師）"
   },
   {
     "id": "sm14583646",
@@ -295,6 +415,14 @@
     "publishedAt": "2011-05-28"
   },
   {
+    "id": "yt-2-zPY0vrpjQ",
+    "songId": "amanojaku",
+    "platform": "youtube",
+    "videoId": "2-zPY0vrpjQ",
+    "kind": "official",
+    "label": "YouTube公式（164）"
+  },
+  {
     "id": "sm15022913",
     "songId": "karakuri-pierrot",
     "platform": "niconico",
@@ -304,6 +432,14 @@
     "publishedAt": "2011-07-15"
   },
   {
+    "id": "yt-xxFkW3PCT5M",
+    "songId": "karakuri-pierrot",
+    "platform": "youtube",
+    "videoId": "xxFkW3PCT5M",
+    "kind": "official",
+    "label": "YouTube公式（40meterP）"
+  },
+  {
     "id": "sm15308214",
     "songId": "tokyo-teddy-bear",
     "platform": "niconico",
@@ -311,6 +447,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2011-08-14"
+  },
+  {
+    "id": "yt-eSI7RsjZy1E",
+    "songId": "tokyo-teddy-bear",
+    "platform": "youtube",
+    "videoId": "eSI7RsjZy1E",
+    "kind": "official",
+    "label": "YouTube公式（Neru OFFICIAL）"
   },
   {
     "id": "sm15630734",
@@ -365,6 +509,14 @@
     "publishedAt": "2012-08-15"
   },
   {
+    "id": "yt-oBgADhsOoog",
+    "songId": "ii-aru-fanclub",
+    "platform": "youtube",
+    "videoId": "oBgADhsOoog",
+    "kind": "official",
+    "label": "YouTube公式（みきとP）"
+  },
+  {
     "id": "sm19133907",
     "songId": "nousho-sakuretsu",
     "platform": "niconico",
@@ -372,6 +524,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2012-10-19"
+  },
+  {
+    "id": "yt-Ey_NHZNYTeE",
+    "songId": "nousho-sakuretsu",
+    "platform": "youtube",
+    "videoId": "Ey_NHZNYTeE",
+    "kind": "official",
+    "label": "YouTube公式（れるりり）"
   },
   {
     "id": "sm1085336",
@@ -392,6 +552,14 @@
     "publishedAt": "2007-09-25"
   },
   {
+    "id": "yt-f5kUd72R_tg",
+    "songId": "packaged",
+    "platform": "youtube",
+    "videoId": "f5kUd72R_tg",
+    "kind": "official",
+    "label": "YouTube公式（kz-livetune）"
+  },
+  {
     "id": "sm1204327",
     "songId": "celluloid",
     "platform": "niconico",
@@ -399,6 +567,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2007-10-05"
+  },
+  {
+    "id": "yt-E-hlpvXNesU",
+    "songId": "celluloid",
+    "platform": "youtube",
+    "videoId": "E-hlpvXNesU",
+    "kind": "official",
+    "label": "YouTube公式（baker）"
   },
   {
     "id": "sm1340413",
@@ -410,6 +586,14 @@
     "publishedAt": "2007-10-22"
   },
   {
+    "id": "yt-ikKmGWqwWoQ",
+    "songId": "watashi-no-jikan",
+    "platform": "youtube",
+    "videoId": "ikKmGWqwWoQ",
+    "kind": "official",
+    "label": "YouTube公式（くちばしP）"
+  },
+  {
     "id": "sm1588476",
     "songId": "miracle-paint",
     "platform": "niconico",
@@ -417,6 +601,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2007-11-22"
+  },
+  {
+    "id": "yt-gqPWXe0dCC4",
+    "songId": "miracle-paint",
+    "platform": "youtube",
+    "videoId": "gqPWXe0dCC4",
+    "kind": "official",
+    "label": "YouTube公式（OSTER project）"
   },
   {
     "id": "sm2053548",
@@ -428,6 +620,14 @@
     "publishedAt": "2008-01-16"
   },
   {
+    "id": "yt-ltY9zWeAAaE",
+    "songId": "saihate",
+    "platform": "youtube",
+    "videoId": "ltY9zWeAAaE",
+    "kind": "alternate",
+    "label": "YouTube公式・reprise（小林オニキス）"
+  },
+  {
     "id": "sm2393562",
     "songId": "cantarella",
     "platform": "niconico",
@@ -437,6 +637,14 @@
     "publishedAt": "2008-02-21"
   },
   {
+    "id": "yt-OQz8nEKzgZs",
+    "songId": "cantarella",
+    "platform": "youtube",
+    "videoId": "OQz8nEKzgZs",
+    "kind": "official",
+    "label": "YouTube公式（WhiteFlame official）"
+  },
+  {
     "id": "sm2406770",
     "songId": "sakura-no-ame",
     "platform": "niconico",
@@ -444,6 +652,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2008-02-23"
+  },
+  {
+    "id": "yt-1UAkQP8tytM",
+    "songId": "sakura-no-ame",
+    "platform": "youtube",
+    "videoId": "1UAkQP8tytM",
+    "kind": "official",
+    "label": "YouTube公式（halyosy）"
   },
   {
     "id": "sm2500648",
@@ -464,6 +680,14 @@
     "publishedAt": "2008-04-29"
   },
   {
+    "id": "yt-yzpNpaS0uLc",
+    "songId": "aku-no-meshitsukai",
+    "platform": "youtube",
+    "videoId": "yzpNpaS0uLc",
+    "kind": "official",
+    "label": "YouTube公式（mothy akuno）"
+  },
+  {
     "id": "sm4410647",
     "songId": "cendrillon",
     "platform": "niconico",
@@ -471,6 +695,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2008-08-25"
+  },
+  {
+    "id": "yt-YE_S-OPHP8o",
+    "songId": "cendrillon",
+    "platform": "youtube",
+    "videoId": "YE_S-OPHP8o",
+    "kind": "official",
+    "label": "YouTube公式（Dios/シグナルP）"
   },
   {
     "id": "sm5524166",
@@ -527,6 +759,14 @@
     "publishedAt": "2008-05-25"
   },
   {
+    "id": "yt-7bdSWHkHbec",
+    "songId": "regret-message",
+    "platform": "youtube",
+    "videoId": "7bdSWHkHbec",
+    "kind": "official",
+    "label": "YouTube公式（mothy akuno）"
+  },
+  {
     "id": "sm3771514",
     "songId": "letter-song",
     "platform": "niconico",
@@ -554,6 +794,14 @@
     "publishedAt": "2008-07-31"
   },
   {
+    "id": "yt-T6mMMYSqlM4",
+    "songId": "last-night-good-night",
+    "platform": "youtube",
+    "videoId": "T6mMMYSqlM4",
+    "kind": "official",
+    "label": "YouTube公式（kz-livetune）"
+  },
+  {
     "id": "sm4153727",
     "songId": "fire-flower",
     "platform": "niconico",
@@ -563,6 +811,14 @@
     "publishedAt": "2008-08-02"
   },
   {
+    "id": "yt-myEsj-qf73A",
+    "songId": "fire-flower",
+    "platform": "youtube",
+    "videoId": "myEsj-qf73A",
+    "kind": "official",
+    "label": "YouTube公式（halyosy）"
+  },
+  {
     "id": "sm4271779",
     "songId": "voice",
     "platform": "niconico",
@@ -570,6 +826,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2008-08-13"
+  },
+  {
+    "id": "yt-AgpU1gL1Py4",
+    "songId": "voice",
+    "platform": "youtube",
+    "videoId": "AgpU1gL1Py4",
+    "kind": "official",
+    "label": "YouTube公式（ラヴリーP）"
   },
   {
     "id": "sm4775243",
@@ -590,6 +854,14 @@
     "publishedAt": "2008-10-01"
   },
   {
+    "id": "yt-OK-ybp0qRl0",
+    "songId": "bangarashi",
+    "platform": "youtube",
+    "videoId": "OK-ybp0qRl0",
+    "kind": "alternate",
+    "label": "YouTube公式・2019年版（hinayukki）"
+  },
+  {
     "id": "nm4862028",
     "songId": "boku-mitai-na-kimi",
     "platform": "niconico",
@@ -608,6 +880,14 @@
     "publishedAt": "2008-10-19"
   },
   {
+    "id": "yt-sH92A1du050",
+    "songId": "soundless-voice",
+    "platform": "youtube",
+    "videoId": "sH92A1du050",
+    "kind": "alternate",
+    "label": "YouTube公式・アルバムリマスター版（ひとしずく×やま△）"
+  },
+  {
     "id": "sm5094908",
     "songId": "trick-and-treat",
     "platform": "niconico",
@@ -615,6 +895,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2008-10-30"
+  },
+  {
+    "id": "yt-EEPdHJxJCrA",
+    "songId": "trick-and-treat",
+    "platform": "youtube",
+    "videoId": "EEPdHJxJCrA",
+    "kind": "official",
+    "label": "YouTube公式（OSTER project）"
   },
   {
     "id": "sm8089993",
@@ -626,6 +914,14 @@
     "publishedAt": "2009-08-30"
   },
   {
+    "id": "yt-dSw8CucthGc",
+    "songId": "roshin-yuukai",
+    "platform": "youtube",
+    "videoId": "dSw8CucthGc",
+    "kind": "official",
+    "label": "YouTube公式（iroha(sasaki)）"
+  },
+  {
     "id": "nm5988510",
     "songId": "hoshikuzu-utopia",
     "platform": "niconico",
@@ -633,6 +929,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2009-01-30"
+  },
+  {
+    "id": "yt-syk1f6Dj82E",
+    "songId": "hoshikuzu-utopia",
+    "platform": "youtube",
+    "videoId": "syk1f6Dj82E",
+    "kind": "official",
+    "label": "YouTube公式（otetsu Official）"
   },
   {
     "id": "sm5992615",
@@ -651,6 +955,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2009-02-02"
+  },
+  {
+    "id": "yt-wehX1cNY_9E",
+    "songId": "wanderlast",
+    "platform": "youtube",
+    "videoId": "wehX1cNY_9E",
+    "kind": "official",
+    "label": "YouTube公式（sasakure. UK）"
   },
   {
     "id": "sm6115924",
@@ -680,6 +992,14 @@
     "publishedAt": "2009-03-04"
   },
   {
+    "id": "yt-8QMWmr2mFKk",
+    "songId": "conchita",
+    "platform": "youtube",
+    "videoId": "8QMWmr2mFKk",
+    "kind": "official",
+    "label": "YouTube公式（mothy akuno）"
+  },
+  {
     "id": "sm6529016",
     "songId": "from-y-to-y",
     "platform": "niconico",
@@ -698,6 +1018,14 @@
     "publishedAt": "2009-05-24"
   },
   {
+    "id": "yt-oVb6Gkf-IJM",
+    "songId": "hello-planet",
+    "platform": "youtube",
+    "videoId": "oVb6Gkf-IJM",
+    "kind": "official",
+    "label": "YouTube公式（sasakure. UK）"
+  },
+  {
     "id": "sm7215575",
     "songId": "imitation-black",
     "platform": "niconico",
@@ -707,6 +1035,14 @@
     "publishedAt": "2009-06-01"
   },
   {
+    "id": "yt-_oxfqjyMSXw",
+    "songId": "imitation-black",
+    "platform": "youtube",
+    "videoId": "_oxfqjyMSXw",
+    "kind": "official",
+    "label": "YouTube公式（natsu (SCL Project)）"
+  },
+  {
     "id": "sm7610111",
     "songId": "bokura-no-16bit-sensou",
     "platform": "niconico",
@@ -714,6 +1050,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2009-07-12"
+  },
+  {
+    "id": "yt-XKTDNQ2sTvM",
+    "songId": "bokura-no-16bit-sensou",
+    "platform": "youtube",
+    "videoId": "XKTDNQ2sTvM",
+    "kind": "official",
+    "label": "YouTube公式（sasakure. UK）"
   },
   {
     "id": "sm7696158",
@@ -743,6 +1087,14 @@
     "publishedAt": "2009-08-12"
   },
   {
+    "id": "yt-wRoA3VuDK4c",
+    "songId": "tengaku",
+    "platform": "youtube",
+    "videoId": "wRoA3VuDK4c",
+    "kind": "official",
+    "label": "YouTube公式（ゆうゆ）"
+  },
+  {
     "id": "sm7992704",
     "songId": "acute",
     "platform": "niconico",
@@ -770,6 +1122,14 @@
     "publishedAt": "2009-09-19"
   },
   {
+    "id": "yt-aTUfwLAVSHE",
+    "songId": "paradichlorobenzene",
+    "platform": "youtube",
+    "videoId": "aTUfwLAVSHE",
+    "kind": "official",
+    "label": "YouTube公式（ガルナ(オワタP)）"
+  },
+  {
     "id": "sm8489562",
     "songId": "mrs-pumpkin",
     "platform": "niconico",
@@ -788,6 +1148,14 @@
     "publishedAt": "2009-10-26"
   },
   {
+    "id": "yt-zsUmFuFOG7I",
+    "songId": "kusari-no-shoujo",
+    "platform": "youtube",
+    "videoId": "zsUmFuFOG7I",
+    "kind": "official",
+    "label": "YouTube公式（のぼる↑）"
+  },
+  {
     "id": "sm8933166",
     "songId": "clock-lock-works",
     "platform": "niconico",
@@ -795,6 +1163,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2009-11-27"
+  },
+  {
+    "id": "yt-hEyvYm2YRXQ",
+    "songId": "clock-lock-works",
+    "platform": "youtube",
+    "videoId": "hEyvYm2YRXQ",
+    "kind": "official",
+    "label": "YouTube公式（米津玄師）"
   },
   {
     "id": "sm9032932",
@@ -806,6 +1182,14 @@
     "publishedAt": "2009-12-08"
   },
   {
+    "id": "yt-etn41n6wtAQ",
+    "songId": "enbizaka",
+    "platform": "youtube",
+    "videoId": "etn41n6wtAQ",
+    "kind": "official",
+    "label": "YouTube公式（mothy akuno）"
+  },
+  {
     "id": "sm9639869",
     "songId": "worlds-end-umbrella",
     "platform": "niconico",
@@ -813,6 +1197,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2010-02-08"
+  },
+  {
+    "id": "yt-GlBWvRslL2c",
+    "songId": "worlds-end-umbrella",
+    "platform": "youtube",
+    "videoId": "GlBWvRslL2c",
+    "kind": "official",
+    "label": "YouTube公式（米津玄師）"
   },
   {
     "id": "sm9797269",
@@ -824,6 +1216,14 @@
     "publishedAt": "2010-02-22"
   },
   {
+    "id": "yt-aPb-MTcpNbE",
+    "songId": "shiroi-yuki-no-princess",
+    "platform": "youtube",
+    "videoId": "aPb-MTcpNbE",
+    "kind": "official",
+    "label": "YouTube公式（のぼる↑）"
+  },
+  {
     "id": "sm10122021",
     "songId": "e-aa-sou",
     "platform": "niconico",
@@ -831,6 +1231,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2010-03-22"
+  },
+  {
+    "id": "yt-sTZEvg55C34",
+    "songId": "e-aa-sou",
+    "platform": "youtube",
+    "videoId": "sTZEvg55C34",
+    "kind": "alternate",
+    "label": "YouTube公式・10th Anniversary Edition（蝶々P）"
   },
   {
     "id": "sm10150980",
@@ -842,6 +1250,14 @@
     "publishedAt": "2010-03-25"
   },
   {
+    "id": "yt-PB6qZQNteQY",
+    "songId": "monochrome-blue-sky",
+    "platform": "youtube",
+    "videoId": "PB6qZQNteQY",
+    "kind": "official",
+    "label": "YouTube公式（のぼる↑）"
+  },
+  {
     "id": "sm10282629",
     "songId": "himitsu-kuro-no-chikai",
     "platform": "niconico",
@@ -851,6 +1267,14 @@
     "publishedAt": "2010-04-05"
   },
   {
+    "id": "yt-zrdSQrxRKgw",
+    "songId": "himitsu-kuro-no-chikai",
+    "platform": "youtube",
+    "videoId": "zrdSQrxRKgw",
+    "kind": "official",
+    "label": "YouTube公式（ひとしずく×やま△）"
+  },
+  {
     "id": "sm10393864",
     "songId": "yowamushi-montblanc",
     "platform": "niconico",
@@ -858,6 +1282,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2010-04-15"
+  },
+  {
+    "id": "yt-B-A2eYlbrwQ",
+    "songId": "yowamushi-montblanc",
+    "platform": "youtube",
+    "videoId": "B-A2eYlbrwQ",
+    "kind": "official",
+    "label": "YouTube公式（U/M/A/A Inc.）"
   },
   {
     "id": "sm10533832",
@@ -876,6 +1308,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2010-05-18"
+  },
+  {
+    "id": "yt-ZB75e7vzX0I",
+    "songId": "worlds-end-dancehall",
+    "platform": "youtube",
+    "videoId": "ZB75e7vzX0I",
+    "kind": "official",
+    "label": "YouTube公式（ヒトリエ / wowaka）"
   },
   {
     "id": "sm10948305",
@@ -905,6 +1345,14 @@
     "publishedAt": "2010-07-03"
   },
   {
+    "id": "yt-wjau2XZEH4A",
+    "songId": "wonderland-to-hitsuji-no-uta",
+    "platform": "youtube",
+    "videoId": "wjau2XZEH4A",
+    "kind": "official",
+    "label": "YouTube公式（米津玄師）"
+  },
+  {
     "id": "sm11398357",
     "songId": "mosaic-roll",
     "platform": "niconico",
@@ -912,6 +1360,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2010-07-15"
+  },
+  {
+    "id": "yt-DnLFVUi3oOU",
+    "songId": "mosaic-roll",
+    "platform": "youtube",
+    "videoId": "DnLFVUi3oOU",
+    "kind": "official",
+    "label": "YouTube公式（U/M/A/A Inc.）"
   },
   {
     "id": "sm11468381",
@@ -923,6 +1379,14 @@
     "publishedAt": "2010-07-21"
   },
   {
+    "id": "yt-EahYs-8tTjQ",
+    "songId": "rinne",
+    "platform": "youtube",
+    "videoId": "EahYs-8tTjQ",
+    "kind": "official",
+    "label": "YouTube公式（米津玄師）"
+  },
+  {
     "id": "sm11519178",
     "songId": "venomania",
     "platform": "niconico",
@@ -932,6 +1396,14 @@
     "publishedAt": "2010-07-26"
   },
   {
+    "id": "yt-zz4b7bBZ1N8",
+    "songId": "venomania",
+    "platform": "youtube",
+    "videoId": "zz4b7bBZ1N8",
+    "kind": "official",
+    "label": "YouTube公式（mothy akuno）"
+  },
+  {
     "id": "sm11559163",
     "songId": "torinoko-city",
     "platform": "niconico",
@@ -939,6 +1411,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2010-07-29"
+  },
+  {
+    "id": "yt-yIQDGwyJpSo",
+    "songId": "torinoko-city",
+    "platform": "youtube",
+    "videoId": "yIQDGwyJpSo",
+    "kind": "official",
+    "label": "YouTube公式（40meterP）"
   },
   {
     "id": "sm11834233",
@@ -968,6 +1448,14 @@
     "publishedAt": "2010-09-19"
   },
   {
+    "id": "yt-qaQvtckEJB0",
+    "songId": "antichlorobenzene",
+    "platform": "youtube",
+    "videoId": "qaQvtckEJB0",
+    "kind": "official",
+    "label": "YouTube公式（ガルナ(オワタP)）"
+  },
+  {
     "id": "sm12441199",
     "songId": "netoge-haijin",
     "platform": "niconico",
@@ -995,6 +1483,14 @@
     "publishedAt": "2010-11-17"
   },
   {
+    "id": "yt-k2uywrdsmXQ",
+    "songId": "cat-food",
+    "platform": "youtube",
+    "videoId": "k2uywrdsmXQ",
+    "kind": "official",
+    "label": "YouTube公式（doriko）"
+  },
+  {
     "id": "sm12825985",
     "songId": "happy-synthesizer",
     "platform": "niconico",
@@ -1002,6 +1498,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2010-11-22"
+  },
+  {
+    "id": "yt-xOKplMgHxxA",
+    "songId": "happy-synthesizer",
+    "platform": "youtube",
+    "videoId": "xOKplMgHxxA",
+    "kind": "official",
+    "label": "YouTube公式（EasyPop）"
   },
   {
     "id": "sm12850213",
@@ -1022,6 +1526,14 @@
     "publishedAt": "2010-11-28"
   },
   {
+    "id": "yt-uAb7d7V7GMw",
+    "songId": "karappo-no-manimani",
+    "platform": "youtube",
+    "videoId": "uAb7d7V7GMw",
+    "kind": "official",
+    "label": "YouTube公式（ピノキオピー）"
+  },
+  {
     "id": "sm12894209",
     "songId": "poker-face",
     "platform": "niconico",
@@ -1040,6 +1552,14 @@
     "publishedAt": "2011-01-08"
   },
   {
+    "id": "yt-lI7T7fbYj0w",
+    "songId": "mousou-sketch",
+    "platform": "youtube",
+    "videoId": "lI7T7fbYj0w",
+    "kind": "official",
+    "label": "YouTube公式（40meterP）"
+  },
+  {
     "id": "sm13275244",
     "songId": "kusare-gedou",
     "platform": "niconico",
@@ -1047,6 +1567,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2011-01-10"
+  },
+  {
+    "id": "yt-sHnvEsNU1X0",
+    "songId": "kusare-gedou",
+    "platform": "youtube",
+    "videoId": "sHnvEsNU1X0",
+    "kind": "official",
+    "label": "YouTube公式（ピノキオピー）"
   },
   {
     "id": "sm13304052",
@@ -1058,6 +1586,14 @@
     "publishedAt": "2011-01-14"
   },
   {
+    "id": "yt-OKlZjKSP8PQ",
+    "songId": "juumensou",
+    "platform": "youtube",
+    "videoId": "OKlZjKSP8PQ",
+    "kind": "official",
+    "label": "YouTube公式（YM Official Channel）"
+  },
+  {
     "id": "sm13612500",
     "songId": "remocon",
     "platform": "niconico",
@@ -1065,6 +1601,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2011-02-16"
+  },
+  {
+    "id": "yt-1st0XSY0VKQ",
+    "songId": "remocon",
+    "platform": "youtube",
+    "videoId": "1st0XSY0VKQ",
+    "kind": "official",
+    "label": "YouTube公式（WONDERFUL★OPPORTUNITY!）"
   },
   {
     "id": "sm13628080",
@@ -1085,6 +1629,14 @@
     "publishedAt": "2011-02-26"
   },
   {
+    "id": "yt-EjYwEoZHKvQ",
+    "songId": "kiritorisen",
+    "platform": "youtube",
+    "videoId": "EjYwEoZHKvQ",
+    "kind": "official",
+    "label": "YouTube公式（40meterP）"
+  },
+  {
     "id": "sm14330479",
     "songId": "unhappy-refrain",
     "platform": "niconico",
@@ -1092,6 +1644,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2011-05-02"
+  },
+  {
+    "id": "yt-uMlv9VWAxko",
+    "songId": "unhappy-refrain",
+    "platform": "youtube",
+    "videoId": "uMlv9VWAxko",
+    "kind": "official",
+    "label": "YouTube公式（ヒトリエ / wowaka）"
   },
   {
     "id": "sm14332782",
@@ -1130,6 +1690,14 @@
     "publishedAt": "2011-06-18"
   },
   {
+    "id": "yt--fJ03NXRQUo",
+    "songId": "gaikotsu-gakudan",
+    "platform": "youtube",
+    "videoId": "-fJ03NXRQUo",
+    "kind": "official",
+    "label": "YouTube公式（トーマ）"
+  },
+  {
     "id": "sm15155336",
     "songId": "jabberwocky",
     "platform": "niconico",
@@ -1148,6 +1716,14 @@
     "publishedAt": "2011-07-31"
   },
   {
+    "id": "yt-VTqQ6ZgjpNk",
+    "songId": "freely-tomorrow",
+    "platform": "youtube",
+    "videoId": "VTqQ6ZgjpNk",
+    "kind": "official",
+    "label": "YouTube公式（Mitchie M）"
+  },
+  {
     "id": "sm15230821",
     "songId": "shiryoku-kensa",
     "platform": "niconico",
@@ -1157,6 +1733,14 @@
     "publishedAt": "2011-08-06"
   },
   {
+    "id": "yt-aB-pIUzPB-I",
+    "songId": "shiryoku-kensa",
+    "platform": "youtube",
+    "videoId": "aB-pIUzPB-I",
+    "kind": "official",
+    "label": "YouTube公式（40meterP）"
+  },
+  {
     "id": "sm15440067",
     "songId": "cyber-thunder-cider",
     "platform": "niconico",
@@ -1164,6 +1748,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2011-08-28"
+  },
+  {
+    "id": "yt--4S8C2TyK8U",
+    "songId": "cyber-thunder-cider",
+    "platform": "youtube",
+    "videoId": "-4S8C2TyK8U",
+    "kind": "official",
+    "label": "YouTube公式（EZFG Official）"
   },
   {
     "id": "sm15956806",
@@ -1220,6 +1812,14 @@
     "publishedAt": "2011-12-27"
   },
   {
+    "id": "yt-_oS2aIhE2_U",
+    "songId": "rin-chan-now",
+    "platform": "youtube",
+    "videoId": "_oS2aIhE2_U",
+    "kind": "official",
+    "label": "YouTube公式（ガルナ(オワタP)）"
+  },
+  {
     "id": "sm16658127",
     "songId": "totemo-itai",
     "platform": "niconico",
@@ -1227,6 +1827,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2012-01-10"
+  },
+  {
+    "id": "yt-PhCYFDWNR2c",
+    "songId": "totemo-itai",
+    "platform": "youtube",
+    "videoId": "PhCYFDWNR2c",
+    "kind": "official",
+    "label": "YouTube公式（EZFG Official）"
   },
   {
     "id": "sm16702635",
@@ -1238,6 +1846,14 @@
     "publishedAt": "2012-01-15"
   },
   {
+    "id": "yt-WDUA7z3703g",
+    "songId": "bad-end-night",
+    "platform": "youtube",
+    "videoId": "WDUA7z3703g",
+    "kind": "official",
+    "label": "YouTube公式（ひとしずく×やま△）"
+  },
+  {
     "id": "sm16719809",
     "songId": "doremifa-rondo",
     "platform": "niconico",
@@ -1245,6 +1861,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2012-01-17"
+  },
+  {
+    "id": "yt-bphS6_wayug",
+    "songId": "doremifa-rondo",
+    "platform": "youtube",
+    "videoId": "bphS6_wayug",
+    "kind": "official",
+    "label": "YouTube公式（40meterP）"
   },
   {
     "id": "sm16846374",
@@ -1274,6 +1898,14 @@
     "publishedAt": "2012-03-13"
   },
   {
+    "id": "yt-xxNuM4ZkFn8",
+    "songId": "paranoia",
+    "platform": "youtube",
+    "videoId": "xxNuM4ZkFn8",
+    "kind": "official",
+    "label": "YouTube公式（つなまるCh）"
+  },
+  {
     "id": "sm17397763",
     "songId": "konoha-no-sekai-jijou",
     "platform": "niconico",
@@ -1301,6 +1933,14 @@
     "publishedAt": "2012-05-24"
   },
   {
+    "id": "yt-clPjNKWe6N0",
+    "songId": "ironic",
+    "platform": "youtube",
+    "videoId": "clPjNKWe6N0",
+    "kind": "official",
+    "label": "YouTube公式（すこっぷ）"
+  },
+  {
     "id": "sm17930619",
     "songId": "kisaragi-attention",
     "platform": "niconico",
@@ -1308,6 +1948,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2012-05-27"
+  },
+  {
+    "id": "yt-bVSxpep3_5k",
+    "songId": "kisaragi-attention",
+    "platform": "youtube",
+    "videoId": "bVSxpep3_5k",
+    "kind": "official",
+    "label": "YouTube公式（じん）"
   },
   {
     "id": "sm18100389",
@@ -1319,6 +1967,14 @@
     "publishedAt": "2012-06-15"
   },
   {
+    "id": "yt-kzUmM-uQVOM",
+    "songId": "kofuku-anshin-iinkai",
+    "platform": "youtube",
+    "videoId": "kzUmM-uQVOM",
+    "kind": "official",
+    "label": "YouTube公式（うたたP）"
+  },
+  {
     "id": "sm18131841",
     "songId": "arifureta-sekai-seifuku",
     "platform": "niconico",
@@ -1326,6 +1982,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2012-06-18"
+  },
+  {
+    "id": "yt-8Z3TbMBfDM0",
+    "songId": "arifureta-sekai-seifuku",
+    "platform": "youtube",
+    "videoId": "8Z3TbMBfDM0",
+    "kind": "official",
+    "label": "YouTube公式（ピノキオピー）"
   },
   {
     "id": "sm18198019",
@@ -1346,6 +2010,14 @@
     "publishedAt": "2012-07-21"
   },
   {
+    "id": "yt-WEVgkh_7_0k",
+    "songId": "children-record",
+    "platform": "youtube",
+    "videoId": "WEVgkh_7_0k",
+    "kind": "alternate",
+    "label": "YouTube公式・Re:boot（じん）"
+  },
+  {
     "id": "so18274463",
     "songId": "thank-you-39",
     "platform": "niconico",
@@ -1353,6 +2025,14 @@
     "kind": "official",
     "label": "公式MV",
     "publishedAt": "2012-07-27"
+  },
+  {
+    "id": "yt-ecU_uJRzhfk",
+    "songId": "thank-you-39",
+    "platform": "youtube",
+    "videoId": "ecU_uJRzhfk",
+    "kind": "official",
+    "label": "YouTube公式（U/M/A/A Inc.）"
   },
   {
     "id": "sm18783356",
@@ -1364,6 +2044,14 @@
     "publishedAt": "2012-09-02"
   },
   {
+    "id": "yt-xauTD6nRMio",
+    "songId": "saikyouiku",
+    "platform": "youtube",
+    "videoId": "xauTD6nRMio",
+    "kind": "official",
+    "label": "YouTube公式（Neru OFFICIAL）"
+  },
+  {
     "id": "sm18945135",
     "songId": "wave",
     "platform": "niconico",
@@ -1371,6 +2059,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2012-09-22"
+  },
+  {
+    "id": "yt-Tjoq6bhKyHg",
+    "songId": "wave",
+    "platform": "youtube",
+    "videoId": "Tjoq6bhKyHg",
+    "kind": "official",
+    "label": "YouTube公式（niki official）"
   },
   {
     "id": "sm19218102",
@@ -1382,6 +2078,14 @@
     "publishedAt": "2012-10-27"
   },
   {
+    "id": "yt-YNkL6A1WRY8",
+    "songId": "kokuhaku-yokou-renshuu",
+    "platform": "youtube",
+    "videoId": "YNkL6A1WRY8",
+    "kind": "official",
+    "label": "YouTube公式（HoneyWorks OFFICIAL）"
+  },
+  {
     "id": "sm19233263",
     "songId": "ifuudoudou",
     "platform": "niconico",
@@ -1391,6 +2095,14 @@
     "publishedAt": "2012-10-29"
   },
   {
+    "id": "yt-xGNQOqtGU_E",
+    "songId": "ifuudoudou",
+    "platform": "youtube",
+    "videoId": "xGNQOqtGU_E",
+    "kind": "official",
+    "label": "YouTube公式（official梅とら）"
+  },
+  {
     "id": "sm19466301",
     "songId": "hitorinbo-envy",
     "platform": "niconico",
@@ -1398,6 +2110,14 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2012-11-29"
+  },
+  {
+    "id": "yt-UKVioegPPds",
+    "songId": "hitorinbo-envy",
+    "platform": "youtube",
+    "videoId": "UKVioegPPds",
+    "kind": "official",
+    "label": "YouTube公式（koyori/電ポルP）"
   },
   {
     "id": "sm19532707",

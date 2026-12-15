@@ -624,6 +624,28 @@ h2 small {
   opacity: 0.9;
   position: relative;
 }
+.release__thumb {
+  aspect-ratio: 4 / 3;
+  background: #000;
+  display: block;
+  overflow: hidden;
+  position: relative;
+}
+.release__thumb .jacket {
+  aspect-ratio: auto;
+  height: 100%;
+}
+.release__thumb img {
+  height: 100%;
+  inset: 0;
+  object-fit: cover;
+  position: absolute;
+  transition: transform 0.4s;
+  width: 100%;
+}
+.release__link:hover .release__thumb img {
+  transform: scale(1.04);
+}
 .release__link:hover .jacket {
   filter: brightness(1.08);
 }

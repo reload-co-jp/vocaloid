@@ -1,5 +1,5 @@
 import type { Metadata } from "next"
-import { embedUrl, platformLabel, watchUrl, youtubeThumbnail } from "./format"
+import { embedUrl, platformLabel, watchUrl, videoThumbnail } from "./format"
 import type { Video } from "./types"
 import { site } from "./site"
 
@@ -106,11 +106,6 @@ export const organization = {
 export const serializeJsonLd = (data: JsonLdValue | JsonLdValue[]): string =>
   JSON.stringify(data).replace(/</g, "\\u003c")
 
-const nicoThumbnail = (videoId: string): string => {
-  const num = videoId.replace(/^\D+/, "")
-  return `https://nicovideo.cdn.nimg.jp/thumbnails/${num}/${num}`
-}
-
 /**
  * Google の構造化データは日時にタイムゾーン付き ISO 8601 を要求する。
  * 日付まで分かるものだけ日本時間 0 時として返し、年・年月のみは無効値になるため返さない。
@@ -124,10 +119,7 @@ export const videoJsonLd = (video: Video, songTitle: string): JsonLdValue => {
     "@type": "VideoObject",
     name: `${songTitle}（${video.label}）`,
     description: `「${songTitle}」の${platformLabel[video.platform]}動画（${video.label}）`,
-    thumbnailUrl:
-      video.platform === "youtube"
-        ? youtubeThumbnail(video.videoId)
-        : nicoThumbnail(video.videoId),
+    thumbnailUrl: videoThumbnail(video.platform, video.videoId),
     embedUrl: embedUrl(video.platform, video.videoId),
     url: watchUrl(video.platform, video.videoId),
     ...(uploadDate ? { uploadDate } : {}),

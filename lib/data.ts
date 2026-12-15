@@ -47,6 +47,17 @@ export const createRepository = (data: Dataset) => {
 
     getVideosBySong: (songId: string) =>
       data.videos.filter((v) => v.songId === songId),
+    /** 一覧のサムネイル用の動画（高解像度の YouTube を優先し、次に本家投稿） */
+    getThumbnailVideo: (songId: string) => {
+      const videos = data.videos.filter((v) => v.songId === songId)
+      return (
+        videos.find(
+          (v) => v.platform === "youtube" && v.kind !== "alternate"
+        ) ??
+        videos.find((v) => v.kind === "original") ??
+        videos[0]
+      )
+    },
 
     getProducers: () =>
       [...data.producers].sort(
