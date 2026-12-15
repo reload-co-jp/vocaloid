@@ -191,8 +191,8 @@
   {
     "id": "kemu",
     "name": "kemu",
-    "profile": "「六兆年と一夜物語」の作者。2012年に IA を用いた楽曲で注目を集め、物語性の強い高速ロックで支持を広げた。",
-    "activeFrom": 2012,
+    "profile": "「六兆年と一夜物語」の作者。2011年から GUMI や IA を用いた楽曲を発表し、物語性の強い高速ロックで支持を広げた。",
+    "activeFrom": 2011,
     "relatedProducerIds": ["jin"]
   },
   {
@@ -417,6 +417,62 @@
     "name": "ピノキオP",
     "profile": "作詞・作曲に加え、動画のイラストも自ら手がけるボカロP。「からっぽのまにまに」などを発表した。",
     "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ym",
+    "name": "YM",
+    "profile": "「十面相」などの作者。GUMI を中心にロック色の強い楽曲を発表した。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "jesus-p",
+    "name": "じーざすP（ワンダフル☆オポチュニティ！）",
+    "profile": "ユニット「ワンダフル☆オポチュニティ！」の作詞・作曲担当。鏡音リン・レンの「リモコン」で知られる。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "toma",
+    "name": "トーマ",
+    "profile": "「バビロン」「骸骨楽団とリリア」「エンヴィキャットウォーク」などの作者。作詞・作曲・イラストを一人で手がける。",
+    "activeFrom": 2011,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "tsunamaru",
+    "name": "つなまる（めざめP）",
+    "profile": "「うそつき」の作者。失恋や心の揺れを、コミカルさと不思議な雰囲気を交えて描く。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "karasuyasabou",
+    "name": "カラスヤサボウ",
+    "profile": "「ジャバヲッキー・ジャバヲッカ」の作者。作詞・作曲・動画を自ら手がける。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "mitchie-m",
+    "name": "Mitchie M",
+    "profile": "人間の歌手のように自然な初音ミクの歌唱表現で知られる。「FREELY TOMORROW」で一躍注目を集めた。",
+    "activeFrom": 2011,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ezfg",
+    "name": "EZFG",
+    "profile": "「サイバーサンダーサイダー」の作者。VY1 を用いたエレクトロ・ロック系の楽曲で知られる。",
+    "activeFrom": 2011,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "tanaka-b",
+    "name": "田中B",
+    "profile": "「深海シティアンダーグラウンド」の作者。ユーモアのある楽曲で知られる。",
+    "activeFrom": 2011,
     "relatedProducerIds": []
   }
 ]

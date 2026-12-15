@@ -1029,5 +1029,194 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2010-11-29"
+  },
+  {
+    "id": "sm13252011",
+    "songId": "mousou-sketch",
+    "platform": "niconico",
+    "videoId": "sm13252011",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-01-08"
+  },
+  {
+    "id": "sm13275244",
+    "songId": "kusare-gedou",
+    "platform": "niconico",
+    "videoId": "sm13275244",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-01-10"
+  },
+  {
+    "id": "sm13304052",
+    "songId": "juumensou",
+    "platform": "niconico",
+    "videoId": "sm13304052",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-01-14"
+  },
+  {
+    "id": "sm13612500",
+    "songId": "remocon",
+    "platform": "niconico",
+    "videoId": "sm13612500",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-02-16"
+  },
+  {
+    "id": "sm13628080",
+    "songId": "jinzou-enemy",
+    "platform": "niconico",
+    "videoId": "sm13628080",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-02-17"
+  },
+  {
+    "id": "sm13715524",
+    "songId": "kiritorisen",
+    "platform": "niconico",
+    "videoId": "sm13715524",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-02-26"
+  },
+  {
+    "id": "sm14330479",
+    "songId": "unhappy-refrain",
+    "platform": "niconico",
+    "videoId": "sm14330479",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-05-02"
+  },
+  {
+    "id": "sm14332782",
+    "songId": "babylon",
+    "platform": "niconico",
+    "videoId": "sm14332782",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-05-02"
+  },
+  {
+    "id": "sm14595248",
+    "songId": "mekakushi-code",
+    "platform": "niconico",
+    "videoId": "sm14595248",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-05-29"
+  },
+  {
+    "id": "sm14703600",
+    "songId": "usotsuki",
+    "platform": "niconico",
+    "videoId": "sm14703600",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-06-10"
+  },
+  {
+    "id": "sm14780909",
+    "songId": "gaikotsu-gakudan",
+    "platform": "niconico",
+    "videoId": "sm14780909",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-06-18"
+  },
+  {
+    "id": "sm15155336",
+    "songId": "jabberwocky",
+    "platform": "niconico",
+    "videoId": "sm15155336",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-07-29"
+  },
+  {
+    "id": "sm15172108",
+    "songId": "freely-tomorrow",
+    "platform": "niconico",
+    "videoId": "sm15172108",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-07-31"
+  },
+  {
+    "id": "sm15230821",
+    "songId": "shiryoku-kensa",
+    "platform": "niconico",
+    "videoId": "sm15230821",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-08-06"
+  },
+  {
+    "id": "sm15440067",
+    "songId": "cyber-thunder-cider",
+    "platform": "niconico",
+    "videoId": "sm15440067",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-08-28"
+  },
+  {
+    "id": "sm15956806",
+    "songId": "envy-catwalk",
+    "platform": "niconico",
+    "videoId": "sm15956806",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-10-22"
+  },
+  {
+    "id": "sm16110005",
+    "songId": "jinsei-reset-button",
+    "platform": "niconico",
+    "videoId": "sm16110005",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-11-07"
+  },
+  {
+    "id": "sm16238717",
+    "songId": "shinkai-city-underground",
+    "platform": "niconico",
+    "videoId": "sm16238717",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-11-22"
+  },
+  {
+    "id": "sm16429826",
+    "songId": "headphone-actor",
+    "platform": "niconico",
+    "videoId": "sm16429826",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-12-15"
+  },
+  {
+    "id": "sm16474954",
+    "songId": "invisible",
+    "platform": "niconico",
+    "videoId": "sm16474954",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-12-20"
+  },
+  {
+    "id": "sm16539814",
+    "songId": "rin-chan-now",
+    "platform": "niconico",
+    "videoId": "sm16539814",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-12-27"
   }
 ]
