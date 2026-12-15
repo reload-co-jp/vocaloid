@@ -804,5 +804,230 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2009-12-08"
+  },
+  {
+    "id": "sm9639869",
+    "songId": "worlds-end-umbrella",
+    "platform": "niconico",
+    "videoId": "sm9639869",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-02-08"
+  },
+  {
+    "id": "sm9797269",
+    "songId": "shiroi-yuki-no-princess",
+    "platform": "niconico",
+    "videoId": "sm9797269",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-02-22"
+  },
+  {
+    "id": "sm10122021",
+    "songId": "e-aa-sou",
+    "platform": "niconico",
+    "videoId": "sm10122021",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-03-22"
+  },
+  {
+    "id": "sm10150980",
+    "songId": "monochrome-blue-sky",
+    "platform": "niconico",
+    "videoId": "sm10150980",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-03-25"
+  },
+  {
+    "id": "sm10282629",
+    "songId": "himitsu-kuro-no-chikai",
+    "platform": "niconico",
+    "videoId": "sm10282629",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-04-05"
+  },
+  {
+    "id": "sm10393864",
+    "songId": "yowamushi-montblanc",
+    "platform": "niconico",
+    "videoId": "sm10393864",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-04-15"
+  },
+  {
+    "id": "sm10533832",
+    "songId": "yubikiri",
+    "platform": "niconico",
+    "videoId": "sm10533832",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-04-28"
+  },
+  {
+    "id": "sm10759623",
+    "songId": "worlds-end-dancehall",
+    "platform": "niconico",
+    "videoId": "sm10759623",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-05-18"
+  },
+  {
+    "id": "sm10948305",
+    "songId": "shuumatsu-ga-yattekuru",
+    "platform": "niconico",
+    "videoId": "sm10948305",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-06-04"
+  },
+  {
+    "id": "so11251970",
+    "songId": "kocchi-muite-baby",
+    "platform": "niconico",
+    "videoId": "so11251970",
+    "kind": "official",
+    "label": "公式投稿（SEGA）",
+    "publishedAt": "2010-07-02"
+  },
+  {
+    "id": "sm11264170",
+    "songId": "wonderland-to-hitsuji-no-uta",
+    "platform": "niconico",
+    "videoId": "sm11264170",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-07-03"
+  },
+  {
+    "id": "sm11398357",
+    "songId": "mosaic-roll",
+    "platform": "niconico",
+    "videoId": "sm11398357",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-07-15"
+  },
+  {
+    "id": "sm11468381",
+    "songId": "rinne",
+    "platform": "niconico",
+    "videoId": "sm11468381",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-07-21"
+  },
+  {
+    "id": "sm11519178",
+    "songId": "venomania",
+    "platform": "niconico",
+    "videoId": "sm11519178",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-07-26"
+  },
+  {
+    "id": "sm11559163",
+    "songId": "torinoko-city",
+    "platform": "niconico",
+    "videoId": "sm11559163",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-07-29"
+  },
+  {
+    "id": "sm11834233",
+    "songId": "shinpakusuu",
+    "platform": "niconico",
+    "videoId": "sm11834233",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-08-22"
+  },
+  {
+    "id": "sm12050471",
+    "songId": "calc",
+    "platform": "niconico",
+    "videoId": "sm12050471",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-09-09"
+  },
+  {
+    "id": "sm12154467",
+    "songId": "antichlorobenzene",
+    "platform": "niconico",
+    "videoId": "sm12154467",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-09-19"
+  },
+  {
+    "id": "sm12441199",
+    "songId": "netoge-haijin",
+    "platform": "niconico",
+    "videoId": "sm12441199",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-10-15"
+  },
+  {
+    "id": "sm12640192",
+    "songId": "blackjack",
+    "platform": "niconico",
+    "videoId": "sm12640192",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-11-04"
+  },
+  {
+    "id": "sm12774972",
+    "songId": "cat-food",
+    "platform": "niconico",
+    "videoId": "sm12774972",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-11-17"
+  },
+  {
+    "id": "sm12825985",
+    "songId": "happy-synthesizer",
+    "platform": "niconico",
+    "videoId": "sm12825985",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-11-22"
+  },
+  {
+    "id": "sm12850213",
+    "songId": "mukashi-mukashi",
+    "platform": "niconico",
+    "videoId": "sm12850213",
+    "kind": "official",
+    "label": "公式投稿（四次元P）",
+    "publishedAt": "2010-11-25"
+  },
+  {
+    "id": "sm12875726",
+    "songId": "karappo-no-manimani",
+    "platform": "niconico",
+    "videoId": "sm12875726",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-11-28"
+  },
+  {
+    "id": "sm12894209",
+    "songId": "poker-face",
+    "platform": "niconico",
+    "videoId": "sm12894209",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-11-29"
   }
 ]

@@ -376,5 +376,47 @@
     "profile": "「鎖の少女」の作者。テーマ性の強いロック曲で知られる。",
     "activeFrom": 2009,
     "relatedProducerIds": []
+  },
+  {
+    "id": "papiyon",
+    "name": "蝶々P（papiyon）",
+    "profile": "「え？あぁ、そう。」「心拍数♯0822」などの作者。ポップな楽曲からバラードまで幅広く手がける。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "scop",
+    "name": "すこっぷ",
+    "profile": "「指切り」などの作者。和の情緒や切ない恋を描いた楽曲で知られる。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "satsuki-ga-tenkomori",
+    "name": "さつき が てんこもり",
+    "profile": "「ネトゲ廃人シュプレヒコール」の作者。エレクトロ系のサウンドで知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yucha-p",
+    "name": "ゆちゃP",
+    "profile": "「Blackjack」「ポーカーフェイス」などトランプをテーマにした楽曲で知られる。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "easypop",
+    "name": "EasyPop",
+    "profile": "「ハッピーシンセサイザ」の作者。明るくキャッチーなポップソングを多く手がける。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "pinocchio-p",
+    "name": "ピノキオP",
+    "profile": "作詞・作曲に加え、動画のイラストも自ら手がけるボカロP。「からっぽのまにまに」などを発表した。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
   }
 ]
