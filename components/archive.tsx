@@ -1,6 +1,7 @@
 import Link from "next/link"
 import { FC, ReactNode } from "react"
 import { JsonLd } from "@/components/json-ld"
+import { ThumbnailImage } from "@/components/thumbnail-image"
 import { repo } from "@/lib/data"
 import { breadcrumbJsonLd } from "@/lib/seo"
 import { jacketBackground } from "@/lib/colors"
@@ -9,6 +10,7 @@ import {
   formatDate,
   formatDot,
   platformLabel,
+  videoThumbnail,
   watchUrl,
   youtubeThumbnail,
 } from "@/lib/format"
@@ -119,12 +121,29 @@ export const Jacket: FC<{ song: Song; size?: "md" | "lg" }> = ({
   </span>
 )
 
+/** 動画サムネイル。読み込めない場合は下に敷いたジャケットが見える */
+export const SongThumbnail: FC<{ song: Song }> = ({ song }) => {
+  const video = repo.getThumbnailVideo(song.id)
+  return (
+    <span className="release__thumb">
+      <Jacket song={song} />
+      {video && (
+        <ThumbnailImage
+          src={videoThumbnail(video.platform, video.videoId)}
+          width={video.platform === "youtube" ? 480 : 130}
+          height={video.platform === "youtube" ? 360 : 100}
+        />
+      )}
+    </span>
+  )
+}
+
 export const SongCard: FC<{ song: Song }> = ({ song }) => {
   const producers = repo.getProducersByIds(song.producerIds)
   return (
     <article className="release">
       <Link href={songPath(song.id)} className="release__link">
-        <Jacket song={song} />
+        <SongThumbnail song={song} />
         <span className="release__meta">
           <span className="release__label">{song.voicebanks.join("・")}</span>
           <time dateTime={song.date}>{formatDot(song.date)}</time>
