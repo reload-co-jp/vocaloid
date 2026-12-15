@@ -191,8 +191,8 @@
   {
     "id": "kemu",
     "name": "kemu",
-    "profile": "「六兆年と一夜物語」の作者。2012年に IA を用いた楽曲で注目を集め、物語性の強い高速ロックで支持を広げた。",
-    "activeFrom": 2012,
+    "profile": "「六兆年と一夜物語」の作者。2011年から GUMI や IA を用いた楽曲を発表し、物語性の強い高速ロックで支持を広げた。",
+    "activeFrom": 2011,
     "relatedProducerIds": ["jin"]
   },
   {
@@ -215,5 +215,313 @@
     "profile": "kz によるユニット。2007年から初音ミクを用いた楽曲を発表し、2012年には Google Chrome のCMに「Tell Your World」が起用された。",
     "activeFrom": 2007,
     "relatedProducerIds": ["ryo"]
+  },
+  {
+    "id": "azuma",
+    "name": "azuma",
+    "profile": "「あなたの歌姫」の作者。初音ミク発売直後から楽曲を発表し、黎明期のバラード曲を代表するクリエイターの一人。",
+    "activeFrom": 2007,
+    "relatedProducerIds": ["malo"]
+  },
+  {
+    "id": "baker",
+    "name": "baker",
+    "profile": "「celluloid」の作者。2007年から初音ミクを用いたオリジナル曲を発表した黎明期のクリエイター。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kuchibashi-p",
+    "name": "くちばしP",
+    "profile": "「私の時間」の作者。黎明期に初音ミク自身を主人公にしたキャラクターソングを発表した。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kobayashi-onyx",
+    "name": "小林オニキス",
+    "profile": "「サイハテ」の作者。楽曲だけでなくアニメ風のPVも自作し、同曲は多くの派生作品を生んだ。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "halyosy",
+    "name": "halyosy",
+    "profile": "「桜ノ雨」の作者。歌い手としても活動し、同曲は合唱曲として学校の卒業式でも歌われるようになった。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "travolta-p",
+    "name": "トラボルタP",
+    "profile": "「ココロ」の作者。ロボットの少女を描いた同曲は物語性の高さで支持を集め、小説化された。",
+    "activeFrom": 2008,
+    "relatedProducerIds": ["mothy"]
+  },
+  {
+    "id": "signal-p",
+    "name": "シグナルP",
+    "profile": "「サンドリヨン」の作編曲者。作詞の orange とともに、初音ミクと KAITO のデュエット曲を発表した。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "19-iku",
+    "name": "19's Sound Factory（19 -iku-）",
+    "profile": "初音ミクを主人公にした連作「First Sound Story」の作者。物語仕立てのシリーズで「Dear」などの人気曲を生んだ。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yanagi-p",
+    "name": "yanagiP",
+    "profile": "「千年の独奏歌」の作者。KAITO の声の可能性を追求した楽曲で知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "setsuna",
+    "name": "雪那",
+    "profile": "「人柱アリス」の作者。初投稿の同曲で、クリプトン製ボーカロイド全員が歌う歪んだ童話を描いた。",
+    "activeFrom": 2008,
+    "relatedProducerIds": ["mothy"]
+  },
+  {
+    "id": "kanimiso-p",
+    "name": "かにみそP",
+    "profile": "mathru 名義でも活動。神威がくぽの発売直後に「ダンシング☆サムライ」を発表し、がくぽ人気の火付け役となった。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "lovely-p",
+    "name": "ラヴリーP",
+    "profile": "「VOiCE」の作者。2008年から初音ミクのオリジナル曲を発表した。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "hinayukki",
+    "name": "hinayukki",
+    "profile": "「番凩」の作者。MEIKO と KAITO のデュエット曲で知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "hitoshizuku-p",
+    "name": "ひとしずくP",
+    "profile": "「soundless voice」の作者。鏡音リン・レンを中心とした物語性の強い楽曲で知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "iroha",
+    "name": "iroha(sasaki)",
+    "profile": "「炉心融解」の作曲者。作詞の kuma(alfled) とともに、鏡音リンの代表曲を生み出した。",
+    "activeFrom": 2008,
+    "relatedProducerIds": ["cosmo"]
+  },
+  {
+    "id": "otetsu",
+    "name": "otetsu",
+    "profile": "巡音ルカ発売日に投稿した「星屑ユートピア」で知られる。ルカの声を活かしたロック曲を多く発表した。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "sasakure-uk",
+    "name": "sasakure.UK",
+    "profile": "「ワンダーラスト」「ぼくらの16bit戦争」「＊ハロー、プラネット。」などの作者。電子音と独自の世界観で知られ、複数の楽曲が一つの世界観でつながっている。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ginsaku",
+    "name": "銀サク",
+    "profile": "「いろは唄」の作者。初投稿の同曲で、鏡音リンの和風ロックの人気曲を生んだ。",
+    "activeFrom": 2009,
+    "relatedProducerIds": ["yuuyu"]
+  },
+  {
+    "id": "jimmythumb-p",
+    "name": "ジミーサムP",
+    "profile": "「from Y to Y」「No Logic」などの作者。繊細なバラードから軽快な曲まで幅広く手がけた。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "natsu-p",
+    "name": "natsuP",
+    "profile": "「IMITATION BLACK」の作者。男性ボーカロイドによるヴィジュアル系バンド風の楽曲で知られる。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "toku-p",
+    "name": "とくP",
+    "profile": "「SPiCa」の作者。透明感のあるポップスで初音ミクの人気曲を生んだ。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "owata-p",
+    "name": "オワタP（ガルナ）",
+    "profile": "「トルコ行進曲 - オワタ＼(^o^)／」で知られ、「パラジクロロベンゼン」などの鏡音レン曲でも人気を集めた。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "noboru",
+    "name": "のぼる↑",
+    "profile": "「鎖の少女」の作者。テーマ性の強いロック曲で知られる。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "papiyon",
+    "name": "蝶々P（papiyon）",
+    "profile": "「え？あぁ、そう。」「心拍数♯0822」などの作者。ポップな楽曲からバラードまで幅広く手がける。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "scop",
+    "name": "すこっぷ",
+    "profile": "「指切り」などの作者。和の情緒や切ない恋を描いた楽曲で知られる。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "satsuki-ga-tenkomori",
+    "name": "さつき が てんこもり",
+    "profile": "「ネトゲ廃人シュプレヒコール」の作者。エレクトロ系のサウンドで知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yucha-p",
+    "name": "ゆちゃP",
+    "profile": "「Blackjack」「ポーカーフェイス」などトランプをテーマにした楽曲で知られる。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "easypop",
+    "name": "EasyPop",
+    "profile": "「ハッピーシンセサイザ」の作者。明るくキャッチーなポップソングを多く手がける。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "pinocchio-p",
+    "name": "ピノキオP",
+    "profile": "作詞・作曲に加え、動画のイラストも自ら手がけるボカロP。「からっぽのまにまに」などを発表した。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ym",
+    "name": "YM",
+    "profile": "「十面相」などの作者。GUMI を中心にロック色の強い楽曲を発表した。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "jesus-p",
+    "name": "じーざすP（ワンダフル☆オポチュニティ！）",
+    "profile": "ユニット「ワンダフル☆オポチュニティ！」の作詞・作曲担当。鏡音リン・レンの「リモコン」で知られる。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "toma",
+    "name": "トーマ",
+    "profile": "「バビロン」「骸骨楽団とリリア」「エンヴィキャットウォーク」などの作者。作詞・作曲・イラストを一人で手がける。",
+    "activeFrom": 2011,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "tsunamaru",
+    "name": "つなまる（めざめP）",
+    "profile": "「うそつき」の作者。失恋や心の揺れを、コミカルさと不思議な雰囲気を交えて描く。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "karasuyasabou",
+    "name": "カラスヤサボウ",
+    "profile": "「ジャバヲッキー・ジャバヲッカ」の作者。作詞・作曲・動画を自ら手がける。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "mitchie-m",
+    "name": "Mitchie M",
+    "profile": "人間の歌手のように自然な初音ミクの歌唱表現で知られる。「FREELY TOMORROW」で一躍注目を集めた。",
+    "activeFrom": 2011,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ezfg",
+    "name": "EZFG",
+    "profile": "「サイバーサンダーサイダー」の作者。VY1 を用いたエレクトロ・ロック系の楽曲で知られる。",
+    "activeFrom": 2011,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "tanaka-b",
+    "name": "田中B",
+    "profile": "「深海シティアンダーグラウンド」の作者。ユーモアのある楽曲で知られる。",
+    "activeFrom": 2011,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "last-note",
+    "name": "Last Note.",
+    "profile": "「セツナトリップ」の作者。GUMI を用いた疾走感のあるロックで知られる。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "utata-p",
+    "name": "うたたP",
+    "profile": "「こちら、幸福安心委員会です。」の作者。エレクトロとロックを融合したサウンドで知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "niki",
+    "name": "niki",
+    "profile": "「WAVE」の作者。Lily などを用いたロック・エレクトロ系の楽曲で知られる。",
+    "activeFrom": 2011,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "honeyworks",
+    "name": "HoneyWorks",
+    "profile": "「告白予行練習」の作者。青春や恋愛を描いた楽曲で人気を集め、「告白実行委員会」シリーズを展開した。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "umetora",
+    "name": "梅とら",
+    "profile": "「威風堂々」の作者。複数のボーカロイドを起用したスタイリッシュな楽曲で知られる。",
+    "activeFrom": 2011,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "koyori",
+    "name": "koyori（電ポルP）",
+    "profile": "「独りんぼエンヴィー」の作者。ロックとポップを軸にした楽曲で知られる。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "giga",
+    "name": "ギガ（ギガP）",
+    "profile": "「ギガンティックO.T.N」の作者。エレクトロ系のダンスミュージックで知られる。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
   }
 ]
