@@ -51,7 +51,9 @@ export const createRepository = (data: Dataset) => {
     getThumbnailVideo: (songId: string) => {
       const videos = data.videos.filter((v) => v.songId === songId)
       return (
-        videos.find((v) => v.platform === "youtube") ??
+        videos.find(
+          (v) => v.platform === "youtube" && v.kind !== "alternate"
+        ) ??
         videos.find((v) => v.kind === "original") ??
         videos[0]
       )
