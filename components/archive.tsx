@@ -128,11 +128,13 @@ export const Jacket: FC<{ song: Song; size?: "md" | "lg" }> = ({
   </span>
 )
 
-/** 動画サムネイル。読み込めない場合は下に敷いたジャケットが見える */
+/** 動画サムネイル。読み込めない場合は下に敷いたジャケットが見える。explicit の楽曲はぼかす */
 export const SongThumbnail: FC<{ song: Song }> = ({ song }) => {
   const video = repo.getThumbnailVideo(song.id)
   return (
-    <span className="release__thumb">
+    <span
+      className={`release__thumb${song.explicit ? " thumb--explicit" : ""}`}
+    >
       <Jacket song={song} />
       {video && (
         <ThumbnailImage
@@ -344,7 +346,9 @@ export const PickupVideo: FC<{ video: Video }> = ({ video }) => {
   return (
     <article className="pickup">
       <Link href={songPath(song.id)} className="pickup__link">
-        <span className="pickup__thumb">
+        <span
+          className={`pickup__thumb${song.explicit ? " thumb--explicit" : ""}`}
+        >
           <img
             src={youtubeThumbnail(video.videoId)}
             alt=""

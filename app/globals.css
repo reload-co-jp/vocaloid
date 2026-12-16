@@ -646,6 +646,13 @@ h2 small {
 .release__link:hover .release__thumb img {
   transform: scale(1.04);
 }
+/* 下ネタを含む楽曲のサムネイルはぼかす（ホバーしても解除しない） */
+.thumb--explicit img,
+.release__link:hover .thumb--explicit img,
+.pickup__link:hover .thumb--explicit img {
+  filter: blur(14px);
+  transform: scale(1.2);
+}
 .release__link:hover .jacket {
   filter: brightness(1.08);
 }
