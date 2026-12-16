@@ -628,5 +628,75 @@
     "profile": "「パレットには君がいっぱい」の作者。チープでかわいらしいシンセサウンドと独特の言葉選びで知られる。",
     "activeFrom": 2009,
     "relatedProducerIds": []
+  },
+  {
+    "id": "rerere-p",
+    "name": "れれれP",
+    "profile": "「イケ恋歌」の作者。「ヘタ恋歌」に始まる鏡音レンの「恋歌」シリーズで知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "nashimoto-p",
+    "name": "梨本うい（梨本P）",
+    "profile": "「ペテン師が笑う頃に」の作者。作詞・作曲に加え、動画も自ら手がける。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "wataru-p",
+    "name": "ワタルP",
+    "profile": "「桜前線異常ナシ」の作者。初音ミクを用いたポップな楽曲を発表した。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kei",
+    "name": "KEI（ハヤシケイ）",
+    "profile": "「ピエロ」「Hello, Worker」の作者。日常の感情に寄り添う楽曲で知られ、のちにアルバム「dialogue」でメジャーデビューした。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "buriru-p",
+    "name": "ぶりる（ぶりるP）",
+    "profile": "「秘密警察」の作者。初音ミクを用いたクールなロック曲で知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yuukiss",
+    "name": "yuukiss",
+    "profile": "「FLOWER TAIL」の作者。初音ミク発売直後から活動し、KAITO や MEIKO による民族調の楽曲などで知られる。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "nem",
+    "name": "Nem",
+    "profile": "「嗚呼、素晴らしきニャン生」の作者。GUMI を中心にポップな楽曲を発表している。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "polyphonicbranch",
+    "name": "PolyphonicBranch",
+    "profile": "「二次元ドリームフィーバー」の作者。電子音を活かした電波ソングやポップスで知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "emon",
+    "name": "emon（Tes.）",
+    "profile": "「shake it!」の作者。初音ミクや鏡音リン・レンを用いたダンスポップで知られる。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "shr",
+    "name": "shr",
+    "profile": "「愛惜ヒエラルキ」の作者。鏡音リン・レンを用いた楽曲を発表している。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
   }
 ]

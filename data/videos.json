@@ -2523,5 +2523,311 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2012-11-01"
+  },
+  {
+    "id": "sm2849292",
+    "songId": "ike-koiuta",
+    "platform": "niconico",
+    "videoId": "sm2849292",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-03-31"
+  },
+  {
+    "id": "sm5990158",
+    "songId": "meguri-hime-buyoukyoku",
+    "platform": "niconico",
+    "videoId": "sm5990158",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2009-01-30"
+  },
+  {
+    "id": "sm6165498",
+    "songId": "kami-hikouki",
+    "platform": "niconico",
+    "videoId": "sm6165498",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2009-02-15"
+  },
+  {
+    "id": "sm6179041",
+    "songId": "asayake-kimi-no-uta",
+    "platform": "niconico",
+    "videoId": "sm6179041",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2009-02-17"
+  },
+  {
+    "id": "sm7021921",
+    "songId": "petenshi-ga-warau-koro-ni",
+    "platform": "niconico",
+    "videoId": "sm7021921",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2009-05-12"
+  },
+  {
+    "id": "sm7767386",
+    "songId": "shinkai-summit",
+    "platform": "niconico",
+    "videoId": "sm7767386",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2009-07-28"
+  },
+  {
+    "id": "sm6256856",
+    "songId": "kimi-wo-sagasu-sora",
+    "platform": "niconico",
+    "videoId": "sm6256856",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2009-02-25"
+  },
+  {
+    "id": "sm9047689",
+    "songId": "synchronicity-2",
+    "platform": "niconico",
+    "videoId": "sm9047689",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2009-12-09"
+  },
+  {
+    "id": "sm7357463",
+    "songId": "toosenbo",
+    "platform": "niconico",
+    "videoId": "sm7357463",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2009-06-16"
+  },
+  {
+    "id": "sm8590504",
+    "songId": "zureteiku",
+    "platform": "niconico",
+    "videoId": "sm8590504",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2009-10-23"
+  },
+  {
+    "id": "sm9558887",
+    "songId": "jenga",
+    "platform": "niconico",
+    "videoId": "sm9558887",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-01-31"
+  },
+  {
+    "id": "sm10482108",
+    "songId": "sakura-zensen",
+    "platform": "niconico",
+    "videoId": "sm10482108",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-04-23"
+  },
+  {
+    "id": "sm10544006",
+    "songId": "aria",
+    "platform": "niconico",
+    "videoId": "sm10544006",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-04-29"
+  },
+  {
+    "id": "sm11224129",
+    "songId": "pierrot",
+    "platform": "niconico",
+    "videoId": "sm11224129",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-06-29"
+  },
+  {
+    "id": "sm11641089",
+    "songId": "tiger-rampage",
+    "platform": "niconico",
+    "videoId": "sm11641089",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-08-05"
+  },
+  {
+    "id": "sm11884641",
+    "songId": "ririri-burning-night",
+    "platform": "niconico",
+    "videoId": "sm11884641",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-08-26"
+  },
+  {
+    "id": "sm12514413",
+    "songId": "crack",
+    "platform": "niconico",
+    "videoId": "sm12514413",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-10-22"
+  },
+  {
+    "id": "sm12695779",
+    "songId": "himitsu-keisatsu",
+    "platform": "niconico",
+    "videoId": "sm12695779",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-11-09"
+  },
+  {
+    "id": "sm13313111",
+    "songId": "karakuri-manji-burst",
+    "platform": "niconico",
+    "videoId": "sm13313111",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-01-15"
+  },
+  {
+    "id": "sm13944678",
+    "songId": "flower-tail",
+    "platform": "niconico",
+    "videoId": "sm13944678",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-03-24"
+  },
+  {
+    "id": "sm14990051",
+    "songId": "aa-subarashiki-nyansei",
+    "platform": "niconico",
+    "videoId": "sm14990051",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-07-11"
+  },
+  {
+    "id": "sm15488191",
+    "songId": "hello-worker",
+    "platform": "niconico",
+    "videoId": "sm15488191",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-09-02"
+  },
+  {
+    "id": "nm14629738",
+    "songId": "astronaut",
+    "platform": "niconico",
+    "videoId": "nm14629738",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-06-02"
+  },
+  {
+    "id": "sm13774194",
+    "songId": "mr-music",
+    "platform": "niconico",
+    "videoId": "sm13774194",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-03-04"
+  },
+  {
+    "id": "sm15016420",
+    "songId": "twinkle",
+    "platform": "niconico",
+    "videoId": "sm15016420",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-07-14"
+  },
+  {
+    "id": "sm16712655",
+    "songId": "hi-fi-raver",
+    "platform": "niconico",
+    "videoId": "sm16712655",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2012-01-16"
+  },
+  {
+    "id": "sm16973327",
+    "songId": "nijigen-dream-fever",
+    "platform": "niconico",
+    "videoId": "sm16973327",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2012-02-14"
+  },
+  {
+    "id": "sm17064620",
+    "songId": "akatsuki-arrival",
+    "platform": "niconico",
+    "videoId": "sm17064620",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2012-02-24"
+  },
+  {
+    "id": "sm17608134",
+    "songId": "shake-it",
+    "platform": "niconico",
+    "videoId": "sm17608134",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2012-04-21"
+  },
+  {
+    "id": "sm18529569",
+    "songId": "ookami-akazukin",
+    "platform": "niconico",
+    "videoId": "sm18529569",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2012-08-04"
+  },
+  {
+    "id": "sm18991614",
+    "songId": "bungaku-shoujo-insane",
+    "platform": "niconico",
+    "videoId": "sm18991614",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2012-09-28"
+  },
+  {
+    "id": "sm19480453",
+    "songId": "houkago-stride",
+    "platform": "niconico",
+    "videoId": "sm19480453",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2012-12-01"
+  },
+  {
+    "id": "sm18821036",
+    "songId": "kowloon-retro",
+    "platform": "niconico",
+    "videoId": "sm18821036",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2012-09-07"
+  },
+  {
+    "id": "sm19017774",
+    "songId": "aiseki-hierarchy",
+    "platform": "niconico",
+    "videoId": "sm19017774",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2012-09-30"
   }
 ]

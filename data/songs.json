@@ -2774,5 +2774,462 @@
       "text": "チープなFMシンセマシマシな曲です。",
       "videoId": "sm19254569"
     }
+  },
+  {
+    "id": "ike-koiuta",
+    "title": "イケ恋歌",
+    "producerIds": ["rerere-p"],
+    "date": "2008-03-31",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["ポップ"],
+    "description": "れれれPによる鏡音レンの楽曲。「恋歌」シリーズの一曲で、作詞はダラリ、イラストはダマコが担当した。投稿から約7年後の2015年に100万再生を達成した。",
+    "relatedSongIds": ["len-no-bousou"],
+    "featured": false
+  },
+  {
+    "id": "meguri-hime-buyoukyoku",
+    "title": "巡姫舞踊曲",
+    "producerIds": ["no-d"],
+    "date": "2009-01-30",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["ロック"],
+    "description": "No.D が巡音ルカの発売日に投稿した楽曲。ルカの「女王様キャラ」というイメージから作られた妖艶な一曲で、イラストはあちこあこが描いた。",
+    "relatedSongIds": ["kasou-kyoku", "hoshikuzu-utopia"],
+    "featured": false,
+    "quote": {
+      "text": "ルカ様は女王様キャラと聞いたのでそれっぽい曲を作りました。",
+      "videoId": "sm5990158"
+    }
+  },
+  {
+    "id": "kami-hikouki",
+    "title": "紙飛行機",
+    "producerIds": ["shujin-p"],
+    "date": "2009-02-15",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ロック", "物語音楽"],
+    "description": "囚人Pによる鏡音リンの楽曲。「囚人」と対になる、少女の側から描いた物語曲で、2曲はのちに小説「囚人と紙飛行機」としてまとめられた。",
+    "relatedSongIds": ["shujin"],
+    "featured": false,
+    "quote": {
+      "text": "先に「囚人」を見る事を強くおススメします。",
+      "videoId": "sm6165498"
+    }
+  },
+  {
+    "id": "asayake-kimi-no-uta",
+    "title": "朝焼け、君の唄。",
+    "producerIds": ["nanou"],
+    "date": "2009-02-17",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "ナノウによる初音ミクの楽曲。素朴で切ない作風が支持を集め、のちの「ハロ／ハワユ」へと続くナノウの初期の代表曲となった。",
+    "relatedSongIds": ["hello-how-are-you"],
+    "featured": false
+  },
+  {
+    "id": "petenshi-ga-warau-koro-ni",
+    "title": "ペテン師が笑う頃に",
+    "producerIds": ["nashimoto-p"],
+    "date": "2009-05-12",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "梨本うい（梨本P）の初投稿曲。作詞・作曲・動画をすべて一人で手がけた初音ミクのロックナンバー。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "shinkai-summit",
+    "title": "心壊サミット",
+    "producerIds": ["deco27"],
+    "date": "2009-07-28",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "DECO*27 による初音ミクの楽曲。「愛言葉」と同じ2009年7月に発表された。",
+    "relatedSongIds": ["aikotoba", "tsumi-to-batsu"],
+    "featured": false
+  },
+  {
+    "id": "kimi-wo-sagasu-sora",
+    "title": "君を捜す空",
+    "producerIds": ["hitoshizuku-p"],
+    "date": "2009-02-25",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["物語音楽", "バラード"],
+    "description": "ひとしずくPによる連作「Synchronicity～巡る世界のレクイエム～」の第一章。イラストは鈴ノ助、原案はくまがいが担当した。",
+    "relatedSongIds": ["soundless-voice"],
+    "featured": false
+  },
+  {
+    "id": "synchronicity-2",
+    "title": "Synchronicity～第二章 光と影の楽園～",
+    "producerIds": ["hitoshizuku-p"],
+    "date": "2009-12-09",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["物語音楽"],
+    "description": "連作「Synchronicity～巡る世界のレクイエム～」の第二章。鈴ノ助が動画と物語を手がけ、特設サイトでは物語の小説も公開された。",
+    "relatedSongIds": ["kimi-wo-sagasu-sora"],
+    "featured": false
+  },
+  {
+    "id": "toosenbo",
+    "title": "とおせんぼ",
+    "producerIds": ["wowaka"],
+    "date": "2009-06-16",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "高速曲"],
+    "description": "wowaka が「裏表ラバーズ」より前に発表した初音ミクの楽曲。のちにアルバム「アンハッピーリフレイン」に収録された。",
+    "relatedSongIds": ["ura-omote-lovers"],
+    "featured": false
+  },
+  {
+    "id": "zureteiku",
+    "title": "ずれていく",
+    "producerIds": ["wowaka"],
+    "date": "2009-10-23",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "wowaka が「裏表ラバーズ」に続いて発表した初音ミクの楽曲。アルバム「アンハッピーリフレイン」に収録された。",
+    "relatedSongIds": ["ura-omote-lovers", "rolling-girl"],
+    "featured": false
+  },
+  {
+    "id": "jenga",
+    "title": "ジェンガ",
+    "producerIds": ["40mp"],
+    "date": "2010-01-31",
+    "voicebanks": ["初音ミク", "GUMI"],
+    "genres": ["ポップ", "バラード"],
+    "description": "40mP による初音ミクの楽曲。作者が「救われない二人の歌」と紹介した切ない一曲で、イラストも自ら描いた。GUMI がコーラスでゲスト参加している。",
+    "relatedSongIds": ["karakuri-pierrot", "torinoko-city"],
+    "featured": false,
+    "quote": {
+      "text": "救われない二人の歌。",
+      "videoId": "sm9558887"
+    }
+  },
+  {
+    "id": "sakura-zensen",
+    "title": "桜前線異常ナシ",
+    "producerIds": ["wataru-p"],
+    "date": "2010-04-23",
+    "voicebanks": ["初音ミク"],
+    "genres": ["和風", "ポップ"],
+    "description": "ワタルPによる初音ミクの和風楽曲。勢いのある明るい桜ソングで、春の定番曲の一つとして親しまれている。",
+    "relatedSongIds": ["sakura-no-ame"],
+    "featured": false,
+    "quote": {
+      "text": "和風の物を作ってみました。",
+      "videoId": "sm10482108"
+    }
+  },
+  {
+    "id": "aria",
+    "title": "ARiA",
+    "producerIds": ["toku-p"],
+    "date": "2010-04-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "エレクトロ"],
+    "description": "とくPによる初音ミクの楽曲。作詞は lino・とく・木緒なち、イラストは refeia、ギターと3D動画は sleepwalker が手がけた。",
+    "relatedSongIds": ["spica"],
+    "featured": false,
+    "quote": {
+      "text": "〜君に逢えるなら　奇跡さえもユニゾン(味方)にして〜",
+      "videoId": "sm10544006"
+    }
+  },
+  {
+    "id": "pierrot",
+    "title": "ピエロ",
+    "producerIds": ["kei"],
+    "date": "2010-06-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "バラード"],
+    "description": "KEI（ハヤシケイ）による初音ミクの楽曲。笑顔の裏に本音を隠すピエロを描いた切ない曲で、イラストは Diabolo が担当した。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "「大丈夫、大丈夫」",
+      "videoId": "sm11224129"
+    }
+  },
+  {
+    "id": "tiger-rampage",
+    "title": "タイガーランペイジ",
+    "producerIds": ["sasakure-uk"],
+    "date": "2010-08-05",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "sasakure.UK による鏡音リンの楽曲。変拍子を交えたサウンドで、逃げ出したい気持ちと正しさの間で揺れる心を描く。",
+    "relatedSongIds": ["lost-en-found", "bokura-no-16bit-sensou"],
+    "featured": false,
+    "quote": {
+      "text": "此処から逃げたい？逃げだせない？",
+      "videoId": "sm11641089"
+    }
+  },
+  {
+    "id": "ririri-burning-night",
+    "title": "リリリリ★バーニングナイト",
+    "producerIds": ["samfree"],
+    "date": "2010-08-26",
+    "voicebanks": ["Lily"],
+    "genres": ["ダンス", "ユーロビート"],
+    "description": "Samfree による Lily の楽曲。「ルカルカ★ナイトフィーバー」などと同じ「ナイト」シリーズの一曲で、ユーロビート調のダンスナンバー。",
+    "relatedSongIds": ["luka-luka", "megumegu-fire"],
+    "featured": false
+  },
+  {
+    "id": "crack",
+    "title": "crack",
+    "producerIds": ["keeno"],
+    "date": "2010-10-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "keeno の2曲目となる初音ミクの楽曲。「glow」と同じく初音ミク・アペンドの Dark 音源を用い、イラストは麺類子、動画は ke-sanβ が担当した。",
+    "relatedSongIds": ["glow"],
+    "featured": false,
+    "quote": {
+      "text": "遅くなってしまいましたが、2曲目になります。",
+      "videoId": "sm12514413"
+    }
+  },
+  {
+    "id": "himitsu-keisatsu",
+    "title": "秘密警察",
+    "producerIds": ["buriru-p"],
+    "date": "2010-11-09",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "ぶりるPによる初音ミクのロック曲。秘密警察をモチーフにしたクールな楽曲で、作者は再生数を「連行者」の数になぞらえて感謝を伝えた。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "連行者150万人超え、感謝する！！",
+      "videoId": "sm12695779"
+    }
+  },
+  {
+    "id": "karakuri-manji-burst",
+    "title": "からくり卍ばーすと",
+    "producerIds": ["hitoshizuku-p"],
+    "date": "2011-01-15",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["ロック", "和風"],
+    "description": "ひとしずくPとやま△の合作による鏡音リン・レンの和風ロック。鏡音リン・レン・アペンドを用いた楽曲で、「からくり」シリーズとして展開された。",
+    "relatedSongIds": ["bad-end-night", "bangarashi"],
+    "featured": false,
+    "quote": {
+      "text": "時刻は丑三つ時―",
+      "videoId": "sm13313111"
+    }
+  },
+  {
+    "id": "flower-tail",
+    "title": "FLOWER TAIL",
+    "producerIds": ["yuukiss"],
+    "date": "2011-03-24",
+    "voicebanks": ["KAITO"],
+    "genres": ["ポップ", "民族調"],
+    "description": "yuukiss による KAITO の民族調オリジナル曲。KAITO の歌声を25人分重ねたコーラスなど、小ネタを盛り込んだ構成が特徴。",
+    "relatedSongIds": ["sennen-no-dokusoka"],
+    "featured": false,
+    "quote": {
+      "text": "KAITO25人分を重ねた小ネタ満載の民族調オリジナル曲です＞＜",
+      "videoId": "sm13944678"
+    }
+  },
+  {
+    "id": "aa-subarashiki-nyansei",
+    "title": "嗚呼、素晴らしきニャン生",
+    "producerIds": ["nem"],
+    "date": "2011-07-11",
+    "voicebanks": ["GUMI", "鏡音レン"],
+    "genres": ["ポップ"],
+    "description": "Nem による GUMI と鏡音レンのデュエット曲。猫の暮らしをテーマにしたコミカルな楽曲で、MV はたまが手がけた。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "hello-worker",
+    "title": "Hello, Worker",
+    "producerIds": ["kei"],
+    "date": "2011-09-02",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["ポップ", "ロック"],
+    "description": "KEI による巡音ルカの楽曲。働くことをめぐる葛藤を描き、のちに KEI のメジャーデビューアルバム「dialogue」に生バンドで再録された。",
+    "relatedSongIds": ["pierrot"],
+    "featured": false,
+    "quote": {
+      "text": "働きたくないけど働かなきゃいけなかったり、働きたいのに働けなかったり。",
+      "videoId": "sm15488191"
+    }
+  },
+  {
+    "id": "astronaut",
+    "title": "アストロノーツ",
+    "producerIds": ["shiina-mota"],
+    "date": "2011-06-02",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード", "ロック"],
+    "description": "椎名もた（ぽわぽわP）による初音ミクの楽曲。長い間温めていたという一曲で、切ないメロディが支持を集めた。",
+    "relatedSongIds": ["palette-niwa-kimi"],
+    "featured": false,
+    "quote": {
+      "text": "長い間温めていた曲です。",
+      "videoId": "nm14629738"
+    }
+  },
+  {
+    "id": "mr-music",
+    "title": "Mr.Music",
+    "producerIds": ["rerulili"],
+    "date": "2011-03-04",
+    "voicebanks": [
+      "初音ミク",
+      "巡音ルカ",
+      "鏡音リン",
+      "鏡音レン",
+      "GUMI",
+      "歌愛ユキ"
+    ],
+    "genres": ["ポップ", "ロック"],
+    "description": "れるりりが他のボカロPたちとコラボした楽曲。作詞・作曲はれるりり、ロンチーノ=ペペ、かごめPで、ピアノソロにはとくPが参加した。複数のボーカロイドが歌うオールスター曲。",
+    "relatedSongIds": ["nousho-sakuretsu"],
+    "featured": false,
+    "quote": {
+      "text": "ニコニコ動画で活躍中の大好きなボカロPさんたちとコラボしてみました！",
+      "videoId": "sm13774194"
+    }
+  },
+  {
+    "id": "twinkle",
+    "title": "トゥインクル",
+    "producerIds": ["junky"],
+    "date": "2011-07-14",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ポップ", "ロック"],
+    "description": "Junky による鏡音リンの楽曲。「メランコリック」の姉妹曲で、イラストと動画は Chiho が担当した。",
+    "relatedSongIds": ["melancholic"],
+    "featured": false
+  },
+  {
+    "id": "hi-fi-raver",
+    "title": "ハイファイレイヴァー",
+    "producerIds": ["easypop"],
+    "date": "2012-01-16",
+    "voicebanks": ["巡音ルカ", "GUMI", "初音ミク"],
+    "genres": ["ダンス", "エレクトロ"],
+    "description": "EasyPop による、巡音ルカ・GUMI・初音ミクの3人が歌うディスコ調のダンスナンバー。",
+    "relatedSongIds": ["happy-synthesizer"],
+    "featured": false
+  },
+  {
+    "id": "nijigen-dream-fever",
+    "title": "二次元ドリームフィーバー",
+    "producerIds": ["polyphonicbranch"],
+    "date": "2012-02-14",
+    "voicebanks": ["初音ミク"],
+    "genres": ["電波ソング", "エレクトロ"],
+    "description": "PolyphonicBranch による初音ミクの電波ソング。ピコピコとした電子音に乗せて「二次元にいこう」と歌う明るい楽曲。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "ピコピコピコピコピコピコピコピコ・・・そうだ、二次元にいこう。",
+      "videoId": "sm16973327"
+    }
+  },
+  {
+    "id": "akatsuki-arrival",
+    "title": "アカツキアライヴァル",
+    "producerIds": ["last-note"],
+    "date": "2012-02-24",
+    "voicebanks": ["初音ミク", "巡音ルカ"],
+    "genres": ["ロック"],
+    "description": "Last Note. による初音ミクと巡音ルカのデュエット曲。前を向いて進むための歌として発表された。",
+    "relatedSongIds": ["setsuna-trip", "renai-yuusha"],
+    "featured": false,
+    "quote": {
+      "text": "これは多分、前を向いて進んでいくための歌。",
+      "videoId": "sm17064620"
+    }
+  },
+  {
+    "id": "shake-it",
+    "title": "shake it!",
+    "producerIds": ["emon"],
+    "date": "2012-04-21",
+    "voicebanks": ["初音ミク", "鏡音リン", "鏡音レン"],
+    "genres": ["ポップ", "ダンス"],
+    "description": "emon（Tes.）による初音ミク・鏡音リン・レンのダンスポップ。明るく踊れるサウンドで人気を集めた。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "ookami-akazukin",
+    "title": "おおかみは赤ずきんに恋をした",
+    "producerIds": ["hitoshizuku-p"],
+    "date": "2012-08-04",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["物語音楽", "ポップ"],
+    "description": "ひとしずくP×やま△による鏡音リン・レンのデュエット曲。花たん・ぽこたのアルバムに提供した楽曲のリン・レン版で、童話「赤ずきん」をモチーフにおおかみの恋を描く。",
+    "relatedSongIds": ["karakuri-manji-burst"],
+    "featured": false,
+    "quote": {
+      "text": "出会いは、終わりに続くシナリオ。",
+      "videoId": "sm18529569"
+    }
+  },
+  {
+    "id": "bungaku-shoujo-insane",
+    "title": "文学少女インセイン",
+    "producerIds": ["karasuyasabou"],
+    "date": "2012-09-28",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ロック"],
+    "description": "カラスヤサボウが作詞・作曲・動画を手がけた鏡音リンの楽曲。本の読みすぎでおかしくなったと噂される少女の叫びを描く。",
+    "relatedSongIds": ["jabberwocky"],
+    "featured": false,
+    "quote": {
+      "text": "「あの子は本の読みすぎで頭がおかしくなったらしいよ」",
+      "videoId": "sm18991614"
+    }
+  },
+  {
+    "id": "houkago-stride",
+    "title": "放課後ストライド",
+    "producerIds": ["last-note"],
+    "date": "2012-12-01",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック", "ポップ"],
+    "description": "Last Note. による「ミカグラ学園組曲」シリーズの第1弾。文化系の部活しかない全寮制高校を舞台にした物語で、シリーズはのちに小説・アニメへと展開した。",
+    "relatedSongIds": ["renai-yuusha", "setsuna-trip"],
+    "featured": false,
+    "quote": {
+      "text": "おかしな放課後、はじめました。",
+      "videoId": "sm19480453"
+    }
+  },
+  {
+    "id": "kowloon-retro",
+    "title": "九龍レトロ",
+    "producerIds": ["toma"],
+    "date": "2012-09-07",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック"],
+    "description": "トーマによる GUMI の楽曲。レトロな雰囲気をまとったロックで、アルバム「Eureka」に収録された。",
+    "relatedSongIds": ["babylon", "orange"],
+    "featured": false
+  },
+  {
+    "id": "aiseki-hierarchy",
+    "title": "愛惜ヒエラルキ",
+    "producerIds": ["shr"],
+    "date": "2012-09-30",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["ロック"],
+    "description": "shr による鏡音レンの楽曲。「青春」「昔日」に続いて発表された、レトロな雰囲気をまとった一曲。",
+    "relatedSongIds": [],
+    "featured": false
   }
 ]
