@@ -659,6 +659,15 @@ h2 small {
   gap: 0 0.5rem;
   margin-top: 0.55rem;
 }
+.explicit-badge {
+  border: 1px solid #c0392b;
+  color: #c0392b;
+  display: inline-block;
+  font-size: 0.65rem;
+  font-weight: 700;
+  line-height: 1.4;
+  padding: 0 0.35rem;
+}
 .release__label {
   border-right: 1px solid #bbb;
   color: var(--link);

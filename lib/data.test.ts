@@ -40,6 +40,17 @@ describe("validateDataset", () => {
     expect(errors).toContain("song broken: 1999年の era が未定義")
     expect(errors).toContain("song broken: 動画が1件もありません")
   })
+
+  it("rejects explicit songs marked as featured", () => {
+    const song = { ...dataset.songs[0], explicit: true, featured: true }
+    const errors = validateDataset({
+      ...dataset,
+      songs: [song, ...dataset.songs.slice(1)],
+    })
+    expect(errors).toContain(
+      `song ${song.id}: explicit の楽曲は featured にできません`
+    )
+  })
 })
 
 describe("repository", () => {

@@ -11,6 +11,8 @@ export type Song = {
   description: string
   relatedSongIds: string[]
   featured?: boolean
+  /** 下ネタ・性的な表現を含む楽曲。一覧や楽曲ページに注意表示を出し、おすすめには載せない */
+  explicit?: boolean
   /** 投稿者による動画説明文からの引用（原文どおりの抜粋） */
   quote?: SongQuote
 }

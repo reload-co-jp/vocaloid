@@ -90,6 +90,13 @@ export const Tags: FC<{ items: string[]; label: string }> = ({
   </ul>
 )
 
+/** 下ネタ・性的な表現を含む楽曲の注意表示 */
+export const ExplicitBadge: FC = () => (
+  <span className="explicit-badge" title="下ネタ・性的な表現を含む楽曲です">
+    下ネタ注意
+  </span>
+)
+
 export const ProducerNames: FC<{ ids: string[] }> = ({ ids }) => (
   <>
     {repo.getProducersByIds(ids).map((p, i) => (
@@ -147,6 +154,7 @@ export const SongCard: FC<{ song: Song }> = ({ song }) => {
         <span className="release__meta">
           <span className="release__label">{song.voicebanks.join("・")}</span>
           <time dateTime={song.date}>{formatDot(song.date)}</time>
+          {song.explicit && <ExplicitBadge />}
         </span>
         <span className="release__title">{song.title}</span>
         <span className="release__sub">

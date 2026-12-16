@@ -10,6 +10,7 @@ import {
   ProducerNames,
   producerPath,
   Section,
+  ExplicitBadge,
   SongGrid,
   songPath,
   specialPath,
@@ -134,6 +135,14 @@ const Page = async ({ params }: Props) => {
             <dd>
               <Tags items={song.genres} label="ジャンル" />
             </dd>
+            {song.explicit && (
+              <>
+                <dt>注意</dt>
+                <dd>
+                  <ExplicitBadge /> 下ネタ・性的な表現を含みます
+                </dd>
+              </>
+            )}
             <dt>動画</dt>
             <dd>
               <ul className="info__videos">
