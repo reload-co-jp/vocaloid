@@ -1038,6 +1038,24 @@ h2 small {
 .song-about__body strong {
   color: var(--strong);
 }
+.song-quote {
+  background: var(--soft);
+  border-left: 3px solid var(--accent);
+  margin: 1rem 0 0;
+  padding: 0.75rem 1rem;
+}
+.song-quote blockquote p {
+  color: var(--strong);
+  white-space: pre-line;
+}
+.song-quote figcaption {
+  color: var(--muted);
+  font-size: 0.8rem;
+  margin-top: 0.4rem;
+}
+.song-quote figcaption a {
+  color: var(--link);
+}
 .song-about__more {
   font-size: 0.85rem;
   margin-top: 1rem;

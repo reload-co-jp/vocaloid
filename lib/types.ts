@@ -11,6 +11,15 @@ export type Song = {
   description: string
   relatedSongIds: string[]
   featured?: boolean
+  /** 投稿者による動画説明文からの引用（原文どおりの抜粋） */
+  quote?: SongQuote
+}
+
+export type SongQuote = {
+  /** 動画説明文から原文どおりに抜き出した文 */
+  text: string
+  /** 引用元の動画（videos.json の id） */
+  videoId: string
 }
 
 export type VideoPlatform = "niconico" | "youtube"
