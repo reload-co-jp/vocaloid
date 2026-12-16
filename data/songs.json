@@ -2334,5 +2334,445 @@
       "text": "ぜんぶ、なかったことにしよう。",
       "videoId": "sm19625630"
     }
+  },
+  {
+    "id": "sakura-no-kisetsu",
+    "title": "桜の季節",
+    "producerIds": ["yuuyu"],
+    "date": "2007-11-02",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "和風", "バラード"],
+    "description": "ゆうゆが初めて発表した初音ミクのオリジナル曲。桜を見るたびに覚える切なさを「死別」というテーマに乗せた和風の楽曲で、のちの「深海少女」につながる作り手の出発点となった。",
+    "relatedSongIds": ["sakura-no-ame", "shinkai-shoujo"],
+    "featured": false,
+    "quote": {
+      "text": "毎年桜を見ると何だか切なくなります。そんな気持ちをそのまま表現したくて、「死別」というテーマに乗せて作りました。",
+      "videoId": "sm1427306"
+    }
+  },
+  {
+    "id": "konbini",
+    "title": "コンビニ",
+    "producerIds": ["cokesi"],
+    "date": "2007-12-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "電波ソング"],
+    "description": "cokesi が初めて初音ミクで作った楽曲。コンビニを題材にしたコミカルなポップソングで、投稿者自ら「アホの子ソング」と称した。ピアノアレンジや多数のPVなど派生作品も生まれた。",
+    "relatedSongIds": ["miku-miku"],
+    "featured": false,
+    "quote": {
+      "text": "初ミク作。これはアホの子ソングです。",
+      "videoId": "sm1908098"
+    }
+  },
+  {
+    "id": "clover-club",
+    "title": "クローバー♣クラブ",
+    "producerIds": ["yuuyu"],
+    "date": "2008-01-03",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "テクノポップ"],
+    "description": "ゆうゆによる初音ミクのポップソング。意味やストーリーよりも言葉の響きを楽しむ歌詞と、軽快なサウンドが特徴。",
+    "relatedSongIds": ["sakura-no-kisetsu"],
+    "featured": false,
+    "quote": {
+      "text": "変な歌詞付けたかったんだと思います。歌詞自体には意味もストーリーもありません。",
+      "videoId": "sm1937053"
+    }
+  },
+  {
+    "id": "finder",
+    "title": "ファインダー",
+    "producerIds": ["livetune"],
+    "date": "2008-01-05",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "kz（livetune）による初音ミクのオリジナル曲第3弾。「Packaged」「ストロボナイツ」に続く4つ打ちのエレクトロポップで、イラストはピアプロで公開された作品を使用した。",
+    "relatedSongIds": ["packaged", "strobe-nights"],
+    "featured": false,
+    "quote": {
+      "text": "初音ミクオリジナル第3弾です。",
+      "videoId": "sm1952223"
+    }
+  },
+  {
+    "id": "yume-miru-kotori",
+    "title": "夢みることり",
+    "producerIds": ["hayaya-p"],
+    "date": "2008-02-05",
+    "voicebanks": ["鏡音リン", "初音ミク"],
+    "genres": ["ポップ", "和風"],
+    "description": "はややPによる初音ミクと鏡音リンのデュエット曲。和風で切ないメロディを、バンドによる生演奏で仕上げた。",
+    "relatedSongIds": ["sakura-no-ame"],
+    "featured": false,
+    "quote": {
+      "text": "和風でせつない、みくりんデュオ。",
+      "videoId": "sm2234368"
+    }
+  },
+  {
+    "id": "soar",
+    "title": "Soar",
+    "producerIds": ["minato"],
+    "date": "2008-03-19",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "minato（流星P）による初音ミクのオリジナル曲。少し前のアニメソングを意識した、疾走感のある前向きな楽曲。",
+    "relatedSongIds": ["magnet"],
+    "featured": false,
+    "quote": {
+      "text": "ちょっと前のアニソンみたいな曲を作りたくなったので、それっぽくしてみました。",
+      "videoId": "sm2700265"
+    }
+  },
+  {
+    "id": "stargazer",
+    "title": "StargazeR",
+    "producerIds": ["kotsuban-p"],
+    "date": "2008-06-21",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "骨盤Pによる初音ミクのギターロック。ギターを前面に出したバンドサウンドで、2008年のロック系ミク曲の人気作となった。",
+    "relatedSongIds": ["black-rock-shooter"],
+    "featured": false
+  },
+  {
+    "id": "shujin",
+    "title": "囚人",
+    "producerIds": ["shujin-p"],
+    "date": "2008-11-01",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["ロック", "物語音楽"],
+    "description": "囚人Pによる鏡音レンの楽曲。囚われの少年の恋を描いた物語曲で、対になる鏡音リンの「紙飛行機」とあわせて語られる。のちに作者自身による小説「囚人と紙飛行機」も刊行された。",
+    "relatedSongIds": ["soundless-voice", "aku-no-meshitsukai"],
+    "featured": false,
+    "quote": {
+      "text": "この曲は囚人の恋物語を歌った曲です!!",
+      "videoId": "sm5117285"
+    }
+  },
+  {
+    "id": "kasou-kyoku",
+    "title": "火葬曲",
+    "producerIds": ["no-d"],
+    "date": "2009-02-07",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "No.D がサークル仲間の上野悠仁と組んで制作した初音ミクの楽曲。炎をモチーフにしたドラマチックなロックで、「初音ミク 5thバースデー ベスト」にも収録された。",
+    "relatedSongIds": ["acute"],
+    "featured": false,
+    "quote": {
+      "text": "声なき歌に炎を。いつまでも輝き続けることを願って。",
+      "videoId": "sm6074567"
+    }
+  },
+  {
+    "id": "kurenai-hitoha",
+    "title": "紅一葉",
+    "producerIds": ["kurousa-p"],
+    "date": "2009-05-26",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["和風", "バラード"],
+    "description": "黒うさPによる巡音ルカの和風バラード。以前に初音ミクで発表した楽曲を、ソロ弦の生録音を加えるなど音作りからやり直し、チームで制作したPVとともに公開した。",
+    "relatedSongIds": ["senbonzakura", "cantarella"],
+    "featured": false,
+    "quote": {
+      "text": "ルカ様にしっとりと歌って貰いました「紅一葉」、楽しんで頂ければ幸いです。",
+      "videoId": "sm7155972"
+    }
+  },
+  {
+    "id": "megumegu-fire",
+    "title": "メグメグ☆ファイアーエンドレスナイト",
+    "producerIds": ["samfree"],
+    "date": "2009-06-26",
+    "voicebanks": ["GUMI"],
+    "genres": ["ダンス", "エレクトロ"],
+    "description": "Samfree による GUMI（Megpoid）のダンスナンバー。「ルカルカ★ナイトフィーバー」に続く「ナイト」シリーズの一曲で、GUMI 発売初期の代表曲となった。",
+    "relatedSongIds": ["luka-luka"],
+    "featured": false
+  },
+  {
+    "id": "tsumi-to-batsu",
+    "title": "罪と罰",
+    "producerIds": ["deco27"],
+    "date": "2009-09-08",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "DECO*27 が「二息歩行」「愛言葉」と同じ2009年に発表した初音ミクの楽曲。キャッチーなメロディで恋愛の心情を描く作風が支持を集めた。",
+    "relatedSongIds": ["nisoku-hokou", "aikotoba"],
+    "featured": false
+  },
+  {
+    "id": "anti-the-holic",
+    "title": "ANTI THE∞HOLiC",
+    "producerIds": ["cosmo"],
+    "date": "2009-07-29",
+    "voicebanks": ["巡音ルカ", "鏡音リン"],
+    "genres": ["高速曲", "エレクトロ"],
+    "description": "cosMo@暴走P（音楽・イラスト）と GAiA（作詞・ストーリー）による巡音ルカと鏡音リンの楽曲。「空想庭園」シリーズの一曲で、投稿者が「おそらく最高難易度歌唱楽曲」と称する超高速歌唱が特徴。",
+    "relatedSongIds": ["shoushitsu", "hatsune-miku-no-bousou"],
+    "featured": false,
+    "quote": {
+      "text": "おそらく最高難易度歌唱楽曲。",
+      "videoId": "sm7781905"
+    }
+  },
+  {
+    "id": "one-sixth",
+    "title": "1/6 -out of the gravity-",
+    "producerIds": ["vocaliod-p"],
+    "date": "2009-05-07",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "ぼーかりおどP（noa）による初音ミクのロック曲。読みは「ろくぶんのいち」。重荷を抱えた「あなた」が少しでも軽くなるようにという思いを込めた楽曲。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "得体の知れない「何か」から少しでも軽くなってほしい「あなた」のための歌です。",
+      "videoId": "nm6971638"
+    }
+  },
+  {
+    "id": "shiro-no-musume",
+    "title": "白ノ娘",
+    "producerIds": ["mothy"],
+    "date": "2010-01-06",
+    "voicebanks": ["初音ミク"],
+    "genres": ["物語音楽", "バラード"],
+    "description": "mothy（悪ノP）による「悪ノ」シリーズ関連の物語曲。緑の髪の住人が暮らす国で、ただ一人白い髪を持つ少女を描く。派生キャラクター「弱音ハク」を主人公に据えた。",
+    "relatedSongIds": ["aku-no-musume", "aku-no-meshitsukai"],
+    "featured": false,
+    "quote": {
+      "text": "しかし少女はただ一人、周りの人間とは違う白い髪の持ち主でした…。",
+      "videoId": "sm9305683"
+    }
+  },
+  {
+    "id": "glow",
+    "title": "glow",
+    "producerIds": ["keeno"],
+    "date": "2010-06-28",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "keeno が初めて投稿したボーカロイド楽曲。初音ミク・アペンドの Dark 音源を用いた静かなバラードで、投稿者の代表曲となった。",
+    "relatedSongIds": ["hello-how-are-you"],
+    "featured": false
+  },
+  {
+    "id": "lost-en-found",
+    "title": "ロストエンファウンド",
+    "producerIds": ["sasakure-uk"],
+    "date": "2010-07-09",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "sasakure.UK による初音ミクの楽曲。「もう、いいかい。」というかくれんぼの呼びかけを軸に、変拍子を交えた電子音で物語を描く。",
+    "relatedSongIds": ["wanderlast", "hello-planet"],
+    "featured": false,
+    "quote": {
+      "text": "「もう、いいかい。」僕は尋ねるけどそもそも君はこのゲームを知らないんだ",
+      "videoId": "sm11323864"
+    }
+  },
+  {
+    "id": "time-machine",
+    "title": "タイムマシン",
+    "producerIds": ["40mp", "164"],
+    "date": "2010-09-13",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "40mP（作曲）と 164（作詞）が「1640mP」名義で発表した初音ミクの楽曲。夏休みの終わりを描いたギターロックで、コンピレーションアルバム「Vocaloanthems」に収録された。",
+    "relatedSongIds": ["amanojaku", "karakuri-pierrot"],
+    "featured": false,
+    "quote": {
+      "text": "バイバイ、夏休み。",
+      "videoId": "sm12098837"
+    }
+  },
+  {
+    "id": "shotgun-lovers",
+    "title": "ショットガン・ラヴァーズ",
+    "producerIds": ["noboru"],
+    "date": "2010-10-14",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "のぼる↑による初音ミクのロック曲。激しいサウンドの裏に悲しさを込めた楽曲。",
+    "relatedSongIds": ["kusari-no-shoujo", "monochrome-blue-sky"],
+    "featured": false,
+    "quote": {
+      "text": "激しいんだけど実は悲しい、というイメージの曲です。",
+      "videoId": "sm12424787"
+    }
+  },
+  {
+    "id": "nyanyanya",
+    "title": "Nyanyanyanyanyanyanya!",
+    "producerIds": ["daniwell"],
+    "date": "2010-07-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["電波ソング", "エレクトロ"],
+    "description": "daniwell による初音ミクの短いループ曲。「にゃ」を繰り返す中毒性の高い楽曲で、この曲をもとにした音源を使った動画「Nyan Cat」が2011年に海外で広まり、世界的なインターネット・ミームとなった。",
+    "relatedSongIds": ["poppippo"],
+    "featured": false
+  },
+  {
+    "id": "leia",
+    "title": "Leia",
+    "producerIds": ["yuyoyuppe"],
+    "date": "2011-01-01",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["ロック", "バラード"],
+    "description": "ゆよゆっぺと meola による巡音ルカの楽曲。ラウドな音楽性で知られるゆよゆっぺが、ルカの声で叙情的なメロディを聴かせる。",
+    "relatedSongIds": ["just-be-friends"],
+    "featured": false
+  },
+  {
+    "id": "abstract-nonsense",
+    "title": "アブストラクト・ナンセンス",
+    "producerIds": ["neru"],
+    "date": "2011-05-06",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ロック"],
+    "description": "Neru による鏡音リンのロック曲。アルバム「世界征服」に収録された。",
+    "relatedSongIds": ["tokyo-teddy-bear"],
+    "featured": false,
+    "quote": {
+      "text": "「グッバイ。拝啓、ワタシ。」",
+      "videoId": "sm14375135"
+    }
+  },
+  {
+    "id": "akutoku-no-judgment",
+    "title": "悪徳のジャッジメント",
+    "producerIds": ["mothy"],
+    "date": "2011-06-13",
+    "voicebanks": ["KAITO"],
+    "genres": ["物語音楽", "ロック"],
+    "description": "mothy（悪ノP）による「七つの大罪」シリーズの一曲で、「強欲」を題材にする。金次第で判決を左右する悪徳裁判官の物語を KAITO が歌う。",
+    "relatedSongIds": ["conchita", "venomania", "enbizaka"],
+    "featured": false,
+    "quote": {
+      "text": "極悪守銭奴裁判官のお話。",
+      "videoId": "sm14731092"
+    }
+  },
+  {
+    "id": "alice-in-musicland",
+    "title": "Alice in Musicland",
+    "producerIds": ["oster-project"],
+    "date": "2011-07-24",
+    "voicebanks": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "MEIKO",
+      "KAITO"
+    ],
+    "genres": ["ポップ", "物語音楽"],
+    "description": "OSTER project によるミュージカル仕立ての楽曲。アルバム「Cinnamon Philosophy」の書き下ろし曲を、クリプトン社のボーカロイドたちが登場するミュージカル風の動画で公開した。",
+    "relatedSongIds": ["trick-and-treat", "koisuru-vocaloid"],
+    "featured": false,
+    "quote": {
+      "text": "去年発売されたオリジナルアルバム「Cinnamon Philosophy」書き下ろしの「Alice in Musicland」をミュージカル風味の動画でお届けします。",
+      "videoId": "sm15108950"
+    }
+  },
+  {
+    "id": "interviewer",
+    "title": "インタビュア",
+    "producerIds": ["kuwagata-p"],
+    "date": "2011-11-04",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "クワガタPによる巡音ルカの楽曲。絵と動画はさいねが手がけた。テンポのよいサウンドで、ルカの人気曲の一つとして親しまれている。",
+    "relatedSongIds": ["just-be-friends", "double-lariat"],
+    "featured": false
+  },
+  {
+    "id": "hatsukoi-no-ehon",
+    "title": "初恋の絵本",
+    "producerIds": ["honeyworks"],
+    "date": "2011-11-18",
+    "voicebanks": ["GUMI"],
+    "genres": ["ポップ"],
+    "description": "HoneyWorks（shito × Gom）による GUMI のラブソング。初恋をテーマにした楽曲で、「告白実行委員会」シリーズの一曲として、2014年のメジャーデビューアルバム「ずっと前から好きでした。」にも収録された。",
+    "relatedSongIds": ["suki-kirai", "kokuhaku-yokou-renshuu"],
+    "featured": false,
+    "quote": {
+      "text": "初恋に後悔はありますか？",
+      "videoId": "sm16205143"
+    }
+  },
+  {
+    "id": "renai-yuusha",
+    "title": "恋愛勇者",
+    "producerIds": ["last-note"],
+    "date": "2012-01-20",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック", "ポップ"],
+    "description": "Last Note. による GUMI のロックナンバー。迷惑だけれど憎めない主人公の恋を、疾走感のあるサウンドでコミカルに描く。",
+    "relatedSongIds": ["setsuna-trip"],
+    "featured": false,
+    "quote": {
+      "text": "迷惑だけれどなぜか憎めないヤツ。恋愛勇者は今日も恋をする！",
+      "videoId": "sm16742993"
+    }
+  },
+  {
+    "id": "shinzou-democracy",
+    "title": "心臓デモクラシー",
+    "producerIds": ["mikito-p"],
+    "date": "2012-01-23",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "みきとPによる初音ミクの楽曲。投稿者コメントでは、オカルト部に所属する「夢野藍」という人物が示されている。アルバム「僕は初音ミクとキスをした」に収録された。",
+    "relatedSongIds": ["ii-aru-fanclub", "sarishinohara"],
+    "featured": false,
+    "quote": {
+      "text": "名前は、あい、夢野藍。オカルト部。責任を感じている。",
+      "videoId": "sm16773398"
+    }
+  },
+  {
+    "id": "narisumashi-genger",
+    "title": "なりすましゲンガー",
+    "producerIds": ["kulfiq"],
+    "date": "2012-01-28",
+    "voicebanks": ["鏡音リン", "初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "KulfiQ による鏡音リンと初音ミクのデュエット曲。サビの「なりすましゲンガー」が「インド洋」に聞こえるという空耳でも親しまれた。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "インド洋にしか聞こえないです。",
+      "videoId": "sm16814250"
+    }
+  },
+  {
+    "id": "taketori-overnight-sensation",
+    "title": "竹取オーバーナイトセンセーション",
+    "producerIds": ["honeyworks"],
+    "date": "2012-09-28",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["ポップ", "和風"],
+    "description": "HoneyWorks（作詞・作曲 Gom）による鏡音リン・レンの楽曲。竹取物語をモチーフにした和風ポップで、イラスト・動画はモゲラッタが手がけた。",
+    "relatedSongIds": ["suki-kirai"],
+    "featured": false
+  },
+  {
+    "id": "palette-niwa-kimi",
+    "title": "パレットには君がいっぱい",
+    "producerIds": ["shiina-mota"],
+    "date": "2012-11-01",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "エレクトロ"],
+    "description": "椎名もた（ぽわぽわP）による初音ミクの楽曲。チープな FM シンセを多用したポップソングで、アルバム「アルターワー・セツナポップ」に収録された。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "チープなFMシンセマシマシな曲です。",
+      "videoId": "sm19254569"
+    }
   }
 ]

@@ -149,8 +149,8 @@
   {
     "id": "yuuyu",
     "name": "ゆうゆ",
-    "profile": "「深海少女」の作者。ギターを主体にしたドラマチックなロックサウンドで知られる。",
-    "activeFrom": 2008,
+    "profile": "「桜の季節」「深海少女」などの作者。ギターを主体にしたドラマチックなロックサウンドで知られる。",
+    "activeFrom": 2007,
     "relatedProducerIds": ["nanou"]
   },
   {
@@ -543,6 +543,90 @@
     "name": "石風呂",
     "profile": "「ゆるふわ樹海ガール」の作者。疾走感のあるギターロックで、内向的な若者の心情を描く楽曲で知られる。",
     "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "cokesi",
+    "name": "cokesi",
+    "profile": "「コンビニ」の作者。初めて初音ミクで作った同曲で、黎明期を代表するコミカルなミク曲を生んだ。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "hayaya-p",
+    "name": "はややP",
+    "profile": "「夢みることり」の作者。初音ミクと鏡音リンによる和風で切ないデュエット曲で知られる。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kotsuban-p",
+    "name": "骨盤P",
+    "profile": "「StargazeR」の作者。初音ミクや鏡音リンを用いたギターロックで知られる。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "shujin-p",
+    "name": "囚人P",
+    "profile": "「囚人」「紙飛行機」の作者。鏡音リン・レンによる悲恋の物語を描き、のちに自ら小説化も手がけた。",
+    "activeFrom": 2008,
+    "relatedProducerIds": ["hitoshizuku-p"]
+  },
+  {
+    "id": "no-d",
+    "name": "No.D",
+    "profile": "「火葬曲」の作者。サークル仲間の上野悠仁とともに、ドラマチックなロック曲を発表した。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "vocaliod-p",
+    "name": "ぼーかりおどP（noa）",
+    "profile": "「1/6 -out of the gravity-」の作者。初音ミクを用いたロック曲を中心に発表している。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "keeno",
+    "name": "keeno",
+    "profile": "「glow」の作者。初音ミク・アペンドの Dark 音源を活かした静かなバラードで知られる。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "daniwell",
+    "name": "daniwell",
+    "profile": "「Nyanyanyanyanyanyanya!」の作者。同曲は海外で「Nyan Cat」の音楽として世界的に知られるようになった。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yuyoyuppe",
+    "name": "ゆよゆっぺ",
+    "profile": "「Leia」の作者。スクリーモなどラウドな音楽性を取り入れたロックで知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kuwagata-p",
+    "name": "クワガタP",
+    "profile": "「インタビュア」の作者。巡音ルカなどを用いたロック系の楽曲を発表している。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kulfiq",
+    "name": "KulfiQ",
+    "profile": "「なりすましゲンガー」の作者。鏡音リンと初音ミクのデュエットによる同曲で注目を集めた。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "shiina-mota",
+    "name": "椎名もた（ぽわぽわP）",
+    "profile": "「パレットには君がいっぱい」の作者。チープでかわいらしいシンセサウンドと独特の言葉選びで知られる。",
+    "activeFrom": 2009,
     "relatedProducerIds": []
   }
 ]
