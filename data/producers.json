@@ -803,5 +803,138 @@
     "profile": "「繰り返し一粒」の作者。切ない楽曲で知られる。",
     "activeFrom": 2008,
     "relatedProducerIds": []
+  },
+  {
+    "id": "yuzuhiko",
+    "name": "ゆずひこ",
+    "profile": "「↑人生ゲーム↓」の作者。初音ミクを用いたアップテンポな楽曲で知られる。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "koman",
+    "name": "koma'n",
+    "profile": "「BadBye」の作者。初音ミクを用いたロック曲で知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kikuo",
+    "name": "きくお",
+    "profile": "「僕をそんな目で見ないで」「天国へ行こう」などの作者。かわいらしさと狂気が同居する幻想的な楽曲で知られる。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "jon",
+    "name": "じょん",
+    "profile": "「メテオ」の作者。",
+    "activeFrom": 2011,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "teniwoha",
+    "name": "てにをは",
+    "profile": "「番蝶」や「女学生探偵シリーズ」の作者。作詞・作曲に加えイラストも手がけ、作品は小説化もされた。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "manbou-p",
+    "name": "家の裏でマンボウが死んでるP",
+    "profile": "タカハシヨウ（詞・曲）と竜宮ツカサ（イラスト）の2人組ユニット。「粘着系男子の１５年ネチネチ」などユーモラスで物語性のある楽曲で知られ、のちにメジャーデビューした。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ginga-p",
+    "name": "銀河方面P＠神野貴志",
+    "profile": "「月・影・舞・華」の作者。和風ロックで知られる。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "marasy",
+    "name": "まらしぃ",
+    "profile": "ピアノ演奏動画で人気のピアニスト。「cat's dance」「アマツキツネ」など、ボーカロイドのオリジナル曲も発表している。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kusoinaka-p",
+    "name": "糞田舎P",
+    "profile": "「ネコミミアーカイブ」の作者。初音ミクを用いたロック曲で知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "wada-takeaki",
+    "name": "和田たけあき（くらげP）",
+    "profile": "「サヨナラチェーンソー」の作者。皮肉とユーモアのある歌詞のロック曲で知られる。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "buzzg",
+    "name": "buzzG",
+    "profile": "「しわ」の作者。GUMI を用いたまっすぐなギターロックで知られる。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "150p",
+    "name": "150P",
+    "profile": "「終焉ノ栞プロジェクト」の作曲者。作詞のスズムとともに、IA を用いた物語楽曲を展開した。",
+    "activeFrom": 2009,
+    "relatedProducerIds": ["mafumafu"]
+  },
+  {
+    "id": "atols",
+    "name": "ATOLS",
+    "profile": "「マカロン」の作者。初音ミクを用いたおしゃれなポップソングで知られる。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "mafumafu",
+    "name": "まふまふ",
+    "profile": "歌い手としても活動し、IA を用いた「夕暮れ蝉日記」「仇返しシンドローム」などのオリジナル曲を発表した。",
+    "activeFrom": 2011,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kou-diarays",
+    "name": "コウ（Diarays）",
+    "profile": "フリーゲーム「Ib」をテーマにした IA の楽曲「Ib」の作者。",
+    "activeFrom": 2012,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "retasu-p",
+    "name": "レタスP（日向空）",
+    "profile": "「lllトゥルティンアンテナlll」の作曲者。",
+    "activeFrom": 2012,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "wataame",
+    "name": "綿飴（季節P）",
+    "profile": "「四季刻歌」の作者。和風の楽曲で知られる。",
+    "activeFrom": 2012,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yukkedoluce",
+    "name": "yukkedoluce",
+    "profile": "「林檎売りの泡沫少女」の作者。レトロで物語性のある楽曲で知られ、作品は小説化もされた。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "takkyuu-shounen",
+    "name": "卓球少年",
+    "profile": "「誰でもいいから付き合いたい」の作者。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
   }
 ]
