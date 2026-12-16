@@ -126,10 +126,10 @@
     "relatedProducerIds": ["hachi", "deco27"]
   },
   {
-    "id": "tokup",
-    "name": "とくP",
-    "profile": "「1925」の作者。大正浪漫を思わせる世界観の楽曲で、2009年後半のヒット曲となった。",
-    "activeFrom": 2008,
+    "id": "t-pocket",
+    "name": "T-POCKET",
+    "profile": "「1925」の作者。大正時代を思わせるレトロな雰囲気の同曲は、2009年後半のヒット曲となった。",
+    "activeFrom": 2009,
     "relatedProducerIds": []
   },
   {
@@ -149,8 +149,8 @@
   {
     "id": "yuuyu",
     "name": "ゆうゆ",
-    "profile": "「深海少女」の作者。ギターを主体にしたドラマチックなロックサウンドで知られる。",
-    "activeFrom": 2008,
+    "profile": "「桜の季節」「深海少女」などの作者。ギターを主体にしたドラマチックなロックサウンドで知られる。",
+    "activeFrom": 2007,
     "relatedProducerIds": ["nanou"]
   },
   {
@@ -543,6 +543,398 @@
     "name": "石風呂",
     "profile": "「ゆるふわ樹海ガール」の作者。疾走感のあるギターロックで、内向的な若者の心情を描く楽曲で知られる。",
     "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "cokesi",
+    "name": "cokesi",
+    "profile": "「コンビニ」の作者。初めて初音ミクで作った同曲で、黎明期を代表するコミカルなミク曲を生んだ。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "hayaya-p",
+    "name": "はややP",
+    "profile": "「夢みることり」の作者。初音ミクと鏡音リンによる和風で切ないデュエット曲で知られる。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kotsuban-p",
+    "name": "骨盤P",
+    "profile": "「StargazeR」の作者。初音ミクや鏡音リンを用いたギターロックで知られる。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "shujin-p",
+    "name": "囚人P",
+    "profile": "「囚人」「紙飛行機」の作者。鏡音リン・レンによる悲恋の物語を描き、のちに自ら小説化も手がけた。",
+    "activeFrom": 2008,
+    "relatedProducerIds": ["hitoshizuku-p"]
+  },
+  {
+    "id": "no-d",
+    "name": "No.D",
+    "profile": "「火葬曲」の作者。サークル仲間の上野悠仁とともに、ドラマチックなロック曲を発表した。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "vocaliod-p",
+    "name": "ぼーかりおどP（noa）",
+    "profile": "「1/6 -out of the gravity-」の作者。初音ミクを用いたロック曲を中心に発表している。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "keeno",
+    "name": "keeno",
+    "profile": "「glow」の作者。初音ミク・アペンドの Dark 音源を活かした静かなバラードで知られる。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "daniwell",
+    "name": "daniwell",
+    "profile": "「Nyanyanyanyanyanyanya!」の作者。同曲は海外で「Nyan Cat」の音楽として世界的に知られるようになった。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yuyoyuppe",
+    "name": "ゆよゆっぺ",
+    "profile": "「Leia」の作者。スクリーモなどラウドな音楽性を取り入れたロックで知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kuwagata-p",
+    "name": "クワガタP",
+    "profile": "「インタビュア」の作者。巡音ルカなどを用いたロック系の楽曲を発表している。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kulfiq",
+    "name": "KulfiQ",
+    "profile": "「なりすましゲンガー」の作者。鏡音リンと初音ミクのデュエットによる同曲で注目を集めた。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "shiina-mota",
+    "name": "椎名もた（ぽわぽわP）",
+    "profile": "「パレットには君がいっぱい」の作者。チープでかわいらしいシンセサウンドと独特の言葉選びで知られる。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "rerere-p",
+    "name": "れれれP",
+    "profile": "「イケ恋歌」の作者。「ヘタ恋歌」に始まる鏡音レンの「恋歌」シリーズで知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "nashimoto-p",
+    "name": "梨本うい（梨本P）",
+    "profile": "「ペテン師が笑う頃に」の作者。作詞・作曲に加え、動画も自ら手がける。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "wataru-p",
+    "name": "ワタルP",
+    "profile": "「桜前線異常ナシ」の作者。初音ミクを用いたポップな楽曲を発表した。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kei",
+    "name": "KEI（ハヤシケイ）",
+    "profile": "「ピエロ」「Hello, Worker」の作者。日常の感情に寄り添う楽曲で知られ、のちにアルバム「dialogue」でメジャーデビューした。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "buriru-p",
+    "name": "ぶりる（ぶりるP）",
+    "profile": "「秘密警察」の作者。初音ミクを用いたクールなロック曲で知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yuukiss",
+    "name": "yuukiss",
+    "profile": "「FLOWER TAIL」の作者。初音ミク発売直後から活動し、KAITO や MEIKO による民族調の楽曲などで知られる。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "nem",
+    "name": "Nem",
+    "profile": "「嗚呼、素晴らしきニャン生」の作者。GUMI を中心にポップな楽曲を発表している。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "polyphonicbranch",
+    "name": "PolyphonicBranch",
+    "profile": "「二次元ドリームフィーバー」の作者。電子音を活かした電波ソングやポップスで知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "emon",
+    "name": "emon（Tes.）",
+    "profile": "「shake it!」の作者。初音ミクや鏡音リン・レンを用いたダンスポップで知られる。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "shr",
+    "name": "shr",
+    "profile": "「愛惜ヒエラルキ」の作者。鏡音リン・レンを用いた楽曲を発表している。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "dbu",
+    "name": "dBu（どぶウサギ）",
+    "profile": "「しねばいいのに」の作者。KAITO を用いたユーモラスな楽曲で知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "moru-p",
+    "name": "盛るP（園山モル）",
+    "profile": "「ハイセンスナンセンス」の作者。独特の音づかいの電子音楽で知られる。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "hikari",
+    "name": "hikari",
+    "profile": "「孤独の果て」の作者。鏡音リンを用いたロック曲で知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "saib",
+    "name": "saiB",
+    "profile": "「バイビーベイビーサヨウナラ」の作者。グランジ色のあるロック曲で知られる。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "hanasoumen-p",
+    "name": "鼻そうめんP（かんざきひろ）",
+    "profile": "「Unfragment」の作者。初音ミクを用いたトランス、いわゆるミクトランスの代表的な作り手の一人。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "madako",
+    "name": "まだ仔",
+    "profile": "「くるみ☆ぽんちお」の作者。ダブルミーニングを効かせた電波ソングで知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": ["deadball-p"]
+  },
+  {
+    "id": "deadball-p",
+    "name": "デッドボールP",
+    "profile": "「初音ミクのちょっとアレな曲」シリーズの作者。下ネタを交えたコミカルな楽曲で知られる。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "hachioji-p",
+    "name": "八王子P",
+    "profile": "「Sweet Devil」の作者。初音ミクを用いたエレクトロポップで知られる。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "peperon-p",
+    "name": "ぺぺろんP",
+    "profile": "「Guilty Verse」の作者。初音ミク発売直後から活動し、氷山キヨテルによるロック曲で知られる。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "xenon-p",
+    "name": "キセノンP（SHO）",
+    "profile": "「はやぶさ」の作者。メタル色の強いロック曲で知られる。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "takamatt",
+    "name": "takamatt",
+    "profile": "「Just a game」の作者。レゲエを取り入れた楽曲で知られる。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "hobonichi-p",
+    "name": "ほぼ日P",
+    "profile": "「家に帰ると妻が必ず死んだふりをしています。」の作者。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "monaca-factory",
+    "name": "monaca:factory（10日P）",
+    "profile": "「ロゼッタ」の作者。GUMI や初音ミクを用いたポップな楽曲で知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "onyu-p",
+    "name": "おにゅうP",
+    "profile": "「般若心経ポップ」の作者。般若心経を初音ミクに歌わせたアレンジで知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "nekomushi",
+    "name": "猫虫",
+    "profile": "「繰り返し一粒」の作者。切ない楽曲で知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yuzuhiko",
+    "name": "ゆずひこ",
+    "profile": "「↑人生ゲーム↓」の作者。初音ミクを用いたアップテンポな楽曲で知られる。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "koman",
+    "name": "koma'n",
+    "profile": "「BadBye」の作者。初音ミクを用いたロック曲で知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kikuo",
+    "name": "きくお",
+    "profile": "「僕をそんな目で見ないで」「天国へ行こう」などの作者。かわいらしさと狂気が同居する幻想的な楽曲で知られる。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "jon",
+    "name": "じょん",
+    "profile": "「メテオ」の作者。",
+    "activeFrom": 2011,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "teniwoha",
+    "name": "てにをは",
+    "profile": "「番蝶」や「女学生探偵シリーズ」の作者。作詞・作曲に加えイラストも手がけ、作品は小説化もされた。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "manbou-p",
+    "name": "家の裏でマンボウが死んでるP",
+    "profile": "タカハシヨウ（詞・曲）と竜宮ツカサ（イラスト）の2人組ユニット。「粘着系男子の１５年ネチネチ」などユーモラスで物語性のある楽曲で知られ、のちにメジャーデビューした。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ginga-p",
+    "name": "銀河方面P＠神野貴志",
+    "profile": "「月・影・舞・華」の作者。和風ロックで知られる。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "marasy",
+    "name": "まらしぃ",
+    "profile": "ピアノ演奏動画で人気のピアニスト。「cat's dance」「アマツキツネ」など、ボーカロイドのオリジナル曲も発表している。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kusoinaka-p",
+    "name": "糞田舎P",
+    "profile": "「ネコミミアーカイブ」の作者。初音ミクを用いたロック曲で知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "wada-takeaki",
+    "name": "和田たけあき（くらげP）",
+    "profile": "「サヨナラチェーンソー」の作者。皮肉とユーモアのある歌詞のロック曲で知られる。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "buzzg",
+    "name": "buzzG",
+    "profile": "「しわ」の作者。GUMI を用いたまっすぐなギターロックで知られる。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "150p",
+    "name": "150P",
+    "profile": "「終焉ノ栞プロジェクト」の作曲者。作詞のスズムとともに、IA を用いた物語楽曲を展開した。",
+    "activeFrom": 2009,
+    "relatedProducerIds": ["mafumafu"]
+  },
+  {
+    "id": "atols",
+    "name": "ATOLS",
+    "profile": "「マカロン」の作者。初音ミクを用いたおしゃれなポップソングで知られる。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "mafumafu",
+    "name": "まふまふ",
+    "profile": "歌い手としても活動し、IA を用いた「夕暮れ蝉日記」「仇返しシンドローム」などのオリジナル曲を発表した。",
+    "activeFrom": 2011,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kou-diarays",
+    "name": "コウ（Diarays）",
+    "profile": "フリーゲーム「Ib」をテーマにした IA の楽曲「Ib」の作者。",
+    "activeFrom": 2012,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "retasu-p",
+    "name": "レタスP（日向空）",
+    "profile": "「lllトゥルティンアンテナlll」の作曲者。",
+    "activeFrom": 2012,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "wataame",
+    "name": "綿飴（季節P）",
+    "profile": "「四季刻歌」の作者。和風の楽曲で知られる。",
+    "activeFrom": 2012,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yukkedoluce",
+    "name": "yukkedoluce",
+    "profile": "「林檎売りの泡沫少女」の作者。レトロで物語性のある楽曲で知られ、作品は小説化もされた。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "takkyuu-shounen",
+    "name": "卓球少年",
+    "profile": "「誰でもいいから付き合いたい」の作者。",
+    "activeFrom": 2009,
     "relatedProducerIds": []
   }
 ]

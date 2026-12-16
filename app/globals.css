@@ -646,6 +646,13 @@ h2 small {
 .release__link:hover .release__thumb img {
   transform: scale(1.04);
 }
+/* 下ネタを含む楽曲のサムネイルはぼかす（ホバーしても解除しない） */
+.thumb--explicit img,
+.release__link:hover .thumb--explicit img,
+.pickup__link:hover .thumb--explicit img {
+  filter: blur(14px);
+  transform: scale(1.2);
+}
 .release__link:hover .jacket {
   filter: brightness(1.08);
 }
@@ -658,6 +665,15 @@ h2 small {
   font-size: 0.7rem;
   gap: 0 0.5rem;
   margin-top: 0.55rem;
+}
+.explicit-badge {
+  border: 1px solid #c0392b;
+  color: #c0392b;
+  display: inline-block;
+  font-size: 0.65rem;
+  font-weight: 700;
+  line-height: 1.4;
+  padding: 0 0.35rem;
 }
 .release__label {
   border-right: 1px solid #bbb;

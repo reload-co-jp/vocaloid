@@ -191,6 +191,8 @@ export const validateDataset = (data: Dataset): string[] => {
     })
     if (!data.videos.some((v) => v.songId === s.id))
       errors.push(`song ${s.id}: 動画が1件もありません`)
+    if (s.explicit && s.featured)
+      errors.push(`song ${s.id}: explicit の楽曲は featured にできません`)
     if (s.quote) {
       const src = data.videos.find((v) => v.id === s.quote?.videoId)
       if (!src)
