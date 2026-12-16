@@ -1,5 +1,6 @@
 import { absoluteUrl, organization, pageMetadata } from "@/lib/seo"
 import { JsonLd } from "@/components/json-ld"
+import { InArticleAd } from "@/components/in-article-ad"
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import {
@@ -74,6 +75,7 @@ const Page = async ({ params }: Props) => {
         <div className="prose">
           <Content />
         </div>
+        <InArticleAd />
       </article>
       {songs.length > 0 && (
         <Section en="SONGS" title="この特集で紹介した楽曲" id="songs">
