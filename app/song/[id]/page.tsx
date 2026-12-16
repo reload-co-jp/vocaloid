@@ -12,12 +12,14 @@ import {
   Section,
   SongGrid,
   songPath,
+  specialPath,
   Tags,
   Timeline,
   VideoEmbed,
 } from "@/components/archive"
 import { repo, yearOf } from "@/lib/data"
-import { formatDate } from "@/lib/format"
+import { formatDate, platformLabel, watchUrl } from "@/lib/format"
+import { getSpecialsBySong } from "@/lib/specials"
 
 type Props = { params: Promise<{ id: string }> }
 
@@ -52,6 +54,16 @@ const Page = async ({ params }: Props) => {
   const events = repo.getEventsBySong(song.id)
 
   const producers = repo.getProducersByIds(song.producerIds)
+  const era = repo.getEra(year)
+  const specials = await getSpecialsBySong(song.id)
+  const producerSongs = repo.getOtherSongsByProducers(song.id)
+  const shownIds = new Set(producerSongs.map((s) => s.id))
+  const related = repo
+    .getRelatedSongs(song.id, 30)
+    .filter((s) => !shownIds.has(s.id))
+    .slice(0, 6)
+  const { prev, next } = repo.getAdjacentSongs(song.id)
+  const producerLabel = producers.map((p) => p.name).join("・")
   return (
     <>
       <JsonLd
@@ -105,16 +117,92 @@ const Page = async ({ params }: Props) => {
                 <time dateTime={song.date}>{formatDate(song.date)}</time>
               </Link>
             </dd>
+            {era && (
+              <>
+                <dt>年代</dt>
+                <dd>
+                  <Link href={eraPath(year)}>{era.title}</Link>
+                </dd>
+              </>
+            )}
             <dt>音声ライブラリ</dt>
             <dd>{song.voicebanks.join("・")}</dd>
             <dt>ジャンル</dt>
             <dd>
               <Tags items={song.genres} label="ジャンル" />
             </dd>
+            <dt>動画</dt>
+            <dd>
+              <ul className="info__videos">
+                {videos.map((v) => (
+                  <li key={v.id}>
+                    <a
+                      href={watchUrl(v.platform, v.videoId)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {platformLabel[v.platform]}（{v.label}）
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </dd>
           </dl>
           <p>{song.description}</p>
+          <p className="song-layout__jump">
+            <a href="#about">楽曲解説を読む ↓</a>
+          </p>
         </aside>
       </div>
+
+      <Section en="ABOUT" title="楽曲解説" id="about">
+        <div className="song-about">
+          <div className="song-about__body">
+            <h3 className="song-about__title">この曲について</h3>
+            <p>
+              「{song.title}」は、{producerLabel}が
+              <time dateTime={song.date}>{formatDate(song.date)}</time>
+              に投稿した{song.voicebanks.join("・")}の楽曲。ジャンルは
+              {song.genres.join("・")}。
+            </p>
+            <p>{song.description}</p>
+            {era && (
+              <>
+                <h3 className="song-about__title">
+                  投稿当時のボカロシーン（{year}年）
+                </h3>
+                <p>
+                  <strong>{era.title}</strong>
+                  {" ― "}
+                  {era.summary}
+                </p>
+                <p>{era.description}</p>
+                <Tags items={era.trends} label={`${year}年の流行`} />
+                <p className="song-about__more">
+                  <Link href={eraPath(year)}>{year}年のボカロ史を見る →</Link>
+                </p>
+              </>
+            )}
+          </div>
+          <div className="song-about__side">
+            <h3 className="song-about__title">ボカロPについて</h3>
+            <ul className="song-about__producers">
+              {producers.map((p) => (
+                <li key={p.id} className="card">
+                  <Link href={producerPath(p.id)} className="card__link">
+                    <span className="card__meta">
+                      <span className="release__label">PRODUCER</span>
+                      {p.activeFrom}年〜
+                    </span>
+                    <span className="card__title">{p.name}</span>
+                    <span className="card__sub">{p.profile}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </Section>
 
       {events.length > 0 && (
         <Section en="EVENTS" title="関連する出来事" id="events">
@@ -122,9 +210,71 @@ const Page = async ({ params }: Props) => {
         </Section>
       )}
 
-      <Section en="RELATED SONGS" title="関連楽曲" id="related">
-        <SongGrid songs={repo.getRelatedSongs(song.id)} />
-      </Section>
+      {specials.length > 0 && (
+        <Section en="SPECIAL" title="この曲を取り上げた特集" id="specials">
+          <ul className="grid grid--cards">
+            {specials.map((sp) => (
+              <li key={sp.slug}>
+                <Link className="card special-card" href={specialPath(sp.slug)}>
+                  <span className="card__meta">{formatDate(sp.date)}</span>
+                  <span className="card__title">{sp.title}</span>
+                  <span className="card__sub">{sp.description}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
+
+      {producerSongs.length > 0 && (
+        <Section
+          en="MORE SONGS"
+          title={`${producerLabel}の他の楽曲`}
+          id="producer-songs"
+          more={
+            producers.length === 1
+              ? {
+                  href: producerPath(producers[0].id),
+                  label: "ボカロPページへ",
+                }
+              : undefined
+          }
+        >
+          <SongGrid songs={producerSongs} />
+        </Section>
+      )}
+
+      {related.length > 0 && (
+        <Section en="RELATED SONGS" title="関連楽曲" id="related">
+          <SongGrid songs={related} />
+        </Section>
+      )}
+
+      <nav aria-label="前後の楽曲" className="song-pager">
+        {prev ? (
+          <Link href={songPath(prev.id)} className="song-pager__link">
+            <span className="song-pager__dir">← 前の楽曲</span>
+            <span className="song-pager__title">{prev.title}</span>
+            <time className="song-pager__date" dateTime={prev.date}>
+              {formatDate(prev.date)}
+            </time>
+          </Link>
+        ) : (
+          <span />
+        )}
+        {next && (
+          <Link
+            href={songPath(next.id)}
+            className="song-pager__link song-pager__link--next"
+          >
+            <span className="song-pager__dir">次の楽曲 →</span>
+            <span className="song-pager__title">{next.title}</span>
+            <time className="song-pager__date" dateTime={next.date}>
+              {formatDate(next.date)}
+            </time>
+          </Link>
+        )}
+      </nav>
     </>
   )
 }

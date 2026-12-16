@@ -17,7 +17,7 @@ const Page = async () => {
     <>
       <Breadcrumbs items={[{ label: "SPECIAL" }]} />
       <h1 className="page-title">特集</h1>
-      <ul className="grid">
+      <ul className="grid grid--cards">
         {specials.map((s) => (
           <li key={s.slug}>
             <Link className="card special-card" href={specialPath(s.slug)}>
