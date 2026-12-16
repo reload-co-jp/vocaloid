@@ -462,6 +462,28 @@
     "featured": false
   },
   {
+    "id": "hatsune-miku-no-bousou",
+    "title": "初音ミクの暴走",
+    "producerIds": ["cosmo"],
+    "date": "2007-10-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "高速曲"],
+    "description": "cosMo@暴走Pの初投稿作。歌ではなく「喋る」ほどの超高速の詞を初音ミクに乗せたトランス曲で、のちの「初音ミクの消失」へとつながる作風を打ち出した。",
+    "relatedSongIds": ["shoushitsu"],
+    "featured": false
+  },
+  {
+    "id": "sound",
+    "title": "サウンド",
+    "producerIds": ["baker"],
+    "date": "2007-11-21",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "bakerによる初期の初音ミク楽曲。歌うことの楽しさを素直に描いた爽やかなポップスで、OSTER projectによるアレンジ版も生まれた。",
+    "relatedSongIds": ["celluloid"],
+    "featured": false
+  },
+  {
     "id": "miracle-paint",
     "title": "ミラクルペイント",
     "producerIds": ["oster-project"],
@@ -470,6 +492,28 @@
     "genres": ["ポップ"],
     "description": "OSTER project が、絵を描いてくれる友人への想いを込めて作ったというポップソング。軽やかなメロディで初期の人気曲となった。",
     "relatedSongIds": ["koisuru-vocaloid"],
+    "featured": false
+  },
+  {
+    "id": "urotander",
+    "title": "卑怯戦隊うろたんだー",
+    "producerIds": ["shin-p"],
+    "date": "2007-11-28",
+    "voicebanks": ["KAITO", "MEIKO", "初音ミク"],
+    "genres": ["ポップ"],
+    "description": "シンPによる、あらゆる卑怯を尽くして悪と戦うヒーローを描いた戦隊ソング風の楽曲。KAITO人気を大きく押し上げ、ニコニコ動画でミリオンを達成した。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "strobe-nights",
+    "title": "ストロボナイツ",
+    "producerIds": ["livetune"],
+    "date": "2007-11-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "エレクトロ"],
+    "description": "kz（livetune）による初期の代表曲。AutoTuneを効かせたエレクトロポップで、作詞は投稿者の楽曲に触発された別のユーザーが手がけた。",
+    "relatedSongIds": ["packaged"],
     "featured": false
   },
   {
@@ -1254,6 +1298,17 @@
     "featured": false
   },
   {
+    "id": "suki-kirai",
+    "title": "スキキライ",
+    "producerIds": ["honeyworks"],
+    "date": "2011-01-21",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["ポップ"],
+    "description": "HoneyWorks（作曲・ゴム、作詞・フェルナンドP）による鏡音リン・レンのラブソング。素直になれない2人の掛け合いが人気を集めた。",
+    "relatedSongIds": ["kokuhaku-yokou-renshuu"],
+    "featured": false
+  },
+  {
     "id": "remocon",
     "title": "リモコン",
     "producerIds": ["jesus-p"],
@@ -1306,6 +1361,17 @@
     "genres": ["ロック"],
     "description": "法や語彙が荒ぶる架空の都市「バビロン」とその住人を描いた、トーマの楽曲。作詞・作曲・イラストをすべて作者自身が手がけている。",
     "relatedSongIds": ["gaikotsu-gakudan", "envy-catwalk"],
+    "featured": false
+  },
+  {
+    "id": "zaregoto-speaker",
+    "title": "戯言スピーカー",
+    "producerIds": ["nekobolo"],
+    "date": "2011-05-07",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "ねこぼーろ（現・ササノマリイ）の代表曲。考えを言葉にすると意味がわからなくなる感覚を、独特の浮遊感あるサウンドで描いた。",
+    "relatedSongIds": [],
     "featured": false
   },
   {
@@ -1382,6 +1448,17 @@
     "voicebanks": ["VY1"],
     "genres": ["エレクトロ", "ロック"],
     "description": "EZFG による VY1 の楽曲。エレクトロとロックを融合したサウンドで、VY1 の代表曲として知られる。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "yurufuwa-jukai-girl",
+    "title": "ゆるふわ樹海ガール",
+    "producerIds": ["ishifuro"],
+    "date": "2011-10-14",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "石風呂の代表曲。「メンタルヒッキー少年少女が爆音で耳を塞ぐための歌」と紹介された、疾走感のあるギターロック。",
     "relatedSongIds": [],
     "featured": false
   },
@@ -1571,6 +1648,17 @@
     "featured": false
   },
   {
+    "id": "ai-dee",
+    "title": "愛Dee",
+    "producerIds": ["mitchie-m"],
+    "date": "2012-06-09",
+    "voicebanks": ["初音ミク", "巡音ルカ"],
+    "genres": ["ポップ", "ダンス"],
+    "description": "Mitchie Mによる初音ミクと巡音ルカの楽曲。人間のように自然な歌唱に加え、ルカによる英語ラップに挑戦した。",
+    "relatedSongIds": ["freely-tomorrow"],
+    "featured": false
+  },
+  {
     "id": "kofuku-anshin-iinkai",
     "title": "こちら、幸福安心委員会です。",
     "producerIds": ["utata-p"],
@@ -1604,6 +1692,26 @@
     "featured": false
   },
   {
+    "id": "crazy-night",
+    "title": "Crazy ∞ nighT",
+    "producerIds": ["hitoshizuku-p"],
+    "date": "2012-07-18",
+    "voicebanks": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "KAITO",
+      "MEIKO",
+      "神威がくぽ",
+      "GUMI"
+    ],
+    "genres": ["物語音楽"],
+    "description": "「Bad ∞ End ∞ Night」の続編として、ひとしずくP と やま△ が8人のボーカロイドで描いた物語音楽。館の物語のその後が語られる。",
+    "relatedSongIds": ["bad-end-night"],
+    "featured": false
+  },
+  {
     "id": "children-record",
     "title": "チルドレンレコード",
     "producerIds": ["jin"],
@@ -1626,6 +1734,28 @@
     "featured": false
   },
   {
+    "id": "kamisama-nejimaki",
+    "title": "カミサマネジマキ",
+    "producerIds": ["kemu"],
+    "date": "2012-08-02",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック", "高速曲"],
+    "description": "kemuによるGUMIの楽曲。「少年は無垢すぎた」と添えられ、kemu VOXXの一曲として高速のバンドサウンドで人気を集めた。",
+    "relatedSongIds": ["jinsei-reset-button"],
+    "featured": false
+  },
+  {
+    "id": "eien-ni-shiawase",
+    "title": "永遠に幸せになる方法、見つけました。",
+    "producerIds": ["utata-p"],
+    "date": "2012-08-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "うたたPによる「エレクトロック儀式」と銘打たれた楽曲で、作詞は鳥居羊。明るいサウンドと皮肉な歌詞の対比が印象的。",
+    "relatedSongIds": ["kofuku-anshin-iinkai"],
+    "featured": false
+  },
+  {
     "id": "saikyouiku",
     "title": "再教育",
     "producerIds": ["neru"],
@@ -1644,6 +1774,17 @@
     "voicebanks": ["Lily"],
     "genres": ["ロック", "エレクトロ"],
     "description": "niki による Lily の楽曲。疾走感のあるサウンドで、Lily の代表曲の一つとして知られる。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "sarishinohara",
+    "title": "サリシノハラ",
+    "producerIds": ["mikito-p"],
+    "date": "2012-10-04",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "バラード"],
+    "description": "みきとPの代表曲。「それでも僕の胸に花は咲いていた」と添えられた、失恋を描くミドルテンポのロックで、のちに続編も制作された。",
     "relatedSongIds": [],
     "featured": false
   },

@@ -523,5 +523,26 @@
     "profile": "「ギガンティックO.T.N」の作者。エレクトロ系のダンスミュージックで知られる。",
     "activeFrom": 2010,
     "relatedProducerIds": []
+  },
+  {
+    "id": "shin-p",
+    "name": "シンP",
+    "profile": "「卑怯戦隊うろたんだー」の作者。KAITO・MEIKO・初音ミクによるコミカルな戦隊ソングで知られる。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "nekobolo",
+    "name": "ねこぼーろ（ササノマリイ）",
+    "profile": "「戯言スピーカー」の作者。浮遊感のあるエレクトロニカ寄りのサウンドで知られ、のちにササノマリイ名義で活動する。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ishifuro",
+    "name": "石風呂",
+    "profile": "「ゆるふわ樹海ガール」の作者。疾走感のあるギターロックで、内向的な若者の心情を描く楽曲で知られる。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
   }
 ]
