@@ -312,11 +312,11 @@
   {
     "id": "1925",
     "title": "1925",
-    "producerIds": ["tokup"],
+    "producerIds": ["t-pocket"],
     "date": "2009-10-05",
     "voicebanks": ["初音ミク"],
     "genres": ["ポップ"],
-    "description": "大正時代を思わせるレトロな世界観を持つ楽曲。",
+    "description": "T-POCKET による初音ミクの楽曲。大正時代を思わせるレトロな世界観を持ち、2009年後半のヒット曲となった。",
     "relatedSongIds": [],
     "featured": false
   },
