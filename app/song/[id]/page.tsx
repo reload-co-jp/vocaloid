@@ -51,6 +51,9 @@ const Page = async ({ params }: Props) => {
   if (!song) notFound()
   const year = yearOf(song.date)
   const videos = repo.getVideosBySong(song.id)
+  const quoteSource = song.quote
+    ? videos.find((v) => v.id === song.quote?.videoId)
+    : undefined
   const events = repo.getEventsBySong(song.id)
 
   const producers = repo.getProducersByIds(song.producerIds)
@@ -166,6 +169,26 @@ const Page = async ({ params }: Props) => {
               {song.genres.join("・")}。
             </p>
             <p>{song.description}</p>
+            {song.quote && quoteSource && (
+              <figure className="song-quote">
+                <blockquote
+                  cite={watchUrl(quoteSource.platform, quoteSource.videoId)}
+                >
+                  <p>{song.quote.text}</p>
+                </blockquote>
+                <figcaption>
+                  ― 投稿者による動画説明文より（
+                  <a
+                    href={watchUrl(quoteSource.platform, quoteSource.videoId)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {platformLabel[quoteSource.platform]} {quoteSource.videoId}
+                  </a>
+                  ）
+                </figcaption>
+              </figure>
+            )}
             {era && (
               <>
                 <h3 className="song-about__title">

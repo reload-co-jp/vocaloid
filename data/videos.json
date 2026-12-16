@@ -594,6 +594,24 @@
     "label": "YouTube公式（くちばしP）"
   },
   {
+    "id": "sm1342044",
+    "songId": "hatsune-miku-no-bousou",
+    "platform": "niconico",
+    "videoId": "sm1342044",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2007-10-22"
+  },
+  {
+    "id": "sm1583280",
+    "songId": "sound",
+    "platform": "niconico",
+    "videoId": "sm1583280",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2007-11-21"
+  },
+  {
     "id": "sm1588476",
     "songId": "miracle-paint",
     "platform": "niconico",
@@ -609,6 +627,24 @@
     "videoId": "gqPWXe0dCC4",
     "kind": "official",
     "label": "YouTube公式（OSTER project）"
+  },
+  {
+    "id": "sm1639267",
+    "songId": "urotander",
+    "platform": "niconico",
+    "videoId": "sm1639267",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2007-11-28"
+  },
+  {
+    "id": "sm1657814",
+    "songId": "strobe-nights",
+    "platform": "niconico",
+    "videoId": "sm1657814",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2007-11-30"
   },
   {
     "id": "sm2053548",
@@ -1594,6 +1630,15 @@
     "label": "YouTube公式（YM Official Channel）"
   },
   {
+    "id": "sm13361994",
+    "songId": "suki-kirai",
+    "platform": "niconico",
+    "videoId": "sm13361994",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-01-21"
+  },
+  {
     "id": "sm13612500",
     "songId": "remocon",
     "platform": "niconico",
@@ -1661,6 +1706,15 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2011-05-02"
+  },
+  {
+    "id": "sm14387746",
+    "songId": "zaregoto-speaker",
+    "platform": "niconico",
+    "videoId": "sm14387746",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-05-07"
   },
   {
     "id": "sm14595248",
@@ -1756,6 +1810,15 @@
     "videoId": "-4S8C2TyK8U",
     "kind": "official",
     "label": "YouTube公式（EZFG Official）"
+  },
+  {
+    "id": "sm15880465",
+    "songId": "yurufuwa-jukai-girl",
+    "platform": "niconico",
+    "videoId": "sm15880465",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-10-14"
   },
   {
     "id": "sm15956806",
@@ -1958,6 +2021,15 @@
     "label": "YouTube公式（じん）"
   },
   {
+    "id": "sm18047788",
+    "songId": "ai-dee",
+    "platform": "niconico",
+    "videoId": "sm18047788",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2012-06-09"
+  },
+  {
     "id": "sm18100389",
     "songId": "kofuku-anshin-iinkai",
     "platform": "niconico",
@@ -2001,6 +2073,15 @@
     "publishedAt": "2012-06-26"
   },
   {
+    "id": "sm18382294",
+    "songId": "crazy-night",
+    "platform": "niconico",
+    "videoId": "sm18382294",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2012-07-18"
+  },
+  {
     "id": "sm18406343",
     "songId": "children-record",
     "platform": "niconico",
@@ -2035,6 +2116,24 @@
     "label": "YouTube公式（U/M/A/A Inc.）"
   },
   {
+    "id": "sm18511216",
+    "songId": "kamisama-nejimaki",
+    "platform": "niconico",
+    "videoId": "sm18511216",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2012-08-02"
+  },
+  {
+    "id": "sm18726752",
+    "songId": "eien-ni-shiawase",
+    "platform": "niconico",
+    "videoId": "sm18726752",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2012-08-27"
+  },
+  {
     "id": "sm18783356",
     "songId": "saikyouiku",
     "platform": "niconico",
@@ -2067,6 +2166,15 @@
     "videoId": "Tjoq6bhKyHg",
     "kind": "official",
     "label": "YouTube公式（niki official）"
+  },
+  {
+    "id": "sm19042393",
+    "songId": "sarishinohara",
+    "platform": "niconico",
+    "videoId": "sm19042393",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2012-10-04"
   },
   {
     "id": "sm19218102",

@@ -8,7 +8,11 @@
     "genres": ["カバー", "民謡"],
     "description": "フィンランド民謡を初音ミクに歌わせたカバー。ネギを振るミクのアニメーションとともに広まり、「ミクとネギ」のイメージを定着させた。",
     "relatedSongIds": ["miku-miku"],
-    "featured": true
+    "featured": true,
+    "quote": {
+      "text": "初音ミクにネギを持たせて「Ievan Polkka」を歌わせて随分経ちました。",
+      "videoId": "sm982882"
+    }
   },
   {
     "id": "miku-miku",
@@ -19,7 +23,11 @@
     "genres": ["ポップ", "電波ソング"],
     "description": "初音ミク発売直後に投稿され、ボカロ楽曲として初期に爆発的な再生数を記録した一曲。ミク自身が歌い手として自己紹介するような歌詞が特徴。",
     "relatedSongIds": ["ievan-polkka", "hajimete-no-oto"],
-    "featured": true
+    "featured": true,
+    "quote": {
+      "text": "おまえら、みっくみくにしてやんよ。",
+      "videoId": "sm1097445"
+    }
   },
   {
     "id": "koisuru-vocaloid",
@@ -52,7 +60,11 @@
     "genres": ["バラード", "ポップ"],
     "description": "初音ミクの視点から「はじめての音」を歌う楽曲。ボーカロイドとマスターの関係を描いた、黎明期らしいテーマを持つ。",
     "relatedSongIds": ["miku-miku", "electric-angel"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "ねんがんの初音ミクをてにいれたのでオリジナルうｐ。",
+      "videoId": "sm1274898"
+    }
   },
   {
     "id": "melt",
@@ -63,7 +75,11 @@
     "genres": ["ポップ", "ロック"],
     "description": "ryo による初の投稿曲。等身大の恋心を描いた歌詞と完成度の高いサウンドで、「キャラクターソング」から「オリジナル楽曲」へと流れを変えた転換点とされる。数多くの「歌ってみた」「演奏してみた」が生まれた。",
     "relatedSongIds": ["world-is-mine", "koi-wa-sensou"],
-    "featured": true
+    "featured": true,
+    "quote": {
+      "text": "聞いてくれたあなたがいてくれたおかげで自分が今こうやっていられるということに、感謝させてください。ありがとう。",
+      "videoId": "sm1715919"
+    }
   },
   {
     "id": "uta-ni-katachi",
@@ -74,7 +90,11 @@
     "genres": ["バラード"],
     "description": "doriko によるピアノバラード。穏やかなメロディと詩的な歌詞で、ボカロバラードの名曲として親しまれている。",
     "relatedSongIds": ["romeo-cinderella"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "きっとここが原点。",
+      "videoId": "sm2085047"
+    }
   },
   {
     "id": "koi-wa-sensou",
@@ -96,7 +116,11 @@
     "genres": ["物語音楽"],
     "description": "中世の王国を舞台にした物語を描く楽曲。「悪ノ」シリーズの起点となり、楽曲で物語を紡ぐ「物語音楽」の流れを生んだ。",
     "relatedSongIds": ["kagerou-days"],
-    "featured": true
+    "featured": true,
+    "quote": {
+      "text": "むかしむかし、永くにわたり栄華を極めたとある王国において、幼くして君主となった王女の物語を描いた曲です。",
+      "videoId": "sm2916956"
+    }
   },
   {
     "id": "shoushitsu",
@@ -107,7 +131,11 @@
     "genres": ["ロック", "高速曲"],
     "description": "人間離れした超高速歌唱が特徴の楽曲。「ボーカロイドだからこそ可能な歌」の象徴として語られる。",
     "relatedSongIds": ["senbonzakura"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "最高速、最高圧縮の別れの歌。",
+      "videoId": "sm2937784"
+    }
   },
   {
     "id": "world-is-mine",
@@ -118,7 +146,11 @@
     "genres": ["ポップ", "ロック"],
     "description": "わがままなお姫様を演じるミクを描いたポップロック。初音ミクのキャラクター性を印象づけた代表曲の一つ。",
     "relatedSongIds": ["melt", "black-rock-shooter"],
-    "featured": true
+    "featured": true,
+    "quote": {
+      "text": "身支度にかけている時間は、そのままどれだけ構って欲しいかを知るひとつの要素だと思います。",
+      "videoId": "sm3504435"
+    }
   },
   {
     "id": "black-rock-shooter",
@@ -129,7 +161,11 @@
     "genres": ["ロック"],
     "description": "イラストレーター huke のイラストを原案とした楽曲。のちにOVA・TVアニメ化され、楽曲発のメディア展開の先駆けとなった。",
     "relatedSongIds": ["world-is-mine"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "昨日のお話は今日に続いて、今という点に自分がいる。それは望まなくても続いていき、やがて道になるのかもしれません。",
+      "videoId": "sm3645817"
+    }
   },
   {
     "id": "poppippo",
@@ -140,7 +176,11 @@
     "genres": ["電波ソング", "ネタ曲"],
     "description": "野菜ジュースをテーマにした中毒性の高い楽曲。ユーモアあふれるネタ曲文化を象徴する一曲。",
     "relatedSongIds": ["luka-luka"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "野菜ジュースが好きになるオリジナル曲。",
+      "videoId": "sm5508956"
+    }
   },
   {
     "id": "double-lariat",
@@ -151,7 +191,11 @@
     "genres": ["ポップ"],
     "description": "巡音ルカ発売直後に投稿された楽曲。回り続ける少女を描いた歌詞で、ルカの代表曲の一つとなった。",
     "relatedSongIds": ["luka-luka", "just-be-friends"],
-    "featured": true
+    "featured": true,
+    "quote": {
+      "text": "ルカを最初に見たときに、ダブルラリアットをしているイメージが降りてきました。",
+      "videoId": "nm6049209"
+    }
   },
   {
     "id": "luka-luka",
@@ -162,7 +206,11 @@
     "genres": ["ダンス", "ユーロビート"],
     "description": "巡音ルカによるダンスナンバー。「踊ってみた」の定番曲としても広まった。",
     "relatedSongIds": ["double-lariat"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "0:00～24:00がフィーバータイムとなっております",
+      "videoId": "sm6119955"
+    }
   },
   {
     "id": "migikata-no-chou",
@@ -173,7 +221,11 @@
     "genres": ["ロック"],
     "description": "鏡音リン版と鏡音レン版がそれぞれ投稿された楽曲。同じ曲を異なる声で歌い分ける楽しみ方を示した。",
     "relatedSongIds": ["melancholic"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "またまた大人っぽいリンに挑戦してみました。",
+      "videoId": "sm6609407"
+    }
   },
   {
     "id": "romeo-cinderella",
@@ -184,7 +236,11 @@
     "genres": ["ポップ"],
     "description": "童話のモチーフを用いて少女の恋心を描いた楽曲。2009年を代表する殿堂入り曲の一つ。",
     "relatedSongIds": ["uta-ni-katachi"],
-    "featured": true
+    "featured": true,
+    "quote": {
+      "text": "歌詞は主によい子の昔話とかから。",
+      "videoId": "sm6666016"
+    }
   },
   {
     "id": "magnet",
@@ -195,7 +251,11 @@
     "genres": ["ポップ", "ロック"],
     "description": "初音ミクと巡音ルカのデュエット曲。複数ボーカロイドによる掛け合いの魅力を広く知らしめた。",
     "relatedSongIds": ["double-lariat"],
-    "featured": true
+    "featured": true,
+    "quote": {
+      "text": "ミクとルカでデュエットさせてみました！",
+      "videoId": "sm6909505"
+    }
   },
   {
     "id": "just-be-friends",
@@ -206,7 +266,11 @@
     "genres": ["エレクトロポップ"],
     "description": "別れを描いたエレクトロポップ。巡音ルカの大人びた声質を活かした楽曲として人気を得た。",
     "relatedSongIds": ["double-lariat"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "愛し合ってここまで歩いて来た二人。そんなお互いが進む道がいつからか違(たが)ってしまっていた事に気づいた時。",
+      "videoId": "sm7528841"
+    }
   },
   {
     "id": "musunde-hiraite",
@@ -217,7 +281,11 @@
     "genres": ["ロック", "和風"],
     "description": "ハチによる楽曲。自作のPVを含めた独特の世界観で注目を集めた。",
     "relatedSongIds": ["matryoshka", "panda-hero"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "今回のテーマは「違和感」と「無邪気」です。",
+      "videoId": "sm7550182"
+    }
   },
   {
     "id": "nisoku-hokou",
@@ -294,7 +362,11 @@
     "genres": ["ロック"],
     "description": "初音ミクとGUMIによるハチの代表曲。中毒性の高いメロディと自作PVで大ヒットした。",
     "relatedSongIds": ["musunde-hiraite", "panda-hero", "rolling-girl"],
-    "featured": true
+    "featured": true,
+    "quote": {
+      "text": "馬鹿っぽくて、どんちゃんしたのを作りました。",
+      "videoId": "sm11809611"
+    }
   },
   {
     "id": "shinkai-shoujo",
@@ -316,7 +388,11 @@
     "genres": ["ロック"],
     "description": "GUMIを用いたハチの楽曲。ヒップホップ的なリズムを取り入れた攻撃的なサウンドが特徴。",
     "relatedSongIds": ["matryoshka"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "ヒーローの曲かきました。",
+      "videoId": "sm13386216"
+    }
   },
   {
     "id": "amanojaku",
@@ -327,7 +403,11 @@
     "genres": ["ロック"],
     "description": "素直になれない恋心を描いたギターロック。GUMIの代表曲として広く歌われている。",
     "relatedSongIds": ["panda-hero", "karakuri-pierrot"],
-    "featured": true
+    "featured": true,
+    "quote": {
+      "text": "「僕がずっと前から思ってる事を話そうか。」",
+      "videoId": "sm14583646"
+    }
   },
   {
     "id": "karakuri-pierrot",
@@ -338,7 +418,11 @@
     "genres": ["ポップ"],
     "description": "待ちぼうけの恋をピエロに重ねた楽曲。切ないメロディで幅広い層に支持された。",
     "relatedSongIds": ["amanojaku"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "これが悲しい僕の末路だ。",
+      "videoId": "sm15022913"
+    }
   },
   {
     "id": "tokyo-teddy-bear",
@@ -349,7 +433,11 @@
     "genres": ["ロック"],
     "description": "鏡音リンによる攻撃的なロック。2010年代前半の鏡音曲を代表する一曲。",
     "relatedSongIds": ["melancholic"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "「人生なんて椅子取りゲーム。」",
+      "videoId": "sm15308214"
+    }
   },
   {
     "id": "senbonzakura",
@@ -360,7 +448,11 @@
     "genres": ["ロック", "和風"],
     "description": "大正浪漫を思わせる和風ロック。ボカロの枠を越えて広く知られ、カラオケ・演奏・舞台など多方面に展開した。",
     "relatedSongIds": ["shoushitsu", "1925"],
-    "featured": true
+    "featured": true,
+    "quote": {
+      "text": "様々な作品と共に千本桜が成長する事を願って今回は桜な曲をお届けします。",
+      "videoId": "sm15630734"
+    }
   },
   {
     "id": "kagerou-days",
@@ -371,7 +463,11 @@
     "genres": ["ロック", "物語音楽"],
     "description": "「カゲロウプロジェクト」を代表する楽曲。楽曲群で一つの物語を描く手法で、小説・アニメへと展開した。",
     "relatedSongIds": ["aku-no-musume", "rokuchounen"],
-    "featured": true
+    "featured": true,
+    "quote": {
+      "text": "夏といえば,というよくある話。「だから夏は嫌いなんだ」",
+      "videoId": "sm15751190"
+    }
   },
   {
     "id": "tell-your-world",
@@ -393,7 +489,11 @@
     "genres": ["ロック", "物語音楽", "高速曲"],
     "description": "IA を用いた kemu の楽曲。物語性の強い歌詞と疾走感で大ヒットし、2012年を代表する一曲となった。",
     "relatedSongIds": ["kagerou-days"],
-    "featured": true
+    "featured": true,
+    "quote": {
+      "text": "「少年は人になりたかった」",
+      "videoId": "sm17520775"
+    }
   },
   {
     "id": "ii-aru-fanclub",
@@ -404,7 +504,11 @@
     "genres": ["ポップ"],
     "description": "中華風のサウンドで描いたポップソング。GUMIと鏡音リンの掛け合いが楽しい一曲。",
     "relatedSongIds": ["nousho-sakuretsu"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "リア友は少し減ったけど、それもしかたないや。それでは踊りましょう。",
+      "videoId": "sm18623327"
+    }
   },
   {
     "id": "nousho-sakuretsu",
@@ -415,7 +519,11 @@
     "genres": ["ロック"],
     "description": "初音ミクとGUMIによるアップテンポなロック。2012年後半を代表するヒット曲。",
     "relatedSongIds": ["ii-aru-fanclub"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "ドMな女の子の歌。",
+      "videoId": "sm19133907"
+    }
   },
   {
     "id": "anata-no-utahime",
@@ -459,6 +567,36 @@
     "genres": ["ポップ"],
     "description": "くちばしP による初期のオリジナル曲。初音ミク自身の視点から歌うキャラクターソングの一つとして親しまれた。",
     "relatedSongIds": ["hajimete-no-oto"],
+    "featured": false,
+    "quote": {
+      "text": "ボカロユーザー、リスナーの皆に捧ぐ音楽",
+      "videoId": "sm1340413"
+    }
+  },
+  {
+    "id": "hatsune-miku-no-bousou",
+    "title": "初音ミクの暴走",
+    "producerIds": ["cosmo"],
+    "date": "2007-10-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "高速曲"],
+    "description": "cosMo@暴走Pの初投稿作。歌ではなく「喋る」ほどの超高速の詞を初音ミクに乗せたトランス曲で、のちの「初音ミクの消失」へとつながる作風を打ち出した。",
+    "relatedSongIds": ["shoushitsu"],
+    "featured": false,
+    "quote": {
+      "text": "暴走したいヒト集まれーヽ(´ー｀)ノ",
+      "videoId": "sm1342044"
+    }
+  },
+  {
+    "id": "sound",
+    "title": "サウンド",
+    "producerIds": ["baker"],
+    "date": "2007-11-21",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "bakerによる初期の初音ミク楽曲。歌うことの楽しさを素直に描いた爽やかなポップスで、OSTER projectによるアレンジ版も生まれた。",
+    "relatedSongIds": ["celluloid"],
     "featured": false
   },
   {
@@ -470,7 +608,41 @@
     "genres": ["ポップ"],
     "description": "OSTER project が、絵を描いてくれる友人への想いを込めて作ったというポップソング。軽やかなメロディで初期の人気曲となった。",
     "relatedSongIds": ["koisuru-vocaloid"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "いつも絵を描いてくれるお友達に心からのI love youを伝えるべく、本気で作りました。",
+      "videoId": "sm1588476"
+    }
+  },
+  {
+    "id": "urotander",
+    "title": "卑怯戦隊うろたんだー",
+    "producerIds": ["shin-p"],
+    "date": "2007-11-28",
+    "voicebanks": ["KAITO", "MEIKO", "初音ミク"],
+    "genres": ["ポップ"],
+    "description": "シンPによる、あらゆる卑怯を尽くして悪と戦うヒーローを描いた戦隊ソング風の楽曲。KAITO人気を大きく押し上げ、ニコニコ動画でミリオンを達成した。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "卑怯戦隊うろたんだーとは，あらゆる卑怯の限りを尽くして悪と戦う正義(?)のヒーローである！",
+      "videoId": "sm1639267"
+    }
+  },
+  {
+    "id": "strobe-nights",
+    "title": "ストロボナイツ",
+    "producerIds": ["livetune"],
+    "date": "2007-11-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "エレクトロ"],
+    "description": "kz（livetune）による初期の代表曲。AutoTuneを効かせたエレクトロポップで、作詞は投稿者の楽曲に触発された別のユーザーが手がけた。",
+    "relatedSongIds": ["packaged"],
+    "featured": false,
+    "quote": {
+      "text": "新曲ができました。相変わらずのAutoTune仕様です。",
+      "videoId": "sm1657814"
+    }
   },
   {
     "id": "saihate",
@@ -481,7 +653,11 @@
     "genres": ["テクノポップ"],
     "description": "大切な人との別れ・見送りを、明るく軽快なテクノポップで描いた楽曲。作者自作のアニメ風PVとともに広まり、多くの派生作品を生んだ。",
     "relatedSongIds": [],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "曲だけでなく動画も作りました。初めての経験。",
+      "videoId": "sm2053548"
+    }
   },
   {
     "id": "cantarella",
@@ -492,7 +668,11 @@
     "genres": ["ロック"],
     "description": "ボルジア家に伝わる毒薬「カンタレラ」を題材にした KAITO と初音ミクのデュエット曲。妖艶な世界観で人気を集めた。",
     "relatedSongIds": ["senbonzakura"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "カンタレラ、それはボルジア家に伝わる秘伝の毒薬。",
+      "videoId": "sm2393562"
+    }
   },
   {
     "id": "sakura-no-ame",
@@ -503,7 +683,11 @@
     "genres": ["バラード"],
     "description": "学校生活最後の日を描いた卒業ソング。合唱アレンジが作られ、実際の卒業式でも歌われる楽曲となった。",
     "relatedSongIds": [],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "16歳の少女・初音ミクが現代を生きたとして、学校生活最後の日、彼女は何を思い、何を歌うのだろう。そんな想いからこの曲は生まれました。",
+      "videoId": "sm2406770"
+    }
   },
   {
     "id": "kokoro",
@@ -514,7 +698,11 @@
     "genres": ["物語音楽", "バラード"],
     "description": "孤独な科学者に作られたロボットが「ココロ」を知るまでを描いた物語性の強い楽曲。のちに小説化もされた。",
     "relatedSongIds": ["aku-no-musume"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "今までの曲調とガラリと変えて４つ打ち系を作ってみました。",
+      "videoId": "sm2500648"
+    }
   },
   {
     "id": "aku-no-meshitsukai",
@@ -525,7 +713,11 @@
     "genres": ["物語音楽"],
     "description": "「悪ノ娘」の物語を召使の視点から描いた続編。2曲で一つの物語を成す構成が、物語音楽の人気を広げた。",
     "relatedSongIds": ["aku-no-musume"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "「僕が君を守るから　君はそこで笑っていて」",
+      "videoId": "sm3133304"
+    }
   },
   {
     "id": "cendrillon",
@@ -536,7 +728,11 @@
     "genres": ["ポップ"],
     "description": "フランス語で「シンデレラ」を意味するタイトルを持つ、初音ミクと KAITO のデュエット曲。作詞は orange、作編曲はシグナルP。",
     "relatedSongIds": ["cantarella"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "サンドリヨンとはフランス語でシンデレラという意味です。",
+      "videoId": "sm4410647"
+    }
   },
   {
     "id": "hajimete-no-koi",
@@ -547,7 +743,11 @@
     "genres": ["バラード"],
     "description": "ryo による冬のバラード。言葉にできない想いと恋の終わりを描き、「メルト」とは対照的な切なさで人気を集めた。",
     "relatedSongIds": ["melt"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "口にしないで伝わるなら苦労しない。でも苦悩した事自体は案外捨てたものじゃありません。",
+      "videoId": "sm5524166"
+    }
   },
   {
     "id": "dear",
@@ -558,7 +758,11 @@
     "genres": ["バラード"],
     "description": "初音ミクを主人公にした連作「First Sound Story」の第5話。大切な人を失ったミクの気持ちを描いたバラードで、シリーズ屈指の人気曲となった。",
     "relatedSongIds": [],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "大切な人を失ってしまったミクの気持ち。",
+      "videoId": "sm2651288"
+    }
   },
   {
     "id": "yuuhi-zaka",
@@ -569,7 +773,11 @@
     "genres": ["ポップ", "バラード"],
     "description": "イラストレーター nezuki との初コラボ作。夕暮れの坂道を舞台にした郷愁あふれる楽曲で、後の「letter song」と対になる一曲。",
     "relatedSongIds": ["letter-song", "uta-ni-katachi"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "多分letter songとセットな曲です。",
+      "videoId": "sm2736134"
+    }
   },
   {
     "id": "sennen-no-dokusoka",
@@ -580,7 +788,11 @@
     "genres": ["バラード"],
     "description": "KAITO の声に合う曲を模索した末に生まれたという壮大なバラード。KAITO の表現力を示した代表曲として知られる。",
     "relatedSongIds": ["cantarella"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "この声にはどんな曲・どんな歌い方が合っているんだろうか、と考えた末に出た一つの結果がこの曲です。",
+      "videoId": "sm3122624"
+    }
   },
   {
     "id": "hitobashira-alice",
@@ -591,7 +803,11 @@
     "genres": ["物語音楽"],
     "description": "不思議の国に迷い込んだ5人の「アリス」の顛末を描く歪んだ童話。当時のクリプトン製ボーカロイド全員が歌う、物語音楽の代表曲の一つ。",
     "relatedSongIds": ["aku-no-musume"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "KAITO、MEIKO、ミク、リンレン全員で歌ってくれました。",
+      "videoId": "sm3143714"
+    }
   },
   {
     "id": "regret-message",
@@ -602,7 +818,11 @@
     "genres": ["物語音楽", "バラード"],
     "description": "願いを書いた小瓶を海に流すという言い伝えを描いた楽曲。「悪ノ娘」「悪ノ召使」と結び付けて解釈されることも多い。",
     "relatedSongIds": ["aku-no-meshitsukai", "aku-no-musume"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "「君が教えてくれた、ひそかな言い伝え」",
+      "videoId": "sm3440324"
+    }
   },
   {
     "id": "letter-song",
@@ -613,7 +833,11 @@
     "genres": ["バラード"],
     "description": "10年後の自分に宛てた手紙をテーマにしたシンプルなバラード。「夕日坂」の壁紙をきっかけに生まれたという。",
     "relatedSongIds": ["yuuhi-zaka"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "前作「夕日坂」の壁紙を見ていたら、突如作りたくなった曲。",
+      "videoId": "sm3771514"
+    }
   },
   {
     "id": "dancing-samurai",
@@ -624,7 +848,11 @@
     "genres": ["ロック", "ネタ曲"],
     "description": "神威がくぽの発売直後に投稿された、かにみそP のがくぽ第1弾楽曲。ノリの良さとユーモアで、がくぽの人気曲となった。",
     "relatedSongIds": [],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "記念すべきがくぽ第1弾の曲です。",
+      "videoId": "sm4136912"
+    }
   },
   {
     "id": "last-night-good-night",
@@ -635,7 +863,11 @@
     "genres": ["バラード", "エレクトロ"],
     "description": "livetune 初の四つ打ちではない楽曲。静かに語りかけるような長尺のバラードで、redjuice によるイラスト動画も話題となった。",
     "relatedSongIds": ["packaged"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "初4つ打ちじゃないやつです。しかも長い！",
+      "videoId": "sm4141643"
+    }
   },
   {
     "id": "fire-flower",
@@ -646,7 +878,11 @@
     "genres": ["ロック", "ポップ"],
     "description": "夏の花火を舞台に、夢と恋に悩む少年の想いを描いた楽曲。鏡音レンの代表曲の一つとして多くの「歌ってみた」を生んだ。",
     "relatedSongIds": ["sakura-no-ame"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "男の子だって精一杯悩んでるんだぞ！という曲です。",
+      "videoId": "sm4153727"
+    }
   },
   {
     "id": "voice",
@@ -657,7 +893,11 @@
     "genres": ["ポップ", "バラード"],
     "description": "ラヴリーP による初音ミクのオリジナル曲。透明感のあるメロディで人気を集め、カラオケ配信もされた。",
     "relatedSongIds": [],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "最後の最後でハモリ変えたらイメージがぞぞっと変わったぞ。",
+      "videoId": "sm4271779"
+    }
   },
   {
     "id": "len-no-bousou",
@@ -668,7 +908,11 @@
     "genres": ["高速曲", "ネタ曲"],
     "description": "「初音ミクの消失」の cosMo＠暴走P による鏡音レン版の「暴走」曲。早口の歌詞で鏡音レンの滑舌に挑んだ。",
     "relatedSongIds": ["shoushitsu"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "レンが滑舌に挑戦するようです。",
+      "videoId": "sm4775243"
+    }
   },
   {
     "id": "bangarashi",
@@ -679,7 +923,11 @@
     "genres": ["ロック", "和風"],
     "description": "秋をテーマにした MEIKO と KAITO のデュエット曲。和の情緒あるメロディで、MEIKO・KAITO の代表曲として親しまれた。",
     "relatedSongIds": ["cantarella"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "涼しくなってきたので秋っぽい歌詞でデュエットさせてみました。",
+      "videoId": "sm4794708"
+    }
   },
   {
     "id": "boku-mitai-na-kimi",
@@ -690,7 +938,11 @@
     "genres": ["ロック", "ポップ"],
     "description": "DECO*27 のボカロ初投稿作。のちに「二息歩行」などで人気を確立する DECO*27 の出発点となった。",
     "relatedSongIds": ["nisoku-hokou"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "初めまして始めましたDECO*27です。",
+      "videoId": "nm4862028"
+    }
   },
   {
     "id": "soundless-voice",
@@ -701,7 +953,11 @@
     "genres": ["バラード", "物語音楽"],
     "description": "降る雪とともに消えていく少女を想う少年の悲しみを描いた楽曲。ひとしずくP の鏡音レン初投稿作で、のちに鏡音リンによるアンサーソングも作られた。",
     "relatedSongIds": [],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "レン初投稿です!",
+      "videoId": "sm4977896"
+    }
   },
   {
     "id": "trick-and-treat",
@@ -712,7 +968,11 @@
     "genres": ["ポップ", "物語音楽"],
     "description": "ハロウィンを題材にした鏡音リン・レンのデュエット曲。OSTER project としては珍しいダークな雰囲気の楽曲。",
     "relatedSongIds": ["miracle-paint"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "魔が差してハロウィンの曲作りました。",
+      "videoId": "sm5094908"
+    }
   },
   {
     "id": "roshin-yuukai",
@@ -723,7 +983,11 @@
     "genres": ["ロック", "エレクトロ"],
     "description": "作曲 iroha(sasaki)、作詞 kuma(alfled) による鏡音リンの楽曲。鬱屈した感情を疾走感のあるサウンドで描き、数多くの「歌ってみた」やリミックスを生んだ。本家の初出動画は削除済みのため、動画担当なぎみそによる PV 版を掲載。",
     "relatedSongIds": ["shoushitsu"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "きっと、そんな世界だ。",
+      "videoId": "sm8089993"
+    }
   },
   {
     "id": "hoshikuzu-utopia",
@@ -745,7 +1009,11 @@
     "genres": ["ロック", "ポップ"],
     "description": "巡音ルカの発売日に投稿された、流星P（minato）による楽曲。作者の前作「SPICE！」のアナザーストーリー的な位置付けの一曲。",
     "relatedSongIds": ["magnet", "hoshikuzu-utopia"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "ルカをお出迎えしたのでとりあえず歌ってもらいました！",
+      "videoId": "sm5992615"
+    }
   },
   {
     "id": "wanderlast",
@@ -756,7 +1024,11 @@
     "genres": ["エレクトロ"],
     "description": "「大好きな歌が終わるのが嫌だから」という一節に始まる sasakure.UK の楽曲。「ぼくらの16bit戦争」「＊ハロー、プラネット。」とも世界観がつながっている。",
     "relatedSongIds": ["hello-planet", "bokura-no-16bit-sensou"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "『大好きな歌が終わるのが嫌だから、曲がフィナーレを迎える前に聴くのをやめるの。僕の心の中で大好きな歌はずっと続くんだ。』",
+      "videoId": "sm6020985"
+    }
   },
   {
     "id": "iroha-uta",
@@ -789,7 +1061,11 @@
     "genres": ["物語音楽"],
     "description": "食を追求しすぎた女性の物語を描く mothy の楽曲。七つの大罪をモチーフにした「七つの罪と罰」シリーズの一曲で、残酷な描写を含む。",
     "relatedSongIds": ["aku-no-musume", "enbizaka"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "「敬い称えよ　われらが偉大なコンチータ」",
+      "videoId": "sm6328922"
+    }
   },
   {
     "id": "from-y-to-y",
@@ -811,7 +1087,11 @@
     "genres": ["エレクトロ"],
     "description": "ドット絵の PV とともに、優しくも寂しい世界を描いた sasakure.UK の楽曲。「ワンダーラスト」などと世界観を共有している。",
     "relatedSongIds": ["wanderlast", "bokura-no-16bit-sensou"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "『きみときみのあいするひとをたいせつにね、オハヨーハヨー。』",
+      "videoId": "sm7138245"
+    }
   },
   {
     "id": "imitation-black",
@@ -822,7 +1102,11 @@
     "genres": ["ロック"],
     "description": "男性ボーカロイドがヴィジュアル系バンドを組んだという設定の楽曲。神威がくぽ・KAITO・鏡音レンによる掛け合いで人気を集めた。",
     "relatedSongIds": [],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "男ボカロでV系バンドを組んだようです。",
+      "videoId": "sm7215575"
+    }
   },
   {
     "id": "bokura-no-16bit-sensou",
@@ -866,7 +1150,11 @@
     "genres": ["ロック", "和風"],
     "description": "「深海少女」のゆうゆによる鏡音リンの和風ロック。読みは「てんがく」。激しいサウンドと和の旋律で人気を集めた。",
     "relatedSongIds": ["iroha-uta", "shinkai-shoujo"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "ぐしゃぐしゃに割れた音で構わないから、君を打ち鳴らせ。",
+      "videoId": "sm7918983"
+    }
   },
   {
     "id": "acute",
@@ -877,7 +1165,11 @@
     "genres": ["ロック"],
     "description": "初音ミク・巡音ルカ・KAITO の三角関係を描いた黒うさP のダークな楽曲。続編「ReAct」も作られた。",
     "relatedSongIds": ["cantarella", "senbonzakura"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "久しぶりの新作は今までと変わってダークな内容になりました。",
+      "videoId": "sm7992704"
+    }
   },
   {
     "id": "no-logic",
@@ -888,7 +1180,11 @@
     "genres": ["ポップ", "ロック"],
     "description": "ジミーサムP による巡音ルカの楽曲。軽快なサウンドと前向きなメッセージで、ルカの人気曲となった。",
     "relatedSongIds": ["from-y-to-y"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "自由人ルカさんが新曲を唄ってくれました。",
+      "videoId": "sm8228650"
+    }
   },
   {
     "id": "paradichlorobenzene",
@@ -899,7 +1195,11 @@
     "genres": ["ロック"],
     "description": "作者自ら「破壊系洗脳ソング」と称する、オワタP（ガルナ）の鏡音レン曲。毒のある歌詞と中毒性の高いサウンドで人気を集めた。",
     "relatedSongIds": [],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "少しだけ、悪になってみました。破壊系洗脳ソングです。",
+      "videoId": "sm8269164"
+    }
   },
   {
     "id": "mrs-pumpkin",
@@ -910,7 +1210,11 @@
     "genres": ["ロック"],
     "description": "ハロウィンに合わせて投稿されたハチの楽曲。不気味でコミカルな世界観と自作の PV が特徴。",
     "relatedSongIds": ["musunde-hiraite", "clock-lock-works"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "ハロウィンに先駆けました。",
+      "videoId": "sm8489562"
+    }
   },
   {
     "id": "kusari-no-shoujo",
@@ -921,7 +1225,11 @@
     "genres": ["ロック"],
     "description": "人生のすべてを掌握された少女を描いた、のぼる↑のテーマ性の強い楽曲。",
     "relatedSongIds": [],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "人生全てを掌握された。そんな少女の。",
+      "videoId": "sm8619805"
+    }
   },
   {
     "id": "clock-lock-works",
@@ -943,7 +1251,11 @@
     "genres": ["物語音楽", "和風"],
     "description": "円尾坂の仕立屋の女性を主人公にした和風の物語音楽。「悪食娘コンチータ」と同じく七つの大罪をモチーフにした mothy のシリーズの一曲。",
     "relatedSongIds": ["conchita"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "恋に仕事に頑張る女性のお話。",
+      "videoId": "sm9032932"
+    }
   },
   {
     "id": "worlds-end-umbrella",
@@ -965,7 +1277,11 @@
     "genres": ["ロック", "バラード"],
     "description": "のぼる↑による、作者自ら「実験的」と語る歌詞の楽曲。のちにコンピレーション「EXIT TUNES PRESENTS Supernova 2」にも収録された。",
     "relatedSongIds": ["kusari-no-shoujo", "monochrome-blue-sky"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "ちょっと実験的な歌詞です。",
+      "videoId": "sm9797269"
+    }
   },
   {
     "id": "e-aa-sou",
@@ -976,7 +1292,11 @@
     "genres": ["ポップ", "ロック"],
     "description": "蝶々P（papiyon）による楽曲。それまでの作風とは異なる、皮肉の効いた歌詞が話題を呼んだ。",
     "relatedSongIds": ["shinpakusuu"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "何故こんな歌詞になってしまったのか自分でも分かりません",
+      "videoId": "sm10122021"
+    }
   },
   {
     "id": "monochrome-blue-sky",
@@ -987,7 +1307,11 @@
     "genres": ["ロック"],
     "description": "人生に行き詰まったときに青空を見て元気を出していたという作者の経験から生まれた、のぼる↑の楽曲。ボーカロイド曲投稿2周年の節目に発表された。",
     "relatedSongIds": ["shiroi-yuki-no-princess"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "人生に行き詰った時はいつも青空を見て元気を出してました。",
+      "videoId": "sm10150980"
+    }
   },
   {
     "id": "himitsu-kuro-no-chikai",
@@ -998,7 +1322,11 @@
     "genres": ["物語音楽", "バラード"],
     "description": "禁じられた想いを描いた鏡音リン・レンのデュエット曲。ひとしずくP と やま△ による楽曲で、のちに小説化もされた。",
     "relatedSongIds": ["soundless-voice"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "禁忌の罪は癒えぬ傷となって刻まれ続け——",
+      "videoId": "sm10282629"
+    }
   },
   {
     "id": "yowamushi-montblanc",
@@ -1020,7 +1348,11 @@
     "genres": ["バラード", "和風"],
     "description": "遊女の恋を描いた、すこっぷによる和風のバラード。100万再生を超える人気曲となった。",
     "relatedSongIds": [],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "嘘ばかりじゃない、遊女の恋。",
+      "videoId": "sm10533832"
+    }
   },
   {
     "id": "worlds-end-dancehall",
@@ -1042,7 +1374,11 @@
     "genres": ["エレクトロ"],
     "description": "「ぼくらの16bit戦争」「ワンダーラスト」「＊ハロー、プラネット。」へとつながる sasakure.UK の世界観の起点に位置づけられる楽曲。のちに小説化された。",
     "relatedSongIds": ["bokura-no-16bit-sensou", "wanderlast", "hello-planet"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "コンニチハ、☆のひと！",
+      "videoId": "sm10948305"
+    }
   },
   {
     "id": "kocchi-muite-baby",
@@ -1053,7 +1389,11 @@
     "genres": ["ロック", "ポップ"],
     "description": "ゲーム『初音ミク -Project DIVA- 2nd』のテーマソングとして ryo（supercell）が書き下ろした楽曲。",
     "relatedSongIds": ["world-is-mine", "melt"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "「初音ミク -Project DIVA- 2nd」テーマソング「こっち向いて Baby」フルバージョンです！",
+      "videoId": "so11251970"
+    }
   },
   {
     "id": "wonderland-to-hitsuji-no-uta",
@@ -1064,7 +1404,11 @@
     "genres": ["ロック"],
     "description": "夏のお祭りの雰囲気を曲にしたというハチの楽曲。PV は南方研究所が担当した。",
     "relatedSongIds": ["worlds-end-umbrella"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "夏のお祭り加減を曲にしました。",
+      "videoId": "sm11264170"
+    }
   },
   {
     "id": "mosaic-roll",
@@ -1086,7 +1430,11 @@
     "genres": ["ロック"],
     "description": "別れをテーマにしたハチの楽曲。コンピレーション「EXIT TUNES PRESENTS Supernova 3」に収録された。",
     "relatedSongIds": ["matryoshka"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "別れのドロドロしたものをかきました。",
+      "videoId": "sm11468381"
+    }
   },
   {
     "id": "venomania",
@@ -1097,7 +1445,11 @@
     "genres": ["物語音楽"],
     "description": "情欲に溺れた公爵の物語を描く mothy の楽曲。七つの大罪をモチーフにした「七つの罪と罰」シリーズの一曲。",
     "relatedSongIds": ["conchita", "enbizaka"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "「踊ろうよ　このハーレムで」",
+      "videoId": "sm11519178"
+    }
   },
   {
     "id": "torinoko-city",
@@ -1108,7 +1460,11 @@
     "genres": ["ロック", "ポップ"],
     "description": "作者が「究極の寂しがり屋の歌」と称する 40mP の楽曲。100万再生を超え、40mP の代表曲の一つとなった。",
     "relatedSongIds": ["karakuri-pierrot"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "究極の寂しがり屋の歌。",
+      "videoId": "sm11559163"
+    }
   },
   {
     "id": "shinpakusuu",
@@ -1119,7 +1475,11 @@
     "genres": ["バラード"],
     "description": "「生きること」と「鼓動」をテーマにした蝶々P のバラード。初音ミク Append の Dark 音源が使われている。",
     "relatedSongIds": ["e-aa-sou"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "「生きること」と「鼓動」をテーマに描いてみました。",
+      "videoId": "sm11834233"
+    }
   },
   {
     "id": "calc",
@@ -1141,7 +1501,11 @@
     "genres": ["ロック"],
     "description": "「パラジクロロベンゼン」への答えとして作られた、オワタP の鏡音リン曲。作者は「浄罪系洗脳ソング」と称している。",
     "relatedSongIds": ["paradichlorobenzene"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "これが、ボクの答え。そして、問い掛け。これは、浄罪系洗脳ソングです。",
+      "videoId": "sm12154467"
+    }
   },
   {
     "id": "netoge-haijin",
@@ -1152,7 +1516,11 @@
     "genres": ["エレクトロ", "ネタ曲"],
     "description": "MMORPG にのめり込む人を題材にした、さつき が てんこもり の楽曲。キャッチーなサウンドで人気を集めた。",
     "relatedSongIds": [],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "MMORPGを題材にしたミク曲を作ってみました。",
+      "videoId": "sm12441199"
+    }
   },
   {
     "id": "blackjack",
@@ -1163,7 +1531,11 @@
     "genres": ["ロック"],
     "description": "トランプをテーマにした、ゆちゃP の巡音ルカ曲。続く「ポーカーフェイス」とあわせて人気を集めた。",
     "relatedSongIds": ["poker-face"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "ナウなヤングにバカウケな曲を作ってみました。",
+      "videoId": "sm12640192"
+    }
   },
   {
     "id": "cat-food",
@@ -1196,7 +1568,11 @@
     "genres": ["ポップ"],
     "description": "週刊ヤングジャンプ連載の漫画「週刊はじめての初音ミク」の公式テーマソング。楽曲は DECO*27、アニメーションはポエ山が手がけた。",
     "relatedSongIds": ["aikotoba"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "週刊ヤングジャンプで連載中の「週刊はじめての初音ミク」（林健太郎）の公式テーマソングです。",
+      "videoId": "sm12850213"
+    }
   },
   {
     "id": "karappo-no-manimani",
@@ -1207,7 +1583,11 @@
     "genres": ["ポップ"],
     "description": "ピノキオP の初期の楽曲。作詞・作曲に加えて動画のイラストも作者自身が手がけている。",
     "relatedSongIds": [],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "まにまにまにまにまにまにまにまに。",
+      "videoId": "sm12875726"
+    }
   },
   {
     "id": "poker-face",
@@ -1218,7 +1598,11 @@
     "genres": ["ポップ", "ロック"],
     "description": "「Blackjack」に続いてトランプをテーマにした、ゆちゃP の GUMI 曲。100万再生を超えるヒットとなった。",
     "relatedSongIds": ["blackjack"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "前回に続いてトランプをテーマに作ってみました。",
+      "videoId": "sm12894209"
+    }
   },
   {
     "id": "mousou-sketch",
@@ -1229,7 +1613,11 @@
     "genres": ["ポップ", "ロック"],
     "description": "40mP による楽曲。動画・イラストはたまが担当し、アルバム『コタエアワセ』に収録された。",
     "relatedSongIds": ["torinoko-city", "kiritorisen"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "夢見ていたいの、妄想癖な愛を。",
+      "videoId": "sm13252011"
+    }
   },
   {
     "id": "kusare-gedou",
@@ -1240,7 +1628,11 @@
     "genres": ["ロック", "高速曲"],
     "description": "作者自ら「速い曲」と紹介する、ピノキオP の疾走感ある楽曲。独特の言葉選びとシュールな世界観が特徴。",
     "relatedSongIds": ["karappo-no-manimani"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "よくわかんないですが速い曲です。",
+      "videoId": "sm13275244"
+    }
   },
   {
     "id": "juumensou",
@@ -1251,6 +1643,17 @@
     "genres": ["ロック"],
     "description": "YM による GUMI の楽曲。PV ははんにゃG が手がけ、同人アルバム『マインドコントローラー』に収録された。",
     "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "suki-kirai",
+    "title": "スキキライ",
+    "producerIds": ["honeyworks"],
+    "date": "2011-01-21",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["ポップ"],
+    "description": "HoneyWorks（作曲・ゴム、作詞・フェルナンドP）による鏡音リン・レンのラブソング。素直になれない2人の掛け合いが人気を集めた。",
+    "relatedSongIds": ["kokuhaku-yokou-renshuu"],
     "featured": false
   },
   {
@@ -1273,7 +1676,11 @@
     "genres": ["ロック"],
     "description": "じん（自然の敵P）の初投稿作。のちの「カゲロウプロジェクト」へとつながる最初の楽曲となった。",
     "relatedSongIds": ["mekakushi-code", "kagerou-days"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "初投稿です。聴き苦しいかと思います。本当にすいません。",
+      "videoId": "sm13628080"
+    }
   },
   {
     "id": "kiritorisen",
@@ -1284,7 +1691,11 @@
     "genres": ["ポップ", "ロック"],
     "description": "作者が「捨てるのが下手くそな人の歌」と称する 40mP の GUMI 曲。",
     "relatedSongIds": ["mousou-sketch", "shiryoku-kensa"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "捨てるのが下手くそな人の歌。",
+      "videoId": "sm13715524"
+    }
   },
   {
     "id": "unhappy-refrain",
@@ -1306,7 +1717,26 @@
     "genres": ["ロック"],
     "description": "法や語彙が荒ぶる架空の都市「バビロン」とその住人を描いた、トーマの楽曲。作詞・作曲・イラストをすべて作者自身が手がけている。",
     "relatedSongIds": ["gaikotsu-gakudan", "envy-catwalk"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "法や語彙の荒ぶる都市\"バビロン\"",
+      "videoId": "sm14332782"
+    }
+  },
+  {
+    "id": "zaregoto-speaker",
+    "title": "戯言スピーカー",
+    "producerIds": ["nekobolo"],
+    "date": "2011-05-07",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "ねこぼーろ（現・ササノマリイ）の代表曲。考えを言葉にすると意味がわからなくなる感覚を、独特の浮遊感あるサウンドで描いた。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "考えを言葉にすると意味解んなくなるときってありますよね。",
+      "videoId": "sm14387746"
+    }
   },
   {
     "id": "mekakushi-code",
@@ -1317,7 +1747,11 @@
     "genres": ["ロック"],
     "description": "じんの2作目。街を奔走する「メカクシ団」の物語を描き、カゲロウプロジェクトの世界観を広げた。",
     "relatedSongIds": ["jinzou-enemy", "kagerou-days"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "街を奔走する人たちの話。「さぁ、今日から君もメカクシ団だ。」",
+      "videoId": "sm14595248"
+    }
   },
   {
     "id": "usotsuki",
@@ -1328,7 +1762,11 @@
     "genres": ["ポップ"],
     "description": "失恋をテーマに、少しのコミカルさと不思議な雰囲気で感情の流れを描いた、つなまる（めざめP）の楽曲。",
     "relatedSongIds": [],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "失恋をテーマに、少しのコミカルと不思議な風味で感情の流れを描いてみました。",
+      "videoId": "sm14703600"
+    }
   },
   {
     "id": "gaikotsu-gakudan",
@@ -1339,7 +1777,11 @@
     "genres": ["ロック", "物語音楽"],
     "description": "音を失った国で、一人の少女が空想の楽団を思い描く物語を描いたトーマの楽曲。",
     "relatedSongIds": ["babylon", "envy-catwalk"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "音を失った国、ひとりの少女の空想楽団",
+      "videoId": "sm14780909"
+    }
   },
   {
     "id": "jabberwocky",
@@ -1350,7 +1792,11 @@
     "genres": ["ロック"],
     "description": "ルイス・キャロルのナンセンス詩「ジャバウォックの詩」をモチーフにした、カラスヤサボウの賑やかなロック。鏡音リン・レンの Append「Power」音源を使用。",
     "relatedSongIds": [],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "結局この世はナンセンス",
+      "videoId": "sm15155336"
+    }
   },
   {
     "id": "freely-tomorrow",
@@ -1372,7 +1818,11 @@
     "genres": ["ロック"],
     "description": "40mP による GUMI の楽曲。動画・イラストはたまが担当し、「EXIT TUNES PRESENTS Supernova 6」に収録された。",
     "relatedSongIds": ["kiritorisen", "karakuri-pierrot"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "君の眼には見えてるんでしょ？",
+      "videoId": "sm15230821"
+    }
   },
   {
     "id": "cyber-thunder-cider",
@@ -1386,6 +1836,21 @@
     "featured": false
   },
   {
+    "id": "yurufuwa-jukai-girl",
+    "title": "ゆるふわ樹海ガール",
+    "producerIds": ["ishifuro"],
+    "date": "2011-10-14",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "石風呂の代表曲。「メンタルヒッキー少年少女が爆音で耳を塞ぐための歌」と紹介された、疾走感のあるギターロック。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "メンタルヒッキー少年少女が爆音で耳を塞ぐための歌です。",
+      "videoId": "sm15880465"
+    }
+  },
+  {
     "id": "envy-catwalk",
     "title": "エンヴィキャットウォーク",
     "producerIds": ["toma"],
@@ -1394,7 +1859,11 @@
     "genres": ["ロック"],
     "description": "猫をモチーフにしたトーマの楽曲。「バビロン」「骸骨楽団とリリア」に続く人気曲となった。",
     "relatedSongIds": ["babylon", "gaikotsu-gakudan"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "それが其の猫の手段。",
+      "videoId": "sm15956806"
+    }
   },
   {
     "id": "jinsei-reset-button",
@@ -1405,7 +1874,11 @@
     "genres": ["ロック"],
     "description": "「少年は潔癖でありたかった」という一文を掲げた kemu の楽曲。イラストはハツ子、動画は ke-sanβ が担当した。",
     "relatedSongIds": ["invisible", "rokuchounen"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "「少年は潔癖でありたかった」",
+      "videoId": "sm16110005"
+    }
   },
   {
     "id": "shinkai-city-underground",
@@ -1416,7 +1889,11 @@
     "genres": ["ロック", "ポップ"],
     "description": "田中B による鏡音リンの楽曲。「マリアナ海溝よりお届けします」というユーモラスな紹介とともに、100万再生を超えるヒットとなった。",
     "relatedSongIds": [],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "マリアナ海溝よりお届けします。",
+      "videoId": "sm16238717"
+    }
   },
   {
     "id": "headphone-actor",
@@ -1427,7 +1904,11 @@
     "genres": ["ロック"],
     "description": "「世界が終わる日」を描いたじんの4作目。発売前の IA を使用した楽曲で、カゲロウプロジェクトの一曲。",
     "relatedSongIds": ["kagerou-days", "mekakushi-code"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "世界が終わる日の話。「一つだけ、疑わないで。」",
+      "videoId": "sm16429826"
+    }
   },
   {
     "id": "invisible",
@@ -1438,7 +1919,11 @@
     "genres": ["ロック", "高速曲"],
     "description": "「少年はよだかになりたかった」という一文を掲げた kemu の楽曲。GUMI と鏡音リンが歌う。",
     "relatedSongIds": ["jinsei-reset-button", "rokuchounen"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "「少年はよだかになりたかった」",
+      "videoId": "sm16474954"
+    }
   },
   {
     "id": "rin-chan-now",
@@ -1449,7 +1934,11 @@
     "genres": ["ポップ", "電波ソング"],
     "description": "鏡音リン・レンの誕生日に合わせて投稿された、オワタP の楽曲。リンを主役に据え、初音ミクと巡音ルカが歌う。作詞は sezu。",
     "relatedSongIds": ["paradichlorobenzene", "antichlorobenzene"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "鏡音生誕祭ということで、リンちゃんが全力で主役になりました。",
+      "videoId": "sm16539814"
+    }
   },
   {
     "id": "totemo-itai",
@@ -1460,7 +1949,11 @@
     "genres": ["ロック"],
     "description": "EZFG による VY2 と VY1V3 の楽曲。口内炎などの「痛み」を題材にしたユーモラスな歌詞が特徴。",
     "relatedSongIds": ["cyber-thunder-cider"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "口の中にできるアレとか。",
+      "videoId": "sm16658127"
+    }
   },
   {
     "id": "bad-end-night",
@@ -1480,7 +1973,11 @@
     "genres": ["物語音楽"],
     "description": "謎の館を舞台に、8人のボーカロイドが「True enD」を迎えるまで巡り続ける夜を描いた物語音楽。ひとしずくP と やま△ による楽曲で、イラストレーター左のジャケットイラストをテーマに作られた。続編「Crazy ∞ nighT」も発表された。",
     "relatedSongIds": ["himitsu-kuro-no-chikai"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "「さあ、始めよう。君が主役のCrazy nighT」舞台は、True enDを迎えるまで巡り続ける。",
+      "videoId": "sm16702635"
+    }
   },
   {
     "id": "doremifa-rondo",
@@ -1491,7 +1988,11 @@
     "genres": ["ポップ"],
     "description": "「皆で歌えば、笑顔になれるよ」と添えられた 40mP の明るいポップソング。動画・イラストはたまが担当した。",
     "relatedSongIds": ["torinoko-city", "karakuri-pierrot"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "皆で歌えば、笑顔になれるよ。",
+      "videoId": "sm16719809"
+    }
   },
   {
     "id": "souzou-forest",
@@ -1502,7 +2003,11 @@
     "genres": ["ロック"],
     "description": "夢見るメデューサの少女を描いた、じんの5作目。カゲロウプロジェクトの一曲。",
     "relatedSongIds": ["kagerou-days", "headphone-actor"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "夢見るメデューサの話。「世界も案外、突飛な訳で。」",
+      "videoId": "sm16846374"
+    }
   },
   {
     "id": "ikasama-life-game",
@@ -1513,7 +2018,11 @@
     "genres": ["ロック", "高速曲"],
     "description": "「少年は平穏に暮らしたかった」という一文を掲げた kemu の楽曲。イラストはハツ子、動画は ke-sanβ が担当した。",
     "relatedSongIds": ["jinsei-reset-button", "rokuchounen"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "「少年は平穏に暮らしたかった」",
+      "videoId": "sm16915126"
+    }
   },
   {
     "id": "paranoia",
@@ -1535,7 +2044,11 @@
     "genres": ["ロック"],
     "description": "「目が醒めるニンゲン」を描いた、じんの6作目。1stアルバム『メカクシティデイズ』に収録され、カゲロウプロジェクトの小説・漫画展開とも連動した。",
     "relatedSongIds": ["kagerou-days", "kisaragi-attention"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "目が醒めるニンゲンの話。「例えば、そんな未来なら。」",
+      "videoId": "sm17397763"
+    }
   },
   {
     "id": "setsuna-trip",
@@ -1546,7 +2059,11 @@
     "genres": ["ロック"],
     "description": "現実からの逃避をテーマにした Last Note. の楽曲。夢の中の少女を描き、GUMI の人気曲となった。",
     "relatedSongIds": [],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "逃避ほど気持ちのいい事ってないですよね。そんな歌です。",
+      "videoId": "sm17720979"
+    }
   },
   {
     "id": "ironic",
@@ -1557,7 +2074,11 @@
     "genres": ["ロック", "バラード"],
     "description": "「上手に生きるのは難しい」と添えられた、すこっぷの楽曲。初音ミク Soft 音源を使用し、すこっぷの代表曲の一つとなった。",
     "relatedSongIds": ["yubikiri"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "上手に生きるのは難しい。",
+      "videoId": "sm17910036"
+    }
   },
   {
     "id": "kisaragi-attention",
@@ -1568,7 +2089,26 @@
     "genres": ["ロック", "ポップ"],
     "description": "人に言えない秘密を抱えたアイドルを描いた、じんの7作目。カゲロウプロジェクトの一曲。",
     "relatedSongIds": ["konoha-no-sekai-jijou", "children-record"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "人に言えないアイドルの話。「散々だった今日に、ちょっと期待しちゃいそうだ。」",
+      "videoId": "sm17930619"
+    }
+  },
+  {
+    "id": "ai-dee",
+    "title": "愛Dee",
+    "producerIds": ["mitchie-m"],
+    "date": "2012-06-09",
+    "voicebanks": ["初音ミク", "巡音ルカ"],
+    "genres": ["ポップ", "ダンス"],
+    "description": "Mitchie Mによる初音ミクと巡音ルカの楽曲。人間のように自然な歌唱に加え、ルカによる英語ラップに挑戦した。",
+    "relatedSongIds": ["freely-tomorrow"],
+    "featured": false,
+    "quote": {
+      "text": "ルカの英語ラップに挑戦しつつミク曲を制作してみました。",
+      "videoId": "sm18047788"
+    }
   },
   {
     "id": "kofuku-anshin-iinkai",
@@ -1601,7 +2141,35 @@
     "genres": ["ロック"],
     "description": "「少年は言いたいことがあった」という一文を掲げた kemu の楽曲。「六兆年と一夜物語」の次作にあたる。",
     "relatedSongIds": ["rokuchounen", "ikasama-life-game"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "「少年は言いたいことがあった」",
+      "videoId": "sm18198019"
+    }
+  },
+  {
+    "id": "crazy-night",
+    "title": "Crazy ∞ nighT",
+    "producerIds": ["hitoshizuku-p"],
+    "date": "2012-07-18",
+    "voicebanks": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "KAITO",
+      "MEIKO",
+      "神威がくぽ",
+      "GUMI"
+    ],
+    "genres": ["物語音楽"],
+    "description": "「Bad ∞ End ∞ Night」の続編として、ひとしずくP と やま△ が8人のボーカロイドで描いた物語音楽。館の物語のその後が語られる。",
+    "relatedSongIds": ["bad-end-night"],
+    "featured": false,
+    "quote": {
+      "text": "その【エンドロール】が褪せるまで…∞",
+      "videoId": "sm18382294"
+    }
   },
   {
     "id": "children-record",
@@ -1612,7 +2180,11 @@
     "genres": ["ロック", "高速曲"],
     "description": "カゲロウプロジェクトのオープニングテーマとして作られた楽曲。立ち向かう子どもたちを描き、シングルとしても発売された。",
     "relatedSongIds": ["kagerou-days", "kisaragi-attention"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "「少年少女は無我夢中。さぁ、ここから延長戦」",
+      "videoId": "sm18406343"
+    }
   },
   {
     "id": "thank-you-39",
@@ -1623,7 +2195,41 @@
     "genres": ["ポップ"],
     "description": "初音ミク生誕5周年を祝うアニバーサリーソング。読みは「サンキュー」。sasakure.UK と DECO*27 の共作で、コンビニエンスストアのキャンペーン CM ソングにも起用された。",
     "relatedSongIds": ["aikotoba", "hello-planet"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "初音ミク生誕5周年をお祝いするアニバーサリーソング「39（サンキュー）」のミュージック・ビデオです。",
+      "videoId": "so18274463"
+    }
+  },
+  {
+    "id": "kamisama-nejimaki",
+    "title": "カミサマネジマキ",
+    "producerIds": ["kemu"],
+    "date": "2012-08-02",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック", "高速曲"],
+    "description": "kemuによるGUMIの楽曲。「少年は無垢すぎた」と添えられ、kemu VOXXの一曲として高速のバンドサウンドで人気を集めた。",
+    "relatedSongIds": ["jinsei-reset-button"],
+    "featured": false,
+    "quote": {
+      "text": "「少年は無垢すぎた」",
+      "videoId": "sm18511216"
+    }
+  },
+  {
+    "id": "eien-ni-shiawase",
+    "title": "永遠に幸せになる方法、見つけました。",
+    "producerIds": ["utata-p"],
+    "date": "2012-08-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "うたたPによる「エレクトロック儀式」と銘打たれた楽曲で、作詞は鳥居羊。明るいサウンドと皮肉な歌詞の対比が印象的。",
+    "relatedSongIds": ["kofuku-anshin-iinkai"],
+    "featured": false,
+    "quote": {
+      "text": "エレクトロック儀式「天国と天獄を間違えちゃった☆てへぺろ（ゝω・）」",
+      "videoId": "sm18726752"
+    }
   },
   {
     "id": "saikyouiku",
@@ -1634,7 +2240,11 @@
     "genres": ["ロック"],
     "description": "Neru による鏡音リン・レンの楽曲。社会への皮肉を込めた歌詞で人気を集めた。絵・映像はしづ。",
     "relatedSongIds": ["tokyo-teddy-bear"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "誰かを傷付ける花が育つ。",
+      "videoId": "sm18783356"
+    }
   },
   {
     "id": "wave",
@@ -1646,6 +2256,21 @@
     "description": "niki による Lily の楽曲。疾走感のあるサウンドで、Lily の代表曲の一つとして知られる。",
     "relatedSongIds": [],
     "featured": false
+  },
+  {
+    "id": "sarishinohara",
+    "title": "サリシノハラ",
+    "producerIds": ["mikito-p"],
+    "date": "2012-10-04",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "バラード"],
+    "description": "みきとPの代表曲。「それでも僕の胸に花は咲いていた」と添えられた、失恋を描くミドルテンポのロックで、のちに続編も制作された。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "それでも僕の胸に 花は咲いていた",
+      "videoId": "sm19042393"
+    }
   },
   {
     "id": "kokuhaku-yokou-renshuu",
@@ -1678,7 +2303,11 @@
     "genres": ["ロック", "ポップ"],
     "description": "電ポルP（koyori）の25作目。「良いな、良いな」と他人を羨む心を描き、作者の代表曲となった。",
     "relatedSongIds": [],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "良いな、良いな。",
+      "videoId": "sm19466301"
+    }
   },
   {
     "id": "gigantic-otn",
@@ -1700,6 +2329,10 @@
     "genres": ["ロック", "バラード"],
     "description": "「ぜんぶ、なかったことにしよう」と添えられたトーマの楽曲。1stアルバム『アザレアの心臓』に収録された。",
     "relatedSongIds": ["babylon", "envy-catwalk"],
-    "featured": false
+    "featured": false,
+    "quote": {
+      "text": "ぜんぶ、なかったことにしよう。",
+      "videoId": "sm19625630"
+    }
   }
 ]

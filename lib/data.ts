@@ -191,6 +191,14 @@ export const validateDataset = (data: Dataset): string[] => {
     })
     if (!data.videos.some((v) => v.songId === s.id))
       errors.push(`song ${s.id}: 動画が1件もありません`)
+    if (s.quote) {
+      const src = data.videos.find((v) => v.id === s.quote?.videoId)
+      if (!src)
+        errors.push(`song ${s.id}: 引用元の動画 "${s.quote.videoId}" が未定義`)
+      else if (src.songId !== s.id)
+        errors.push(`song ${s.id}: 引用元の動画 "${src.id}" は別の楽曲の動画`)
+      if (!s.quote.text.trim()) errors.push(`song ${s.id}: 引用文が空`)
+    }
   })
 
   const videoIds = new Set<string>()
