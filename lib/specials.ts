@@ -34,3 +34,15 @@ export const getSpecials = async (): Promise<SpecialEntry[]> => {
   )
   return entries.sort((a, b) => (a.date < b.date ? 1 : -1))
 }
+
+/** 楽曲を取り上げている特集（relatedSongIds または本文中の埋め込みで判定） */
+export const getSpecialsBySong = async (
+  songId: string
+): Promise<SpecialEntry[]> => {
+  const specials = await getSpecials()
+  return specials.filter((sp) => {
+    if (sp.relatedSongIds?.includes(songId)) return true
+    const source = fs.readFileSync(path.join(dir, `${sp.slug}.mdx`), "utf8")
+    return source.includes(`id="${songId}"`)
+  })
+}

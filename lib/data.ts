@@ -105,6 +105,25 @@ export const createRepository = (data: Dataset) => {
       push(repo.getSongsByYear(yearOf(song.date)))
       return result.slice(0, limit)
     },
+    /** 同じボカロPによる他の楽曲（共作の場合は全員分、投稿日順） */
+    getOtherSongsByProducers: (id: string) => {
+      const song = songMap.get(id)
+      if (!song) return []
+      return byDate(
+        data.songs.filter(
+          (s) =>
+            s.id !== id &&
+            s.producerIds.some((p) => song.producerIds.includes(p))
+        )
+      )
+    },
+    /** 投稿日順で前後の楽曲 */
+    getAdjacentSongs: (id: string) => {
+      const songs = byDate(data.songs)
+      const i = songs.findIndex((s) => s.id === id)
+      if (i < 0) return { prev: undefined, next: undefined }
+      return { prev: songs[i - 1], next: songs[i + 1] }
+    },
 
     getEvents: () => byDate(data.events),
     getEventsByYear: (year: number) =>

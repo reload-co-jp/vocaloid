@@ -693,6 +693,18 @@ h2 small {
   height: 100%;
   padding: 0.9rem 1rem 1rem;
 }
+.special-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.9rem 1rem 1rem;
+}
+.special-card:hover {
+  background: var(--soft);
+}
+.special-card:hover .card__title {
+  color: var(--link);
+}
 .card__link:hover {
   background: var(--soft);
 }
@@ -989,6 +1001,85 @@ h2 small {
 }
 .info .tags {
   margin-top: 0;
+}
+
+.song-layout__jump {
+  font-size: 0.85rem;
+  margin-top: 0.75rem;
+}
+.song-layout__jump a {
+  color: var(--link);
+}
+.info__videos li + li {
+  margin-top: 0.2rem;
+}
+.song-about {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+}
+@media (max-width: 800px) {
+  .song-about {
+    grid-template-columns: 1fr;
+  }
+}
+.song-about__title {
+  color: var(--strong);
+  font-size: 1.02rem;
+  margin: 1.75rem 0 0.5rem;
+}
+.song-about__body > .song-about__title:first-child,
+.song-about__side > .song-about__title:first-child {
+  margin-top: 0;
+}
+.song-about__body p + p {
+  margin-top: 0.75rem;
+}
+.song-about__body strong {
+  color: var(--strong);
+}
+.song-about__more {
+  font-size: 0.85rem;
+  margin-top: 1rem;
+}
+.song-about__more a {
+  color: var(--link);
+}
+.song-about__producers {
+  display: grid;
+  gap: 0.75rem;
+}
+.song-pager {
+  border-top: 1px solid var(--line);
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 3.5rem;
+  padding-top: 1.5rem;
+}
+.song-pager__link {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+.song-pager__link--next {
+  grid-column: 2;
+  text-align: right;
+}
+.song-pager__dir {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+.song-pager__title {
+  color: var(--strong);
+  font-weight: 700;
+}
+.song-pager__link:hover .song-pager__title {
+  color: var(--link);
+}
+.song-pager__date {
+  color: var(--muted);
+  font-size: 0.72rem;
 }
 
 /* ================= video ================= */

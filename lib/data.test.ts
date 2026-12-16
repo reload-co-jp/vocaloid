@@ -58,6 +58,24 @@ describe("repository", () => {
     expect(new Set(related).size).toBe(related.length)
   })
 
+  it("lists other songs by the same producers in date order", () => {
+    const songs = repo.getOtherSongsByProducers("melt")
+    expect(songs.length).toBeGreaterThan(0)
+    expect(songs.map((s) => s.id)).not.toContain("melt")
+    songs.forEach((s) => expect(s.producerIds).toContain("ryo"))
+    const dates = songs.map((s) => s.date)
+    expect(dates).toEqual([...dates].sort())
+  })
+
+  it("returns chronologically adjacent songs", () => {
+    const all = repo.getSongs()
+    const { prev, next } = repo.getAdjacentSongs(all[1].id)
+    expect(prev?.id).toBe(all[0].id)
+    expect(next?.id).toBe(all[2].id)
+    expect(repo.getAdjacentSongs(all[0].id).prev).toBeUndefined()
+    expect(repo.getAdjacentSongs(all.at(-1)!.id).next).toBeUndefined()
+  })
+
   it("makes producer relations bidirectional", () => {
     const r = createRepository({
       ...dataset,
