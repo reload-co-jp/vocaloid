@@ -3231,5 +3231,538 @@
     "description": "shr による鏡音レンの楽曲。「青春」「昔日」に続いて発表された、レトロな雰囲気をまとった一曲。",
     "relatedSongIds": [],
     "featured": false
+  },
+  {
+    "id": "triple-baka",
+    "title": "驫麤～とりぷるばか～",
+    "producerIds": ["lamaze-p"],
+    "date": "2008-07-13",
+    "voicebanks": ["初音ミク", "重音テト"],
+    "genres": ["電波ソング", "ネタ曲"],
+    "description": "ラマーズPによる初音ミクの楽曲。サブコーラスに UTAU の重音テト、電子音パートに亞北ネルを配した3人の「ばか」によるPV仕立ての一曲で、作者はクリエイターへの応援歌と紹介した。",
+    "relatedSongIds": ["poppippo"],
+    "featured": false,
+    "quote": {
+      "text": "馬鹿と天才は紙一重、神様だって普通の人間かもしれない。底辺でも頂点になれる、そんなクリエイターの応援歌。",
+      "videoId": "sm3945173"
+    }
+  },
+  {
+    "id": "yokkora",
+    "title": "よっこらせっくす",
+    "producerIds": ["agoaniki"],
+    "date": "2008-09-29",
+    "voicebanks": ["鏡音リン", "鏡音レン", "初音ミク"],
+    "genres": ["ポップ", "ネタ曲"],
+    "description": "アゴアニキによる鏡音リン・レンと初音ミクの楽曲（メインボーカルはリン）。きわどいタイトルとは裏腹に、東京へ引っ越す友人を笑顔で送り出す旅立ちの歌。カラオケでは「よっこらせ(笑)」のタイトルで配信されている。",
+    "relatedSongIds": ["double-lariat"],
+    "featured": false,
+    "explicit": true,
+    "quote": {
+      "text": "東京に引っ越す友人を、馬鹿騒ぎしながら笑顔で送りたいという気持ちを込めて作った旅立ちの曲です。",
+      "videoId": "sm4778814"
+    }
+  },
+  {
+    "id": "shineba-iinoni",
+    "title": "しねばいいのに",
+    "producerIds": ["dbu"],
+    "date": "2009-01-16",
+    "voicebanks": ["KAITO"],
+    "genres": ["ポップ", "ネタ曲"],
+    "description": "dBu（どぶウサギ）による KAITO の楽曲。「しねばいいのに」というフレーズを繰り返す過激なタイトルの曲だが、作者は投稿者コメントで冗談めかして殺意を否定している。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "さついはない。ただ、しねばいいとおもう。",
+      "videoId": "sm5858956"
+    }
+  },
+  {
+    "id": "yamiiro-alice",
+    "title": "闇色アリス",
+    "producerIds": ["samfree"],
+    "date": "2009-02-20",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "Samfree による初音ミクの楽曲。「不思議の国のアリス」を思わせるダークな世界観の一曲で、イラストは田村ヒロ。コンピレーションアルバム「Festiva!」に収録された。",
+    "relatedSongIds": ["luka-luka"],
+    "featured": false
+  },
+  {
+    "id": "high-sense-nonsense",
+    "title": "ハイセンスナンセンス",
+    "producerIds": ["moru-p"],
+    "date": "2009-04-19",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "電波ソング"],
+    "description": "盛るP（園山モル）による初音ミクの楽曲。独特の音づかいと中毒性のある展開で知られ、リミックスや派生PVも多く作られた。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "tokiwasurebito",
+    "title": "時忘人",
+    "producerIds": ["hinayukki"],
+    "date": "2009-04-27",
+    "voicebanks": ["KAITO"],
+    "genres": ["バラード", "民族調"],
+    "description": "hinayukki による KAITO の楽曲。読みは「ときわすれびと」。KAITO 単体で高音まで歌わせた民族調の哀愁あるバラード。",
+    "relatedSongIds": ["bangarashi"],
+    "featured": false,
+    "quote": {
+      "text": "「ときわすれびと」と読みます。",
+      "videoId": "sm6875060"
+    }
+  },
+  {
+    "id": "ohimesama-denshion",
+    "title": "お姫様は電子音で眠る",
+    "producerIds": ["hachi"],
+    "date": "2009-05-20",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "ロック"],
+    "description": "ハチが DAW と初音ミクを使って初めて作った楽曲。「雨降る街にて風船は悪魔と踊る」の後日譚として描かれ、のちの「結ンデ開イテ羅刹ト骸」などへ続く活動の出発点となった。",
+    "relatedSongIds": ["musunde-hiraite"],
+    "featured": false,
+    "quote": {
+      "text": "DAW＆ミク処女作です。",
+      "videoId": "sm7095753"
+    }
+  },
+  {
+    "id": "moonlit-bear",
+    "title": "moonlit bear",
+    "producerIds": ["mothy"],
+    "date": "2009-06-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["物語音楽"],
+    "description": "mothy（悪ノP）による初音ミクの物語曲。童謡「森のくまさん」を思わせる「ある日森の中クマさんに出会ったお話」を、狂気をはらんだ世界観で描く。「七つの大罪」シリーズ関連曲。",
+    "relatedSongIds": ["aku-no-musume", "conchita"],
+    "featured": false,
+    "quote": {
+      "text": "ある日森の中クマさんに出会ったお話。",
+      "videoId": "sm7415020"
+    }
+  },
+  {
+    "id": "koi-wa-kitto",
+    "title": "恋はきっと急上昇☆",
+    "producerIds": ["noboru"],
+    "date": "2009-06-26",
+    "voicebanks": ["GUMI"],
+    "genres": ["ポップ"],
+    "description": "のぼる↑による初めての GUMI 曲で、Megpoid 発売直後に投稿されたアイドルポップ。作者いわく「デスメタルを作っていたら、何故かアイドルポップが出来上がりました」。",
+    "relatedSongIds": ["megumegu-fire"],
+    "featured": false,
+    "quote": {
+      "text": "デスメタルを作っていたら、何故かアイドルポップが出来上がりました。",
+      "videoId": "sm7456991"
+    }
+  },
+  {
+    "id": "paranoid-doll",
+    "title": "Paranoid Doll",
+    "producerIds": ["natsu-p"],
+    "date": "2009-07-22",
+    "voicebanks": ["神威がくぽ"],
+    "genres": ["ロック"],
+    "description": "natsuP（SCL Project）による神威がくぽの和風サイバーロック。調声は黒糖ポッキーPとのコラボで、がくっぽいどコンテストの参加曲として制作された。",
+    "relatedSongIds": ["imitation-black", "dancing-samurai"],
+    "featured": false,
+    "quote": {
+      "text": "今回は黒糖ポッキーPとコラボ！和風サイバーロックちっくに。",
+      "videoId": "sm7706816"
+    }
+  },
+  {
+    "id": "kodoku-no-hate",
+    "title": "孤独の果て",
+    "producerIds": ["hikari"],
+    "date": "2009-08-09",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ロック"],
+    "description": "hikari による鏡音リンのロック曲。ねぎしおが手がけたPVとともに公開された。",
+    "relatedSongIds": ["roshin-yuukai"],
+    "featured": false,
+    "quote": {
+      "text": "夏はロックだよねという事で毎回ロックですがこれもロックです、ロクでもねえ。",
+      "videoId": "sm7882150"
+    }
+  },
+  {
+    "id": "puzzle",
+    "title": "パズル",
+    "producerIds": ["kuwagata-p"],
+    "date": "2009-09-05",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "クワガタPによる初音ミクのピアノバラード。動画はりょーのが手がけた。",
+    "relatedSongIds": ["interviewer"],
+    "featured": false,
+    "quote": {
+      "text": "今回はピアノ使ってみました！",
+      "videoId": "sm8139134"
+    }
+  },
+  {
+    "id": "kimi-ijou-boku-miman",
+    "title": "キミ以上、ボク未満。",
+    "producerIds": ["deco27"],
+    "date": "2009-09-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "ロック"],
+    "description": "DECO*27 による初音ミクの楽曲。イラストはりょーのが担当した。「愛言葉」「罪と罰」と同じ2009年に発表されたミリオン曲の一つ。",
+    "relatedSongIds": ["tsumi-to-batsu", "aikotoba"],
+    "featured": false
+  },
+  {
+    "id": "bye-baby-sayonara",
+    "title": "バイビーベイビーサヨウナラ",
+    "producerIds": ["saib"],
+    "date": "2009-09-28",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "saiB による初音ミクのロック曲。グランジ色のあるバンドサウンドで人気を集めた。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "starduster",
+    "title": "Starduster",
+    "producerIds": ["jimmythumb-p"],
+    "date": "2009-10-17",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード", "ポップ"],
+    "description": "ジミーサムPによる初音ミクの楽曲。さゆ吉のイラスト「ねこと宇宙」をモチーフにした星のうたで、「EXIT TUNES PRESENTS Supernova」に収録された。",
+    "relatedSongIds": ["no-logic", "calc"],
+    "featured": false,
+    "quote": {
+      "text": "さゆ吉さんのイラスト「ねこと宇宙」をモチーフに作りました。",
+      "videoId": "sm8541371"
+    }
+  },
+  {
+    "id": "campanella",
+    "title": "カムパネルラ",
+    "producerIds": ["sasakure-uk"],
+    "date": "2009-10-28",
+    "voicebanks": ["GUMI"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "sasakure.UK による GUMI の楽曲。作者の好きな作品の世界観をもとに再構築した、届かない想いを届けに行く物語。",
+    "relatedSongIds": ["wanderlast", "lost-en-found"],
+    "featured": false,
+    "quote": {
+      "text": "届かぬ想いを届けに行くお話。",
+      "videoId": "sm8639738"
+    }
+  },
+  {
+    "id": "scissorhands",
+    "title": "シザーハンズ",
+    "producerIds": ["nem"],
+    "date": "2009-11-24",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "Nem による初音ミクの楽曲。タイトルと着想はティム・バートン監督の映画「シザーハンズ」からだが、歌詞は映画の内容とは無関係。",
+    "relatedSongIds": ["aa-subarashiki-nyansei"],
+    "featured": false,
+    "quote": {
+      "text": "※歌詞は映画の内容とは無関係です。",
+      "videoId": "sm8901412"
+    }
+  },
+  {
+    "id": "tsumiki-no-ningyou",
+    "title": "積み木の人形",
+    "producerIds": ["wowaka"],
+    "date": "2009-12-02",
+    "voicebanks": ["初音ミク", "GUMI"],
+    "genres": ["ロック"],
+    "description": "wowaka が「裏表ラバーズ」「ずれていく」に続いて発表した楽曲。アルバム「アンハッピーリフレイン」に収録された。",
+    "relatedSongIds": ["zureteiku", "ura-omote-lovers"],
+    "featured": false
+  },
+  {
+    "id": "koibito-no-rangge",
+    "title": "恋人のランジェ",
+    "producerIds": ["hachi"],
+    "date": "2009-12-19",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "物語音楽"],
+    "description": "ハチによる初音ミクの楽曲。ある日突然現れた「Rangge Poppel」と名乗る少女を描く物語曲で、変拍子を交えたサウンドとハチ自作のアニメーションPVが特徴。",
+    "relatedSongIds": ["mrs-pumpkin", "clock-lock-works"],
+    "featured": false,
+    "quote": {
+      "text": "彼女は自らを「Rangge Poppel」と呼んだ。",
+      "videoId": "sm9129998"
+    }
+  },
+  {
+    "id": "kimi-no-taion",
+    "title": "君の体温",
+    "producerIds": ["kuwagata-p"],
+    "date": "2009-12-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "クワガタPによる初音ミクのバラード。クリスマスに投稿された切ない恋の歌で、作者自ら「とっても女々しい曲」と称した。",
+    "relatedSongIds": ["puzzle"],
+    "featured": false,
+    "quote": {
+      "text": "クリスマスだというのにとっても女々しい曲です。",
+      "videoId": "sm9189786"
+    }
+  },
+  {
+    "id": "unfragment",
+    "title": "Unfragment",
+    "producerIds": ["hanasoumen-p"],
+    "date": "2009-12-26",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "鼻そうめんP（かんざきひろ）による初音ミクのトランス曲。ミクトランスの代表的な作り手の一人による楽曲。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "marionette-syndrome",
+    "title": "マリオネットシンドローム",
+    "producerIds": ["scop"],
+    "date": "2009-12-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "バラード"],
+    "description": "すこっぷによる初音ミクの楽曲。自分の意思では動けない病気の女の子を描く。間奏のギターソロはクワガタPが弾いた。",
+    "relatedSongIds": ["yubikiri", "kimi-no-taion"],
+    "featured": false,
+    "quote": {
+      "text": "自分の意思では動けない病気の女の子。",
+      "videoId": "sm9241207"
+    }
+  },
+  {
+    "id": "kurumi-ponchio",
+    "title": "くるみ☆ぽんちお",
+    "producerIds": ["madako"],
+    "date": "2009-11-02",
+    "voicebanks": ["初音ミク"],
+    "genres": ["電波ソング", "ネタ曲"],
+    "description": "まだ仔による初音ミクの電波ソング。性的なダブルミーニングを含む歌詞で知られ、作者は「牛乳のこと」だと言い張っている。カラオケ配信やCD収録もされた。",
+    "relatedSongIds": ["nugeba-ii"],
+    "featured": false,
+    "explicit": true,
+    "quote": {
+      "text": "いいか、これは牛乳のことだからな！",
+      "videoId": "sm8686165"
+    }
+  },
+  {
+    "id": "nugeba-ii",
+    "title": "脱げばいいってモンじゃない！",
+    "producerIds": ["deadball-p"],
+    "date": "2009-10-16",
+    "voicebanks": ["初音ミク"],
+    "genres": ["電波ソング", "ネタ曲"],
+    "description": "デッドボールPの「初音ミクのちょっとアレな曲」シリーズ第14作。ミクに罵倒されたい欲望を歌った下ネタ寄りのコミカルな曲で、「EXIT TUNES PRESENTS Supernova」に収録された。",
+    "relatedSongIds": ["kurumi-ponchio"],
+    "featured": false,
+    "explicit": true,
+    "quote": {
+      "text": "ミクちゃんに罵倒されたい欲望を歌詞にしてたつもりが、いつの間にか砂糖吐いてました。",
+      "videoId": "sm8532252"
+    }
+  },
+  {
+    "id": "sweet-devil",
+    "title": "Sweet Devil",
+    "producerIds": ["hachioji-p"],
+    "date": "2010-02-14",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "八王子Pによる初音ミクのバレンタインソング。作詞は q*Left。エレクトロポップを得意とする八王子Pの代表曲の一つ。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "今回はバレンタインに合わせて作ってみました。",
+      "videoId": "sm9711503"
+    }
+  },
+  {
+    "id": "shinitagari",
+    "title": "死にたがり",
+    "producerIds": ["nashimoto-p"],
+    "date": "2010-02-23",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "梨本ういが作詞・作曲・動画を手がけた初音ミクの楽曲。「ペテン師が笑う頃に」から約1年後に発表された。",
+    "relatedSongIds": ["petenshi-ga-warau-koro-ni"],
+    "featured": false,
+    "quote": {
+      "text": "恐縮です。一年経ちました。",
+      "videoId": "sm9809880"
+    }
+  },
+  {
+    "id": "guilty-verse",
+    "title": "Guilty Verse",
+    "producerIds": ["peperon-p"],
+    "date": "2010-03-15",
+    "voicebanks": ["氷山キヨテル"],
+    "genres": ["ロック"],
+    "description": "ぺぺろんPによる氷山キヨテルの楽曲。「真実」をテーマにしたロック調の曲で、終盤のシャウトが話題となった。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "「真実」をテーマにしたロック風味の曲です。",
+      "videoId": "sm10037227"
+    }
+  },
+  {
+    "id": "hayabusa",
+    "title": "はやぶさ",
+    "producerIds": ["xenon-p"],
+    "date": "2010-03-28",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "キセノンP（SHO）による初音ミクのメタル調ロック。小惑星探査機「はやぶさ」の地球帰還が確実になったことを記念して作られ、長い旅を終える探査機を「おかえり」と迎える歌。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "長い長い旅を終えて、間もなく地球に戻り役目を終える「はやぶさ」を、「おかえり」と暖かく迎えようではありませんか。",
+      "videoId": "sm10187442"
+    }
+  },
+  {
+    "id": "kutabare-pta",
+    "title": "くたばれPTA",
+    "producerIds": ["nashimoto-p"],
+    "date": "2010-05-26",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ネタ曲"],
+    "description": "梨本ういによる初音ミクのロック曲。PTA を挑発するような過激なタイトルの社会風刺曲で、作者は「軽いジョーク」と断っている。",
+    "relatedSongIds": ["shinitagari"],
+    "featured": false,
+    "quote": {
+      "text": "PTAさんごめんなさい、軽いジョークです。",
+      "videoId": "sm10851396"
+    }
+  },
+  {
+    "id": "just-a-game",
+    "title": "Just a game",
+    "producerIds": ["takamatt"],
+    "date": "2010-06-03",
+    "voicebanks": ["GUMI"],
+    "genres": ["レゲエ"],
+    "description": "takamatt による GUMI のレゲエ曲。ボーカロイドでは珍しいレゲエを取り入れた楽曲として人気を集めた。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "shindafuri",
+    "title": "家に帰ると妻が必ず死んだふりをしています。",
+    "producerIds": ["hobonichi-p"],
+    "date": "2010-07-23",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "ロック"],
+    "description": "ほぼ日Pによる初音ミクの楽曲。Yahoo!知恵袋に投稿された同名の質問から着想を得た。のちに同じ質問をもとにした書籍や映画も作られている。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "Yahoo!知恵袋の「家に帰ると妻が必ず死んだふりをしています。」にインスパイアされました。",
+      "videoId": "sm11480547"
+    }
+  },
+  {
+    "id": "aitai",
+    "title": "会いたい",
+    "producerIds": ["signal-p"],
+    "date": "2010-08-11",
+    "voicebanks": ["GUMI"],
+    "genres": ["バラード"],
+    "description": "シグナルP（Dios）作曲、Deadman 作詞による GUMI のバラード。誰かに無性に会いたくなる気持ちを歌う。イラスト・動画はたま。",
+    "relatedSongIds": ["cendrillon"],
+    "featured": false,
+    "quote": {
+      "text": "誰だって無性に会いたくなる時ってあるよね。",
+      "videoId": "sm11713594"
+    }
+  },
+  {
+    "id": "doubutsu-uranai",
+    "title": "どうぶつ占い",
+    "producerIds": ["scop"],
+    "date": "2010-08-11",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "すこっぷによる初音ミクの楽曲。どうぶつ占いを題材にした不器用な恋の歌。",
+    "relatedSongIds": ["yubikiri", "marionette-syndrome"],
+    "featured": false,
+    "quote": {
+      "text": "不器用な恋の歌。",
+      "videoId": "sm11714132"
+    }
+  },
+  {
+    "id": "rosetta",
+    "title": "ロゼッタ",
+    "producerIds": ["monaca-factory"],
+    "date": "2010-09-02",
+    "voicebanks": ["GUMI"],
+    "genres": ["ポップ", "ロック"],
+    "description": "monaca:factory（10日P）による GUMI の楽曲。絵と動画は hie が手がけた。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "hannya-shingyou-pop",
+    "title": "般若心経ポップ",
+    "producerIds": ["onyu-p"],
+    "date": "2010-09-03",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "ネタ曲"],
+    "description": "おにゅうPが般若心経を初音ミクに歌わせたポップアレンジ。オフボーカル音源が公開され、多くのPによる派生アレンジが生まれた。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "error-niki",
+    "title": "-ERROR",
+    "producerIds": ["niki"],
+    "date": "2010-09-13",
+    "voicebanks": ["Lily"],
+    "genres": ["ロック"],
+    "description": "niki による Lily のロック曲。Lily の力強い歌声を活かした楽曲として人気を集めた。",
+    "relatedSongIds": ["wave"],
+    "featured": false,
+    "quote": {
+      "text": "いろいろ壊れてます。",
+      "videoId": "sm12099561"
+    }
+  },
+  {
+    "id": "kurikaeshi-hitotsubu",
+    "title": "繰り返し一粒",
+    "producerIds": ["nekomushi"],
+    "date": "2010-10-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "猫虫による初音ミクの楽曲。「消耗品扱い」をキーワードにした切ない曲で、のちに鏡音リン版も投稿された。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "消耗品扱い───。",
+      "videoId": "sm12589203"
+    }
+  },
+  {
+    "id": "sainou-sampler",
+    "title": "サイノウサンプラー",
+    "producerIds": ["koyori"],
+    "date": "2010-11-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "koyori（電ポルP）による初音ミクのロック曲。作者の14作目で、コンピレーションCD「VOCALO APPEND」に収録された。",
+    "relatedSongIds": ["hitorinbo-envy"],
+    "featured": false
   }
 ]

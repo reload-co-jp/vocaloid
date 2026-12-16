@@ -698,5 +698,110 @@
     "profile": "「愛惜ヒエラルキ」の作者。鏡音リン・レンを用いた楽曲を発表している。",
     "activeFrom": 2010,
     "relatedProducerIds": []
+  },
+  {
+    "id": "dbu",
+    "name": "dBu（どぶウサギ）",
+    "profile": "「しねばいいのに」の作者。KAITO を用いたユーモラスな楽曲で知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "moru-p",
+    "name": "盛るP（園山モル）",
+    "profile": "「ハイセンスナンセンス」の作者。独特の音づかいの電子音楽で知られる。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "hikari",
+    "name": "hikari",
+    "profile": "「孤独の果て」の作者。鏡音リンを用いたロック曲で知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "saib",
+    "name": "saiB",
+    "profile": "「バイビーベイビーサヨウナラ」の作者。グランジ色のあるロック曲で知られる。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "hanasoumen-p",
+    "name": "鼻そうめんP（かんざきひろ）",
+    "profile": "「Unfragment」の作者。初音ミクを用いたトランス、いわゆるミクトランスの代表的な作り手の一人。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "madako",
+    "name": "まだ仔",
+    "profile": "「くるみ☆ぽんちお」の作者。ダブルミーニングを効かせた電波ソングで知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": ["deadball-p"]
+  },
+  {
+    "id": "deadball-p",
+    "name": "デッドボールP",
+    "profile": "「初音ミクのちょっとアレな曲」シリーズの作者。下ネタを交えたコミカルな楽曲で知られる。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "hachioji-p",
+    "name": "八王子P",
+    "profile": "「Sweet Devil」の作者。初音ミクを用いたエレクトロポップで知られる。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "peperon-p",
+    "name": "ぺぺろんP",
+    "profile": "「Guilty Verse」の作者。初音ミク発売直後から活動し、氷山キヨテルによるロック曲で知られる。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "xenon-p",
+    "name": "キセノンP（SHO）",
+    "profile": "「はやぶさ」の作者。メタル色の強いロック曲で知られる。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "takamatt",
+    "name": "takamatt",
+    "profile": "「Just a game」の作者。レゲエを取り入れた楽曲で知られる。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "hobonichi-p",
+    "name": "ほぼ日P",
+    "profile": "「家に帰ると妻が必ず死んだふりをしています。」の作者。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "monaca-factory",
+    "name": "monaca:factory（10日P）",
+    "profile": "「ロゼッタ」の作者。GUMI や初音ミクを用いたポップな楽曲で知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "onyu-p",
+    "name": "おにゅうP",
+    "profile": "「般若心経ポップ」の作者。般若心経を初音ミクに歌わせたアレンジで知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "nekomushi",
+    "name": "猫虫",
+    "profile": "「繰り返し一粒」の作者。切ない楽曲で知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
   }
 ]
