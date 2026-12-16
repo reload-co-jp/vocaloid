@@ -1,4 +1,5 @@
 import { absoluteUrl, itemListJsonLd, pageMetadata } from "@/lib/seo"
+import { InArticleAd } from "@/components/in-article-ad"
 import { JsonLd } from "@/components/json-ld"
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
@@ -72,6 +73,8 @@ const Page = async ({ params }: Props) => {
         <p className="muted">活動開始：{producer.activeFrom}年ごろ</p>
         <p className="lead">{producer.profile}</p>
       </header>
+
+      <InArticleAd />
 
       <Section en="SONGS" title="代表楽曲" id="songs">
         <SongGrid songs={songs} />

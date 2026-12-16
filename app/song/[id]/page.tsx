@@ -1,4 +1,5 @@
 import { JsonLd } from "@/components/json-ld"
+import { InArticleAd } from "@/components/in-article-ad"
 import { absoluteUrl, pageMetadata, videoJsonLd } from "@/lib/seo"
 import type { Metadata } from "next"
 import Link from "next/link"
@@ -235,6 +236,8 @@ const Page = async ({ params }: Props) => {
           </div>
         </div>
       </Section>
+
+      <InArticleAd />
 
       {events.length > 0 && (
         <Section en="EVENTS" title="関連する出来事" id="events">
