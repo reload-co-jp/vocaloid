@@ -80,6 +80,27 @@ describe("JSON-LD", () => {
     })
   })
 
+  it("uses the recorded thumbnail URL for newer niconico videos", () => {
+    expect(
+      videoJsonLd(
+        {
+          id: "sm45739389",
+          songId: "x",
+          platform: "niconico",
+          videoId: "sm45739389",
+          kind: "original",
+          label: "オリジナル投稿",
+          thumbnailUrl:
+            "https://nicovideo.cdn.nimg.jp/thumbnails/45739389/45739389.91150782.M",
+        },
+        "X"
+      )
+    ).toMatchObject({
+      thumbnailUrl:
+        "https://nicovideo.cdn.nimg.jp/thumbnails/45739389/45739389.91150782.M",
+    })
+  })
+
   it("omits uploadDate when only year or month is known", () => {
     const video = videoJsonLd(
       {
