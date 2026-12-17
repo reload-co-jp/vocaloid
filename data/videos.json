@@ -8724,5 +8724,419 @@
     "kind": "alternate",
     "label": "Reloaded",
     "publishedAt": "2021-10-08"
+  },
+  {
+    "id": "sm41606052",
+    "songId": "devil-janaimon",
+    "platform": "niconico",
+    "videoId": "sm41606052",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-01-13"
+  },
+  {
+    "id": "sm41654802",
+    "songId": "eureka-replica",
+    "platform": "niconico",
+    "videoId": "sm41654802",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-01-15"
+  },
+  {
+    "id": "sm41770519",
+    "songId": "hana-ni-kaze",
+    "platform": "niconico",
+    "videoId": "sm41770519",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-02-10"
+  },
+  {
+    "id": "sm41803605",
+    "songId": "tokumei-m",
+    "platform": "niconico",
+    "videoId": "sm41803605",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-02-17"
+  },
+  {
+    "id": "sm41865417",
+    "songId": "suishitai-wa-koi-shitai",
+    "platform": "niconico",
+    "videoId": "sm41865417",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-03-04"
+  },
+  {
+    "id": "sm41926207",
+    "songId": "kyoufuu-all-back",
+    "platform": "niconico",
+    "videoId": "sm41926207",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-03-15"
+  },
+  {
+    "id": "sm41943266",
+    "songId": "shinjinrui",
+    "platform": "niconico",
+    "videoId": "sm41943266",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-03-19"
+  },
+  {
+    "id": "sm41951611",
+    "songId": "issen-kounen",
+    "platform": "niconico",
+    "videoId": "sm41951611",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-03-19"
+  },
+  {
+    "id": "sm42016095",
+    "songId": "shinkai-riei",
+    "platform": "niconico",
+    "videoId": "sm42016095",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-04-07"
+  },
+  {
+    "id": "sm42047041",
+    "songId": "zamza",
+    "platform": "niconico",
+    "videoId": "sm42047041",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-04-07"
+  },
+  {
+    "id": "sm42118418",
+    "songId": "requiem-kanaria",
+    "platform": "niconico",
+    "videoId": "sm42118418",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-04-22"
+  },
+  {
+    "id": "sm42224358",
+    "songId": "rabbit-hole",
+    "platform": "niconico",
+    "videoId": "sm42224358",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-05-19"
+  },
+  {
+    "id": "sm42292205",
+    "songId": "momoiro-no-kagi",
+    "platform": "niconico",
+    "videoId": "sm42292205",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-05-31"
+  },
+  {
+    "id": "sm42419098",
+    "songId": "hero-ayase",
+    "platform": "niconico",
+    "videoId": "sm42419098",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-06-30"
+  },
+  {
+    "id": "sm42540632",
+    "songId": "aishite-ita-noni",
+    "platform": "niconico",
+    "videoId": "sm42540632",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-07-28"
+  },
+  {
+    "id": "sm42445494",
+    "songId": "ai-no-uta-daibakuhasin",
+    "platform": "niconico",
+    "videoId": "sm42445494",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-08-05"
+  },
+  {
+    "id": "sm42576236",
+    "songId": "relayouter",
+    "platform": "niconico",
+    "videoId": "sm42576236",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-08-05"
+  },
+  {
+    "id": "sm42646085",
+    "songId": "realize-hiiragi",
+    "platform": "niconico",
+    "videoId": "sm42646085",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-08-19"
+  },
+  {
+    "id": "sm42682989",
+    "songId": "konton-boogie",
+    "platform": "niconico",
+    "videoId": "sm42682989",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-08-30"
+  },
+  {
+    "id": "sm42833438",
+    "songId": "neo-jin",
+    "platform": "niconico",
+    "videoId": "sm42833438",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-10-01"
+  },
+  {
+    "id": "sm42983761",
+    "songId": "noda",
+    "platform": "niconico",
+    "videoId": "sm42983761",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-11-06"
+  },
+  {
+    "id": "sm42994083",
+    "songId": "hug-mimi",
+    "platform": "niconico",
+    "videoId": "sm42994083",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-11-07"
+  },
+  {
+    "id": "sm43084181",
+    "songId": "voltekker",
+    "platform": "niconico",
+    "videoId": "sm43084181",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-12-01"
+  },
+  {
+    "id": "sm43166484",
+    "songId": "juvenile-jin",
+    "platform": "niconico",
+    "videoId": "sm43166484",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-12-22"
+  },
+  {
+    "id": "sm43394007",
+    "songId": "laplace-chocolat",
+    "platform": "niconico",
+    "videoId": "sm43394007",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-02-14"
+  },
+  {
+    "id": "sm43416549",
+    "songId": "koroshichatta",
+    "platform": "niconico",
+    "videoId": "sm43416549",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-02-23"
+  },
+  {
+    "id": "sm43425346",
+    "songId": "wakaremichi",
+    "platform": "niconico",
+    "videoId": "sm43425346",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-02-23"
+  },
+  {
+    "id": "sm43461213",
+    "songId": "meromeroid",
+    "platform": "niconico",
+    "videoId": "sm43461213",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-03-03"
+  },
+  {
+    "id": "sm43563374",
+    "songId": "binomi",
+    "platform": "niconico",
+    "videoId": "sm43563374",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-03-23"
+  },
+  {
+    "id": "sm43708803",
+    "songId": "mesmerizer",
+    "platform": "niconico",
+    "videoId": "sm43708803",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-04-27"
+  },
+  {
+    "id": "sm44172719",
+    "songId": "summering-jin",
+    "platform": "niconico",
+    "videoId": "sm44172719",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-10-03"
+  },
+  {
+    "id": "sm44233925",
+    "songId": "bake-no-hana",
+    "platform": "niconico",
+    "videoId": "sm44233925",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-10-20"
+  },
+  {
+    "id": "sm44267219",
+    "songId": "obsomeat",
+    "platform": "niconico",
+    "videoId": "sm44267219",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-11-08"
+  },
+  {
+    "id": "sm44317852",
+    "songId": "monitoring-deco",
+    "platform": "niconico",
+    "videoId": "sm44317852",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-11-22"
+  },
+  {
+    "id": "sm44397533",
+    "songId": "mimukauwa-nice-try",
+    "platform": "niconico",
+    "videoId": "sm44397533",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-12-06"
+  },
+  {
+    "id": "sm44469704",
+    "songId": "candy-cookie-chocolate",
+    "platform": "niconico",
+    "videoId": "sm44469704",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-12-27"
+  },
+  {
+    "id": "sm44664536",
+    "songId": "blue-back-jin",
+    "platform": "niconico",
+    "videoId": "sm44664536",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2025-02-19"
+  },
+  {
+    "id": "sm44661043",
+    "songId": "telepathy-deco",
+    "platform": "niconico",
+    "videoId": "sm44661043",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2025-02-21"
+  },
+  {
+    "id": "sm44681832",
+    "songId": "kaben-onsei",
+    "platform": "niconico",
+    "videoId": "sm44681832",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2025-02-22"
+  },
+  {
+    "id": "sm44759275",
+    "songId": "daidaidaidaidaikirai",
+    "platform": "niconico",
+    "videoId": "sm44759275",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2025-03-15"
+  },
+  {
+    "id": "sm45162338",
+    "songId": "abelia-aliey",
+    "platform": "niconico",
+    "videoId": "sm45162338",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2025-07-07"
+  },
+  {
+    "id": "sm45176104",
+    "songId": "cherry-pop",
+    "platform": "niconico",
+    "videoId": "sm45176104",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2025-07-25"
+  },
+  {
+    "id": "sm45241713",
+    "songId": "imasugu-rinne",
+    "platform": "niconico",
+    "videoId": "sm45241713",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2025-08-01"
+  },
+  {
+    "id": "sm45739389",
+    "songId": "loop-the-room",
+    "platform": "niconico",
+    "videoId": "sm45739389",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2025-12-18"
+  },
+  {
+    "id": "sm44158937",
+    "songId": "donut-hole",
+    "platform": "niconico",
+    "videoId": "sm44158937",
+    "kind": "alternate",
+    "label": "2024",
+    "publishedAt": "2024-09-30"
+  },
+  {
+    "id": "sm45353732",
+    "songId": "monitoring-deco",
+    "platform": "niconico",
+    "videoId": "sm45353732",
+    "kind": "alternate",
+    "label": "Best Friend Remix",
+    "publishedAt": "2025-09-05"
   }
 ]

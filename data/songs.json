@@ -11195,5 +11195,537 @@
     "description": "れるりりによる初音ミクの楽曲。「プロジェクトセカイ」に収録された。",
     "relatedSongIds": ["yami-tai-girl"],
     "featured": false
+  },
+  {
+    "id": "devil-janaimon",
+    "title": "デビルじゃないもん",
+    "producerIds": ["deco27", "pinocchio-p"],
+    "date": "2023-01-13",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "DECO*27 とピノキオピーの共作による初音ミクの楽曲。作詞作曲を二人で手がけ、イラストもピノキオピーとおむたつが担当した。",
+    "relatedSongIds": ["vampire-deco", "kami-ppoi-na"],
+    "featured": false
+  },
+  {
+    "id": "eureka-replica",
+    "title": "エウレカレプリカ",
+    "producerIds": ["yugica"],
+    "date": "2023-01-15",
+    "voicebanks": ["鳴花ミコト"],
+    "genres": ["ロック"],
+    "description": "ユギカ による鳴花ミコトの楽曲。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "hana-ni-kaze",
+    "title": "花に風",
+    "producerIds": ["balloon"],
+    "date": "2023-02-10",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "バルーン による初音ミクの楽曲。「初音ミク×ソニーストア 360 Reality Audio」のイメージソングとして書き下ろされ、動画はアボガド6が手がけた。",
+    "relatedSongIds": ["mizan"],
+    "featured": false
+  },
+  {
+    "id": "tokumei-m",
+    "title": "匿名M",
+    "producerIds": ["pinocchio-p"],
+    "date": "2023-02-17",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "ピノキオピー による楽曲。初音ミクと ARuFa が歌唱し、匿名性をテーマに描く。",
+    "relatedSongIds": ["kami-ppoi-na"],
+    "featured": false,
+    "quote": {
+      "text": "特定しないでね。",
+      "videoId": "sm41803605"
+    }
+  },
+  {
+    "id": "suishitai-wa-koi-shitai",
+    "title": "水死体は恋したい",
+    "producerIds": ["lonepi"],
+    "date": "2023-03-04",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "LonePi による初音ミクの楽曲。音楽・絵・動画をすべて LonePi が手がけた。",
+    "relatedSongIds": ["hydrangea-lonepi"],
+    "featured": false
+  },
+  {
+    "id": "kyoufuu-all-back",
+    "title": "強風オールバック",
+    "producerIds": ["yukopi"],
+    "date": "2023-03-15",
+    "voicebanks": ["歌愛ユキ"],
+    "genres": ["ポップ"],
+    "description": "ゆこぴ による歌愛ユキの楽曲。強風の日の出来事を軽やかに歌い、小津のアニメーションとともに広く親しまれた。",
+    "relatedSongIds": [],
+    "featured": true,
+    "quote": {
+      "text": "風が強かった時のことです。",
+      "videoId": "sm41926207"
+    }
+  },
+  {
+    "id": "shinjinrui",
+    "title": "新人類",
+    "producerIds": ["marasy", "jin", "kemu"],
+    "date": "2023-03-19",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ロック"],
+    "description": "まらしぃ、じん、堀江晶太（kemu）による鏡音リンの楽曲。ボカコレ2023春に参加し、まらしぃの「アマツキツネ 10th Anniversary」に収録された。",
+    "relatedSongIds": ["amatsukitsune"],
+    "featured": false
+  },
+  {
+    "id": "issen-kounen",
+    "title": "一千光年",
+    "producerIds": ["iyowa"],
+    "date": "2023-03-19",
+    "voicebanks": ["初音ミク", "v flower", "歌愛ユキ", "GUMI", "可不", "VY1"],
+    "genres": ["ポップ"],
+    "description": "いよわ による楽曲。初音ミク、v flower、歌愛ユキ、GUMI、可不、VY1 など多数の歌声合成ソフトが歌唱する。ボカコレ2023春に参加した。",
+    "relatedSongIds": ["pajammy"],
+    "featured": false
+  },
+  {
+    "id": "shinkai-riei",
+    "title": "深海",
+    "producerIds": ["riei"],
+    "date": "2023-04-07",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "Riei による初音ミクの楽曲。",
+    "relatedSongIds": ["shoutai-riei"],
+    "featured": false
+  },
+  {
+    "id": "zamza",
+    "title": "ザムザ",
+    "producerIds": ["teniwoha"],
+    "date": "2023-04-07",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "てにをは による初音ミクの楽曲。『プロジェクトセカイ』の 25時、ナイトコードで。への書き下ろし楽曲のボーカロイド・バージョン。",
+    "relatedSongIds": ["villain-teniwoha"],
+    "featured": false
+  },
+  {
+    "id": "requiem-kanaria",
+    "title": "レクイエム",
+    "producerIds": ["kanaria"],
+    "date": "2023-04-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "Kanaria による初音ミクの楽曲。イラストは LAM が担当した。",
+    "relatedSongIds": ["queen-kanaria"],
+    "featured": false
+  },
+  {
+    "id": "rabbit-hole",
+    "title": "ラビットホール",
+    "producerIds": ["deco27"],
+    "date": "2023-05-19",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "DECO*27 による初音ミクの楽曲。おむたつのイラストによるバニーガール姿のミクが話題となった。",
+    "relatedSongIds": ["vampire-deco"],
+    "featured": false
+  },
+  {
+    "id": "momoiro-no-kagi",
+    "title": "ももいろの鍵",
+    "producerIds": ["iyowa"],
+    "date": "2023-05-31",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "いよわ による初音ミクの楽曲。『プロジェクトセカイ』の MORE MORE JUMP！への書き下ろし楽曲のボーカロイド・バージョン。",
+    "relatedSongIds": ["issen-kounen"],
+    "featured": false
+  },
+  {
+    "id": "hero-ayase",
+    "title": "HERO",
+    "producerIds": ["ayase"],
+    "date": "2023-06-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "Ayase による初音ミクの楽曲。「マジカルミライ 2023」のテーマソング。",
+    "relatedSongIds": ["yuurei-tokyo"],
+    "featured": false
+  },
+  {
+    "id": "aishite-ita-noni",
+    "title": "あいしていたのに",
+    "producerIds": ["maretu"],
+    "date": "2023-07-28",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "MARETU による初音ミクの楽曲。",
+    "relatedSongIds": ["new-darling"],
+    "featured": false
+  },
+  {
+    "id": "ai-no-uta-daibakuhasin",
+    "title": "あいのうた",
+    "producerIds": ["daibakuhasin"],
+    "date": "2023-08-05",
+    "voicebanks": ["初音ミク", "重音テト"],
+    "genres": ["ロック"],
+    "description": "大漠波新 による初音ミクと重音テトの楽曲。ボカコレ2023夏に参加し、「AIに送る」歌として VOCALOID 文化に捧げられた。",
+    "relatedSongIds": ["noda"],
+    "featured": false,
+    "quote": {
+      "text": "VOCALOID文化に捧げます",
+      "videoId": "sm42445494"
+    }
+  },
+  {
+    "id": "relayouter",
+    "title": "リレイアウター",
+    "producerIds": ["inabakumori"],
+    "date": "2023-08-05",
+    "voicebanks": ["歌愛ユキ"],
+    "genres": ["エレクトロ"],
+    "description": "稲葉曇 による歌愛ユキの楽曲。ボカコレ2023夏 TOP100 ランキングで1位を獲得した。",
+    "relatedSongIds": ["lagtrain"],
+    "featured": false
+  },
+  {
+    "id": "realize-hiiragi",
+    "title": "リアライズ",
+    "producerIds": ["hiiragi-magnetite"],
+    "date": "2023-08-19",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "柊マグネタイト による初音ミクの楽曲。C'Na との共作で、『プロジェクトセカイ』の Vivid BAD SQUAD への書き下ろし楽曲のボーカロイド・バージョン。",
+    "relatedSongIds": ["shuuen-touhikou"],
+    "featured": false
+  },
+  {
+    "id": "konton-boogie",
+    "title": "混沌ブギ",
+    "producerIds": ["jon-yakitory"],
+    "date": "2023-08-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "jon-YAKITORY による初音ミクの楽曲。いちまるによる動画とともに大きな反響を呼び、「マジカルミライ 2024」でも披露された。",
+    "relatedSongIds": [],
+    "featured": true
+  },
+  {
+    "id": "neo-jin",
+    "title": "NEO",
+    "producerIds": ["jin"],
+    "date": "2023-10-01",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "じん による初音ミクの楽曲。『プロジェクトセカイ』3周年のアニバーサリーソング。",
+    "relatedSongIds": ["stella-jin"],
+    "featured": false,
+    "quote": {
+      "text": "「初めまして」",
+      "videoId": "sm42833438"
+    }
+  },
+  {
+    "id": "noda",
+    "title": "のだ",
+    "producerIds": ["daibakuhasin"],
+    "date": "2023-11-06",
+    "voicebanks": ["初音ミク", "重音テト", "ずんだもん"],
+    "genres": ["ロック"],
+    "description": "大漠波新 によるずんだもん・初音ミク・重音テトの楽曲。無色透名祭Ⅱに参加した。",
+    "relatedSongIds": ["ai-no-uta-daibakuhasin"],
+    "featured": false
+  },
+  {
+    "id": "hug-mimi",
+    "title": "はぐ",
+    "producerIds": ["mimi"],
+    "date": "2023-11-07",
+    "voicebanks": ["初音ミク", "可不"],
+    "genres": ["ポップ"],
+    "description": "MIMI による初音ミクと可不の楽曲。『プロジェクトセカイ』の MORE MORE JUMP！への書き下ろし楽曲。",
+    "relatedSongIds": ["kuu-ni-naru"],
+    "featured": false
+  },
+  {
+    "id": "voltekker",
+    "title": "ボルテッカー",
+    "producerIds": ["deco27"],
+    "date": "2023-12-01",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "DECO*27 による初音ミクの楽曲。「ポケモン feat. 初音ミク Project VOLTAGE 18 Types/Songs」の一曲。",
+    "relatedSongIds": ["rabbit-hole"],
+    "featured": false
+  },
+  {
+    "id": "juvenile-jin",
+    "title": "JUVENILE",
+    "producerIds": ["jin"],
+    "date": "2023-12-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "じん による初音ミクの楽曲。「ポケモン feat. 初音ミク Project VOLTAGE 18 Types/Songs」の一曲。",
+    "relatedSongIds": ["neo-jin"],
+    "featured": false,
+    "quote": {
+      "text": "「僕らの一生物」",
+      "videoId": "sm43166484"
+    }
+  },
+  {
+    "id": "laplace-chocolat",
+    "title": "ラプラスショコラ",
+    "producerIds": ["kai"],
+    "date": "2024-02-14",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "Kai による初音ミクのバレンタインソング。",
+    "relatedSongIds": ["sayonara-princess"],
+    "featured": false
+  },
+  {
+    "id": "koroshichatta",
+    "title": "ころしちゃった!",
+    "producerIds": ["natsuyama-yotsugi"],
+    "date": "2024-02-23",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ジャズ"],
+    "description": "夏山よつぎ による初音ミクの楽曲。エレクトロスウィング調のサウンドで、ボカコレ2024冬に参加した。動画はアルセチカが手がけた。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "wakaremichi",
+    "title": "わかれみち",
+    "producerIds": ["daibakuhasin"],
+    "date": "2024-02-23",
+    "voicebanks": ["初音ミク", "重音テト"],
+    "genres": ["ロック"],
+    "description": "大漠波新 による楽曲。初音ミク・重音テトのほか、ゲキヤクβ・カゼヒキβが歌唱する。ボカコレ2024冬に参加した。",
+    "relatedSongIds": ["noda"],
+    "featured": false,
+    "quote": {
+      "text": "- また会う日まで -",
+      "videoId": "sm43425346"
+    }
+  },
+  {
+    "id": "meromeroid",
+    "title": "メロメロイド",
+    "producerIds": ["kairiki-bear"],
+    "date": "2024-03-03",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "かいりきベア による初音ミクの楽曲。「ポケモン feat. 初音ミク Project VOLTAGE 18 Types/Songs」の一曲。",
+    "relatedSongIds": ["darling-dance"],
+    "featured": false,
+    "quote": {
+      "text": "「愛シテ…ル？」",
+      "videoId": "sm43461213"
+    }
+  },
+  {
+    "id": "binomi",
+    "title": "ビノミ",
+    "producerIds": ["maretu"],
+    "date": "2024-03-23",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "MARETU による初音ミクの楽曲。",
+    "relatedSongIds": ["aishite-ita-noni"],
+    "featured": false
+  },
+  {
+    "id": "mesmerizer",
+    "title": "メズマライザー",
+    "producerIds": ["satsuki-32ki"],
+    "date": "2024-04-27",
+    "voicebanks": ["初音ミク", "重音テト"],
+    "genres": ["ロック"],
+    "description": "サツキ による初音ミクと重音テトSVの楽曲。channel による動画とともに爆発的なヒットとなり、ニコニコ動画で1000万再生を超えた。",
+    "relatedSongIds": ["obsomeat"],
+    "featured": true
+  },
+  {
+    "id": "summering-jin",
+    "title": "Summering",
+    "producerIds": ["jin"],
+    "date": "2024-10-03",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "じん による初音ミクの楽曲。",
+    "relatedSongIds": ["juvenile-jin"],
+    "featured": false,
+    "quote": {
+      "text": "「拝啓、My Dxxr」",
+      "videoId": "sm44172719"
+    }
+  },
+  {
+    "id": "bake-no-hana",
+    "title": "化けの花",
+    "producerIds": ["nakiso"],
+    "date": "2024-10-20",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "なきそ による初音ミクの楽曲。イラストは鮫島ぬりえが担当した。",
+    "relatedSongIds": ["dokuzu"],
+    "featured": false
+  },
+  {
+    "id": "obsomeat",
+    "title": "オブソミート",
+    "producerIds": ["satsuki-32ki"],
+    "date": "2024-11-08",
+    "voicebanks": ["初音ミク", "重音テト"],
+    "genres": ["ロック"],
+    "description": "サツキ による初音ミクと重音テトSVの楽曲。アニメーションは香咲さくら、ギターは堀江晶太が担当した。",
+    "relatedSongIds": ["mesmerizer"],
+    "featured": false
+  },
+  {
+    "id": "monitoring-deco",
+    "title": "モニタリング",
+    "producerIds": ["deco27"],
+    "date": "2024-11-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "DECO*27 による初音ミクの楽曲。9th Album「TRANSFORM」に収録された。",
+    "relatedSongIds": ["rabbit-hole"],
+    "featured": false,
+    "quote": {
+      "text": "「ねえあたし知ってるよ」",
+      "videoId": "sm44317852"
+    }
+  },
+  {
+    "id": "mimukauwa-nice-try",
+    "title": "み　む　かｩ　わ　ナ　イ　ス　ト　ラ　イ",
+    "producerIds": ["nununu"],
+    "date": "2024-12-06",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "ぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬ による初音ミクの楽曲。ボーカルサポートにずんだもん（VOICEPEAK）と四国めたん（VOICEVOX）を迎えている。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "candy-cookie-chocolate",
+    "title": "キャンディークッキーチョコレート",
+    "producerIds": ["harokeru"],
+    "date": "2024-12-27",
+    "voicebanks": ["初音ミク", "重音テト"],
+    "genres": ["ポップ"],
+    "description": "はろける による初音ミクと重音テトSVのハロウィンソング。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "blue-back-jin",
+    "title": "BLUE BACK",
+    "producerIds": ["jin"],
+    "date": "2025-02-19",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "じん による初音ミクの楽曲。同名の3rd Full Album『BLUE BACK』に収録された。",
+    "relatedSongIds": ["summering-jin"],
+    "featured": false,
+    "quote": {
+      "text": "「青」が 聴こえる",
+      "videoId": "sm44664536"
+    }
+  },
+  {
+    "id": "telepathy-deco",
+    "title": "テレパシ",
+    "producerIds": ["deco27"],
+    "date": "2025-02-21",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "DECO*27 による初音ミクの楽曲。",
+    "relatedSongIds": ["monitoring-deco"],
+    "featured": false
+  },
+  {
+    "id": "kaben-onsei",
+    "title": "花弁、それにまつわる音声",
+    "producerIds": ["abaraya"],
+    "date": "2025-02-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "あばらや による初音ミクの楽曲。ボカコレ2025冬 TOP100 ランキングで1位を獲得した。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "daidaidaidaidaikirai",
+    "title": "ダイダイダイダイダイキライ",
+    "producerIds": ["amala"],
+    "date": "2025-03-15",
+    "voicebanks": ["初音ミク", "重音テト"],
+    "genres": ["ロック"],
+    "description": "雨良 Amala による初音ミクと重音テトの楽曲。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "abelia-aliey",
+    "title": "アベリア",
+    "producerIds": ["aliey-s"],
+    "date": "2025-07-07",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "Aliey:S による初音ミクの楽曲。『プロジェクトセカイ』の楽曲公募企画「プロセカNEXT」第29回の応募楽曲で、のちにゲームに収録された。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "cherry-pop",
+    "title": "チェリーポップ",
+    "producerIds": ["deco27"],
+    "date": "2025-07-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "DECO*27 による初音ミクの楽曲。コーラスとイラストをしぐれういが担当した。",
+    "relatedSongIds": ["telepathy-deco"],
+    "featured": false,
+    "quote": {
+      "text": "「ちねちねちねちね」",
+      "videoId": "sm45176104"
+    }
+  },
+  {
+    "id": "imasugu-rinne",
+    "title": "いますぐ輪廻",
+    "producerIds": ["nakiso"],
+    "date": "2025-08-01",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "なきそ による初音ミクの楽曲。MV は channel が手がけた。",
+    "relatedSongIds": ["bake-no-hana"],
+    "featured": false
+  },
+  {
+    "id": "loop-the-room",
+    "title": "ループザルーム",
+    "producerIds": ["rusino"],
+    "date": "2025-12-18",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "ルシノ による初音ミクの楽曲。無色透名祭3に参加した。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "くるくるくりかえす",
+      "videoId": "sm45739389"
+    }
   }
 ]
