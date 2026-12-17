@@ -1720,5 +1720,257 @@
     "profile": "「ループザルーム」の作者。",
     "activeFrom": 2021,
     "relatedProducerIds": []
+  },
+  {
+    "id": "aoya",
+    "name": "青谷",
+    "profile": "「性格悪くてすみません。」に始まる「謝罪」シリーズなど、UTAU 重音テトの楽曲で知られる。",
+    "activeFrom": 2012,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "usushio-shisuu",
+    "name": "薄塩指数",
+    "profile": "「だめにんげんだ!」の作者。重音テトを起用した楽曲で知られる。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kashii-moimi",
+    "name": "香椎モイミ",
+    "profile": "「キャットラビング」の作者。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "mizuno-atsu",
+    "name": "水野あつ",
+    "profile": "「生きる」の作者。自身でも歌唱活動を行う。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "meiyo",
+    "name": "meiyo",
+    "profile": "「なにやってもうまくいかない」の作者。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "nosuke",
+    "name": "のすけ",
+    "profile": "「バカ通信」の作者。作詞・作曲に加えアニメーション MV も自ら手がける。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "naisho-no-pierce",
+    "name": "内緒のピアス",
+    "profile": "「プロポーズ」の作者。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "nbaji",
+    "name": "ンバヂ",
+    "profile": "「好きな惣菜発表ドラゴン」の作者。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "masarada",
+    "name": "マサラダ",
+    "profile": "「ちっちゃな私」の作者。作曲とアニメーション MV を自ら手がける。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kuro-usagi",
+    "name": "黒うさぎ",
+    "profile": "「全部夢だった！」の作者。音楽・絵・映像を自ら手がける。",
+    "activeFrom": 2024,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "fujiwara-hagane",
+    "name": "藤原ハガネ",
+    "profile": "「ニャルラト」「マンチキン」などの作者。重音テトSV を起用した楽曲で知られる。",
+    "activeFrom": 2024,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "aoyama-jinbee",
+    "name": "青山ジンベエ",
+    "profile": "「マリー・アンドロイド」の作者。曲・絵・動画を自ら手がける。",
+    "activeFrom": 2018,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "chie-p",
+    "name": "ちえP",
+    "profile": "蒼姫ラピスのデモソング「煙に巻けッ！」の作者。",
+    "activeFrom": 2012,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "daisuke-p",
+    "name": "だいすけP",
+    "profile": "メルリのデモソング「Justitia」の作者。",
+    "activeFrom": 2013,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "sele-p",
+    "name": "seleP",
+    "profile": "「Beats of Silence」の作者。",
+    "activeFrom": 2014,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "gagame",
+    "name": "ががめ",
+    "profile": "東北ずん子の楽曲「羽のない背中に」の作者。",
+    "activeFrom": 2015,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "shu-t",
+    "name": "shu-t",
+    "profile": "「Night of the Magic」の作者。SweetAnn などの英語ライブラリを使ったダンスミュージックで知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kihirohito",
+    "name": "kihirohito",
+    "profile": "「私が愛したゲイシャガール」の作者。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "reng",
+    "name": "Re:nG",
+    "profile": "氷山キヨテルの楽曲「jewelfish」の作者。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "sangnoksu",
+    "name": "상록수（Sangnoksu）",
+    "profile": "韓国のクリエイター。SeeU の楽曲「千年の詩」の作者。",
+    "activeFrom": 2011,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "momokashu",
+    "name": "モモカシュー",
+    "profile": "英語ライブラリ Oliver の楽曲「Tarantula」の作者。",
+    "activeFrom": 2013,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "circus-p",
+    "name": "CircusP",
+    "profile": "海外のクリエイター。英語・スペイン語のライブラリを使ったエレクトロ系の楽曲で知られる。",
+    "activeFrom": 2011,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "enujite",
+    "name": "エヌジテ",
+    "profile": "Sachiko と神威がくぽのデュエット曲「えにしの鎖」の作者。",
+    "activeFrom": 2016,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "aruku-hito",
+    "name": "歩く人",
+    "profile": "「ファニーダンサー」の作者。",
+    "activeFrom": 2018,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "arinami-kentarou",
+    "name": "有波健多郞",
+    "profile": "ミライ小町の楽曲「恋するfirefly」の作者。",
+    "activeFrom": 2018,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "shigure",
+    "name": "時雨",
+    "profile": "UTAU カゼヒキの楽曲「犯行前夜」の作者。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "youman",
+    "name": "youまん",
+    "profile": "「タイニーバニー」「ロスタルジー」など、鳴花ヒメの楽曲で知られる。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "umya",
+    "name": "うみゃ",
+    "profile": "伊織弓鶴の楽曲「オリヅル」の作者。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "szri",
+    "name": "szri",
+    "profile": "ポエトリーリーディングを取り入れた「アナフィラキシー」「クワイエット」の作者。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "17-percent",
+    "name": "17%",
+    "profile": "「ありがとうの歌」の作者。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ichica",
+    "name": "ichica",
+    "profile": "「複製された、」の作者。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kilonewton",
+    "name": "kilonewton",
+    "profile": "「52 Blue」の作者。",
+    "activeFrom": 2024,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "shikisai",
+    "name": "shikisai",
+    "profile": "花奏のデモソング「ニューワタシ革命」の作者。",
+    "activeFrom": 2024,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yab",
+    "name": "Yab.",
+    "profile": "「Escape!」の作者。",
+    "activeFrom": 2025,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "inoutsuha-sa",
+    "name": "いのうつはSA",
+    "profile": "「忘れものセンターにまたね！」の作者。",
+    "activeFrom": 2025,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "umicha",
+    "name": "海茶",
+    "profile": "琴葉姉妹の楽曲「幕を下ろそう、パレードへ」「巨人の肩から見下ろして」などの作者。",
+    "activeFrom": 2024,
+    "relatedProducerIds": []
   }
 ]

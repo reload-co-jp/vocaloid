@@ -1,9 +1,10 @@
 import type { MDXComponents } from "mdx/types"
-import { SongLink, SongVideo } from "@/components/archive"
+import { SongCards, SongLink, SongVideo } from "@/components/archive"
 import { DerivativeRanking } from "@/components/derivatives"
 
 const components: MDXComponents = {
   SongLink,
+  SongCards,
   SongVideo,
   DerivativeRanking,
 }

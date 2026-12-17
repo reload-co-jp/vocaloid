@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { FC, ReactNode } from "react"
+import { Children, FC, ReactNode } from "react"
 import { JsonLd } from "@/components/json-ld"
 import { ThumbnailImage } from "@/components/thumbnail-image"
 import { repo } from "@/lib/data"
@@ -185,6 +185,15 @@ export const SongLink: FC<{ id: string }> = ({ id }) => {
   const song = repo.getSong(id)
   return song ? <SongCard song={song} /> : null
 }
+
+/** MDX で複数の SongLink をカードのグリッドに並べる */
+export const SongCards: FC<{ children: ReactNode }> = ({ children }) => (
+  <ul className="grid grid--release mdx-grid">
+    {Children.toArray(children).map((child, i) => (
+      <li key={i}>{child}</li>
+    ))}
+  </ul>
+)
 
 export const ProducerCard: FC<{ producer: Producer }> = ({ producer }) => {
   const songs = repo.getSongsByProducer(producer.id)
