@@ -305,5 +305,128 @@
     "category": "culture",
     "songIds": ["reverse-universe"],
     "producerIds": []
+  },
+  {
+    "id": "roki-posted",
+    "date": "2018-02-27",
+    "title": "みきとP「ロキ」投稿",
+    "description": "みきとPが鏡音リンのロックナンバー「ロキ」を投稿。多くの歌い手にカバーされ、のちにニコニコ動画で1000万再生を達成した。",
+    "category": "song",
+    "songIds": ["roki"],
+    "producerIds": ["mikito-p"]
+  },
+  {
+    "id": "magical-mirai-2018",
+    "date": "2018-07-06",
+    "title": "「マジカルミライ2018」テーマソング発表",
+    "description": "Omoi「グリーンライツ・セレナーデ」がテーマソングとして発表された。同時に、鏡音リン・レン 10th Anniversary テーマソングとしてギガ「劣等上等」が、楽曲コンテストのグランプリとして DIVELA「METEOR」がライブステージで披露された。",
+    "category": "live",
+    "songIds": ["green-lights-serenade", "rettou-joutou", "meteor-divela"],
+    "producerIds": ["omoi", "giga", "divela"]
+  },
+  {
+    "id": "venom-posted",
+    "date": "2018-08-02",
+    "title": "かいりきベア「ベノム」投稿",
+    "description": "「v flower DJ NIGHT」のテーマソングとして、かいりきベアが「ベノム」を投稿。v flower の代表曲となり、のちにニコニコ動画で1000万再生を達成した。",
+    "category": "song",
+    "songIds": ["venom"],
+    "producerIds": ["kairiki-bear"]
+  },
+  {
+    "id": "otome-kaibou-posted",
+    "date": "2019-01-18",
+    "title": "DECO*27「乙女解剖」投稿",
+    "description": "DECO*27 が「乙女解剖」を投稿。ダンサブルなロックサウンドで大ヒットし、以降も「アンドロイドガール」「ヴァンパイア」などのヒットを重ねた。",
+    "category": "song",
+    "songIds": ["otome-kaibou", "android-girl"],
+    "producerIds": ["deco27"]
+  },
+  {
+    "id": "yoasobi-debut",
+    "date": "2019-11",
+    "title": "Ayase が YOASOBI として活動開始",
+    "description": "「ラストリゾート」「幽霊東京」などで人気を集めたボカロPの Ayase が、ボーカルの ikura とのユニット YOASOBI として「夜に駆ける」を発表。ボカロP出身のアーティストの活躍を象徴する出来事となった。",
+    "category": "culture",
+    "songIds": ["last-resort-ayase", "yuurei-tokyo"],
+    "producerIds": ["ayase"]
+  },
+  {
+    "id": "king-posted",
+    "date": "2020-08-02",
+    "title": "Kanaria「KING」投稿",
+    "description": "Kanaria が GUMI の楽曲「KING」を投稿。短い尺と中毒性の高いフレーズで大ヒットした。",
+    "category": "song",
+    "songIds": ["king-kanaria"],
+    "producerIds": ["kanaria"]
+  },
+  {
+    "id": "project-sekai-release",
+    "date": "2020-09-30",
+    "title": "「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」配信開始",
+    "description": "初音ミクたちバーチャル・シンガーと5つのユニットが登場するリズムゲームの配信が始まった。多くのボカロPが書き下ろし楽曲を提供し、そのボーカロイド版も次々と投稿された。",
+    "category": "media",
+    "songIds": [
+      "potato-ni-natte-iku",
+      "sekai-wa-mada",
+      "ready-steady",
+      "jackpot-sad-girl",
+      "stella-jin"
+    ],
+    "producerIds": ["neru", "pinocchio-p", "giga", "syudou", "jin"]
+  },
+  {
+    "id": "vocacolle-2020-winter",
+    "date": "2020-12",
+    "title": "第1回「The VOCALOID Collection」開催",
+    "description": "ニコニコ動画で、ボカロ曲の投稿を一斉に盛り上げるイベント「The VOCALOID Collection ～2020 Winter～」が初めて開催された。いよわ「1000年生きてる」、柊キライ「ラブカ？」などが投稿された。",
+    "category": "culture",
+    "songIds": ["sennen-ikiteru", "rabuka", "shuuen-touhikou"],
+    "producerIds": ["iyowa", "hiiragi-kirai", "hiiragi-magnetite"]
+  },
+  {
+    "id": "kami-ppoi-na-posted",
+    "date": "2021-09-17",
+    "title": "ピノキオピー「神っぽいな」投稿",
+    "description": "ピノキオピーが「神っぽいな」を投稿。踊ってみたなどの派生作品も広がり、ニコニコ動画で1000万再生を達成した。",
+    "category": "song",
+    "songIds": ["kami-ppoi-na"],
+    "producerIds": ["pinocchio-p"]
+  },
+  {
+    "id": "project-sekai-1st-anniversary",
+    "date": "2021-09-30",
+    "title": "「プロジェクトセカイ」1周年",
+    "description": "「プロジェクトセカイ」の1周年に合わせて、Eve が書き下ろした「群青讃歌」が投稿された。",
+    "category": "media",
+    "songIds": ["gunjou-sanka"],
+    "producerIds": ["eve"]
+  },
+  {
+    "id": "vocacolle-2022-spring",
+    "date": "2022-04",
+    "title": "ボカコレ2022春で「まにまに」が1位",
+    "description": "「The VOCALOID Collection ～2022 Spring～」のランキングで r-906「まにまに」が1位を獲得。メドミア「絶対敵対メチャキライヤー」など、初音ミクと可不を組み合わせた楽曲も話題となった。",
+    "category": "culture",
+    "songIds": ["manimani", "zettai-tekitai"],
+    "producerIds": ["r-906", "meddmia"]
+  },
+  {
+    "id": "magical-mirai-10th",
+    "date": "2022-06-17",
+    "title": "「マジカルミライ」10th Anniversary テーマソング発表",
+    "description": "10周年を迎えた「マジカルミライ」のテーマソングとして、sasakure.UK と有形ランペイジによる「フューチャー・イヴ」が発表された。",
+    "category": "live",
+    "songIds": ["future-eve"],
+    "producerIds": ["sasakure-uk"]
+  },
+  {
+    "id": "miku-15th",
+    "date": "2022-08-31",
+    "title": "初音ミク発売15周年",
+    "description": "初音ミクの発売から15年。プロジェクトセカイやボカコレを通じて、新しい世代のリスナーと作り手が加わり続けた。",
+    "category": "culture",
+    "songIds": [],
+    "producerIds": []
   }
 ]

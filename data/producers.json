@@ -1314,5 +1314,327 @@
     "profile": "「この曲100万再生いかなかったら死にます！」の作者。",
     "activeFrom": 2017,
     "relatedProducerIds": []
+  },
+  {
+    "id": "mimi",
+    "name": "MIMI",
+    "profile": "ピアノを軸にした柔らかなサウンドで知られる。「マシュマリー」「ハナタバ」などの作者。",
+    "activeFrom": 2018,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "syudou",
+    "name": "syudou",
+    "profile": "皮肉の効いた歌詞と中毒性のあるメロディで人気を集めた。「邪魔」「ビターチョコデコレーション」「コールボーイ」などの作者。",
+    "activeFrom": 2018,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "utsu-p",
+    "name": "鬱P",
+    "profile": "ヘヴィなロックサウンドで知られる。スマホゲーム「#コンパス」のテーマソング「天使だと思っていたのに」などを手がけた。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "inabakumori",
+    "name": "稲葉曇",
+    "profile": "歌愛ユキを起用した透明感のある楽曲で知られる。「ロストアンブレラ」「ラグトレイン」などの作者。",
+    "activeFrom": 2018,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "surii",
+    "name": "すりぃ",
+    "profile": "約1分の短い楽曲から活動を始め、鏡音レンを起用した中毒性の高いロックで人気を集めた。「テレキャスタービーボーイ」「エゴロック」などの作者。",
+    "activeFrom": 2018,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "guiano",
+    "name": "Guiano",
+    "profile": "「スーパーヒーロー」「死んでしまったのだろうか」などの作者。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kitani-tatsuya",
+    "name": "キタニタツヤ（こんにちは谷田さん）",
+    "profile": "「こんにちは谷田さん」名義でボカロ曲を発表。のちにシンガーソングライターとしても活躍した。「悪魔の踊り方」などの作者。",
+    "activeFrom": 2014,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "picon",
+    "name": "ピコン",
+    "profile": "「ガランド」の作者。作詞・作曲から映像までを手がける。",
+    "activeFrom": 2018,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "divela",
+    "name": "DIVELA",
+    "profile": "「METEOR」でマジカルミライ2018楽曲コンテストのグランプリを獲得した。「ぼかろころしあむ」などの作者。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "niru-kajitsu",
+    "name": "煮ル果実",
+    "profile": "v flower を中心に起用した独特の言葉選びの楽曲で知られる。「紗痲」「トラフィック・ジャム」などの作者。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "luna",
+    "name": "*Luna",
+    "profile": "夏の情景を描いたギターロック「8.32」で注目を集めた。",
+    "activeFrom": 2018,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "amatsuki",
+    "name": "天月-あまつき-",
+    "profile": "歌い手として活動し、ボカロ曲「かいしんのいちげき！」も発表した。",
+    "activeFrom": 2018,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kasamura-tota",
+    "name": "傘村トータ",
+    "profile": "「生きること」をテーマにしたバラードで知られる。「贖罪」「あなたの夜が明けるまで」などの作者。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "oonuma-parsley",
+    "name": "大沼パセリ",
+    "profile": "「エゴイスト」の作者。",
+    "activeFrom": 2018,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "nakyamurya",
+    "name": "なきゃむりゃ",
+    "profile": "「幾望の月」の作者。",
+    "activeFrom": 2018,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "itto-maru",
+    "name": "一斗まる",
+    "profile": "「#コンパス」のテーマソング「撥条少女時計」の作者。",
+    "activeFrom": 2018,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "iyowa",
+    "name": "いよわ",
+    "profile": "カラフルな自作の映像と、予測不能な展開の楽曲で知られる。「1000年生きてる」「きゅうくらりん」などの作者。",
+    "activeFrom": 2018,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "peg",
+    "name": "Peg",
+    "profile": "「あわよくばきみの眷属になりたいな」の作者。",
+    "activeFrom": 2018,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ayase",
+    "name": "Ayase",
+    "profile": "ボカロPとして「ラストリゾート」「幽霊東京」などを発表し、のちに YOASOBI のコンポーザーとしても活躍した。",
+    "activeFrom": 2018,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kira",
+    "name": "KIRA",
+    "profile": "英語詞の GUMI 楽曲「MONSTER」などで知られる。ギガとの共作も多い。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "shishi-shiji",
+    "name": "獅子志司",
+    "profile": "「絶え間なく藍色」の作者。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "wotaku",
+    "name": "wotaku",
+    "profile": "重厚なサウンドの「ジェヘナ」「マフィア」「シャンティ」などの作者。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "misumi",
+    "name": "Misumi",
+    "profile": "「オルターエゴ」の作者。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "r-906",
+    "name": "r-906",
+    "profile": "エレクトロを軸にした「パノプティコン」「三日月ステップ」「まにまに」などの作者。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "hiiragi-kirai",
+    "name": "柊キライ",
+    "profile": "v flower を起用したダークでキャッチーな楽曲で知られる。「オートファジー」「ボッカデラベリタ」「ラブカ？」などの作者。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "tsukiura",
+    "name": "月裏",
+    "profile": "「ゴー・トゥ・大都会」の作者。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "john",
+    "name": "john",
+    "profile": "「春嵐」「ヒガン」などの作者。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "chinozo",
+    "name": "Chinozo",
+    "profile": "v flower を起用した「グッバイ宣言」が大ヒットした。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "seventhlinks",
+    "name": "SEVENTHLINKS",
+    "profile": "「p.h.」の作者。",
+    "activeFrom": 2018,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "jorujin",
+    "name": "じょるじん（暗黒童話P）",
+    "profile": "童話をモチーフにした楽曲で知られる。「鉄の処女と夢見がちなお姫さま」などの作者。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kanaria",
+    "name": "Kanaria",
+    "profile": "GUMI を起用した「KING」が大ヒット。「エンヴィーベイビー」「QUEEN」など、短く中毒性の高い楽曲で知られる。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "maiki-p",
+    "name": "マイキP",
+    "profile": "初投稿曲「アンチジョーカー」が100万再生を達成した。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "hiiragi-magnetite",
+    "name": "柊マグネタイト",
+    "profile": "「終焉逃避行」「マーシャル・マキシマイザー」などの作者。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "shino",
+    "name": "シノ",
+    "profile": "「花を唄う」の作者。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "lonepi",
+    "name": "LonePi",
+    "profile": "「ハイドレンジア」の作者。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ohmoto-etsuji",
+    "name": "大本悦司（るりう）",
+    "profile": "作詞・作曲から映像までを手がける。「クローゼットルーム」の作者。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "azari",
+    "name": "Azari",
+    "profile": "ミニマルで不穏なサウンドの「Shadow Shadow」「Who?」などの作者。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "pepoyo",
+    "name": "ぺぽよ",
+    "profile": "「らくらく安楽死」の作者。イラストも自ら手がける。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kai",
+    "name": "Kai",
+    "profile": "「さよならプリンセス」の作者。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "nakiso",
+    "name": "なきそ",
+    "profile": "歌愛ユキを起用した「ド屑」の作者。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "camellia",
+    "name": "かめりあ",
+    "profile": "音楽ゲームの楽曲で知られるコンポーザー。「ヒアソビ」などの作者。",
+    "activeFrom": 2022,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "meddmia",
+    "name": "メドミア",
+    "profile": "初音ミクと可不を組み合わせた「絶対敵対メチャキライヤー」「キッカイケッタイ」などの作者。",
+    "activeFrom": 2022,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "riei",
+    "name": "Riei",
+    "profile": "「正体」の作者。",
+    "activeFrom": 2022,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "koushi",
+    "name": "子牛",
+    "profile": "「海のサーチライト」の作者。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "mochiutsune",
+    "name": "もちうつね",
+    "profile": "「おくすり飲んで寝よう」の作者。",
+    "activeFrom": 2022,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "sekikomi-gohan",
+    "name": "せきこみごはん",
+    "profile": "「ラストスコア」の作者。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
   }
 ]
