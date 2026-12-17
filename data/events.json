@@ -151,5 +151,159 @@
     "category": "culture",
     "songIds": [],
     "producerIds": []
+  },
+  {
+    "id": "mekakucity-records",
+    "date": "2013-05-29",
+    "title": "じん「メカクシティレコーズ」発売",
+    "description": "「カゲロウプロジェクト」の楽曲を収録したじんの2nd アルバム「メカクシティレコーズ」が発売。「夜咄ディセイブ」「ロスタイムメモリー」などを収め、プロジェクトは小説・漫画・アニメへと広がった。",
+    "category": "media",
+    "songIds": [
+      "yobanashi-deceive",
+      "lost-time-memory",
+      "ayano-no-koufuku-riron"
+    ],
+    "producerIds": ["jin"]
+  },
+  {
+    "id": "miku-v3-release",
+    "date": "2013-08-30",
+    "title": "「初音ミク V3」発売",
+    "description": "VOCALOID3 に対応した「初音ミク V3」が発売。Original・Soft・Dark などの音源を収録し、表現の幅が広がった。",
+    "category": "release",
+    "songIds": ["cryer"],
+    "producerIds": []
+  },
+  {
+    "id": "magical-mirai-2013",
+    "date": "2013-08-30",
+    "title": "初音ミク「マジカルミライ 2013」開催",
+    "description": "横浜アリーナで、ライブと企画展を組み合わせたイベント「マジカルミライ」が初めて開催された。以後、毎年恒例のイベントとなる。",
+    "category": "live",
+    "songIds": [],
+    "producerIds": []
+  },
+  {
+    "id": "donut-hole-posted",
+    "date": "2013-10-28",
+    "title": "ハチ「ドーナツホール」投稿",
+    "description": "米津玄師としてメジャー活動を続けていたハチが、久しぶりのボカロ曲「ドーナツホール」を投稿。GUMI を用いた同曲は大ヒットとなった。",
+    "category": "song",
+    "songIds": ["donut-hole"],
+    "producerIds": ["hachi"]
+  },
+  {
+    "id": "mekakucity-actors",
+    "date": "2014-04",
+    "title": "アニメ「メカクシティアクターズ」放送",
+    "description": "「カゲロウプロジェクト」を原作とするテレビアニメ「メカクシティアクターズ」が放送され、ボカロ発の物語がアニメへと展開した。",
+    "category": "media",
+    "songIds": ["summertime-record", "outer-science"],
+    "producerIds": ["jin"]
+  },
+  {
+    "id": "lady-gaga-artrave",
+    "date": "2014-05",
+    "title": "初音ミク、レディー・ガガのツアーに出演",
+    "description": "初音ミクがレディー・ガガの北米ツアー「artRAVE: The ARTPOP Ball」のオープニングアクトを務め、海外の音楽ファンにも知られるきっかけとなった。",
+    "category": "live",
+    "songIds": [],
+    "producerIds": []
+  },
+  {
+    "id": "asu-no-yozora-posted",
+    "date": "2014-08-19",
+    "title": "Orangestar「アスノヨゾラ哨戒班」投稿",
+    "description": "IA を用いた Orangestar の「アスノヨゾラ哨戒班」が投稿。疾走感のあるギターロックで大ヒットし、2010年代半ばを代表するボカロ曲の一つとなった。",
+    "category": "song",
+    "songIds": ["asu-no-yozora-shoukaihan"],
+    "producerIds": ["orangestar"]
+  },
+  {
+    "id": "letterman-show",
+    "date": "2014-10-08",
+    "title": "初音ミク、米国のトーク番組に出演",
+    "description": "米国の人気トーク番組「Late Show with David Letterman」に初音ミクが出演し、「Sharing The World」を披露した。",
+    "category": "media",
+    "songIds": [],
+    "producerIds": []
+  },
+  {
+    "id": "nbuna-major-debut",
+    "date": "2015-07-22",
+    "title": "n-buna「花と水飴、最終電車」メジャー発売",
+    "description": "「ウミユリ海底譚」「夜明けと蛍」などを収録した n-buna のアルバム「花と水飴、最終電車」がメジャーレーベルから発売された。",
+    "category": "media",
+    "songIds": ["umiyuri-kaiteitan", "yoake-to-hotaru", "mujineki"],
+    "producerIds": ["n-buna"]
+  },
+  {
+    "id": "magical-mirai-2015",
+    "date": "2015-09",
+    "title": "「マジカルミライ 2015」日本武道館で開催",
+    "description": "初音ミク「マジカルミライ 2015」が日本武道館で開催された。テーマソングは kz（livetune）の「Hand in Hand」。",
+    "category": "live",
+    "songIds": ["hand-in-hand"],
+    "producerIds": ["livetune"]
+  },
+  {
+    "id": "ghost-rule-posted",
+    "date": "2016-01-08",
+    "title": "DECO*27「ゴーストルール」投稿",
+    "description": "DECO*27 の「ゴーストルール」が投稿され、大ヒットとなった。同年、5th アルバム「GHOST」が発売された。",
+    "category": "song",
+    "songIds": ["ghost-rule", "liar-dance", "mousou-kanshou-daishou-renmei"],
+    "producerIds": ["deco27"]
+  },
+  {
+    "id": "miku-v4x-release",
+    "date": "2016-08-31",
+    "title": "「初音ミク V4X」発売",
+    "description": "VOCALOID4 に対応した「初音ミク V4X」が発売。グロウルなどの新しい表現機能が使えるようになった。",
+    "category": "release",
+    "songIds": [],
+    "producerIds": []
+  },
+  {
+    "id": "compass-release",
+    "date": "2016-12",
+    "title": "スマホゲーム「#コンパス」配信開始",
+    "description": "NHN PlayArt とドワンゴによるスマホゲーム「#コンパス 戦闘摂理解析システム」の配信が始まった。ヒーローごとのテーマソングを人気ボカロPが書き下ろし、多くのヒット曲が生まれた。",
+    "category": "media",
+    "songIds": [
+      "alkali-rettousei",
+      "kire-carion",
+      "dokuhaku",
+      "zankyou-164",
+      "retromania-kyousoukyoku"
+    ],
+    "producerIds": ["kairiki-bear", "maretu", "164"]
+  },
+  {
+    "id": "suna-no-wakusei-posted",
+    "date": "2017-07-21",
+    "title": "ハチ「砂の惑星」投稿",
+    "description": "初音ミク「マジカルミライ2017」のテーマソングとして、ハチが「砂の惑星」を投稿。ボカロシーンの現状を砂漠に重ねた歌詞が大きな話題を呼んだ。",
+    "category": "song",
+    "songIds": ["suna-no-wakusei"],
+    "producerIds": ["hachi"]
+  },
+  {
+    "id": "unknown-mother-goose-posted",
+    "date": "2017-08-22",
+    "title": "wowaka「アンノウン・マザーグース」投稿",
+    "description": "wowaka が約6年ぶりとなるボカロ曲「アンノウン・マザーグース」を投稿。往年の作り手の帰還が話題となった。",
+    "category": "song",
+    "songIds": ["unknown-mother-goose"],
+    "producerIds": ["wowaka"]
+  },
+  {
+    "id": "miku-10th",
+    "date": "2017-08-31",
+    "title": "初音ミク発売10周年",
+    "description": "初音ミクの発売から10年。ナユタン星人「リバースユニバース」など、10周年を祝う楽曲が数多く投稿された。",
+    "category": "culture",
+    "songIds": ["reverse-universe"],
+    "producerIds": []
   }
 ]

@@ -4752,5 +4752,3958 @@
       "text": "「どうだい。」",
       "videoId": "sm19697286"
     }
+  },
+  {
+    "id": "zairai-heroes",
+    "title": "在来ヒーローズ",
+    "producerIds": ["150p"],
+    "date": "2013-01-12",
+    "voicebanks": ["初音ミク", "GUMI", "鏡音リン", "MAYU"],
+    "genres": ["ロック", "物語音楽"],
+    "description": "150P の作曲、スズムの作詞による「終焉ノ栞プロジェクト」の流れをくむ楽曲。初音ミク・GUMI・鏡音リン・MAYU の4人が歌い、アニメーションはわんにゃんぷー。",
+    "relatedSongIds": ["makeinu-shijou-shugi"],
+    "featured": false,
+    "quote": {
+      "text": "アリキタリナ御託はもう聞き飽きた",
+      "videoId": "sm19811204"
+    }
+  },
+  {
+    "id": "the-worlds",
+    "title": "THE WORLDS",
+    "producerIds": ["fb777"],
+    "date": "2013-01-18",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "ゲーム実況グループ M.S.S Project の FB777 による初音ミクの楽曲。Minecraft 実況のメインテーマとして作られ、メンバーが作った自宅ジェットコースターの走行映像を PV にした。",
+    "relatedSongIds": ["mss-planet", "mss-phantom"],
+    "featured": false
+  },
+  {
+    "id": "jishou-mushoku",
+    "title": "自傷無色",
+    "producerIds": ["nekobolo"],
+    "date": "2013-01-20",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "ねこぼーろ（ササノマリイ）による初音ミクの楽曲。曲と動画をねこぼーろ自身が手がけた。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "city-lights",
+    "title": "シティライツ",
+    "producerIds": ["shiina-mota"],
+    "date": "2013-01-21",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ポップ"],
+    "description": "椎名もた（ぽわぽわP）による鏡音リンの楽曲。作詞・作曲・絵をすべて本人が手がけ、アルバム「アルターワー・セツナポップ」に収録された。",
+    "relatedSongIds": ["q-shiina-mota", "shoujo-a"],
+    "featured": false
+  },
+  {
+    "id": "q-shiina-mota",
+    "title": "Q",
+    "producerIds": ["shiina-mota"],
+    "date": "2013-01-23",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ロック"],
+    "description": "椎名もたによる鏡音リンのロック曲。「シティライツ」と連続で投稿され、アルバム「アルターワー・セツナポップ」に収録された。",
+    "relatedSongIds": ["city-lights", "shoujo-a"],
+    "featured": false,
+    "quote": {
+      "text": "明日の歩き方を僕達に教えてよ",
+      "videoId": "sm19898621"
+    }
+  },
+  {
+    "id": "kashokusei-idol-shoukougun",
+    "title": "過食性:アイドル症候群",
+    "producerIds": ["szm"],
+    "date": "2013-01-24",
+    "voicebanks": ["GUMI", "MAYU"],
+    "genres": ["ロック", "物語音楽"],
+    "description": "スズムによる GUMI と MAYU の楽曲。「食べ過ぎた君の物語」を描く。絵と動画はさいね。",
+    "relatedSongIds": ["sekai-jumyou-to-saigo-no-ichinichi", "undead-enemy"],
+    "featured": false,
+    "quote": {
+      "text": "それは食べ過ぎた君の物語。暴食も程々に。",
+      "videoId": "sm19905283"
+    }
+  },
+  {
+    "id": "dance-dance-decadence",
+    "title": "ダンスダンスデカダンス",
+    "producerIds": ["karasuyasabou"],
+    "date": "2013-01-28",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ロック", "ダンス"],
+    "description": "カラスヤサボウによる鏡音リンの楽曲。作詞・作曲・動画を本人が、イラストを紫槻さやかが担当した。",
+    "relatedSongIds": ["love-letter-from-melancholy"],
+    "featured": false,
+    "quote": {
+      "text": "──そして少女は考えるのをやめた。",
+      "videoId": "sm19940497"
+    }
+  },
+  {
+    "id": "coin-locker-baby",
+    "title": "コインロッカーベイビー",
+    "producerIds": ["maretu"],
+    "date": "2013-02-02",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "MARETU による初音ミクの楽曲。歪んだ電子音と重いテーマで、MARETU の名を広めた初期の代表曲。",
+    "relatedSongIds": ["nounai-kakumei-girl", "shoujo-keshigomu"],
+    "featured": false
+  },
+  {
+    "id": "twilight-night",
+    "title": "Twilight ∞ nighT",
+    "producerIds": ["hitoshizuku-p"],
+    "date": "2013-02-14",
+    "voicebanks": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "KAITO",
+      "MEIKO",
+      "GUMI",
+      "神威がくぽ"
+    ],
+    "genres": ["物語音楽", "ポップ"],
+    "description": "ひとしずく×やま△による「Bad ∞ End ∞ Night」シリーズの第三幕。8人のボーカロイドが登場する物語曲で、絵は鈴ノ助。",
+    "relatedSongIds": ["kaitou-f-no-scenario", "party-x-party"],
+    "featured": false,
+    "quote": {
+      "text": "時間は進む　舞台は進む",
+      "videoId": "sm20081073"
+    }
+  },
+  {
+    "id": "yobanashi-deceive",
+    "title": "夜咄ディセイブ",
+    "producerIds": ["jin"],
+    "date": "2013-02-17",
+    "voicebanks": ["IA"],
+    "genres": ["ロック", "物語音楽"],
+    "description": "じん（自然の敵P）による「カゲロウプロジェクト」の9作目。嘘つきの少年・鹿野修哉を描く。映像監督はしづ。",
+    "relatedSongIds": ["lost-time-memory", "ayano-no-koufuku-riron"],
+    "featured": false,
+    "quote": {
+      "text": "「どうせなら、僕の一番、不思議な咄を。」",
+      "videoId": "sm20116702"
+    }
+  },
+  {
+    "id": "toumei-elegy",
+    "title": "透明エレジー",
+    "producerIds": ["n-buna"],
+    "date": "2013-02-19",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック"],
+    "description": "n-buna（ナブナ）による GUMI のロック曲。絵はあわしま。1st アルバム「花と水飴、最終電車」に収録された。",
+    "relatedSongIds": ["sayonara-wonder-noise", "haikei-natsu-ni-oboreru"],
+    "featured": false
+  },
+  {
+    "id": "junjou-skirt",
+    "title": "純情スカート",
+    "producerIds": ["40mp"],
+    "date": "2013-02-19",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "ロック"],
+    "description": "40mP による初音ミクの楽曲。絵と動画はたま。「EXIT TUNES PRESENTS Vocalosensation feat.初音ミク」に収録された。",
+    "relatedSongIds": ["renai-saiban", "dandan-hayaku-naru"],
+    "featured": false,
+    "quote": {
+      "text": "誰も触れることは許されない。",
+      "videoId": "sm20127682"
+    }
+  },
+  {
+    "id": "cantarella-grace",
+    "title": "カンタレラ ～grace edition～",
+    "producerIds": ["kurousa-p"],
+    "date": "2013-03-02",
+    "voicebanks": ["KAITO", "初音ミク"],
+    "genres": ["ロック"],
+    "description": "黒うさPが「カンタレラ」を KAITO V3 と初音ミクで新たに作り直した楽曲。生演奏のストリングスを加え、ベストアルバム「5th ANNIVERSARY BEST」に収録された。",
+    "relatedSongIds": ["jougen-no-tsuki"],
+    "featured": false
+  },
+  {
+    "id": "lost-one-no-goukoku",
+    "title": "ロストワンの号哭",
+    "producerIds": ["neru"],
+    "date": "2013-03-04",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ロック", "高速曲"],
+    "description": "Neru による鏡音リンのロック曲。学校や教育への怒りを叩きつける歌詞と疾走感でヒットし、鏡音リンの代表曲の一つとなった。絵と映像は456。1st アルバム「世界征服」に収録された。",
+    "relatedSongIds": ["how-to-sekai-seifuku", "kanashimi-no-nami-ni-oboreru"],
+    "featured": true,
+    "quote": {
+      "text": "その号哭は止まらない。",
+      "videoId": "sm20244918"
+    }
+  },
+  {
+    "id": "yankee-boy-yankee-girl",
+    "title": "ヤンキーボーイ・ヤンキーガール",
+    "producerIds": ["toma"],
+    "date": "2013-03-05",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック"],
+    "description": "トーマによる GUMI の楽曲。絵はみっつばー、動画はうね。フルアルバム「アザレアの心臓」に収録された。",
+    "relatedSongIds": ["mahou-shoujo-koufukuron"],
+    "featured": false,
+    "quote": {
+      "text": "\"君の正義は?\"",
+      "videoId": "sm20252366"
+    }
+  },
+  {
+    "id": "how-to-sekai-seifuku",
+    "title": "ハウトゥー世界征服",
+    "producerIds": ["neru"],
+    "date": "2013-03-09",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["ロック"],
+    "description": "Neru による鏡音リン・レンの楽曲。絵と映像はしづ。1st アルバム「世界征服」に収録された。",
+    "relatedSongIds": ["lost-one-no-goukoku", "kanashimi-no-nami-ni-oboreru"],
+    "featured": false,
+    "quote": {
+      "text": "もはや、自分の声しか聞こえていない。",
+      "videoId": "sm20286605"
+    }
+  },
+  {
+    "id": "buriki-no-dance",
+    "title": "ブリキノダンス",
+    "producerIds": ["hyuga-denko"],
+    "date": "2013-03-10",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ダンス"],
+    "description": "日向電工による初音ミクの楽曲。宗教や呪術を思わせる言葉を詰め込んだ歌詞と、踊れるロックサウンドで人気を集めた。",
+    "relatedSongIds": ["moonwalk-fever", "bakemono-dance-floor"],
+    "featured": false
+  },
+  {
+    "id": "shinde-shimau-towa-nasakenai",
+    "title": "しんでしまうとはなさけない！",
+    "producerIds": ["jesus-p"],
+    "date": "2013-03-14",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["ポップ", "物語音楽"],
+    "description": "ワンダフル☆オポチュニティ！による鏡音リン・レンの楽曲。RPG をモチーフにしたコミカルな物語曲で、電撃文庫から小説化された。イラスト・動画はグライダー。",
+    "relatedSongIds": ["bouken-no-sho-ga-kiemashita"],
+    "featured": false
+  },
+  {
+    "id": "yakimochi-no-kotae",
+    "title": "ヤキモチの答え",
+    "producerIds": ["honeyworks"],
+    "date": "2013-03-14",
+    "voicebanks": ["GUMI"],
+    "genres": ["ポップ"],
+    "description": "HoneyWorks による GUMI の楽曲。「告白実行委員会」シリーズの一曲で、ボーカロイドベストアルバム「ずっと前から好きでした。」に収録された。",
+    "relatedSongIds": ["raspberry-monster", "terekakushi-shishunki"],
+    "featured": false
+  },
+  {
+    "id": "makeinu-shijou-shugi",
+    "title": "負け犬至上主義",
+    "producerIds": ["150p"],
+    "date": "2013-03-16",
+    "voicebanks": ["IA"],
+    "genres": ["ロック", "物語音楽"],
+    "description": "150P の作曲、スズムの作詞による IA の楽曲。アルバム「終焉-Re:write」には別バージョンが収録された。",
+    "relatedSongIds": ["zairai-heroes"],
+    "featured": false,
+    "quote": {
+      "text": "あの子の噂、少年は憧れを魅たんだって。",
+      "videoId": "sm20350758"
+    }
+  },
+  {
+    "id": "mukiryoku-coup-detat",
+    "title": "無気力クーデター",
+    "producerIds": ["last-note"],
+    "date": "2013-03-19",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック", "物語音楽"],
+    "description": "Last Note. による「ミカグラ学園組曲」シリーズの一曲。演劇部の赤間遊兎を描く。イラストと動画監督は明菜。",
+    "relatedSongIds": ["uchouten-vivace"],
+    "featured": false
+  },
+  {
+    "id": "kimi-wa-dekinai-ko",
+    "title": "君はできない子",
+    "producerIds": ["kikuo"],
+    "date": "2013-03-23",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "きくおのボカロ曲第14作。優しい曲調に残酷な言葉を重ねた、きくおらしい一曲。",
+    "relatedSongIds": ["shikabane-no-odori", "aishite-aishite-aishite"],
+    "featured": false
+  },
+  {
+    "id": "kunoichi-demo-koi-ga-shitai",
+    "title": "クノイチでも恋がしたい",
+    "producerIds": ["mikito-p"],
+    "date": "2013-03-23",
+    "voicebanks": ["初音ミク", "鏡音リン"],
+    "genres": ["ポップ", "和風"],
+    "description": "みきとPによる初音ミクと鏡音リンの楽曲。忍者の少女の恋を描いたポップな和風曲で、イラストと動画はさいね。",
+    "relatedSongIds": ["balletico", "39-music"],
+    "featured": false
+  },
+  {
+    "id": "reincarnation",
+    "title": "リンカーネイション",
+    "producerIds": ["kemu"],
+    "date": "2013-03-24",
+    "voicebanks": ["GUMI", "鏡音リン"],
+    "genres": ["ロック", "高速曲", "物語音楽"],
+    "description": "kemu による GUMI と鏡音リンの楽曲。「KEMU VOXX」の物語を構成する一曲で、アートワークは hatsuko。",
+    "relatedSongIds": ["haiboku-no-shounen", "haikei-doppelganger"],
+    "featured": false,
+    "quote": {
+      "text": "「少年は完全を拒んだ」",
+      "videoId": "sm20423253"
+    }
+  },
+  {
+    "id": "lost-time-memory",
+    "title": "ロスタイムメモリー",
+    "producerIds": ["jin"],
+    "date": "2013-03-30",
+    "voicebanks": ["IA"],
+    "genres": ["ロック", "物語音楽"],
+    "description": "じんによる「カゲロウプロジェクト」の10作目。2nd アルバム「メカクシティレコーズ」に収録された。",
+    "relatedSongIds": ["ayano-no-koufuku-riron", "yobanashi-deceive"],
+    "featured": false,
+    "quote": {
+      "text": "「また今日も、君が好きだった」",
+      "videoId": "sm20470051"
+    }
+  },
+  {
+    "id": "mahou-shoujo-koufukuron",
+    "title": "魔法少女幸福論",
+    "producerIds": ["toma"],
+    "date": "2013-04-02",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "トーマによる初音ミクの楽曲。フルアルバム「アザレアの心臓」に収録された。",
+    "relatedSongIds": ["yankee-boy-yankee-girl"],
+    "featured": false
+  },
+  {
+    "id": "sore-ga-anata-no-shiawase-toshitemo",
+    "title": "それがあなたの幸せとしても",
+    "producerIds": ["heavenz"],
+    "date": "2013-04-02",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["バラード"],
+    "description": "Heavenz による巡音ルカのピアノバラード。コンピレーションアルバム「V Love 25 -Fortune-」に収録された。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "僕に、止められるだろうか。",
+      "videoId": "sm20503793"
+    }
+  },
+  {
+    "id": "drop-keeno",
+    "title": "drop",
+    "producerIds": ["keeno"],
+    "date": "2013-04-02",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "keeno による初音ミクのバラード。初音ミク・アペンドの Dark 音源を用い、ストリングスアレンジを加えたリアレンジ版。",
+    "relatedSongIds": ["in-the-rain", "morning-haze"],
+    "featured": false
+  },
+  {
+    "id": "kumoito-monopoly",
+    "title": "蜘蛛糸モノポリー",
+    "producerIds": ["sasakure-uk"],
+    "date": "2013-04-16",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "sasakure.UK による初音ミクの楽曲。所属レーベルの公式チャンネルからミュージックビデオとして公開された。",
+    "relatedSongIds": ["tweeny-box"],
+    "featured": false
+  },
+  {
+    "id": "kanashimi-no-nami-ni-oboreru",
+    "title": "かなしみのなみにおぼれる",
+    "producerIds": ["neru"],
+    "date": "2013-04-19",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["ロック"],
+    "description": "Neru による鏡音レンの楽曲。絵と映像はりゅうせー。1st アルバム「世界征服」に収録された。",
+    "relatedSongIds": ["idola-no-circus", "how-to-sekai-seifuku"],
+    "featured": false
+  },
+  {
+    "id": "ayano-no-koufuku-riron",
+    "title": "アヤノの幸福理論",
+    "producerIds": ["jin"],
+    "date": "2013-04-22",
+    "voicebanks": ["IA"],
+    "genres": ["ロック", "物語音楽"],
+    "description": "じんによる「カゲロウプロジェクト」の11作目。楯山文乃を描き、2nd アルバム「メカクシティレコーズ」に収録された。",
+    "relatedSongIds": ["lost-time-memory", "yobanashi-deceive"],
+    "featured": false,
+    "quote": {
+      "text": "「そんな日々を、いつまでも願おう」",
+      "videoId": "sm20671920"
+    }
+  },
+  {
+    "id": "tweeny-box",
+    "title": "トゥイー・ボックスの人形劇場",
+    "producerIds": ["sasakure-uk"],
+    "date": "2013-05-01",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "sasakure.UK による初音ミクの楽曲。所属レーベルの公式チャンネルからミュージックビデオとして公開された。",
+    "relatedSongIds": ["kumoito-monopoly"],
+    "featured": false
+  },
+  {
+    "id": "idola-no-circus",
+    "title": "イドラのサーカス",
+    "producerIds": ["neru"],
+    "date": "2013-05-03",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ロック"],
+    "description": "Neru による鏡音リンの楽曲。絵は456。コンピレーションアルバム「思春期コンプレックス」に収録された。",
+    "relatedSongIds": ["kanashimi-no-nami-ni-oboreru", "how-to-sekai-seifuku"],
+    "featured": false
+  },
+  {
+    "id": "haiboku-no-shounen",
+    "title": "敗北の少年",
+    "producerIds": ["kemu"],
+    "date": "2013-05-06",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック", "高速曲", "物語音楽"],
+    "description": "kemu による GUMI の楽曲。「KEMU VOXX」の物語を構成する一曲。",
+    "relatedSongIds": ["reincarnation", "haikei-doppelganger"],
+    "featured": false,
+    "quote": {
+      "text": "「少年は神に成り損ねた」",
+      "videoId": "sm20797677"
+    }
+  },
+  {
+    "id": "tasukete-doraemon",
+    "title": "たすけてドラえもん",
+    "producerIds": ["kuroda-atsu"],
+    "date": "2013-05-08",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ネタ曲"],
+    "description": "黒田亜津による初音ミクの楽曲。1st アルバム「浪漫主義」に収録された。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "sayonara-wonder-noise",
+    "title": "さよならワンダーノイズ",
+    "producerIds": ["n-buna"],
+    "date": "2013-06-04",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "n-buna による初音ミクのロック曲。絵はあわしま。1st アルバム「花と水飴、最終電車」に収録された。",
+    "relatedSongIds": ["haikei-natsu-ni-oboreru", "toumei-elegy"],
+    "featured": false
+  },
+  {
+    "id": "raspberry-monster",
+    "title": "ラズベリー＊モンスター",
+    "producerIds": ["honeyworks"],
+    "date": "2013-06-06",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "HoneyWorks による初音ミクの楽曲。動画は秋赤音が手がけ、2nd アルバム「六弦アストロジー」に収録された。",
+    "relatedSongIds": ["yakimochi-no-kotae", "terekakushi-shishunki"],
+    "featured": false
+  },
+  {
+    "id": "uchouten-vivace",
+    "title": "有頂天ビバーチェ",
+    "producerIds": ["last-note"],
+    "date": "2013-06-28",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック", "物語音楽"],
+    "description": "Last Note. による「ミカグラ学園組曲」シリーズの一曲。書道部の八坂ひみを描く。",
+    "relatedSongIds": ["mukiryoku-coup-detat"],
+    "featured": false
+  },
+  {
+    "id": "shiawase-ni-nareru-kakushi-command",
+    "title": "幸せになれる隠しコマンドがあるらしい",
+    "producerIds": ["utata-p"],
+    "date": "2013-07-01",
+    "voicebanks": ["結月ゆかり"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "うたたPによる結月ゆかりの楽曲。作詞は鳥居羊、イラストは wogura。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "人生は糞ゲー",
+      "videoId": "sm21249768"
+    }
+  },
+  {
+    "id": "otsukimi-recital",
+    "title": "オツキミリサイタル",
+    "producerIds": ["jin"],
+    "date": "2013-07-02",
+    "voicebanks": ["IA"],
+    "genres": ["ロック", "物語音楽"],
+    "description": "じんによる「カゲロウプロジェクト」の12作目。MV はニコニコ動画のみで公開された番外編。",
+    "relatedSongIds": ["yuukei-yesterday", "outer-science"],
+    "featured": false,
+    "quote": {
+      "text": "「諦めない君を、いつだって支えてあげる」",
+      "videoId": "sm21259575"
+    }
+  },
+  {
+    "id": "manatsu-to-shounen-no-amanogawa-sensou",
+    "title": "真夏と少年の天ノ川戦争",
+    "producerIds": ["orangestar"],
+    "date": "2013-07-06",
+    "voicebanks": ["IA"],
+    "genres": ["ロック"],
+    "description": "Orangestar（蜜柑星P）による IA の楽曲。曲と動画を本人が手がけた。",
+    "relatedSongIds": ["mikansei-time-limiter", "earphone-to-semishigure"],
+    "featured": false,
+    "quote": {
+      "text": "戦争でもロリコンでもラブストーリーでもない夏の始まり。",
+      "videoId": "sm21293261"
+    }
+  },
+  {
+    "id": "isshoku-sokuhatsu-zen-girl",
+    "title": "一触即発☆禅ガール",
+    "producerIds": ["rerulili"],
+    "date": "2013-07-12",
+    "voicebanks": ["初音ミク", "GUMI"],
+    "genres": ["ロック", "和風"],
+    "description": "れるりりによる初音ミクと GUMI の楽曲。「悟りを開いた女の子の歌」で、イラストは市ノ瀬雪乃。",
+    "relatedSongIds": ["seisou-bakuretsu-boy", "chototsu-moushin-girl"],
+    "featured": false,
+    "quote": {
+      "text": "悟りを開いた女の子の歌。",
+      "videoId": "sm21283394"
+    }
+  },
+  {
+    "id": "kyou-mo-harebare",
+    "title": "きょうもハレバレ",
+    "producerIds": ["fuwari-p"],
+    "date": "2013-07-12",
+    "voicebanks": ["GUMI"],
+    "genres": ["ポップ"],
+    "description": "ふわりPによる GUMI の楽曲。GUMI の5種類の音源を「GUMI's」という5人組グループに見立てて歌わせた。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "jougen-no-tsuki",
+    "title": "上弦の月",
+    "producerIds": ["kurousa-p"],
+    "date": "2013-07-15",
+    "voicebanks": ["KAITO"],
+    "genres": ["バラード", "和風"],
+    "description": "黒うさPによる KAITO V3 の楽曲。音楽劇「千本桜」のために書かれた一曲。",
+    "relatedSongIds": ["cantarella-grace"],
+    "featured": false
+  },
+  {
+    "id": "viva-happy",
+    "title": "ビバハピ",
+    "producerIds": ["mitchie-m"],
+    "date": "2013-07-26",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "電波ソング"],
+    "description": "Mitchie M による初音ミクの楽曲。初音ミクを声優のようにしゃべらせ、台詞とラップを盛り込んだ。MV のディレクションと MMD は cort。",
+    "relatedSongIds": ["suki-yuki-maji-magic", "news-39"],
+    "featured": false
+  },
+  {
+    "id": "yuukei-yesterday",
+    "title": "夕景イエスタデイ",
+    "producerIds": ["jin"],
+    "date": "2013-08-04",
+    "voicebanks": ["IA"],
+    "genres": ["ロック", "物語音楽"],
+    "description": "じんによる「カゲロウプロジェクト」の13作目。2nd アルバム「メカクシティレコーズ」に収録された。",
+    "relatedSongIds": ["outer-science", "summertime-record"],
+    "featured": false,
+    "quote": {
+      "text": "「鈍感なその態度が、憎たらしくってしょうがない」",
+      "videoId": "sm21513190"
+    }
+  },
+  {
+    "id": "haikei-natsu-ni-oboreru",
+    "title": "背景、夏に溺れる",
+    "producerIds": ["n-buna"],
+    "date": "2013-08-20",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "n-buna による初音ミクの夏の楽曲。絵は白露。1st アルバム「花と水飴、最終電車」に収録された。",
+    "relatedSongIds": ["sayonara-wonder-noise", "toumei-elegy"],
+    "featured": false
+  },
+  {
+    "id": "kouonchuu-oniki-test",
+    "title": "高音厨音域テスト",
+    "producerIds": ["kimura-wai-p"],
+    "date": "2013-08-21",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ネタ曲", "ロック"],
+    "description": "木村わいPによる初音ミクの楽曲。高音を自慢する歌い手への挑戦状として作られ、多くの「歌ってみた」を生んだ。「低音厨音域テスト」などの「テスト」シリーズの一曲。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "kodomo-no-shikumi",
+    "title": "こどものしくみ",
+    "producerIds": ["pinocchio-p"],
+    "date": "2013-08-21",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "ピノキオピーによる初音ミクの楽曲。作詞・作曲・動画絵をピノキオピー自身が手がけた。",
+    "relatedSongIds": ["nina", "slow-motion"],
+    "featured": false
+  },
+  {
+    "id": "mea-no-kyouiku",
+    "title": "メアの教育",
+    "producerIds": ["kou-diarays"],
+    "date": "2013-08-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "物語音楽"],
+    "description": "Diarays のコウによる初音ミクの楽曲。アルバム「忘却日記」の第一章にあたる物語曲で、絵は房野聖。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "mss-planet",
+    "title": "M.S.S.Planet",
+    "producerIds": ["fb777"],
+    "date": "2013-08-28",
+    "voicebanks": ["初音ミク", "GUMI"],
+    "genres": ["ロック"],
+    "description": "M.S.S Project の楽曲。作詞は M.S.S Project、作曲は FB777。「中二病」をテーマに、初音ミクと GUMI が歌う。",
+    "relatedSongIds": ["the-worlds", "mss-phantom"],
+    "featured": false
+  },
+  {
+    "id": "seisou-bakuretsu-boy",
+    "title": "聖槍爆裂ボーイ",
+    "producerIds": ["rerulili"],
+    "date": "2013-08-29",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["ロック", "ネタ曲"],
+    "description": "れるりりともじゃ（大柴広己）による鏡音レンの楽曲。「本能のままに生きる男の子の歌」で、同名のアルバムも発売された。",
+    "relatedSongIds": ["isshoku-sokuhatsu-zen-girl", "chototsu-moushin-girl"],
+    "featured": false,
+    "explicit": true,
+    "quote": {
+      "text": "本能のままに生きる男の子の歌。",
+      "videoId": "sm21702752"
+    }
+  },
+  {
+    "id": "outer-science",
+    "title": "アウターサイエンス",
+    "producerIds": ["jin"],
+    "date": "2013-08-31",
+    "voicebanks": ["IA"],
+    "genres": ["ロック", "物語音楽"],
+    "description": "じんによる「カゲロウプロジェクト」の14作目。編曲は Nhato、映像はしづ。",
+    "relatedSongIds": ["yuukei-yesterday", "summertime-record"],
+    "featured": false,
+    "quote": {
+      "text": "「それでは次の次の次で、また逢いましょう」",
+      "videoId": "sm21720819"
+    }
+  },
+  {
+    "id": "shikabane-no-odori",
+    "title": "しかばねの踊り",
+    "producerIds": ["kikuo"],
+    "date": "2013-08-31",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "きくおのボカロ曲第15作。きくおらしい不気味でかわいらしいサウンドの一曲。",
+    "relatedSongIds": ["kimi-wa-dekinai-ko", "aishite-aishite-aishite"],
+    "featured": false
+  },
+  {
+    "id": "summertime-record",
+    "title": "サマータイムレコード",
+    "producerIds": ["jin"],
+    "date": "2013-09-02",
+    "voicebanks": ["IA"],
+    "genres": ["ロック", "物語音楽"],
+    "description": "じんによる「カゲロウプロジェクト」のエンディングテーマ。2nd アルバム「メカクシティレコーズ」に収録された。",
+    "relatedSongIds": ["outer-science", "yuukei-yesterday"],
+    "featured": false,
+    "quote": {
+      "text": "「また、何処かで。」",
+      "videoId": "sm21737751"
+    }
+  },
+  {
+    "id": "boku-wa-kuuki-ga-yomenai",
+    "title": "僕は空気が嫁ない",
+    "producerIds": ["cosmo"],
+    "date": "2013-09-03",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック", "高速曲"],
+    "description": "cosMo@暴走P による GUMI の楽曲。曲・絵・動画を本人が手がけ、小説版も刊行された。",
+    "relatedSongIds": ["real-shoushitsu"],
+    "featured": false
+  },
+  {
+    "id": "sekai-jumyou-to-saigo-no-ichinichi",
+    "title": "世界寿命と最後の一日",
+    "producerIds": ["szm"],
+    "date": "2013-09-05",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック", "物語音楽"],
+    "description": "スズムによる GUMI の楽曲。世界が寿命を迎える一日前を描く。",
+    "relatedSongIds": ["kashokusei-idol-shoukougun", "undead-enemy"],
+    "featured": false,
+    "quote": {
+      "text": "「じゃあ、今日は世界が寿命を迎える一日前の話をしようか。」",
+      "videoId": "sm21758815"
+    }
+  },
+  {
+    "id": "mousou-zei",
+    "title": "妄想税",
+    "producerIds": ["deco27"],
+    "date": "2013-09-07",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "DECO*27 による初音ミクの楽曲。編曲は kous、動画は awoko。4th アルバム「Conti New」に収録された。",
+    "relatedSongIds": ["aikotoba-2", "negai-banashi"],
+    "featured": false
+  },
+  {
+    "id": "missile-killer",
+    "title": "ミサイルキラー",
+    "producerIds": ["si-o"],
+    "date": "2013-09-08",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ロック"],
+    "description": "ただのCo（si-o）による鏡音リンの楽曲。作曲と絵を本人が手がけた。",
+    "relatedSongIds": ["yueni-you-enemy", "teitei-shinjae"],
+    "featured": false
+  },
+  {
+    "id": "in-the-rain",
+    "title": "in the rain",
+    "producerIds": ["keeno"],
+    "date": "2013-09-18",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "keeno による初音ミク・アペンド Dark のバラード。同名のアルバムに収録された。",
+    "relatedSongIds": ["drop-keeno", "morning-haze"],
+    "featured": false
+  },
+  {
+    "id": "nounai-kakumei-girl",
+    "title": "脳内革命ガール",
+    "producerIds": ["maretu"],
+    "date": "2013-09-20",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "MARETU による初音ミクの楽曲。れるりりプロデュースのコンピレーションアルバム「地獄型人間動物園」に収録された。",
+    "relatedSongIds": ["shoujo-keshigomu", "coin-locker-baby"],
+    "featured": false
+  },
+  {
+    "id": "its-a-whole-world",
+    "title": "It's A Whole World",
+    "producerIds": ["soichi"],
+    "date": "2013-09-27",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["ロック"],
+    "description": "そーいちによる鏡音レンの楽曲。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "inochi-no-justitia",
+    "title": "命のユースティティア",
+    "producerIds": ["neru"],
+    "date": "2013-10-06",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["ロック"],
+    "description": "Neru による鏡音レンの楽曲。イラストは作瀬、ギターソロはらいだーP。",
+    "relatedSongIds": ["idola-no-circus", "kanashimi-no-nami-ni-oboreru"],
+    "featured": false
+  },
+  {
+    "id": "aikotoba-2",
+    "title": "愛言葉Ⅱ",
+    "producerIds": ["deco27"],
+    "date": "2013-10-08",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "DECO*27 による初音ミクの楽曲。リスナーへの感謝を込めた「愛言葉」の続編で、「5年分の感謝を」と添えて投稿された。",
+    "relatedSongIds": ["mousou-zei", "negai-banashi"],
+    "featured": false,
+    "quote": {
+      "text": "5年分の感謝を。",
+      "videoId": "sm21986543"
+    }
+  },
+  {
+    "id": "ikanaide",
+    "title": "いかないで",
+    "producerIds": ["souta"],
+    "date": "2013-10-09",
+    "voicebanks": ["歌愛ユキ"],
+    "genres": ["バラード"],
+    "description": "想太による歌愛ユキの楽曲。幼い声のライブラリで切実な想いを歌い、のちに多くの歌い手にカバーされた。絵はあす缶。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "shoujo-a",
+    "title": "少女A",
+    "producerIds": ["shiina-mota"],
+    "date": "2013-10-17",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ロック"],
+    "description": "椎名もたによる鏡音リンの楽曲。作詞・作曲・絵を本人が手がけた。",
+    "relatedSongIds": ["q-shiina-mota", "city-lights"],
+    "featured": false
+  },
+  {
+    "id": "koshitantan",
+    "title": "虎視眈々",
+    "producerIds": ["umetora"],
+    "date": "2013-10-24",
+    "voicebanks": ["巡音ルカ", "初音ミク", "GUMI", "IA", "鏡音リン"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "梅とらによる5人のボーカロイドの楽曲。「威風堂々」に続く四字熟語タイトルの楽曲で、のちに「疑心暗鬼」「一騎当千」が続いた。",
+    "relatedSongIds": ["gishin-anki", "ikki-tousen"],
+    "featured": false
+  },
+  {
+    "id": "terekakushi-shishunki",
+    "title": "テレカクシ思春期",
+    "producerIds": ["honeyworks"],
+    "date": "2013-10-26",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["ポップ"],
+    "description": "HoneyWorks による鏡音レンの楽曲。ニンテンドー3DS「初音ミク Project mirai 2」への書き下ろし曲。",
+    "relatedSongIds": ["byoumei-koiwazurai", "raspberry-monster"],
+    "featured": false
+  },
+  {
+    "id": "donut-hole",
+    "title": "ドーナツホール",
+    "producerIds": ["hachi"],
+    "date": "2013-10-28",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック"],
+    "description": "ハチによる GUMI の楽曲。「少年漫画っぽいの」を目指して作られ、映像も本人が手がけた。米津玄師としてのメジャー活動と並行して久しぶりに発表されたボカロ曲で、大ヒットとなった。",
+    "relatedSongIds": ["suna-no-wakusei"],
+    "featured": true
+  },
+  {
+    "id": "kaitou-f-no-scenario",
+    "title": "怪盗Fの台本～消えたダイヤの謎～",
+    "producerIds": ["hitoshizuku-p"],
+    "date": "2013-11-05",
+    "voicebanks": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "KAITO",
+      "MEIKO",
+      "GUMI",
+      "神威がくぽ"
+    ],
+    "genres": ["物語音楽", "ポップ"],
+    "description": "ひとしずく×やま△による10人のボーカロイドの物語曲。豪華客船を舞台にした怪盗劇で、絵は鈴ノ助。",
+    "relatedSongIds": ["twilight-night", "party-x-party"],
+    "featured": false
+  },
+  {
+    "id": "chototsu-moushin-girl",
+    "title": "猪突猛進ガール",
+    "producerIds": ["rerulili"],
+    "date": "2013-11-08",
+    "voicebanks": ["初音ミク", "GUMI"],
+    "genres": ["ロック"],
+    "description": "れるりりによる初音ミクと GUMI の楽曲。「ただひたすらに突き進む女の子の歌」。",
+    "relatedSongIds": ["seisou-bakuretsu-boy", "isshoku-sokuhatsu-zen-girl"],
+    "featured": false,
+    "quote": {
+      "text": "ただひたすらに突き進む女の子の歌。",
+      "videoId": "sm22210937"
+    }
+  },
+  {
+    "id": "cryer",
+    "title": "クライヤ",
+    "producerIds": ["scop"],
+    "date": "2013-11-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "バラード"],
+    "description": "すこっぷによる初音ミクの楽曲で、ミクオリジナル曲28作目。初音ミク V3 の Soft 音源を用いた。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "私には、何もない。",
+      "videoId": "sm22307037"
+    }
+  },
+  {
+    "id": "nina",
+    "title": "ニナ",
+    "producerIds": ["pinocchio-p"],
+    "date": "2013-11-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "ピノキオピーによる初音ミクの楽曲。映像と絵はエジエレキ。",
+    "relatedSongIds": ["kodomo-no-shikumi", "slow-motion"],
+    "featured": false
+  },
+  {
+    "id": "okochama-sensou",
+    "title": "おこちゃま戦争",
+    "producerIds": ["giga"],
+    "date": "2013-11-29",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "ギガの作曲、れをるの作詞による鏡音リン・レンの楽曲。kradness のアルバムへの書き下ろし曲。",
+    "relatedSongIds": ["luvoratorrrrry", "plus-boy"],
+    "featured": false
+  },
+  {
+    "id": "negai-banashi",
+    "title": "音偽バナシ",
+    "producerIds": ["deco27"],
+    "date": "2013-11-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "DECO*27 による初音ミクの楽曲。4th アルバム「Conti New」に収録された。",
+    "relatedSongIds": ["aimai-elegy", "aikotoba-2"],
+    "featured": false
+  },
+  {
+    "id": "byoumei-koiwazurai",
+    "title": "病名恋ワズライ",
+    "producerIds": ["honeyworks"],
+    "date": "2013-12-17",
+    "voicebanks": ["GUMI"],
+    "genres": ["ポップ"],
+    "description": "HoneyWorks による GUMI の楽曲。「告白予行練習」の前日譚にあたる。",
+    "relatedSongIds": ["terekakushi-shishunki", "raspberry-monster"],
+    "featured": false,
+    "quote": {
+      "text": "告白予行練習前のお話。",
+      "videoId": "sm22474644"
+    }
+  },
+  {
+    "id": "aimai-elegy",
+    "title": "愛迷エレジー",
+    "producerIds": ["deco27"],
+    "date": "2013-12-18",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "DECO*27 による初音ミクの楽曲。",
+    "relatedSongIds": ["negai-banashi", "aikotoba-2"],
+    "featured": false
+  },
+  {
+    "id": "super-nuko-world",
+    "title": "すーぱーぬこわーるど",
+    "producerIds": ["mafumafu"],
+    "date": "2013-12-20",
+    "voicebanks": ["IA", "鏡音リン"],
+    "genres": ["ポップ", "電波ソング"],
+    "description": "まふまふによる IA と鏡音リンの楽曲。猫が愛される世界を願うかわいらしい曲。",
+    "relatedSongIds": ["machigai-sagashi"],
+    "featured": false
+  },
+  {
+    "id": "shoujo-keshigomu",
+    "title": "少女ケシゴム",
+    "producerIds": ["maretu"],
+    "date": "2013-12-27",
+    "voicebanks": ["初音ミク", "GUMI"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "MARETU による初音ミクと GUMI の楽曲。",
+    "relatedSongIds": ["nounai-kakumei-girl", "coin-locker-baby"],
+    "featured": false
+  },
+  {
+    "id": "elect",
+    "title": "ELECT",
+    "producerIds": ["niki"],
+    "date": "2014-01-02",
+    "voicebanks": ["Lily"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "niki による Lily のエレクトロ・ロック曲。",
+    "relatedSongIds": ["grave-niki"],
+    "featured": false
+  },
+  {
+    "id": "kokoronashi",
+    "title": "心做し",
+    "producerIds": ["papiyon"],
+    "date": "2014-01-05",
+    "voicebanks": ["GUMI"],
+    "genres": ["バラード"],
+    "description": "蝶々P（papiyon）による GUMI のバラード。曲名は「こころなし」と読む。「EXIT TUNES PRESENTS GUMical from Megpoid」への書き下ろし曲で、のちに多くの歌い手にカバーされた。",
+    "relatedSongIds": ["about-me"],
+    "featured": false,
+    "quote": {
+      "text": "それはね、ここにあるよ。",
+      "videoId": "sm22608740"
+    }
+  },
+  {
+    "id": "dokusenyoku",
+    "title": "毒占欲",
+    "producerIds": ["deco27"],
+    "date": "2014-01-31",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "DECO*27 による初音ミクの楽曲。4th アルバム「Conti New」に収録された。",
+    "relatedSongIds": ["ojama-mushi", "streaming-heart"],
+    "featured": false
+  },
+  {
+    "id": "suki-yuki-maji-magic",
+    "title": "好き！雪！本気マジック",
+    "producerIds": ["mitchie-m"],
+    "date": "2014-02-01",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "Mitchie M による「SNOW MIKU 2014」のテーマ曲。初音ミクの英語ライブラリを一部に使ったラップも取り入れた。",
+    "relatedSongIds": ["viva-happy", "news-39"],
+    "featured": false
+  },
+  {
+    "id": "mikansei-time-limiter",
+    "title": "未完成タイムリミッター",
+    "producerIds": ["orangestar"],
+    "date": "2014-02-01",
+    "voicebanks": ["IA"],
+    "genres": ["ロック"],
+    "description": "Orangestar による IA の楽曲。イラストは M.B。",
+    "relatedSongIds": ["earphone-to-semishigure", "asu-no-yozora-shoukaihan"],
+    "featured": false,
+    "quote": {
+      "text": "時間ならあるさ。",
+      "videoId": "sm22792311"
+    }
+  },
+  {
+    "id": "about-me",
+    "title": "About me",
+    "producerIds": ["papiyon"],
+    "date": "2014-02-05",
+    "voicebanks": ["GUMI"],
+    "genres": ["ポップ"],
+    "description": "蝶々P による GUMI English を用いた英語詞の楽曲。イラストは toi8。",
+    "relatedSongIds": ["kokoronashi"],
+    "featured": false
+  },
+  {
+    "id": "kami-no-manimani",
+    "title": "神のまにまに",
+    "producerIds": ["rerulili"],
+    "date": "2014-02-07",
+    "voicebanks": ["初音ミク", "鏡音リン", "GUMI"],
+    "genres": ["ポップ", "和風"],
+    "description": "れるりりによる初音ミク・鏡音リン・GUMI の和風ポップ。神様をモチーフにした明るい曲で、踊ってみたでも人気を集めた。",
+    "relatedSongIds": ["mousou-shikkan-girl", "chototsu-moushin-girl"],
+    "featured": false,
+    "quote": {
+      "text": "泥んこだけど歩いていこう　まだまだ先は長いさ",
+      "videoId": "sm22831329"
+    }
+  },
+  {
+    "id": "red-purge",
+    "title": "レッド・パージ！！！",
+    "producerIds": ["pina"],
+    "date": "2014-02-07",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["ロック"],
+    "description": "P.I.N.A. による鏡音リン・レンの楽曲。イラストと動画は Lotta。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "suki-suki-zecchoushou",
+    "title": "スキスキ絶頂症",
+    "producerIds": ["koyori"],
+    "date": "2014-02-13",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック"],
+    "description": "koyori（電ポルP）による GUMI のロック曲。3rd アルバム「Youthfull」に収録された。",
+    "relatedSongIds": ["juuzoku-flitter", "aimai-retsujou-lover"],
+    "featured": false,
+    "explicit": true
+  },
+  {
+    "id": "yueni-you-enemy",
+    "title": "故にユーエンミ―",
+    "producerIds": ["si-o"],
+    "date": "2014-02-13",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "ただのCo（si-o）による楽曲。初音ミクと薪宮風季が歌う。",
+    "relatedSongIds": ["teitei-shinjae", "missile-killer"],
+    "featured": false
+  },
+  {
+    "id": "kokuhaku-rival-sengen",
+    "title": "告白ライバル宣言",
+    "producerIds": ["honeyworks"],
+    "date": "2014-02-14",
+    "voicebanks": ["GUMI"],
+    "genres": ["ポップ"],
+    "description": "HoneyWorks による GUMI の楽曲。「告白実行委員会」シリーズの一曲で、96猫のアルバム「WHICH」への書き下ろし曲。",
+    "relatedSongIds": ["inokori-sensei", "kinyoubi-no-ohayou"],
+    "featured": false,
+    "quote": {
+      "text": "いくら頑張ったって報われない恋もある。",
+      "videoId": "sm22885875"
+    }
+  },
+  {
+    "id": "ojama-mushi",
+    "title": "おじゃま虫",
+    "producerIds": ["deco27"],
+    "date": "2014-02-14",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "DECO*27 による初音ミクの楽曲。4th アルバム「Conti New」に収録された。",
+    "relatedSongIds": ["dokusenyoku", "streaming-heart"],
+    "featured": false
+  },
+  {
+    "id": "luvoratorrrrry",
+    "title": "LUVORATORRRRRY!",
+    "producerIds": ["giga"],
+    "date": "2014-02-22",
+    "voicebanks": ["GUMI", "鏡音リン"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "ギガによる GUMI と鏡音リンの楽曲。広島の VOCALOID クラブイベント「VOCALOID LABORATORY（ボカラボ）」への書き下ろし曲。",
+    "relatedSongIds": ["plus-boy", "higaimousou-keitai-joshi"],
+    "featured": false
+  },
+  {
+    "id": "umiyuri-kaiteitan",
+    "title": "ウミユリ海底譚",
+    "producerIds": ["n-buna"],
+    "date": "2014-02-24",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "n-buna による初音ミクの楽曲。深海を舞台にしたギターロックで、n-buna の代表曲となった。動画はあわしま。1st アルバム「花と水飴、最終電車」に収録された。",
+    "relatedSongIds": ["raise", "yoake-to-hotaru"],
+    "featured": true
+  },
+  {
+    "id": "plus-boy",
+    "title": "＋♂",
+    "producerIds": ["giga"],
+    "date": "2014-03-20",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "ギガの作曲、れをるの作詞による鏡音レンの楽曲。アルスマグナへの書き下ろし曲。",
+    "relatedSongIds": ["higaimousou-keitai-joshi", "luvoratorrrrry"],
+    "featured": false
+  },
+  {
+    "id": "streaming-heart",
+    "title": "ストリーミングハート",
+    "producerIds": ["deco27"],
+    "date": "2014-03-21",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "DECO*27 による初音ミクの楽曲。4th アルバム「Conti New」に収録された。",
+    "relatedSongIds": ["ojama-mushi", "antibeat"],
+    "featured": false
+  },
+  {
+    "id": "mss-phantom",
+    "title": "M.S.S.Phantom",
+    "producerIds": ["fb777"],
+    "date": "2014-03-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "M.S.S Project の楽曲。作詞は M.S.S Project、作曲は FB777。「M.S.S.Planet」に続く中二病ソング。",
+    "relatedSongIds": ["mss-planet", "the-worlds"],
+    "featured": false
+  },
+  {
+    "id": "yomosugara-kimi-omou",
+    "title": "夜もすがら君想ふ",
+    "producerIds": ["tokotoko"],
+    "date": "2014-03-27",
+    "voicebanks": ["GUMI"],
+    "genres": ["和風", "ロック"],
+    "description": "TOKOTOKO（西沢さんP）による GUMI の和風曲。イラスト・動画はべて。",
+    "relatedSongIds": ["kimi-iro-ni-somaru", "tesla-wa-yume-no-naka"],
+    "featured": false
+  },
+  {
+    "id": "higaimousou-keitai-joshi",
+    "title": "被害妄想携帯女子（笑）",
+    "producerIds": ["giga"],
+    "date": "2014-04-01",
+    "voicebanks": ["GUMI"],
+    "genres": ["エレクトロ"],
+    "description": "ギガの作曲、スズムの作詞による GUMI の楽曲。",
+    "relatedSongIds": ["plus-boy", "luvoratorrrrry"],
+    "featured": false
+  },
+  {
+    "id": "blessing",
+    "title": "Blessing",
+    "producerIds": ["halyosy"],
+    "date": "2014-04-11",
+    "voicebanks": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "KAITO",
+      "MEIKO"
+    ],
+    "genres": ["ポップ"],
+    "description": "halyosy によるクリプトン製ボーカロイド6人の合唱曲。「生きて」というメッセージを込めた楽曲で、多くの歌い手による歌ってみたが投稿された。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "「生きて」",
+      "videoId": "sm23304692"
+    }
+  },
+  {
+    "id": "party-x-party",
+    "title": "Party×Party",
+    "producerIds": ["hitoshizuku-p"],
+    "date": "2014-04-15",
+    "voicebanks": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "KAITO",
+      "MEIKO"
+    ],
+    "genres": ["ポップ"],
+    "description": "ひとしずく×やま△による「ニコニコ超パーティーIII」のテーマ曲。クリプトン製ボーカロイド6人が歌う。",
+    "relatedSongIds": ["ever-lasting-night", "kaitou-f-no-scenario"],
+    "featured": false
+  },
+  {
+    "id": "inokori-sensei",
+    "title": "イノコリ先生",
+    "producerIds": ["honeyworks"],
+    "date": "2014-04-17",
+    "voicebanks": ["v flower"],
+    "genres": ["ポップ"],
+    "description": "HoneyWorks による v flower の楽曲。発売されたばかりの v flower を使った一曲。",
+    "relatedSongIds": ["kokuhaku-rival-sengen", "kinyoubi-no-ohayou"],
+    "featured": false
+  },
+  {
+    "id": "milk-crown-on-sonnetica",
+    "title": "ミルククラウン・オン・ソーネチカ",
+    "producerIds": ["yuji"],
+    "date": "2014-04-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "ユジーによる初音ミクの楽曲。イラストは房野聖。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "「わたしの、ちっちゃな戴冠式」",
+      "videoId": "sm23404002"
+    }
+  },
+  {
+    "id": "antibeat",
+    "title": "アンチビート",
+    "producerIds": ["deco27"],
+    "date": "2014-04-28",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "DECO*27 による初音ミクの楽曲。4th アルバム「Conti New」に収録された。",
+    "relatedSongIds": ["love-doll", "streaming-heart"],
+    "featured": false
+  },
+  {
+    "id": "slow-motion",
+    "title": "すろぉもぉしょん",
+    "producerIds": ["pinocchio-p"],
+    "date": "2014-05-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "ピノキオピーによる初音ミクの楽曲。作詞・作曲・動画絵をピノキオピー自身が手がけた。",
+    "relatedSongIds": ["nina", "kodomo-no-shikumi"],
+    "featured": false
+  },
+  {
+    "id": "love-doll",
+    "title": "ラブドール",
+    "producerIds": ["deco27"],
+    "date": "2014-05-30",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック"],
+    "description": "DECO*27 による GUMI の楽曲。のちに5th アルバム「GHOST」に初音ミク版が収録された。",
+    "relatedSongIds": ["antibeat", "streaming-heart"],
+    "featured": false
+  },
+  {
+    "id": "terror",
+    "title": "テロル",
+    "producerIds": ["neru"],
+    "date": "2014-06-03",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ロック"],
+    "description": "Neru による鏡音リンの楽曲。絵と映像はりゅうせー。",
+    "relatedSongIds": ["inochi-no-justitia", "idola-no-circus"],
+    "featured": false
+  },
+  {
+    "id": "mousou-shikkan-girl",
+    "title": "妄想疾患■ガール",
+    "producerIds": ["rerulili"],
+    "date": "2014-06-07",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック"],
+    "description": "大柴広己（もじゃ）の作詞・作曲、れるりりの編曲による GUMI の楽曲。「こじらせちゃった女の子の歌」。",
+    "relatedSongIds": ["kami-no-manimani", "chuubyou-gekihatsu-boy"],
+    "featured": false,
+    "quote": {
+      "text": "こじらせちゃった女の子の歌",
+      "videoId": "sm23721916"
+    }
+  },
+  {
+    "id": "deriheru-yondara",
+    "title": "デリヘル呼んだら君が来た",
+    "producerIds": ["nanahoshi"],
+    "date": "2014-06-09",
+    "voicebanks": ["初音ミク", "IA"],
+    "genres": ["ロック"],
+    "description": "ナナホシ管弦楽団による初音ミクと IA の楽曲。イラストは No.734。",
+    "relatedSongIds": [],
+    "featured": false,
+    "explicit": true,
+    "quote": {
+      "text": "「いや、チェンジとかないんで」",
+      "videoId": "sm23743672"
+    }
+  },
+  {
+    "id": "renai-saiban",
+    "title": "恋愛裁判",
+    "producerIds": ["40mp"],
+    "date": "2014-06-10",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "40mP による初音ミクの楽曲。恋愛を法廷劇に見立てた歌詞で人気を集めた。動画・イラストはたま。",
+    "relatedSongIds": ["dandan-hayaku-naru", "junjou-skirt"],
+    "featured": false,
+    "quote": {
+      "text": "終身刑で償う覚悟。",
+      "videoId": "sm23750267"
+    }
+  },
+  {
+    "id": "tsugihagi-staccato",
+    "title": "ツギハギスタッカート",
+    "producerIds": ["toa"],
+    "date": "2014-06-12",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "とあによる初音ミクの楽曲。イラストは ncls。",
+    "relatedSongIds": ["music-music", "puzzle-girl"],
+    "featured": false
+  },
+  {
+    "id": "totemo-suteki-na-rokugatsu",
+    "title": "とても素敵な六月でした",
+    "producerIds": ["eight"],
+    "date": "2014-06-13",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "Eight による初音ミクの楽曲。イラストは No.734。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "「天国も地獄もないのなら」",
+      "videoId": "sm23770496"
+    }
+  },
+  {
+    "id": "gishin-anki",
+    "title": "疑心暗鬼",
+    "producerIds": ["umetora"],
+    "date": "2014-06-13",
+    "voicebanks": ["巡音ルカ", "初音ミク", "GUMI", "IA", "鏡音リン"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "梅とらによる5人のボーカロイドの楽曲。「虎視眈々」に続く四字熟語シリーズの一曲。",
+    "relatedSongIds": ["ikki-tousen", "koshitantan"],
+    "featured": false
+  },
+  {
+    "id": "undead-enemy",
+    "title": "アンデッドエネミー",
+    "producerIds": ["giga", "szm"],
+    "date": "2014-06-20",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "ギガとスズムの共作による鏡音リンの楽曲。",
+    "relatedSongIds": ["drop-pop-candy", "higaimousou-keitai-joshi"],
+    "featured": false,
+    "quote": {
+      "text": "「大人達の手の平ダンサーなんだキミもボクもよしこちゃんも。」",
+      "videoId": "sm23820438"
+    }
+  },
+  {
+    "id": "kinyoubi-no-ohayou",
+    "title": "金曜日のおはよう",
+    "producerIds": ["honeyworks"],
+    "date": "2014-07-02",
+    "voicebanks": ["GUMI"],
+    "genres": ["ポップ"],
+    "description": "HoneyWorks による GUMI の楽曲。Gero のアルバム「SECOND」への書き下ろし曲で、のちに初音ミクが歌う「another story」も投稿された。",
+    "relatedSongIds": ["inokori-sensei", "ima-suki-ni-naru"],
+    "featured": false,
+    "quote": {
+      "text": "君の毎朝が少しでも輝きますように。",
+      "videoId": "sm23910729"
+    }
+  },
+  {
+    "id": "raise",
+    "title": "レイズ",
+    "producerIds": ["n-buna"],
+    "date": "2014-07-04",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "n-buna による初音ミクの楽曲。絵と動画はあわしま。",
+    "relatedSongIds": ["yoake-to-hotaru", "umiyuri-kaiteitan"],
+    "featured": false,
+    "quote": {
+      "text": "こんな僕らのRPG。",
+      "videoId": "sm23925671"
+    }
+  },
+  {
+    "id": "juuzoku-flitter",
+    "title": "従属ふりったー",
+    "producerIds": ["koyori"],
+    "date": "2014-07-09",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "koyori（電ポルP）による初音ミクの楽曲。コンピレーションアルバム「Shape of Love」に収録された。",
+    "relatedSongIds": ["aimai-retsujou-lover", "suki-suki-zecchoushou"],
+    "featured": false,
+    "quote": {
+      "text": "隠し事は、良くないな。",
+      "videoId": "sm23964020"
+    }
+  },
+  {
+    "id": "earphone-to-semishigure",
+    "title": "イヤホンと蝉時雨",
+    "producerIds": ["orangestar"],
+    "date": "2014-07-17",
+    "voicebanks": ["IA"],
+    "genres": ["ロック"],
+    "description": "Orangestar による IA の夏の楽曲。イラストは M.B。",
+    "relatedSongIds": ["asu-no-yozora-shoukaihan", "amekigoe-zankyou"],
+    "featured": false,
+    "quote": {
+      "text": "イヤホンが鳴り止んだ。",
+      "videoId": "sm24024502"
+    }
+  },
+  {
+    "id": "drop-pop-candy",
+    "title": "drop pop candy",
+    "producerIds": ["giga"],
+    "date": "2014-07-18",
+    "voicebanks": ["鏡音リン", "巡音ルカ"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "ギガの作曲、れをるの作詞による鏡音リンと巡音ルカの楽曲。",
+    "relatedSongIds": ["undead-enemy", "hibikase"],
+    "featured": false
+  },
+  {
+    "id": "balletico",
+    "title": "バレリーコ",
+    "producerIds": ["mikito-p"],
+    "date": "2014-07-28",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック"],
+    "description": "みきとPによる GUMI の楽曲。イラストは田中寛崇、動画はりゅうせー。",
+    "relatedSongIds": ["kunoichi-demo-koi-ga-shitai", "39-music"],
+    "featured": false
+  },
+  {
+    "id": "aimai-retsujou-lover",
+    "title": "曖昧劣情Lover",
+    "producerIds": ["koyori"],
+    "date": "2014-08-14",
+    "voicebanks": ["v flower"],
+    "genres": ["ロック"],
+    "description": "koyori（電ポルP）による v flower の楽曲。4th アルバム「FOLK」に収録された。",
+    "relatedSongIds": ["juuzoku-flitter", "suki-suki-zecchoushou"],
+    "featured": false,
+    "explicit": true,
+    "quote": {
+      "text": "馬鹿みたいな恋。",
+      "videoId": "sm24237168"
+    }
+  },
+  {
+    "id": "asu-no-yozora-shoukaihan",
+    "title": "アスノヨゾラ哨戒班",
+    "producerIds": ["orangestar"],
+    "date": "2014-08-19",
+    "voicebanks": ["IA"],
+    "genres": ["ロック"],
+    "description": "Orangestar による IA の楽曲。夜空を駆けるような疾走感のあるロックで大ヒットし、Orangestar の代表曲となった。イラストは M.B。のちにバンドアレンジ版「キミノヨゾラ哨戒班」も作られた。",
+    "relatedSongIds": ["earphone-to-semishigure", "amekigoe-zankyou"],
+    "featured": true,
+    "quote": {
+      "text": "君が笑う再会の夜空へ。",
+      "videoId": "sm24276234"
+    }
+  },
+  {
+    "id": "music-music",
+    "title": "ミュージックミュージック",
+    "producerIds": ["toa"],
+    "date": "2014-08-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "とあによる初音ミクの楽曲。イラストはりょーの。",
+    "relatedSongIds": ["tsugihagi-staccato", "puzzle-girl"],
+    "featured": false,
+    "quote": {
+      "text": "このゆびとまれ",
+      "videoId": "sm24333080"
+    }
+  },
+  {
+    "id": "ever-lasting-night",
+    "title": "EveR ∞ LastinG ∞ NighT",
+    "producerIds": ["hitoshizuku-p"],
+    "date": "2014-09-11",
+    "voicebanks": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "KAITO",
+      "MEIKO",
+      "GUMI",
+      "神威がくぽ"
+    ],
+    "genres": ["物語音楽", "ポップ"],
+    "description": "ひとしずく×やま△による「Bad ∞ End ∞ Night」シリーズの最終幕。8人のボーカロイドが登場する。",
+    "relatedSongIds": ["party-x-party", "kaitou-f-no-scenario"],
+    "featured": false
+  },
+  {
+    "id": "hibikase",
+    "title": "ヒビカセ",
+    "producerIds": ["giga"],
+    "date": "2014-09-24",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "ギガの作曲、れをるの作詞による初音ミクの楽曲。中毒性のあるダンスサウンドでヒットした。",
+    "relatedSongIds": ["drop-pop-candy", "undead-enemy"],
+    "featured": false
+  },
+  {
+    "id": "teitei-shinjae",
+    "title": "ていていしんじゃえ",
+    "producerIds": ["si-o"],
+    "date": "2014-09-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "ただのCo（si-o）による初音ミクの楽曲。",
+    "relatedSongIds": ["yueni-you-enemy", "missile-killer"],
+    "featured": false
+  },
+  {
+    "id": "heart-a-la-mode",
+    "title": "ハートアラモード",
+    "producerIds": ["deco27"],
+    "date": "2014-10-03",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "DECO*27 による初音ミクの楽曲。",
+    "relatedSongIds": ["love-doll", "antibeat"],
+    "featured": false
+  },
+  {
+    "id": "amekigoe-zankyou",
+    "title": "雨き声残響",
+    "producerIds": ["orangestar"],
+    "date": "2014-10-05",
+    "voicebanks": ["IA"],
+    "genres": ["ロック"],
+    "description": "Orangestar による IA の楽曲。イラストは巨大ねこ。",
+    "relatedSongIds": ["asu-no-yozora-shoukaihan", "earphone-to-semishigure"],
+    "featured": false,
+    "quote": {
+      "text": "精一杯に叫んだ声もまた雨に消えていく。",
+      "videoId": "sm24626484"
+    }
+  },
+  {
+    "id": "echo-crusher",
+    "title": "ECHO",
+    "producerIds": ["crusher-p"],
+    "date": "2014-10-08",
+    "voicebanks": ["GUMI"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "CRUSHER-P による GUMI English の英語詞の楽曲。英語詞のボカロ曲として海外でも広く聴かれた。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "happy-halloween",
+    "title": "Happy Halloween",
+    "producerIds": ["junky"],
+    "date": "2014-10-10",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ポップ"],
+    "description": "Junky による鏡音リンのハロウィン曲。イラストはちほ。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "chimera-atols",
+    "title": "キメラ",
+    "producerIds": ["atols"],
+    "date": "2014-10-31",
+    "voicebanks": ["IA"],
+    "genres": ["ロック"],
+    "description": "ATOLS による IA の楽曲。作詞・作曲・映像を本人が手がけた。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "hide-and-seek-iku",
+    "title": "ハイドアンド・シーク",
+    "producerIds": ["19-iku"],
+    "date": "2014-11-04",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "19's Sound Factory（19 -iku-）による初音ミクの楽曲。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "morning-haze",
+    "title": "morning haze",
+    "producerIds": ["keeno"],
+    "date": "2014-11-07",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "keeno による初音ミク・アペンド Dark のバラード。",
+    "relatedSongIds": ["alternate-keeno", "in-the-rain"],
+    "featured": false
+  },
+  {
+    "id": "yoake-to-hotaru",
+    "title": "夜明けと蛍",
+    "producerIds": ["n-buna"],
+    "date": "2014-11-11",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "バラード"],
+    "description": "n-buna による初音ミクの楽曲。夏の終わりを思わせる叙情的な詞で、n-buna の代表曲の一つとなった。1st アルバム「花と水飴、最終電車」に収録された。",
+    "relatedSongIds": ["raise", "umiyuri-kaiteitan"],
+    "featured": false,
+    "quote": {
+      "text": "最高の夏にしよう",
+      "videoId": "sm24892241"
+    }
+  },
+  {
+    "id": "bouken-no-sho-ga-kiemashita",
+    "title": "ぼうけんのしょがきえました！",
+    "producerIds": ["jesus-p"],
+    "date": "2014-11-14",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["ポップ", "物語音楽"],
+    "description": "ワンダフル☆オポチュニティ！による鏡音リン・レンの楽曲。「しんでしまうとはなさけない！」の続編。",
+    "relatedSongIds": ["shinde-shimau-towa-nasakenai"],
+    "featured": false,
+    "quote": {
+      "text": "きょうだい喧嘩でわざと消したりしたよね",
+      "videoId": "sm24909819"
+    }
+  },
+  {
+    "id": "ima-suki-ni-naru",
+    "title": "今好きになる。",
+    "producerIds": ["honeyworks"],
+    "date": "2014-11-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "HoneyWorks による初音ミクの楽曲。「告白実行委員会」シリーズの一曲。",
+    "relatedSongIds": ["kinyoubi-no-ohayou", "inokori-sensei"],
+    "featured": false,
+    "quote": {
+      "text": "好きになるその瞬間を。",
+      "videoId": "sm24990461"
+    }
+  },
+  {
+    "id": "club-majesty",
+    "title": "クラブ＝マジェスティ",
+    "producerIds": ["nyanyannya"],
+    "date": "2014-12-03",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["ジャズ", "物語音楽"],
+    "description": "nyanyannya（大天才P）による鏡音レンの「鉛姫シリーズ」の一曲。絵は予感子。",
+    "relatedSongIds": ["doctor-funk-beat", "hyper-gore"],
+    "featured": false
+  },
+  {
+    "id": "ikki-tousen",
+    "title": "一騎当千",
+    "producerIds": ["umetora"],
+    "date": "2014-12-09",
+    "voicebanks": ["巡音ルカ", "初音ミク", "GUMI", "IA", "鏡音リン"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "梅とらによる5人のボーカロイドの楽曲。四字熟語シリーズの一曲。",
+    "relatedSongIds": ["gishin-anki", "koshitantan"],
+    "featured": false
+  },
+  {
+    "id": "chuubyou-gekihatsu-boy",
+    "title": "厨病激発ボーイ",
+    "producerIds": ["rerulili"],
+    "date": "2015-01-02",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["ロック", "ネタ曲"],
+    "description": "れるりりによる鏡音レンの楽曲。中二病をこじらせた男子たちを描き、のちに小説化された。動画は穂嶋。",
+    "relatedSongIds": ["mousou-shikkan-girl", "kami-no-manimani"],
+    "featured": false,
+    "quote": {
+      "text": "こじらせちゃってパンパカパッパッパーンな男子たちの歌。",
+      "videoId": "sm25223315"
+    }
+  },
+  {
+    "id": "packet-hero",
+    "title": "パケットヒーロー",
+    "producerIds": ["maretu"],
+    "date": "2015-01-09",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "MARETU による初音ミクの楽曲。",
+    "relatedSongIds": ["umitagari", "mind-brand"],
+    "featured": false
+  },
+  {
+    "id": "kono-fuzaketa-subarashiki-sekai",
+    "title": "このふざけた素晴らしき世界は、僕の為にある",
+    "producerIds": ["nk"],
+    "date": "2015-01-19",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "n.k による初音ミクの楽曲。イラストはうにちゃわん。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "kuusou-ressha",
+    "title": "空奏列車",
+    "producerIds": ["orangestar"],
+    "date": "2015-02-21",
+    "voicebanks": ["IA", "初音ミク"],
+    "genres": ["ロック"],
+    "description": "Orangestar による IA と初音ミクの楽曲。1st アルバム「未完成エイトビーツ」に収録された。",
+    "relatedSongIds": ["citrus-orangestar", "ranshou-seimei"],
+    "featured": false,
+    "quote": {
+      "text": "掻き鳴らステンダウト。",
+      "videoId": "sm25630992"
+    }
+  },
+  {
+    "id": "gekijou-aika",
+    "title": "劇場愛歌",
+    "producerIds": ["n-buna"],
+    "date": "2015-02-23",
+    "voicebanks": ["miki"],
+    "genres": ["ロック"],
+    "description": "n-buna による miki の楽曲。イラストはあわしま。",
+    "relatedSongIds": ["meru", "aira"],
+    "featured": false,
+    "quote": {
+      "text": "君のせいだ",
+      "videoId": "sm25645403"
+    }
+  },
+  {
+    "id": "dandan-hayaku-naru",
+    "title": "だんだん早くなる",
+    "producerIds": ["40mp"],
+    "date": "2015-02-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "高速曲"],
+    "description": "40mP による初音ミクの楽曲。タイトルどおり曲のテンポがだんだん速くなっていく。音楽・絵・動画を 40mP 自身が手がけた。",
+    "relatedSongIds": ["renai-saiban", "high-spec-neet"],
+    "featured": false,
+    "quote": {
+      "text": "だんだん早くなる曲です。",
+      "videoId": "sm25658559"
+    }
+  },
+  {
+    "id": "tonchinkan-no-utage",
+    "title": "頓珍漢の宴",
+    "producerIds": ["pinocchio-p"],
+    "date": "2015-03-02",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "ピノキオピーによる初音ミクの楽曲。実写撮影を取り入れた映像で、撮影は Yuma Saito ら。",
+    "relatedSongIds": ["slow-motion", "sukina-koto-dake-de-iidesu"],
+    "featured": false
+  },
+  {
+    "id": "aishite-aishite-aishite",
+    "title": "愛して愛して愛して",
+    "producerIds": ["kikuo"],
+    "date": "2015-03-06",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "きくおによる初音ミクの楽曲。愛を求める言葉を繰り返す狂気的な歌詞で、きくおの代表曲の一つとなった。",
+    "relatedSongIds": ["shikabane-no-odori", "kimi-wa-dekinai-ko"],
+    "featured": false
+  },
+  {
+    "id": "mattaku-mi-ni-naranai-song",
+    "title": "全く身にならないソング",
+    "producerIds": ["retoruto"],
+    "date": "2015-03-12",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ネタ曲"],
+    "description": "ゲーム実況者レトルトの作詞、露吐の作曲による楽曲。ラジオ番組「全身ラジオ」のエンディングテーマとして作られた。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "asagao-no-chiru-koro-ni",
+    "title": "アサガオの散る頃に",
+    "producerIds": ["pusu"],
+    "date": "2015-03-15",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "ぷすによる初音ミクの楽曲。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "｢季節は移りゆくもの｣",
+      "videoId": "sm25793676"
+    }
+  },
+  {
+    "id": "love-letter-from-melancholy",
+    "title": "ラブレター・フロム・メランコリー",
+    "producerIds": ["karasuyasabou"],
+    "date": "2015-03-15",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "カラスヤサボウによる初音ミクの楽曲。曲と動画を本人が手がけた。",
+    "relatedSongIds": ["dance-dance-decadence"],
+    "featured": false,
+    "quote": {
+      "text": "きっともう、愛や恋なんかじゃなくなってしまった。",
+      "videoId": "sm25795428"
+    }
+  },
+  {
+    "id": "puzzle-girl",
+    "title": "パズルガール",
+    "producerIds": ["toa"],
+    "date": "2015-03-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "とあによる初音ミクの楽曲。イラストは房野聖。",
+    "relatedSongIds": ["aishite-toa", "music-music"],
+    "featured": false
+  },
+  {
+    "id": "sayounara-hanadorobou-san",
+    "title": "さようなら、花泥棒さん",
+    "producerIds": ["mel"],
+    "date": "2015-04-03",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "メル（イズモリョウスケ）による初音ミクの楽曲。イラストは一二三ん。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "「花を盗もうぜ」",
+      "videoId": "sm25943367"
+    }
+  },
+  {
+    "id": "citrus-orangestar",
+    "title": "CITRUS",
+    "producerIds": ["orangestar"],
+    "date": "2015-04-04",
+    "voicebanks": ["IA", "ONE"],
+    "genres": ["ロック"],
+    "description": "Orangestar による IA と ONE のデュエット曲。CeVIO 版 ONE の公式デモソングとして作られた。",
+    "relatedSongIds": ["kuusou-ressha", "ranshou-seimei"],
+    "featured": false,
+    "quote": {
+      "text": "きっと僕達はどっか似ているんだ。",
+      "videoId": "sm25950409"
+    }
+  },
+  {
+    "id": "seidenki-ningen",
+    "title": "セイデンキニンゲン",
+    "producerIds": ["kairiki-bear"],
+    "date": "2015-04-10",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "かいりきベアによる初音ミクの楽曲。イラストはのう。",
+    "relatedSongIds": ["shippaisaku-shoujo", "hitosama-allergy"],
+    "featured": false,
+    "quote": {
+      "text": "チクチクと胸が痛いよ",
+      "videoId": "sm25995740"
+    }
+  },
+  {
+    "id": "under-construction",
+    "title": "UNDER CONSTRUCTION",
+    "producerIds": ["kenma-p"],
+    "date": "2015-04-19",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "けんまPによる初音ミクの楽曲。イラストはゆめな。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "umitagari",
+    "title": "うみたがり",
+    "producerIds": ["maretu"],
+    "date": "2015-05-02",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "MARETU による初音ミクの楽曲。",
+    "relatedSongIds": ["mind-brand", "scramize"],
+    "featured": false
+  },
+  {
+    "id": "news-39",
+    "title": "ニュース39",
+    "producerIds": ["mitchie-m"],
+    "date": "2015-05-03",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "Mitchie M による初音ミクの楽曲。初音ミクがキャスターを務める架空のニュース番組を想定した MV で、ミクを女子アナのように歌わせた。",
+    "relatedSongIds": ["suki-yuki-maji-magic", "viva-happy"],
+    "featured": false
+  },
+  {
+    "id": "aikyuu-okuu",
+    "title": "愛及屋烏",
+    "producerIds": ["balloon"],
+    "date": "2015-05-04",
+    "voicebanks": ["初音ミク", "v flower"],
+    "genres": ["ロック"],
+    "description": "バルーンによる初音ミクと v flower の楽曲。1st アルバム「apartment」に収録された。",
+    "relatedSongIds": ["mirroring", "kabin-ni-fureta"],
+    "featured": false
+  },
+  {
+    "id": "meru",
+    "title": "メリュー",
+    "producerIds": ["n-buna"],
+    "date": "2015-05-12",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "バラード"],
+    "description": "n-buna による初音ミクの楽曲。灯籠流しを題材にした「灯籠流しの唄」。メジャーアルバムに先立って発表された。",
+    "relatedSongIds": ["aira", "mujineki"],
+    "featured": false,
+    "quote": {
+      "text": "灯籠流しの唄。",
+      "videoId": "sm26238908"
+    }
+  },
+  {
+    "id": "mind-brand",
+    "title": "マインドブランド",
+    "producerIds": ["maretu"],
+    "date": "2015-05-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "MARETU による初音ミクの楽曲。重いビートと抑揚のある歌声で人気を集め、MARETU の代表曲となった。",
+    "relatedSongIds": ["umitagari", "scramize"],
+    "featured": false
+  },
+  {
+    "id": "doctor-funk-beat",
+    "title": "ドクター＝ファンクビート",
+    "producerIds": ["nyanyannya"],
+    "date": "2015-06-12",
+    "voicebanks": ["KAITO"],
+    "genres": ["ジャズ", "物語音楽"],
+    "description": "nyanyannya（大天才P）による KAITO の「鉛姫シリーズ」の一曲。絵は予感子。",
+    "relatedSongIds": ["club-majesty", "hyper-gore"],
+    "featured": false,
+    "quote": {
+      "text": "大☆天☆才！！",
+      "videoId": "sm26470008"
+    }
+  },
+  {
+    "id": "andromeda-andromeda",
+    "title": "アンドロメダアンドロメダ",
+    "producerIds": ["nayutan"],
+    "date": "2015-07-01",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "ナユタン星人の初投稿曲。宇宙をモチーフにした疾走感のあるロックで、以後の作品へと続く作風を示した。",
+    "relatedSongIds": ["rocket-cider", "how-to-warp"],
+    "featured": false
+  },
+  {
+    "id": "aira",
+    "title": "アイラ",
+    "producerIds": ["n-buna"],
+    "date": "2015-07-08",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック"],
+    "description": "n-buna による GUMI の楽曲。「自己投影とロケット」をテーマにした一曲。",
+    "relatedSongIds": ["mujineki", "shihatsu-to-kafka"],
+    "featured": false,
+    "quote": {
+      "text": "自己投影とロケット。",
+      "videoId": "sm26661454"
+    }
+  },
+  {
+    "id": "hand-in-hand",
+    "title": "Hand in Hand",
+    "producerIds": ["livetune"],
+    "date": "2015-07-08",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "kz（livetune）の作詞・作曲・編曲による、初音ミク「マジカルミライ 2015」のテーマソング。動画・イラストは穂嶋。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "sekai-wo-kowashite-iru",
+    "title": "世界を壊している",
+    "producerIds": ["neru"],
+    "date": "2015-07-14",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ロック", "ジャズ"],
+    "description": "Neru による鏡音リンの楽曲。ジャズの要素を取り入れたロックで、絵と映像は456。",
+    "relatedSongIds": ["datsugoku", "dappou-rock"],
+    "featured": false
+  },
+  {
+    "id": "mujineki",
+    "title": "無人駅",
+    "producerIds": ["n-buna"],
+    "date": "2015-07-21",
+    "voicebanks": ["miki"],
+    "genres": ["ロック"],
+    "description": "n-buna による miki の楽曲。メジャーアルバム「花と水飴、最終電車」に収録された。",
+    "relatedSongIds": ["aira", "shihatsu-to-kafka"],
+    "featured": false,
+    "quote": {
+      "text": "午前七時、空を描いている。",
+      "videoId": "sm26758712"
+    }
+  },
+  {
+    "id": "akapen-onegaishimasu",
+    "title": "赤ペンおねがいします",
+    "producerIds": ["shiina-mota"],
+    "date": "2015-07-23",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "椎名もたによる初音ミクの楽曲。作詞・作曲・イラストを本人が手がけた。",
+    "relatedSongIds": ["shoujo-a", "q-shiina-mota"],
+    "featured": false
+  },
+  {
+    "id": "real-shoushitsu",
+    "title": "リアル初音ミクの消失",
+    "producerIds": ["cosmo"],
+    "date": "2015-07-29",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック", "高速曲"],
+    "description": "cosMo@暴走P による GUMI の楽曲。「初音ミクの消失」を受け継ぐ超高速曲で、イラスト・動画は cosMo@暴走P と syuri22。",
+    "relatedSongIds": ["boku-wa-kuuki-ga-yomenai"],
+    "featured": false
+  },
+  {
+    "id": "rocket-cider",
+    "title": "ロケットサイダー",
+    "producerIds": ["nayutan"],
+    "date": "2015-08-04",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "ナユタン星人による初音ミクの楽曲。投稿2作目。",
+    "relatedSongIds": ["how-to-warp", "andromeda-andromeda"],
+    "featured": false
+  },
+  {
+    "id": "shippaisaku-shoujo",
+    "title": "失敗作少女",
+    "producerIds": ["kairiki-bear"],
+    "date": "2015-08-08",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "かいりきベアによる初音ミクの楽曲。自分を「失敗作」と感じる少女を描き、かいりきベアの名を広めた。",
+    "relatedSongIds": ["seidenki-ningen", "hitosama-allergy"],
+    "featured": false
+  },
+  {
+    "id": "tada-2-chord",
+    "title": "ボーカロイドたちがただ2コードくりかえすだけ",
+    "producerIds": ["gyari"],
+    "date": "2015-08-15",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ネタ曲"],
+    "description": "GYARI（ココアシガレットP）による、ボーカロイドたちが A♭ と Gm の2コードをひたすら繰り返すインスト曲。作業用 BGM としても親しまれた。",
+    "relatedSongIds": ["tada-tettere", "tada-sakebu"],
+    "featured": false
+  },
+  {
+    "id": "scramize",
+    "title": "スクラマイズ",
+    "producerIds": ["maretu"],
+    "date": "2015-08-20",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "MARETU による初音ミクの楽曲。",
+    "relatedSongIds": ["umareru-mae-wa", "mind-brand"],
+    "featured": false
+  },
+  {
+    "id": "ranshou-seimei",
+    "title": "濫觴生命",
+    "producerIds": ["orangestar"],
+    "date": "2015-08-29",
+    "voicebanks": ["IA"],
+    "genres": ["ロック"],
+    "description": "Orangestar による IA の楽曲。イラストは立花のらら。",
+    "relatedSongIds": ["tokinoame-saishuu-sensou", "citrus-orangestar"],
+    "featured": false,
+    "quote": {
+      "text": "僕はここにいる。",
+      "videoId": "sm27042325"
+    }
+  },
+  {
+    "id": "shihatsu-to-kafka",
+    "title": "始発とカフカ",
+    "producerIds": ["n-buna"],
+    "date": "2015-08-31",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "n-buna による初音ミクの楽曲。カフカ「変身」の冒頭を下敷きにした一曲で、メジャーアルバム「花と水飴、最終電車」に収録された。",
+    "relatedSongIds": ["mujineki", "aira"],
+    "featured": false
+  },
+  {
+    "id": "watashi-no-r",
+    "title": "わたしのアール",
+    "producerIds": ["wada-takeaki"],
+    "date": "2015-08-31",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "和田たけあき（くらげP）による初音ミクの楽曲。イラストはゆの。",
+    "relatedSongIds": ["chururira", "kirai-kirai-jigahidai"],
+    "featured": false
+  },
+  {
+    "id": "how-to-warp",
+    "title": "ハウトゥワープ",
+    "producerIds": ["nayutan"],
+    "date": "2015-09-01",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "ナユタン星人による初音ミクの楽曲。投稿3作目。",
+    "relatedSongIds": ["rocket-cider", "perfect-seimei"],
+    "featured": false
+  },
+  {
+    "id": "alternate-keeno",
+    "title": "alternate",
+    "producerIds": ["keeno"],
+    "date": "2015-09-15",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "keeno による初音ミク・アペンド Dark の楽曲。",
+    "relatedSongIds": ["morning-haze", "in-the-rain"],
+    "featured": false
+  },
+  {
+    "id": "umareru-mae-wa",
+    "title": "うまれるまえは",
+    "producerIds": ["maretu"],
+    "date": "2015-09-17",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "MARETU による初音ミクの楽曲。",
+    "relatedSongIds": ["scramize", "sudi"],
+    "featured": false
+  },
+  {
+    "id": "perfect-seimei",
+    "title": "パーフェクト生命",
+    "producerIds": ["nayutan"],
+    "date": "2015-10-06",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "ナユタン星人による初音ミクの楽曲。投稿4作目。",
+    "relatedSongIds": ["how-to-warp", "rocket-cider"],
+    "featured": false
+  },
+  {
+    "id": "kimi-iro-ni-somaru",
+    "title": "君色に染まる",
+    "producerIds": ["tokotoko"],
+    "date": "2015-11-06",
+    "voicebanks": ["GUMI"],
+    "genres": ["和風", "ロック"],
+    "description": "TOKOTOKO（西沢さんP）による GUMI の楽曲。イラスト・動画はべて。",
+    "relatedSongIds": ["yomosugara-kimi-omou", "tesla-wa-yume-no-naka"],
+    "featured": false,
+    "quote": {
+      "text": "好きだよって伝えたい。",
+      "videoId": "sm27529228"
+    }
+  },
+  {
+    "id": "aishite-toa",
+    "title": "アイシテ",
+    "producerIds": ["toa"],
+    "date": "2015-11-21",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "とあによる初音ミクの楽曲。イラストは房野聖。",
+    "relatedSongIds": ["puzzle-girl", "pizzicato-drops"],
+    "featured": false
+  },
+  {
+    "id": "strato-stella",
+    "title": "ストラトステラ",
+    "producerIds": ["nayutan"],
+    "date": "2015-12-09",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "ナユタン星人による初音ミクの楽曲。投稿5作目。",
+    "relatedSongIds": ["perfect-seimei", "how-to-warp"],
+    "featured": false
+  },
+  {
+    "id": "sudi",
+    "title": "スヂ",
+    "producerIds": ["maretu"],
+    "date": "2015-12-11",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "MARETU による初音ミクの楽曲。",
+    "relatedSongIds": ["umareru-mae-wa", "scramize"],
+    "featured": false
+  },
+  {
+    "id": "chanbara-johnny",
+    "title": "チャンバラジョニー",
+    "producerIds": ["deco27"],
+    "date": "2015-12-16",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "DECO*27 による初音ミクの楽曲。",
+    "relatedSongIds": ["ghost-rule", "liar-dance"],
+    "featured": false
+  },
+  {
+    "id": "tokinoame-saishuu-sensou",
+    "title": "時ノ雨、最終戦争",
+    "producerIds": ["orangestar"],
+    "date": "2015-12-20",
+    "voicebanks": ["IA"],
+    "genres": ["ロック"],
+    "description": "Orangestar による IA の楽曲。イラストは M.B。",
+    "relatedSongIds": ["ranshou-seimei", "citrus-orangestar"],
+    "featured": false,
+    "quote": {
+      "text": "今日の世界はいかがです？",
+      "videoId": "sm27833019"
+    }
+  },
+  {
+    "id": "tada-tettere",
+    "title": "ボーカロイドたちがただﾃｯﾃｰﾃﾚｯﾃｰするだけ",
+    "producerIds": ["gyari"],
+    "date": "2015-12-30",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ネタ曲"],
+    "description": "GYARI（ココアシガレットP）による「ボーカロイドたちがただ〇〇するだけ」シリーズの一曲。ボーカロイドたちがひたすら同じフレーズを繰り返す。",
+    "relatedSongIds": ["tada-2-chord", "tada-sakebu"],
+    "featured": false
+  },
+  {
+    "id": "kidoairaku",
+    "title": "キドアイラク",
+    "producerIds": ["task"],
+    "date": "2016-01-05",
+    "voicebanks": ["初音ミク", "GUMI"],
+    "genres": ["ロック"],
+    "description": "Task による初音ミクと GUMI の楽曲。ラップやシャウトを取り入れた一曲で、イラストを担当したすずかの絵から着想して作られた。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "boku-ga-monster",
+    "title": "僕がモンスターになった日",
+    "producerIds": ["rerulili"],
+    "date": "2016-01-08",
+    "voicebanks": ["Fukase"],
+    "genres": ["ロック"],
+    "description": "れるりりによる VOCALOID4 Library Fukase の楽曲。SEKAI NO OWARI の Fukase の声をもとにしたライブラリを用いた。",
+    "relatedSongIds": ["ransou-metsuretsu-girl", "chuubyou-gekihatsu-boy"],
+    "featured": false
+  },
+  {
+    "id": "ghost-rule",
+    "title": "ゴーストルール",
+    "producerIds": ["deco27"],
+    "date": "2016-01-08",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "DECO*27 による初音ミクの楽曲。嘘を重ねる自分を描いたロックで大ヒットし、DECO*27 の代表曲の一つとなった。5th アルバム「GHOST」に収録された。",
+    "relatedSongIds": ["liar-dance", "iiya"],
+    "featured": true
+  },
+  {
+    "id": "mirroring",
+    "title": "ミラーリング",
+    "producerIds": ["balloon"],
+    "date": "2016-01-12",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "バルーンによる初音ミクの楽曲。映像はからむし。アルバム「Marble」に収録された。",
+    "relatedSongIds": ["kabin-ni-fureta", "charles"],
+    "featured": false
+  },
+  {
+    "id": "hitosama-allergy",
+    "title": "ヒトサマアレルギー",
+    "producerIds": ["kairiki-bear"],
+    "date": "2016-01-30",
+    "voicebanks": ["v flower"],
+    "genres": ["ロック"],
+    "description": "かいりきベアによる v flower の楽曲。イラストはのう。",
+    "relatedSongIds": ["kokoro-nonsense", "alkali-rettousei"],
+    "featured": false
+  },
+  {
+    "id": "one-off-mind",
+    "title": "ONE OFF MIND",
+    "producerIds": ["kuriyama-yuri"],
+    "date": "2016-02-14",
+    "voicebanks": ["初音ミク", "GUMI"],
+    "genres": ["ロック"],
+    "description": "VAN DE SHOP による初音ミクと GUMI の楽曲。手描きの MV とともに投稿された。",
+    "relatedSongIds": ["limelight-hachiya"],
+    "featured": false
+  },
+  {
+    "id": "alice-in-reitouko",
+    "title": "Alice in 冷凍庫",
+    "producerIds": ["orangestar"],
+    "date": "2016-02-17",
+    "voicebanks": ["IA"],
+    "genres": ["ロック"],
+    "description": "Orangestar による IA の楽曲。イラストはたいそす。",
+    "relatedSongIds": ["synchronizer", "mawaru-sora-usagi"],
+    "featured": false,
+    "quote": {
+      "text": "凍えナンセンス劇場。",
+      "videoId": "sm28242091"
+    }
+  },
+  {
+    "id": "chururira",
+    "title": "チュルリラ・チュルリラ・ダッダッダ！",
+    "producerIds": ["wada-takeaki"],
+    "date": "2016-02-22",
+    "voicebanks": ["結月ゆかり"],
+    "genres": ["ロック"],
+    "description": "和田たけあき（くらげP）による結月ゆかりの楽曲。絵はチェリ子。",
+    "relatedSongIds": ["kirai-kirai-jigahidai", "cheche-check"],
+    "featured": false,
+    "quote": {
+      "text": "正義は勝つ。",
+      "videoId": "sm28276238"
+    }
+  },
+  {
+    "id": "kabin-ni-fureta",
+    "title": "花瓶に触れた",
+    "producerIds": ["balloon"],
+    "date": "2016-02-23",
+    "voicebanks": ["v flower"],
+    "genres": ["ロック"],
+    "description": "バルーンによる v flower の楽曲。映像はアボガド6。アルバム「Marble」に収録された。",
+    "relatedSongIds": ["mirroring", "charles"],
+    "featured": false
+  },
+  {
+    "id": "shirayuki-nbuna",
+    "title": "白ゆき",
+    "producerIds": ["n-buna"],
+    "date": "2016-03-12",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "n-buna による初音ミクの楽曲。童話「白雪姫」をモチーフにした一曲で、イラストは No.734。",
+    "relatedSongIds": ["hanafurashi", "rapunzel-nbuna"],
+    "featured": false,
+    "quote": {
+      "text": "そうか、毒を飲もう。",
+      "videoId": "sm28406516"
+    }
+  },
+  {
+    "id": "alien-alien",
+    "title": "エイリアンエイリアン",
+    "producerIds": ["nayutan"],
+    "date": "2016-04-05",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "ナユタン星人による初音ミクの楽曲。宇宙人の視点で恋を描いたポップなロックで、ナユタン星人の代表曲となった。",
+    "relatedSongIds": ["hikou-shoujo", "wakusei-loop"],
+    "featured": false
+  },
+  {
+    "id": "odore-orchestra",
+    "title": "踊れオーケストラ",
+    "producerIds": ["yasuhiro"],
+    "date": "2016-04-23",
+    "voicebanks": ["IA"],
+    "genres": ["物語音楽", "ポップ"],
+    "description": "YASUHIRO（康寛）による IA の楽曲。「音と踊る少女の話」を描く。絵はこもも。",
+    "relatedSongIds": ["ensei-rondo"],
+    "featured": false
+  },
+  {
+    "id": "kono-piano-de",
+    "title": "このピアノでお前を8759632145回ぶん殴る",
+    "producerIds": ["slave-vvr"],
+    "date": "2016-04-26",
+    "voicebanks": ["猫村いろは"],
+    "genres": ["ロック", "高速曲"],
+    "description": "SLAVE.V-V-R による猫村いろはの楽曲。激しいピアノと高速の展開で知られ、引退作として発表された（のちに活動を再開）。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "sukina-koto-dake-de-iidesu",
+    "title": "すきなことだけでいいです",
+    "producerIds": ["pinocchio-p"],
+    "date": "2016-05-01",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "ピノキオピーによる初音ミクの楽曲。動画は Aono.Y。",
+    "relatedSongIds": ["kimi-mo-warui-hito", "bokura-wa-minna-imifumei"],
+    "featured": false,
+    "quote": {
+      "text": "地球だーい好き！",
+      "videoId": "sm28749432"
+    }
+  },
+  {
+    "id": "datsugoku",
+    "title": "脱獄",
+    "producerIds": ["neru"],
+    "date": "2016-05-01",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ロック"],
+    "description": "Neru による鏡音リンの楽曲。メジャー2nd アルバム「マイネームイズラヴソング」に収録された。",
+    "relatedSongIds": ["dappou-rock", "sekai-wo-kowashite-iru"],
+    "featured": false
+  },
+  {
+    "id": "hyper-gore",
+    "title": "ハイパーゴアムササビスティックディサピアリジーニャス",
+    "producerIds": ["nyanyannya"],
+    "date": "2016-05-02",
+    "voicebanks": ["KAITO"],
+    "genres": ["ジャズ", "物語音楽"],
+    "description": "nyanyannya（大天才P）による KAITO の「鉛姫シリーズ」の一曲。絵は予感子。",
+    "relatedSongIds": ["el-tango-egoista", "doctor-funk-beat"],
+    "featured": false,
+    "quote": {
+      "text": "超☆展☆開！！",
+      "videoId": "sm28749686"
+    }
+  },
+  {
+    "id": "hanafurashi",
+    "title": "花降らし",
+    "producerIds": ["n-buna"],
+    "date": "2016-05-07",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "n-buna による初音ミクの春の楽曲。2nd アルバム「月を歩いている」に収録された。",
+    "relatedSongIds": ["shirayuki-nbuna", "rapunzel-nbuna"],
+    "featured": false,
+    "quote": {
+      "text": "さよなら春の。",
+      "videoId": "sm28797238"
+    }
+  },
+  {
+    "id": "liar-dance",
+    "title": "ライアーダンス",
+    "producerIds": ["deco27"],
+    "date": "2016-05-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "DECO*27 による初音ミクの楽曲。5th アルバム「GHOST」に収録された。",
+    "relatedSongIds": ["iiya", "reversible-campaign"],
+    "featured": false
+  },
+  {
+    "id": "maegamist",
+    "title": "マエガミスト",
+    "producerIds": ["maretu"],
+    "date": "2016-05-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "MARETU による初音ミクの楽曲。",
+    "relatedSongIds": ["dokuhaku", "sudi"],
+    "featured": false
+  },
+  {
+    "id": "kimagure-mercy",
+    "title": "気まぐれメルシィ",
+    "producerIds": ["hachioji-p"],
+    "date": "2016-06-03",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "八王子Pによる初音ミクのエレクトロポップ。「振り回されっぱなしの女の子の歌」で、作詞は八王子Pと q*Left。踊ってみたでも人気を集めた。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "振り回されっぱなしの女の子の歌。",
+      "videoId": "sm28974414"
+    }
+  },
+  {
+    "id": "tsumi-no-namae",
+    "title": "罪の名前",
+    "producerIds": ["ryo"],
+    "date": "2016-06-10",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "ryo（supercell）による初音ミクの楽曲。久しぶりのボカロ曲として投稿された。イラストは優。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "dappou-rock",
+    "title": "脱法ロック",
+    "producerIds": ["neru"],
+    "date": "2016-06-19",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["ロック"],
+    "description": "Neru による鏡音レンの楽曲。絵と映像はりゅうせー。メジャー3rd アルバム「CYNICISM」に収録された。",
+    "relatedSongIds": ["datsugoku", "sekai-wo-kowashite-iru"],
+    "featured": false
+  },
+  {
+    "id": "pizzicato-drops",
+    "title": "ピチカートドロップス",
+    "producerIds": ["toa"],
+    "date": "2016-06-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "とあによる初音ミクの楽曲。イラストは穂奈瀬。",
+    "relatedSongIds": ["aishite-toa", "puzzle-girl"],
+    "featured": false,
+    "quote": {
+      "text": "痛いの痛いの飛んでっちゃうよ",
+      "videoId": "sm29100175"
+    }
+  },
+  {
+    "id": "39-music",
+    "title": "39みゅーじっく！",
+    "producerIds": ["mikito-p"],
+    "date": "2016-06-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "みきとPによる、初音ミク「マジカルミライ2016」のテーマソング。イラストはまご。",
+    "relatedSongIds": ["balletico", "kunoichi-demo-koi-ga-shitai"],
+    "featured": false
+  },
+  {
+    "id": "rapunzel-nbuna",
+    "title": "ラプンツェル",
+    "producerIds": ["n-buna"],
+    "date": "2016-07-06",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "n-buna による初音ミク・アペンド Dark の楽曲。2nd アルバム「月を歩いている」に収録された。",
+    "relatedSongIds": ["hanafurashi", "shirayuki-nbuna"],
+    "featured": false,
+    "quote": {
+      "text": "窓のない砂漠の中で",
+      "videoId": "sm29194168"
+    }
+  },
+  {
+    "id": "hikou-shoujo",
+    "title": "飛行少女",
+    "producerIds": ["nayutan"],
+    "date": "2016-07-13",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "ナユタン星人による初音ミクの楽曲。",
+    "relatedSongIds": ["alien-alien", "wakusei-loop"],
+    "featured": false
+  },
+  {
+    "id": "shukufuku-no-messiah",
+    "title": "祝福のメシアとアイの塔",
+    "producerIds": ["hitoshizuku-p"],
+    "date": "2016-07-20",
+    "voicebanks": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "KAITO",
+      "MEIKO",
+      "GUMI",
+      "神威がくぽ"
+    ],
+    "genres": ["物語音楽", "ポップ"],
+    "description": "ひとしずく×やま△による10人のボーカロイドの物語曲。神に封じられた9つの要素を取り戻すため、メシアと仲間たちが塔を登る物語を描く。",
+    "relatedSongIds": ["ever-lasting-night", "party-x-party"],
+    "featured": false
+  },
+  {
+    "id": "kirai-kirai-jigahidai",
+    "title": "キライ・キライ・ジガヒダイ！",
+    "producerIds": ["wada-takeaki"],
+    "date": "2016-07-25",
+    "voicebanks": ["音街ウナ"],
+    "genres": ["ロック"],
+    "description": "和田たけあき（くらげP）による音街ウナの楽曲。怪獣を題材にした一曲で、VOCALOID4「音街ウナ」のデモ曲でもある。",
+    "relatedSongIds": ["cheche-check", "chururira"],
+    "featured": false,
+    "quote": {
+      "text": "怪獣の歌です。",
+      "videoId": "sm29315733"
+    }
+  },
+  {
+    "id": "iiya",
+    "title": "いいや",
+    "producerIds": ["deco27"],
+    "date": "2016-08-05",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "DECO*27 による初音ミクの楽曲。5th アルバム「GHOST」に収録された。",
+    "relatedSongIds": ["reversible-campaign", "liar-dance"],
+    "featured": false
+  },
+  {
+    "id": "synchronizer",
+    "title": "シンクロナイザー",
+    "producerIds": ["orangestar"],
+    "date": "2016-08-11",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "Orangestar による初音ミクの楽曲。イラストは YUtuKI。",
+    "relatedSongIds": ["mawaru-sora-usagi", "daybreak-frontline"],
+    "featured": false,
+    "quote": {
+      "text": "未完成な夏を思い出す。",
+      "videoId": "sm29425003"
+    }
+  },
+  {
+    "id": "tada-sakebu",
+    "title": "ボーカロイドたちがただ叫ぶだけ",
+    "producerIds": ["gyari"],
+    "date": "2016-08-14",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ネタ曲"],
+    "description": "GYARI（ココアシガレットP）による「ボーカロイドたちがただ〇〇するだけ」シリーズの一曲。ボーカロイドたちがひたすら叫び続ける。",
+    "relatedSongIds": ["tada-tettere", "tada-2-chord-sakebu"],
+    "featured": false
+  },
+  {
+    "id": "kimi-mo-warui-hito",
+    "title": "きみも悪い人でよかった",
+    "producerIds": ["pinocchio-p"],
+    "date": "2016-08-26",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "ピノキオピーによる初音ミクの楽曲。映像は Yuma Saito。のちに小説も書かれた。",
+    "relatedSongIds": [
+      "sukina-koto-dake-de-iidesu",
+      "bokura-wa-minna-imifumei"
+    ],
+    "featured": false
+  },
+  {
+    "id": "kokoro-nonsense",
+    "title": "ココロナンセンス",
+    "producerIds": ["kairiki-bear"],
+    "date": "2016-08-26",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "かいりきベアによる初音ミクの楽曲。",
+    "relatedSongIds": ["alkali-rettousei", "hitosama-allergy"],
+    "featured": false
+  },
+  {
+    "id": "cheche-check",
+    "title": "チェチェ・チェック・ワンツー！",
+    "producerIds": ["wada-takeaki"],
+    "date": "2016-08-29",
+    "voicebanks": ["結月ゆかり"],
+    "genres": ["ロック"],
+    "description": "和田たけあき（くらげP）による結月ゆかりの楽曲。4つ打ちロックのコンピレーションアルバム「ドンツーミュージック」に収録された（収録版の歌は初音ミク）。",
+    "relatedSongIds": ["kirai-kirai-jigahidai", "chururira"],
+    "featured": false
+  },
+  {
+    "id": "fragile-nuyuri",
+    "title": "フラジール",
+    "producerIds": ["nuyuri"],
+    "date": "2016-09-10",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック"],
+    "description": "ぬゆりによる GUMI の楽曲。絵は廣田痛。ぬゆりの代表曲の一つとなった。",
+    "relatedSongIds": ["fixer", "inochi-bakkari"],
+    "featured": false
+  },
+  {
+    "id": "reversible-campaign",
+    "title": "リバーシブル・キャンペーン",
+    "producerIds": ["deco27"],
+    "date": "2016-09-16",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "DECO*27 による初音ミクの楽曲。5th アルバム「GHOST」に収録された。",
+    "relatedSongIds": ["iiya", "mousou-kanshou-daishou-renmei"],
+    "featured": false
+  },
+  {
+    "id": "lalalki",
+    "title": "LaLaL危",
+    "producerIds": ["umetora"],
+    "date": "2016-09-17",
+    "voicebanks": ["巡音ルカ", "初音ミク", "GUMI", "IA", "鏡音リン"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "梅とらによる5人のボーカロイドの楽曲。アルバム「DIVINE-DIVA」に収録された。",
+    "relatedSongIds": ["scream-umetora", "killer-b"],
+    "featured": false
+  },
+  {
+    "id": "charles",
+    "title": "シャルル",
+    "producerIds": ["balloon"],
+    "date": "2016-10-12",
+    "voicebanks": ["v flower"],
+    "genres": ["ロック"],
+    "description": "バルーンによる v flower の楽曲。軽やかなギターロックに乗せた別れの歌で大ヒットし、カラオケでも定番となった。映像はアボガド6。アルバム「Corridor」に収録された。",
+    "relatedSongIds": ["mabel", "kabin-ni-fureta"],
+    "featured": true
+  },
+  {
+    "id": "ransou-metsuretsu-girl",
+    "title": "乱躁滅裂ガール",
+    "producerIds": ["rerulili"],
+    "date": "2016-10-14",
+    "voicebanks": ["初音ミク", "GUMI"],
+    "genres": ["ロック"],
+    "description": "れるりりによる初音ミクと GUMI の楽曲。「脳漿炸裂ガール」の流れをくむ「自分を見失ってしまった女の子の歌」。",
+    "relatedSongIds": ["boku-ga-monster", "chuubyou-gekihatsu-boy"],
+    "featured": false,
+    "quote": {
+      "text": "自分を見失ってしまった女の子の歌。",
+      "videoId": "sm29782999"
+    }
+  },
+  {
+    "id": "lili",
+    "title": "lili.",
+    "producerIds": ["yuukisan"],
+    "date": "2016-10-20",
+    "voicebanks": ["v flower"],
+    "genres": ["ロック"],
+    "description": "有機酸による v flower の楽曲。アルバム「troy」に収録された。",
+    "relatedSongIds": ["krank", "quiet-room"],
+    "featured": false
+  },
+  {
+    "id": "wakusei-loop",
+    "title": "惑星ループ",
+    "producerIds": ["nayutan"],
+    "date": "2016-10-26",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "ナユタン星人による初音ミクの楽曲。2nd アルバム「ナユタン星からの物体Y」に収録された。",
+    "relatedSongIds": ["dance-robot-dance", "hikou-shoujo"],
+    "featured": false
+  },
+  {
+    "id": "odoryanse",
+    "title": "おどりゃんせ",
+    "producerIds": ["yurii-kanon"],
+    "date": "2016-10-26",
+    "voicebanks": ["初音ミク", "GUMI"],
+    "genres": ["和風", "ロック"],
+    "description": "ユリイ・カノンによる初音ミクと GUMI の楽曲。「ジャパニズムアヴァンロック」の第一弾。",
+    "relatedSongIds": ["suicide-parade", "nadeshiko-iro-heart"],
+    "featured": false,
+    "quote": {
+      "text": "踊る阿呆に見る阿呆。",
+      "videoId": "sm29911405"
+    }
+  },
+  {
+    "id": "mawaru-sora-usagi",
+    "title": "回る空うさぎ",
+    "producerIds": ["orangestar"],
+    "date": "2016-11-14",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード", "ロック"],
+    "description": "Orangestar による初音ミクの楽曲。ピアノを軸にした一曲で、絵は日外たよた。",
+    "relatedSongIds": ["daybreak-frontline", "synchronizer"],
+    "featured": false,
+    "quote": {
+      "text": "今日も一日お疲れさまです。",
+      "videoId": "sm30038738"
+    }
+  },
+  {
+    "id": "chigau",
+    "title": "ちがう!!!",
+    "producerIds": ["carlos-hakamada"],
+    "date": "2016-11-17",
+    "voicebanks": ["初音ミク", "音街ウナ"],
+    "genres": ["ロック", "ネタ曲"],
+    "description": "カルロス袴田（サイゼP）による初音ミクと音街ウナのロックンロール。",
+    "relatedSongIds": ["supermarket-fever", "mawaru-sushi"],
+    "featured": false
+  },
+  {
+    "id": "itsudatte-happyday",
+    "title": "いつだってHappyDay！",
+    "producerIds": ["akashi"],
+    "date": "2016-11-17",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "バカッパの証-ｱｶｼ-の初投稿曲。イラストはくろせ。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "mousou-kanshou-daishou-renmei",
+    "title": "妄想感傷代償連盟",
+    "producerIds": ["deco27"],
+    "date": "2016-11-18",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "DECO*27 による初音ミクの楽曲。編曲は emon(Tes.)。5th アルバム「GHOST」に収録された。",
+    "relatedSongIds": ["reversible-campaign", "iiya"],
+    "featured": false
+  },
+  {
+    "id": "alkali-rettousei",
+    "title": "アルカリレットウセイ",
+    "producerIds": ["kairiki-bear"],
+    "date": "2016-11-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "かいりきベアによる初音ミクの楽曲。スマホゲーム「#コンパス」のヒーロー「魔法少女リリカ」のテーマソングとして作られ、大ヒットした。",
+    "relatedSongIds": ["kokoro-nonsense", "hitosama-allergy"],
+    "featured": false
+  },
+  {
+    "id": "daybreak-frontline",
+    "title": "DAYBREAK FRONTLINE",
+    "producerIds": ["orangestar"],
+    "date": "2016-12-03",
+    "voicebanks": ["IA"],
+    "genres": ["ロック"],
+    "description": "Orangestar による IA の楽曲。2nd アルバム「SEASIDE SOLILOQUIES」に収録された。",
+    "relatedSongIds": ["mawaru-sora-usagi", "synchronizer"],
+    "featured": false,
+    "quote": {
+      "text": "おはようございます。",
+      "videoId": "sm30156654"
+    }
+  },
+  {
+    "id": "moonwalk-fever",
+    "title": "ムーンウォークフィーバー",
+    "producerIds": ["hyuga-denko"],
+    "date": "2016-12-03",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ダンス"],
+    "description": "日向電工による初音ミクの楽曲。",
+    "relatedSongIds": ["bakemono-dance-floor", "buriki-no-dance"],
+    "featured": false
+  },
+  {
+    "id": "dance-robot-dance",
+    "title": "ダンスロボットダンス",
+    "producerIds": ["nayutan"],
+    "date": "2016-12-06",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ダンス"],
+    "description": "ナユタン星人による初音ミクの楽曲。ロボットの視点で描いたダンスロックで大ヒットし、ナユタン星人の代表曲となった。",
+    "relatedSongIds": ["wakusei-loop", "hikou-shoujo"],
+    "featured": false
+  },
+  {
+    "id": "retromania-kyousoukyoku",
+    "title": "レトロマニア狂想曲",
+    "producerIds": ["polyphonicbranch"],
+    "date": "2016-12-09",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "PolyphonicBranch（ぽりふぉ）による鏡音リン・レンの楽曲。スマホゲーム「#コンパス」のテーマソングとして作られた。イラストはリラル。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "- ゆずれない戦いがあるんだ -",
+      "videoId": "sm30194224"
+    }
+  },
+  {
+    "id": "mabel",
+    "title": "メーベル",
+    "producerIds": ["balloon"],
+    "date": "2016-12-14",
+    "voicebanks": ["v flower"],
+    "genres": ["ロック"],
+    "description": "バルーンによる v flower の楽曲。映像はアボガド6。アルバム「Corridor」に収録された。",
+    "relatedSongIds": ["charles", "kabin-ni-fureta"],
+    "featured": false
+  },
+  {
+    "id": "kire-carion",
+    "title": "キレキャリオン",
+    "producerIds": ["police-piccadilly"],
+    "date": "2016-12-15",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "ポリスピカデリーによる初音ミクの楽曲。スマホゲーム「#コンパス」のヒーロー「双挽乃保」のテーマソング。イラストは wogura。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "「いつかの匂いがする」",
+      "videoId": "sm30228596"
+    }
+  },
+  {
+    "id": "ayakashi-buzzg",
+    "title": "アヤカシ",
+    "producerIds": ["buzzg"],
+    "date": "2016-12-17",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "buzzG による初音ミクの楽曲。イラストは YahaKo。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "zankyou-164",
+    "title": "残響",
+    "producerIds": ["164"],
+    "date": "2016-12-22",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック"],
+    "description": "164 による GUMI の楽曲。スマホゲーム「#コンパス」のキャラクター「桜華忠臣」のテーマソング。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "dokuhaku",
+    "title": "ドクハク",
+    "producerIds": ["maretu"],
+    "date": "2016-12-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "MARETU による初音ミクの楽曲。スマホゲーム「#コンパス」のヒーロー「ルチアーノ」のテーマソング。",
+    "relatedSongIds": ["maegamist", "im-high"],
+    "featured": false
+  },
+  {
+    "id": "star-night-snow",
+    "title": "スターナイトスノウ",
+    "producerIds": ["orangestar", "n-buna"],
+    "date": "2017-01-06",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "n-buna と Orangestar の共作による初音ミクの冬の楽曲。作詞は二人、作曲は Orangestar が担当した。",
+    "relatedSongIds": ["kaisei-orangestar", "daybreak-frontline"],
+    "featured": false
+  },
+  {
+    "id": "high-spec-neet",
+    "title": "ハイスペックニート",
+    "producerIds": ["40mp"],
+    "date": "2017-01-06",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "ロック"],
+    "description": "40mP による初音ミクの楽曲。スマホゲーム「#コンパス」のヒーロー「マルコス'55」のキャラクターソング。動画はたま。",
+    "relatedSongIds": ["dandan-hayaku-naru", "renai-saiban"],
+    "featured": false,
+    "quote": {
+      "text": "つまらない人生だ。",
+      "videoId": "sm30376008"
+    }
+  },
+  {
+    "id": "inai-inai-izonshou",
+    "title": "イナイイナイ依存症",
+    "producerIds": ["kairiki-bear"],
+    "date": "2017-01-06",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "かいりきベアによる初音ミクの楽曲。「MARETU × かいりきベア」名義で小説化もされた。",
+    "relatedSongIds": ["iya-girl", "lemming-ming"],
+    "featured": false
+  },
+  {
+    "id": "scream-umetora",
+    "title": "SCREAM",
+    "producerIds": ["umetora"],
+    "date": "2017-01-09",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "梅とらによる GUMI の楽曲。",
+    "relatedSongIds": ["killer-b", "lalalki"],
+    "featured": false
+  },
+  {
+    "id": "el-tango-egoista",
+    "title": "エル・タンゴ・エゴイスタ",
+    "producerIds": ["nyanyannya"],
+    "date": "2017-01-09",
+    "voicebanks": ["KAITO", "巡音ルカ"],
+    "genres": ["ジャズ", "物語音楽"],
+    "description": "nyanyannya（大天才P）による KAITO と巡音ルカの「鉛姫シリーズ」の一曲。タンゴを取り入れた楽曲で、絵は予感子。",
+    "relatedSongIds": ["hyper-gore", "doctor-funk-beat"],
+    "featured": false,
+    "quote": {
+      "text": "信じた痛み、信じなかった痛み。",
+      "videoId": "sm30395468"
+    }
+  },
+  {
+    "id": "taiyoukei-desco",
+    "title": "太陽系デスコ",
+    "producerIds": ["nayutan"],
+    "date": "2017-01-20",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ダンス"],
+    "description": "ナユタン星人による初音ミクの楽曲。ディスコ調のダンスロックで、2nd アルバム「ナユタン星からの物体Y」に収録された。",
+    "relatedSongIds": ["suisei-honeymoon", "reverse-universe"],
+    "featured": false
+  },
+  {
+    "id": "hana-ga-ochita-node",
+    "title": "花が落ちたので、",
+    "producerIds": ["hifumi"],
+    "date": "2017-01-20",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "一二三による初音ミクの楽曲。イラストは慧子。",
+    "relatedSongIds": ["moudoku-ga-osou"],
+    "featured": false,
+    "quote": {
+      "text": "君の過去と僕の独占欲。",
+      "videoId": "sm30447915"
+    }
+  },
+  {
+    "id": "trash-and-trash",
+    "title": "トラッシュ・アンド・トラッシュ！",
+    "producerIds": ["wada-takeaki"],
+    "date": "2017-01-31",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ロック"],
+    "description": "和田たけあき（くらげP）による鏡音リンの楽曲。絵はチェリ子。",
+    "relatedSongIds": ["beast-dance", "cheche-check"],
+    "featured": false,
+    "quote": {
+      "text": "はい、さようなら。",
+      "videoId": "sm30541190"
+    }
+  },
+  {
+    "id": "kagemitsu-spectrum",
+    "title": "影光SPECTRUM",
+    "producerIds": ["fb777"],
+    "date": "2017-02-04",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "M.S.S Project の FB777 による初音ミクの楽曲。スマホゲーム「#コンパス」のコラボステージで流れる楽曲として作られた。",
+    "relatedSongIds": ["mss-phantom", "mss-planet"],
+    "featured": false
+  },
+  {
+    "id": "bakemono-dance-floor",
+    "title": "バケモノダンスフロア",
+    "producerIds": ["hyuga-denko"],
+    "date": "2017-02-17",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ダンス"],
+    "description": "日向電工による初音ミクの楽曲。",
+    "relatedSongIds": ["moonwalk-fever", "buriki-no-dance"],
+    "featured": false
+  },
+  {
+    "id": "freedom-lolita",
+    "title": "フリィダム ロリィタ",
+    "producerIds": ["nejishiki"],
+    "date": "2017-02-21",
+    "voicebanks": ["結月ゆかり"],
+    "genres": ["ロック", "ポップ"],
+    "description": "ねじ式による結月ゆかりの楽曲。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "supermarket-fever",
+    "title": "スーパーマーケット☆フィーバー",
+    "producerIds": ["carlos-hakamada"],
+    "date": "2017-02-24",
+    "voicebanks": ["初音ミク", "音街ウナ"],
+    "genres": ["ロック", "ネタ曲"],
+    "description": "カルロス袴田（サイゼP）による初音ミクと音街ウナのロックンロール。",
+    "relatedSongIds": ["mawaru-sushi", "chigau"],
+    "featured": false
+  },
+  {
+    "id": "teikoku-shoujo",
+    "title": "帝国少女",
+    "producerIds": ["r-sound-design"],
+    "date": "2017-03-09",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "R Sound Design による初音ミクの楽曲。詞・曲・映像を本人が手がけた。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "ame-to-petra",
+    "title": "雨とペトラ",
+    "producerIds": ["balloon"],
+    "date": "2017-03-09",
+    "voicebanks": ["v flower"],
+    "genres": ["ロック"],
+    "description": "バルーンによる v flower の楽曲。映像はアボガド6。アルバム「Corridor」に収録された。",
+    "relatedSongIds": ["redire", "mabel"],
+    "featured": false
+  },
+  {
+    "id": "beast-dance",
+    "title": "ビースト・ダンス",
+    "producerIds": ["wada-takeaki"],
+    "date": "2017-03-14",
+    "voicebanks": ["音街ウナ"],
+    "genres": ["ロック"],
+    "description": "和田たけあき（くらげP）による音街ウナの楽曲。「音街ウナTalk Ex」のデモ曲。",
+    "relatedSongIds": ["trash-and-trash", "cheche-check"],
+    "featured": false
+  },
+  {
+    "id": "krank",
+    "title": "krank",
+    "producerIds": ["yuukisan"],
+    "date": "2017-03-17",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "有機酸による初音ミクの楽曲。アルバム「troy」に収録された。",
+    "relatedSongIds": ["quiet-room", "cutlery"],
+    "featured": false
+  },
+  {
+    "id": "fixer",
+    "title": "フィクサー",
+    "producerIds": ["nuyuri"],
+    "date": "2017-03-22",
+    "voicebanks": ["v flower"],
+    "genres": ["ロック"],
+    "description": "ぬゆりによる v flower の楽曲。絵はおざき。",
+    "relatedSongIds": ["inochi-bakkari", "proto-disco"],
+    "featured": false
+  },
+  {
+    "id": "adult-children",
+    "title": "アダルトチルドレン",
+    "producerIds": ["kanzaki-iori"],
+    "date": "2017-03-28",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ロック"],
+    "description": "カンザキイオリによる鏡音リンの楽曲。「家族愛の歌」として作られた。",
+    "relatedSongIds": ["wasurechatta-yo", "inochi-ni-kirawarete-iru"],
+    "featured": false,
+    "quote": {
+      "text": "家族愛の歌です",
+      "videoId": "sm30912817"
+    }
+  },
+  {
+    "id": "grave-niki",
+    "title": "グラーヴェ",
+    "producerIds": ["niki"],
+    "date": "2017-04-04",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "niki による初音ミクの楽曲。スマホゲーム「#コンパス」のヒーロー「グスタフ ハイドリヒ」のテーマソング。動画はりゅうせー。",
+    "relatedSongIds": ["elect"],
+    "featured": false
+  },
+  {
+    "id": "bokura-wa-minna-imifumei",
+    "title": "ぼくらはみんな意味不明",
+    "producerIds": ["pinocchio-p"],
+    "date": "2017-04-04",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "ピノキオピーによる初音ミクの楽曲。映像は Yuma Saito。",
+    "relatedSongIds": ["apple-dot-com", "kimi-ga-ikite-nakute"],
+    "featured": false,
+    "quote": {
+      "text": "1＋1は2です。",
+      "videoId": "sm30964600"
+    }
+  },
+  {
+    "id": "wasurechatta-yo",
+    "title": "忘れちゃったよ。",
+    "producerIds": ["kanzaki-iori"],
+    "date": "2017-04-05",
+    "voicebanks": ["IA"],
+    "genres": ["ロック"],
+    "description": "カンザキイオリ、msy、のいずによる合作ユニット「白米ザムライ」の IA の楽曲。",
+    "relatedSongIds": ["adult-children", "inochi-ni-kirawarete-iru"],
+    "featured": false,
+    "quote": {
+      "text": "「それでいいんだよ」",
+      "videoId": "sm30968350"
+    }
+  },
+  {
+    "id": "suisei-honeymoon",
+    "title": "彗星ハネムーン",
+    "producerIds": ["nayutan"],
+    "date": "2017-04-06",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "ナユタン星人による初音ミクの楽曲。",
+    "relatedSongIds": ["taiyoukei-desco", "reverse-universe"],
+    "featured": false
+  },
+  {
+    "id": "im-high",
+    "title": "アイムハイ",
+    "producerIds": ["maretu"],
+    "date": "2017-04-08",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "MARETU による初音ミクの楽曲。",
+    "relatedSongIds": ["white-happy", "uminaoshi"],
+    "featured": false
+  },
+  {
+    "id": "iya-girl",
+    "title": "イヤガール",
+    "producerIds": ["kairiki-bear"],
+    "date": "2017-04-12",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "かいりきベアによる初音ミクの楽曲。",
+    "relatedSongIds": ["inai-inai-izonshou", "lemming-ming"],
+    "featured": false,
+    "quote": {
+      "text": "ナンダッテンダ。",
+      "videoId": "sm31015274"
+    }
+  },
+  {
+    "id": "tesla-wa-yume-no-naka",
+    "title": "テスラは夢の中",
+    "producerIds": ["tokotoko"],
+    "date": "2017-04-26",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "TOKOTOKO（西沢さんP）による初音ミクの楽曲。スマホゲーム「#コンパス」のヒーロー「ニコラ テスラ」のテーマソング。",
+    "relatedSongIds": ["kimi-iro-ni-somaru", "yomosugara-kimi-omou"],
+    "featured": false
+  },
+  {
+    "id": "tada-2-chord-sakebu",
+    "title": "ボーカロイドたちが2コードくり返してﾃｯﾃｰﾃﾚｯﾃｰとか叫ぶだけ",
+    "producerIds": ["gyari"],
+    "date": "2017-04-28",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ネタ曲"],
+    "description": "GYARI（ココアシガレットP）による「ボーカロイドたちがただ〇〇するだけ」シリーズの総まとめとして作られた楽曲の告知用ショートバージョン。",
+    "relatedSongIds": ["tada-sakebu", "tada-tettere"],
+    "featured": false
+  },
+  {
+    "id": "dreamless-dreams",
+    "title": "ドリームレス・ドリームス",
+    "producerIds": ["harumaki-gohan"],
+    "date": "2017-05-06",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "ロック"],
+    "description": "はるまきごはんによる初音ミクの楽曲。曲・映像・イラストを本人が手がけ、アルバム「ネオドリームトラベラー」に収録された。",
+    "relatedSongIds": ["cobalt-memories"],
+    "featured": false
+  },
+  {
+    "id": "hayaku-sore-ni-naritai",
+    "title": "はやくそれになりたい！",
+    "producerIds": ["kinoshita"],
+    "date": "2017-05-11",
+    "voicebanks": ["音街ウナ"],
+    "genres": ["ポップ"],
+    "description": "キノシタによる音街ウナの楽曲。曲・詞・動画・イラストを本人が手がけた。",
+    "relatedSongIds": ["positive-dance-time"],
+    "featured": false,
+    "quote": {
+      "text": "「ボクらはいつだって何かに憧れている。」",
+      "videoId": "sm31192903"
+    }
+  },
+  {
+    "id": "nonsense-bungaku",
+    "title": "ナンセンス文学",
+    "producerIds": ["eve"],
+    "date": "2017-05-19",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ダンス"],
+    "description": "Eve による初音ミクの楽曲。「おどりたくなるきょく」として作られ、アルバム「文化」に収録された。",
+    "relatedSongIds": ["ano-ko-secret", "dramaturgy"],
+    "featured": false
+  },
+  {
+    "id": "haikei-doppelganger",
+    "title": "拝啓ドッペルゲンガー",
+    "producerIds": ["kemu"],
+    "date": "2017-05-31",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック", "高速曲", "物語音楽"],
+    "description": "kemu による GUMI の楽曲。約4年ぶりの新曲として投稿され、「敗北の少年」に続く「KEMU VOXX」の物語を描く。",
+    "relatedSongIds": ["haiboku-no-shounen", "reincarnation"],
+    "featured": false,
+    "quote": {
+      "text": "「少年は少年を失くして」",
+      "videoId": "sm31314079"
+    }
+  },
+  {
+    "id": "moudoku-ga-osou",
+    "title": "猛独が襲う",
+    "producerIds": ["hifumi"],
+    "date": "2017-06-13",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "一二三による初音ミクの楽曲。イラストは休符。",
+    "relatedSongIds": ["hana-ga-ochita-node"],
+    "featured": false,
+    "quote": {
+      "text": "切れた縁の端に目を伏せたの。",
+      "videoId": "sm31388743"
+    }
+  },
+  {
+    "id": "redire",
+    "title": "レディーレ",
+    "producerIds": ["balloon"],
+    "date": "2017-06-14",
+    "voicebanks": ["v flower"],
+    "genres": ["ロック"],
+    "description": "バルーンによる v flower の楽曲。映像はアボガド6。アルバム「Corridor」に収録された。",
+    "relatedSongIds": ["ame-to-petra", "mabel"],
+    "featured": false
+  },
+  {
+    "id": "near-natsushiro",
+    "title": "ニア",
+    "producerIds": ["natsushiro-takaaki"],
+    "date": "2017-06-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "夏代孝明による初音ミクの楽曲。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "人間という生き物のこと、みんなはどう思いますか。",
+      "videoId": "sm31477166"
+    }
+  },
+  {
+    "id": "white-happy",
+    "title": "ホワイトハッピー",
+    "producerIds": ["maretu"],
+    "date": "2017-06-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "MARETU による初音ミクの楽曲。",
+    "relatedSongIds": ["uminaoshi", "im-high"],
+    "featured": false
+  },
+  {
+    "id": "machigai-sagashi",
+    "title": "マチガイサガシ",
+    "producerIds": ["mafumafu"],
+    "date": "2017-06-30",
+    "voicebanks": ["IA"],
+    "genres": ["ロック"],
+    "description": "まふまふによる IA の楽曲。スマホゲーム「#コンパス」のヒーロー「ジャンヌダルク」のテーマソング。",
+    "relatedSongIds": ["super-nuko-world"],
+    "featured": false,
+    "quote": {
+      "text": "「たしかに変われたはずなのに」",
+      "videoId": "sm31480307"
+    }
+  },
+  {
+    "id": "apple-dot-com",
+    "title": "アップルドットコム",
+    "producerIds": ["pinocchio-p"],
+    "date": "2017-07-01",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "ピノキオピーによる初音ミクの楽曲。リコーダーを取り入れた一曲で、作詞・作曲・映像絵を本人が手がけた。",
+    "relatedSongIds": ["kimi-ga-ikite-nakute", "bokura-wa-minna-imifumei"],
+    "featured": false
+  },
+  {
+    "id": "teo",
+    "title": "テオ",
+    "producerIds": ["omoi"],
+    "date": "2017-07-08",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "Omoi による初音ミクの楽曲。「不屈の歌」として作られ、大ヒットした。コーラスは GUMI・鏡音リン・IA。",
+    "relatedSongIds": ["five-omoi", "kimi-ga-tobioriru-nara"],
+    "featured": true,
+    "quote": {
+      "text": "不屈の歌です。",
+      "videoId": "sm31533883"
+    }
+  },
+  {
+    "id": "ano-ko-secret",
+    "title": "あの娘シークレット",
+    "producerIds": ["eve"],
+    "date": "2017-07-13",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ダンス"],
+    "description": "Eve による初音ミクの楽曲。アルバム「文化」に収録された。",
+    "relatedSongIds": ["nonsense-bungaku", "dramaturgy"],
+    "featured": false
+  },
+  {
+    "id": "suicide-parade",
+    "title": "スーサイドパレヱド",
+    "producerIds": ["yurii-kanon"],
+    "date": "2017-07-18",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック", "和風"],
+    "description": "ユリイ・カノンによる GUMI の楽曲。",
+    "relatedSongIds": ["nadeshiko-iro-heart", "odoryanse"],
+    "featured": false
+  },
+  {
+    "id": "suna-no-wakusei",
+    "title": "砂の惑星",
+    "producerIds": ["hachi"],
+    "date": "2017-07-21",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "ハチによる、初音ミク「マジカルミライ2017」のテーマソング。砂漠に見立てたボカロシーンの現在を描いた歌詞が議論を呼び、大きな反響を集めた。動画は南方研究所。",
+    "relatedSongIds": ["donut-hole"],
+    "featured": true
+  },
+  {
+    "id": "inochi-bakkari",
+    "title": "命ばっかり",
+    "producerIds": ["nuyuri"],
+    "date": "2017-08-04",
+    "voicebanks": ["v flower", "結月ゆかり"],
+    "genres": ["ロック"],
+    "description": "ぬゆりによる v flower と結月ゆかりの楽曲。動画はアボガド6、ギターは和田たけあき。",
+    "relatedSongIds": ["proto-disco", "fixer"],
+    "featured": false
+  },
+  {
+    "id": "hibana",
+    "title": "ヒバナ",
+    "producerIds": ["deco27"],
+    "date": "2017-08-04",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "DECO*27 による初音ミクの楽曲。編曲は Rockwell。激しいサウンドで大ヒットし、DECO*27 の代表曲の一つとなった。",
+    "relatedSongIds": ["mousou-kanshou-daishou-renmei", "reversible-campaign"],
+    "featured": true
+  },
+  {
+    "id": "inochi-ni-kirawarete-iru",
+    "title": "命に嫌われている。",
+    "producerIds": ["kanzaki-iori"],
+    "date": "2017-08-06",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "カンザキイオリによる初音ミクの楽曲。生きることの苦しさと肯定を正面から描いた歌詞が共感を呼び、多くの歌い手にカバーされた。",
+    "relatedSongIds": ["kimi-no-kamisama", "wasurechatta-yo"],
+    "featured": false,
+    "quote": {
+      "text": "明日死んでしまうかもしれないけど。",
+      "videoId": "sm31700140"
+    }
+  },
+  {
+    "id": "cantabile-passione",
+    "title": "カンタービレ×パッシオーネ",
+    "producerIds": ["oster-project"],
+    "date": "2017-08-11",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "OSTER project による初音ミクの楽曲。スマホゲーム「#コンパス」のヒーロー「ヴィオレッタ ノワール」のテーマソング。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "aun-no-beats",
+    "title": "阿吽のビーツ",
+    "producerIds": ["habu-maigo"],
+    "date": "2017-08-19",
+    "voicebanks": ["v flower"],
+    "genres": ["ロック"],
+    "description": "羽生まゐごによる v flower の楽曲。イラストは瀬川あをじ。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "unknown-mother-goose",
+    "title": "アンノウン・マザーグース",
+    "producerIds": ["wowaka"],
+    "date": "2017-08-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "高速曲"],
+    "description": "wowaka による約6年ぶりのボカロ曲。初音ミク10周年の年に発表され、演奏はヒトリエのメンバーが担当した。",
+    "relatedSongIds": [],
+    "featured": true
+  },
+  {
+    "id": "uminaoshi",
+    "title": "うみなおし",
+    "producerIds": ["maretu"],
+    "date": "2017-08-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "MARETU による初音ミクの楽曲。",
+    "relatedSongIds": ["darling-maretu", "white-happy"],
+    "featured": false
+  },
+  {
+    "id": "kimi-ga-ikite-nakute",
+    "title": "君が生きてなくてよかった",
+    "producerIds": ["pinocchio-p"],
+    "date": "2017-08-28",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "ピノキオピーによる初音ミクの楽曲。映像は Yuma Saito。",
+    "relatedSongIds": ["apple-dot-com", "sick-sick-sick"],
+    "featured": false
+  },
+  {
+    "id": "quiet-room",
+    "title": "quiet room",
+    "producerIds": ["yuukisan"],
+    "date": "2017-08-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "有機酸による初音ミクの楽曲。アルバム「troy」に収録された。",
+    "relatedSongIds": ["cutlery", "krank"],
+    "featured": false
+  },
+  {
+    "id": "kaisei-orangestar",
+    "title": "快晴",
+    "producerIds": ["orangestar"],
+    "date": "2017-08-31",
+    "voicebanks": ["IA"],
+    "genres": ["ロック"],
+    "description": "Orangestar による IA の楽曲。映像は M.B と Waboku。",
+    "relatedSongIds": ["star-night-snow", "daybreak-frontline"],
+    "featured": false,
+    "quote": {
+      "text": "ありがとうございました。",
+      "videoId": "sm31840221"
+    }
+  },
+  {
+    "id": "reverse-universe",
+    "title": "リバースユニバース",
+    "producerIds": ["nayutan"],
+    "date": "2017-08-31",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "ナユタン星人による初音ミクの楽曲。初音ミク発売10周年を祝って投稿された。",
+    "relatedSongIds": ["suisei-honeymoon", "taiyoukei-desco"],
+    "featured": false
+  },
+  {
+    "id": "five-omoi",
+    "title": "ファイヴ",
+    "producerIds": ["omoi"],
+    "date": "2017-09-07",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "Omoi による初音ミクの楽曲。「終結の歌」として作られた。",
+    "relatedSongIds": ["teo", "kimi-ga-tobioriru-nara"],
+    "featured": false,
+    "quote": {
+      "text": "終結の歌です。",
+      "videoId": "sm31883007"
+    }
+  },
+  {
+    "id": "sekai-sai-shinkou-tokku",
+    "title": "セカイ再信仰特区",
+    "producerIds": ["rokuro"],
+    "date": "2017-09-08",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "ろくろによる初音ミクの楽曲。曲・詞・絵・動画を本人が手がけた。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "cobalt-memories",
+    "title": "コバルトメモリーズ",
+    "producerIds": ["harumaki-gohan"],
+    "date": "2017-09-16",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "ロック"],
+    "description": "はるまきごはんによる初音ミクの楽曲。アニメーション MV とともに投稿され、アルバム「ネオドリームトラベラー」に収録された。",
+    "relatedSongIds": ["dreamless-dreams"],
+    "featured": false
+  },
+  {
+    "id": "byoumei-wa-ai-datta",
+    "title": "病名は愛だった",
+    "producerIds": ["neru"],
+    "date": "2017-09-17",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["ロック"],
+    "description": "Neru と z'5 による鏡音リン・レンの楽曲。メジャー3rd アルバム「CYNICISM」に収録された。",
+    "relatedSongIds": ["iya-iya-iya", "kutabarouze"],
+    "featured": false
+  },
+  {
+    "id": "mawaru-sushi",
+    "title": "∞まわる∞",
+    "producerIds": ["carlos-hakamada"],
+    "date": "2017-09-23",
+    "voicebanks": ["初音ミク", "音街ウナ"],
+    "genres": ["ロック", "ネタ曲"],
+    "description": "カルロス袴田（サイゼP）による初音ミクと音街ウナの、寿司をテーマにした楽曲。",
+    "relatedSongIds": ["supermarket-fever", "chigau"],
+    "featured": false
+  },
+  {
+    "id": "darling-maretu",
+    "title": "ダーリン",
+    "producerIds": ["maretu"],
+    "date": "2017-09-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "MARETU による初音ミクの楽曲。",
+    "relatedSongIds": ["uminaoshi", "white-happy"],
+    "featured": false
+  },
+  {
+    "id": "kimi-no-kamisama",
+    "title": "君の神様になりたい。",
+    "producerIds": ["kanzaki-iori"],
+    "date": "2017-10-01",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "バラード"],
+    "description": "カンザキイオリによる初音ミクの楽曲。",
+    "relatedSongIds": ["inochi-ni-kirawarete-iru", "wasurechatta-yo"],
+    "featured": false
+  },
+  {
+    "id": "dramaturgy",
+    "title": "ドラマツルギー",
+    "producerIds": ["eve"],
+    "date": "2017-10-10",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ダンス"],
+    "description": "Eve による初音ミクの楽曲。踊れるロックサウンドで大ヒットし、アルバム「文化」に収録された。",
+    "relatedSongIds": ["oki-ni-mesu-mama", "ano-ko-secret"],
+    "featured": false
+  },
+  {
+    "id": "nadeshiko-iro-heart",
+    "title": "撫子色ハート",
+    "producerIds": ["yurii-kanon"],
+    "date": "2017-10-11",
+    "voicebanks": ["初音ミク", "GUMI"],
+    "genres": ["和風", "ロック"],
+    "description": "ユリイ・カノンによる初音ミクと GUMI の楽曲。「ネオジャパネスクロック」と銘打った一曲。",
+    "relatedSongIds": ["suicide-parade", "odoryanse"],
+    "featured": false
+  },
+  {
+    "id": "positive-dance-time",
+    "title": "ポジティブ☆ダンスタイム",
+    "producerIds": ["kinoshita"],
+    "date": "2017-10-12",
+    "voicebanks": ["音街ウナ", "鏡音リン"],
+    "genres": ["ポップ", "ダンス"],
+    "description": "キノシタによる音街ウナと鏡音リンの楽曲。",
+    "relatedSongIds": ["hayaku-sore-ni-naritai"],
+    "featured": false,
+    "quote": {
+      "text": "「さあ、最高のダンスタイムを始めよう。」",
+      "videoId": "sm32087162"
+    }
+  },
+  {
+    "id": "lemming-ming",
+    "title": "レミングミング",
+    "producerIds": ["kairiki-bear"],
+    "date": "2017-11-02",
+    "voicebanks": ["v flower"],
+    "genres": ["ロック"],
+    "description": "かいりきベアによる v flower の楽曲。マンガアプリ「GANMA!」で連載中の「外れたみんなの頭のネジ」とのタイアップ曲。",
+    "relatedSongIds": ["iya-girl", "inai-inai-izonshou"],
+    "featured": false
+  },
+  {
+    "id": "saien-ringo",
+    "title": "再演",
+    "producerIds": ["ringo"],
+    "date": "2017-11-03",
+    "voicebanks": ["音街ウナ", "GUMI"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "RINGO による音街ウナと GUMI の楽曲。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "ensei-rondo",
+    "title": "厭世輪舞曲",
+    "producerIds": ["yasuhiro"],
+    "date": "2017-11-05",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["物語音楽", "ロック"],
+    "description": "YASUHIRO（康寛）による鏡音リンの楽曲。「死にたがりと陽炎の話」を描く。絵はキヨイチ。",
+    "relatedSongIds": ["odore-orchestra"],
+    "featured": false
+  },
+  {
+    "id": "proto-disco",
+    "title": "プロトディスコ",
+    "producerIds": ["nuyuri"],
+    "date": "2017-11-08",
+    "voicebanks": ["v flower"],
+    "genres": ["ロック", "ダンス"],
+    "description": "ぬゆりによる v flower の楽曲。絵は廣田痛。",
+    "relatedSongIds": ["inochi-bakkari", "fixer"],
+    "featured": false
+  },
+  {
+    "id": "iya-iya-iya",
+    "title": "い〜やい〜やい〜や",
+    "producerIds": ["neru"],
+    "date": "2017-11-10",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["ロック"],
+    "description": "Neru と z'5 による鏡音リン・レンの楽曲。メジャー3rd アルバム「CYNICISM」に収録された。",
+    "relatedSongIds": ["kutabarouze", "byoumei-wa-ai-datta"],
+    "featured": false
+  },
+  {
+    "id": "limelight-hachiya",
+    "title": "ライムライト",
+    "producerIds": ["kuriyama-yuri"],
+    "date": "2017-11-12",
+    "voicebanks": ["初音ミク", "GUMI"],
+    "genres": ["ロック", "ジャズ"],
+    "description": "蜂屋ななし（栗山夕璃）による初音ミクと GUMI の楽曲。",
+    "relatedSongIds": ["one-off-mind"],
+    "featured": false,
+    "quote": {
+      "text": "気晴らしにいこうぜ",
+      "videoId": "sm32258994"
+    }
+  },
+  {
+    "id": "sick-sick-sick",
+    "title": "シックシックシック",
+    "producerIds": ["pinocchio-p"],
+    "date": "2017-11-20",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "ピノキオピーによる初音ミクの楽曲。動画は Aono.Y。",
+    "relatedSongIds": ["kimi-ga-ikite-nakute", "apple-dot-com"],
+    "featured": false
+  },
+  {
+    "id": "oki-ni-mesu-mama",
+    "title": "お気に召すまま",
+    "producerIds": ["eve"],
+    "date": "2017-11-28",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ダンス"],
+    "description": "Eve による初音ミクの楽曲。アルバム「文化」に収録された。",
+    "relatedSongIds": ["dramaturgy", "ano-ko-secret"],
+    "featured": false
+  },
+  {
+    "id": "kimi-ga-tobioriru-nara",
+    "title": "君が飛び降りるのなら",
+    "producerIds": ["omoi"],
+    "date": "2017-12-02",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "Omoi による初音ミクの楽曲。「絶対の歌」として作られた。",
+    "relatedSongIds": ["five-omoi", "teo"],
+    "featured": false,
+    "quote": {
+      "text": "絶対の歌です。",
+      "videoId": "sm32358510"
+    }
+  },
+  {
+    "id": "tokyo-diver-fake-show",
+    "title": "トウキョウダイバアフェイクショウ",
+    "producerIds": ["tsumiki"],
+    "date": "2017-12-15",
+    "voicebanks": ["IA"],
+    "genres": ["ロック", "高速曲"],
+    "description": "ツミキの初投稿曲。作詞・作曲・編曲・ミックス・動画を本人が手がけた。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "killer-b",
+    "title": "KILLER B",
+    "producerIds": ["umetora"],
+    "date": "2017-12-21",
+    "voicebanks": ["巡音ルカ", "初音ミク", "GUMI", "IA", "鏡音リン"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "梅とらによる5人のボーカロイドの楽曲。スマホゲーム「#コンパス」のヒーロー「マリア=S=レオンブルク」のテーマソング。",
+    "relatedSongIds": ["scream-umetora", "lalalki"],
+    "featured": false
+  },
+  {
+    "id": "cutlery",
+    "title": "カトラリー",
+    "producerIds": ["yuukisan"],
+    "date": "2017-12-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "有機酸による初音ミクの楽曲。",
+    "relatedSongIds": ["quiet-room", "krank"],
+    "featured": false
+  },
+  {
+    "id": "shissou-word",
+    "title": "失想ワアド",
+    "producerIds": ["jin"],
+    "date": "2017-12-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "物語音楽"],
+    "description": "じんによる「カゲロウプロジェクト」の15作目。約4年ぶりの新曲で、初音ミクが歌う。",
+    "relatedSongIds": ["summertime-record", "outer-science"],
+    "featured": false,
+    "quote": {
+      "text": "「それは想いを、失くさぬために」",
+      "videoId": "sm32499603"
+    }
+  },
+  {
+    "id": "kutabarouze",
+    "title": "くたばろうぜ",
+    "producerIds": ["neru"],
+    "date": "2017-12-29",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["ロック"],
+    "description": "Neru による鏡音リン・レンの楽曲。メジャー3rd アルバム「CYNICISM」に収録された。",
+    "relatedSongIds": ["iya-iya-iya", "byoumei-wa-ai-datta"],
+    "featured": false
+  },
+  {
+    "id": "kono-kyoku-1000000",
+    "title": "この曲100万再生いかなかったら死にます！",
+    "producerIds": ["tamao"],
+    "date": "2017-12-31",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ネタ曲", "ロック"],
+    "description": "たまおによる初音ミクの楽曲。過激なタイトルが話題を呼び、実際に100万再生を達成した。",
+    "relatedSongIds": [],
+    "featured": false
   }
 ]

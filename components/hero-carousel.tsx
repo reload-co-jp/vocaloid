@@ -122,7 +122,7 @@ export const HeroCarousel: FC<{ slides: HeroSlide[] }> = ({ slides }) => {
           href="#pickup"
           aria-label="コンテンツへ移動"
         />
-        <p className="hero__caption">VOCALOID ARCHIVE 2007–2012</p>
+        <p className="hero__caption">VOCALOID ARCHIVE 2007–2017</p>
       </div>
     </section>
   )
