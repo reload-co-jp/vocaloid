@@ -936,5 +936,383 @@
     "profile": "「誰でもいいから付き合いたい」の作者。",
     "activeFrom": 2009,
     "relatedProducerIds": []
+  },
+  {
+    "id": "n-buna",
+    "name": "n-buna（ナブナ）",
+    "profile": "「ウミユリ海底譚」「夜明けと蛍」「メリュー」などの作者。夏や旅を思わせる文学的な歌詞と叙情的なギターロックで知られ、のちにバンド「ヨルシカ」を結成した。",
+    "activeFrom": 2012,
+    "relatedProducerIds": ["orangestar"]
+  },
+  {
+    "id": "hyuga-denko",
+    "name": "日向電工",
+    "profile": "「ブリキノダンス」の作者。宗教や呪術を思わせるモチーフを用いた、独特のダンスロックで知られる。",
+    "activeFrom": 2013,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "maretu",
+    "name": "MARETU",
+    "profile": "「脳内革命ガール」「マインドブランド」「ダーリン」などの作者。歪んだ電子音と病的な世界観の歌詞で、多くのフォロワーを生んだ。",
+    "activeFrom": 2013,
+    "relatedProducerIds": ["rerulili", "kairiki-bear"]
+  },
+  {
+    "id": "fb777",
+    "name": "FB777",
+    "profile": "ゲーム実況グループ M.S.S Project のメンバー。「THE WORLDS」「M.S.S.Planet」など、グループの楽曲を初音ミクで発表している。",
+    "activeFrom": 2013,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "szm",
+    "name": "スズム",
+    "profile": "「終焉ノ栞プロジェクト」の作詞を担当。自身でも「世界寿命と最後の一日」など、GUMI を中心とした物語性のある楽曲を発表した。",
+    "activeFrom": 2012,
+    "relatedProducerIds": ["150p", "giga"]
+  },
+  {
+    "id": "souta",
+    "name": "想太",
+    "profile": "歌愛ユキを用いた「いかないで」の作者。",
+    "activeFrom": 2013,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "fuwari-p",
+    "name": "ふわりP",
+    "profile": "「きょうもハレバレ」の作者。GUMI を用いた明るいポップソングで知られる。",
+    "activeFrom": 2013,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "heavenz",
+    "name": "Heavenz",
+    "profile": "「それがあなたの幸せとしても」の作者。巡音ルカを用いたピアノバラードで知られる。",
+    "activeFrom": 2013,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kimura-wai-p",
+    "name": "木村わいP",
+    "profile": "「高音厨音域テスト」をはじめとする、歌い手向けの「テスト」シリーズの作者。",
+    "activeFrom": 2013,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kuroda-atsu",
+    "name": "黒田亜津",
+    "profile": "「たすけてドラえもん」の作者。",
+    "activeFrom": 2013,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "soichi",
+    "name": "そーいち",
+    "profile": "鏡音レンを用いた「It's A Whole World」の作者。",
+    "activeFrom": 2013,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "orangestar",
+    "name": "Orangestar（蜜柑星P）",
+    "profile": "「アスノヨゾラ哨戒班」「DAYBREAK FRONTLINE」などの作者。IA を用いた、夏の情景と疾走感のあるロックで知られる。",
+    "activeFrom": 2013,
+    "relatedProducerIds": ["n-buna"]
+  },
+  {
+    "id": "si-o",
+    "name": "si-o（ただのCo）",
+    "profile": "「ミサイルキラー」「ていていしんじゃえ」の作者。作曲と絵を自ら手がける。",
+    "activeFrom": 2013,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "crusher-p",
+    "name": "CRUSHER-P",
+    "profile": "GUMI English を用いた英語詞の楽曲「ECHO」の作者。",
+    "activeFrom": 2014,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "toa",
+    "name": "とあ",
+    "profile": "「ツギハギスタッカート」「アイシテ」などの作者。初音ミクを用いたキャッチーなエレクトロポップで知られる。",
+    "activeFrom": 2014,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "tokotoko",
+    "name": "TOKOTOKO（西沢さんP）",
+    "profile": "「夜もすがら君想ふ」の作者。和の情緒を取り入れた楽曲で知られる。",
+    "activeFrom": 2014,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yuji",
+    "name": "ユジー",
+    "profile": "「ミルククラウン・オン・ソーネチカ」の作者。",
+    "activeFrom": 2014,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "eight",
+    "name": "Eight",
+    "profile": "「とても素敵な六月でした」の作者。",
+    "activeFrom": 2014,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "nanahoshi",
+    "name": "ナナホシ管弦楽団",
+    "profile": "岩見陸によるボカロP名義。「デリヘル呼んだら君が来た」の作者。",
+    "activeFrom": 2014,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "pina",
+    "name": "P.I.N.A.",
+    "profile": "鏡音リン・レンを用いた「レッド・パージ！！！」の作者。",
+    "activeFrom": 2014,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "nyanyannya",
+    "name": "nyanyannya（大天才P）",
+    "profile": "「鉛姫シリーズ」の作者。予感子のイラストとともに、ジャズやタンゴを取り入れた楽曲を発表している。",
+    "activeFrom": 2014,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kairiki-bear",
+    "name": "かいりきベア",
+    "profile": "「失敗作少女」「アルカリレットウセイ」などの作者。歪んだギターとたたみかけるようなロックで知られる。",
+    "activeFrom": 2015,
+    "relatedProducerIds": ["maretu"]
+  },
+  {
+    "id": "nayutan",
+    "name": "ナユタン星人",
+    "profile": "「エイリアンエイリアン」「ダンスロボットダンス」などの作者。宇宙をモチーフにしたテンポの速いポップなロックで知られる。",
+    "activeFrom": 2015,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "nk",
+    "name": "n.k",
+    "profile": "「このふざけた素晴らしき世界は、僕の為にある」の作者。",
+    "activeFrom": 2015,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "retoruto",
+    "name": "レトルト",
+    "profile": "ゲーム実況者。ラジオ番組のエンディングテーマとして「全く身にならないソング」を発表した（作曲は露吐）。",
+    "activeFrom": 2015,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "pusu",
+    "name": "ぷす",
+    "profile": "「アサガオの散る頃に」の作者。",
+    "activeFrom": 2015,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "gyari",
+    "name": "GYARI（ココアシガレットP）",
+    "profile": "「ボーカロイドたちがただ〇〇するだけ」シリーズの作者。単純なフレーズをボーカロイドたちにひたすら繰り返させる楽曲で知られる。",
+    "activeFrom": 2015,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "mel",
+    "name": "メル（イズモリョウスケ）",
+    "profile": "「さようなら、花泥棒さん」の作者。",
+    "activeFrom": 2015,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kenma-p",
+    "name": "けんまP",
+    "profile": "「UNDER CONSTRUCTION」の作者。",
+    "activeFrom": 2015,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "balloon",
+    "name": "バルーン",
+    "profile": "「シャルル」「雨とペトラ」などの作者。v flower を用いたロックで知られ、のちにシンガーソングライター須田景凪としても活動する。",
+    "activeFrom": 2015,
+    "relatedProducerIds": ["nuyuri"]
+  },
+  {
+    "id": "task",
+    "name": "Task",
+    "profile": "「キドアイラク」の作者。",
+    "activeFrom": 2016,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kuriyama-yuri",
+    "name": "栗山夕璃（蜂屋ななし）",
+    "profile": "「ライムライト」の作者。VAN DE SHOP として「ONE OFF MIND」も発表した。",
+    "activeFrom": 2016,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yasuhiro",
+    "name": "YASUHIRO（康寛）",
+    "profile": "「踊れオーケストラ」「厭世輪舞曲」などの作者。少女たちの物語を描く楽曲を「音絵本」として発表している。",
+    "activeFrom": 2016,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "slave-vvr",
+    "name": "SLAVE.V-V-R",
+    "profile": "猫村いろはを用いた「このピアノでお前を8759632145回ぶん殴る」の作者。",
+    "activeFrom": 2016,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yurii-kanon",
+    "name": "ユリイ・カノン",
+    "profile": "「おどりゃんせ」「スーサイドパレヱド」などの作者。和の要素を取り入れたロックで知られる。",
+    "activeFrom": 2016,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "nuyuri",
+    "name": "ぬゆり",
+    "profile": "「フラジール」「命ばっかり」などの作者。v flower や GUMI を用いたロックで知られる。",
+    "activeFrom": 2016,
+    "relatedProducerIds": ["balloon", "wada-takeaki"]
+  },
+  {
+    "id": "carlos-hakamada",
+    "name": "カルロス袴田（サイゼP）",
+    "profile": "「ちがう!!!」などの作者。初音ミクと音街ウナによるコミカルなロックンロールで知られる。",
+    "activeFrom": 2016,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "akashi",
+    "name": "バカッパの証-ｱｶｼ-",
+    "profile": "「いつだってHappyDay！」の作者。",
+    "activeFrom": 2016,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yuukisan",
+    "name": "有機酸",
+    "profile": "「lili.」「カトラリー」などの作者。のちにシンガーソングライター神山羊としても活動する。",
+    "activeFrom": 2016,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "police-piccadilly",
+    "name": "ポリスピカデリー",
+    "profile": "「キレキャリオン」の作者。",
+    "activeFrom": 2016,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "omoi",
+    "name": "Omoi",
+    "profile": "「テオ」「ファイヴ」などの作者。曲・詞に加え映像も自ら手がける。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "eve",
+    "name": "Eve",
+    "profile": "歌い手として活動し、初音ミクを用いた「ナンセンス文学」「ドラマツルギー」などのオリジナル曲を発表した。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "r-sound-design",
+    "name": "R Sound Design",
+    "profile": "「帝国少女」の作者。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kinoshita",
+    "name": "キノシタ",
+    "profile": "「はやくそれになりたい！」「ポジティブ☆ダンスタイム」などの作者。音街ウナを用いた明るい楽曲で知られる。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kanzaki-iori",
+    "name": "カンザキイオリ",
+    "profile": "「命に嫌われている。」「君の神様になりたい。」などの作者。生きることを正面から描く歌詞で共感を集めた。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "habu-maigo",
+    "name": "羽生まゐご",
+    "profile": "「阿吽のビーツ」の作者。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "natsushiro-takaaki",
+    "name": "夏代孝明",
+    "profile": "歌い手・シンガーソングライター。初音ミクを用いた「ニア」を発表した。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "nejishiki",
+    "name": "ねじ式",
+    "profile": "「フリィダム ロリィタ」の作者。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ringo",
+    "name": "RINGO（極甘P）",
+    "profile": "「再演」の作者。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "tsumiki",
+    "name": "ツミキ",
+    "profile": "初投稿曲「トウキョウダイバアフェイクショウ」で注目を集めた。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "rokuro",
+    "name": "ろくろ",
+    "profile": "「セカイ再信仰特区」の作者。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "hifumi",
+    "name": "一二三",
+    "profile": "「花が落ちたので、」「猛独が襲う」の作者。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "harumaki-gohan",
+    "name": "はるまきごはん",
+    "profile": "「ドリームレス・ドリームス」「コバルトメモリーズ」などの作者。曲だけでなくイラストやアニメーションも自ら手がける。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "tamao",
+    "name": "たまお",
+    "profile": "「この曲100万再生いかなかったら死にます！」の作者。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
   }
 ]
