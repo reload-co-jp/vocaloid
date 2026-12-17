@@ -1174,6 +1174,11 @@ h2 small {
 .mdx-video {
   margin: 1.5rem 0;
 }
+.mdx-grid {
+  margin: 1.5rem 0;
+  padding: 0;
+  list-style: none;
+}
 .mdx-video a {
   font-size: 0.8rem;
   text-decoration: none;
