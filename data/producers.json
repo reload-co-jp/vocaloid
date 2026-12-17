@@ -1804,5 +1804,33 @@
     "profile": "「マリー・アンドロイド」の作者。曲・絵・動画を自ら手がける。",
     "activeFrom": 2018,
     "relatedProducerIds": []
+  },
+  {
+    "id": "chie-p",
+    "name": "ちえP",
+    "profile": "蒼姫ラピスのデモソング「煙に巻けッ！」の作者。",
+    "activeFrom": 2012,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "daisuke-p",
+    "name": "だいすけP",
+    "profile": "メルリのデモソング「Justitia」の作者。",
+    "activeFrom": 2013,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "sele-p",
+    "name": "seleP",
+    "profile": "「Beats of Silence」の作者。",
+    "activeFrom": 2014,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "gagame",
+    "name": "ががめ",
+    "profile": "東北ずん子の楽曲「羽のない背中に」の作者。",
+    "activeFrom": 2015,
+    "relatedProducerIds": []
   }
 ]

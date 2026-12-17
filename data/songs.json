@@ -12200,5 +12200,137 @@
     "description": "ねじ式による結月ゆかりと IA の楽曲。",
     "relatedSongIds": [],
     "featured": false
+  },
+  {
+    "id": "kemuri-ni-make",
+    "title": "煙に巻けッ！",
+    "producerIds": ["chie-p"],
+    "date": "2012-04-07",
+    "voicebanks": ["蒼姫ラピス"],
+    "genres": ["和風", "ロック"],
+    "description": "ちえPによる VOCALOID3 蒼姫ラピスのデモソング。i-style Project のライブラリ発売に合わせて制作された。",
+    "relatedSongIds": ["justitia"],
+    "featured": false
+  },
+  {
+    "id": "happy-trap",
+    "title": "ハッピートラップ",
+    "producerIds": ["junky"],
+    "date": "2013-03-01",
+    "voicebanks": ["CUL"],
+    "genres": ["ポップ"],
+    "description": "Junky による VOCALOID3 CUL の楽曲。動画は ke-sanβ、イラストはたま。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "kimi-ga-sora-koso-kanashikere",
+    "title": "君ガ空コソカナシケレ",
+    "producerIds": ["honeyworks"],
+    "date": "2013-07-26",
+    "voicebanks": ["兎眠りおん", "初音ミク"],
+    "genres": ["ロック", "物語音楽"],
+    "description": "HoneyWorks による VOCALOID3 兎眠りおんと初音ミクの楽曲。戦時中を舞台にした物語を、声優の福山潤によるナレーションとともに描いた。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "eccentric-w",
+    "title": "エキセントリックw",
+    "producerIds": ["ginga-p"],
+    "date": "2013-08-13",
+    "voicebanks": ["ZOLA PROJECT"],
+    "genres": ["ロック"],
+    "description": "銀河方面P＠神野貴志による VOCALOID3 ZOLA PROJECT の楽曲。作詞は暴徒。ZOLA 発売記念コンテストの受賞作で、のちに「太鼓の達人」にも収録された。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "justitia",
+    "title": "Justitia",
+    "producerIds": ["daisuke-p"],
+    "date": "2013-12-17",
+    "voicebanks": ["メルリ"],
+    "genres": ["民族調"],
+    "description": "だいすけPによる VOCALOID3 メルリのデモソング。i-style Project のチャンネルで公開された。",
+    "relatedSongIds": ["kemuri-ni-make"],
+    "featured": false
+  },
+  {
+    "id": "beats-of-silence",
+    "title": "Beats of Silence",
+    "producerIds": ["sele-p"],
+    "date": "2014-02-14",
+    "voicebanks": ["kokone"],
+    "genres": ["エレクトロ"],
+    "description": "seleP による VOCALOID3 kokone（心響）の楽曲。イラストは優木きら。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "heart-chrome",
+    "title": "Heart Chrome",
+    "producerIds": ["hachioji-p"],
+    "date": "2014-04-25",
+    "voicebanks": ["杏音鳥音"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "八王子Pによる VOCALOID3 杏音鳥音の楽曲。作詞は q*Left、MMD による MV はわかむらP。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "chika-et-cetera",
+    "title": "エト・セトラ",
+    "producerIds": ["peperon-p"],
+    "date": "2014-09-11",
+    "voicebanks": ["Chika"],
+    "genres": ["ポップ"],
+    "description": "ぺぺろんPによる VOCALOID3 Chika のデモソング。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "warning-40mp",
+    "title": "Warning!",
+    "producerIds": ["40mp"],
+    "date": "2015-03-27",
+    "voicebanks": ["ギャラ子"],
+    "genres": ["ロック"],
+    "description": "40mP による VOCALOID3 ギャラ子の楽曲。ニンテンドー3DS「バンドブラザーズP」にギャラ子が登場した際の新曲として配信された。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "hane-no-nai-senaka-ni",
+    "title": "羽のない背中に",
+    "producerIds": ["gagame"],
+    "date": "2015-11-18",
+    "voicebanks": ["東北ずん子"],
+    "genres": ["ポップ"],
+    "description": "ががめによる VOCALOID3 東北ずん子の楽曲。アニメーション PV とともに公開された。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "heal-me",
+    "title": "Heal Me",
+    "producerIds": ["luna"],
+    "date": "2017-04-15",
+    "voicebanks": ["マクネナナ"],
+    "genres": ["エレクトロ"],
+    "description": "*Luna による VOCALOID3 マクネナナの楽曲。",
+    "relatedSongIds": ["aimless-walker"],
+    "featured": false
+  },
+  {
+    "id": "aimless-walker",
+    "title": "エイムレスウォーカー",
+    "producerIds": ["luna"],
+    "date": "2018-12-15",
+    "voicebanks": ["Rana"],
+    "genres": ["エレクトロ"],
+    "description": "*Luna による VOCALOID3 Rana の楽曲。足元を映した動画素材を多くの参加者から募って MV が作られた。",
+    "relatedSongIds": ["heal-me"],
+    "featured": false
   }
 ]

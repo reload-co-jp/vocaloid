@@ -14502,5 +14502,113 @@
     "label": "オリジナル投稿",
     "publishedAt": "2019-07-02",
     "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/35344830/35344830.50380611.M"
+  },
+  {
+    "id": "sm17485435",
+    "songId": "kemuri-ni-make",
+    "platform": "niconico",
+    "videoId": "sm17485435",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2012-04-07"
+  },
+  {
+    "id": "sm20216505",
+    "songId": "happy-trap",
+    "platform": "niconico",
+    "videoId": "sm20216505",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2013-03-01"
+  },
+  {
+    "id": "sm21445815",
+    "songId": "kimi-ga-sora-koso-kanashikere",
+    "platform": "niconico",
+    "videoId": "sm21445815",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2013-07-26"
+  },
+  {
+    "id": "sm21585518",
+    "songId": "eccentric-w",
+    "platform": "niconico",
+    "videoId": "sm21585518",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2013-08-13"
+  },
+  {
+    "id": "so22473225",
+    "songId": "justitia",
+    "platform": "niconico",
+    "videoId": "so22473225",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2013-12-17"
+  },
+  {
+    "id": "sm22888781",
+    "songId": "beats-of-silence",
+    "platform": "niconico",
+    "videoId": "sm22888781",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2014-02-14"
+  },
+  {
+    "id": "sm23406151",
+    "songId": "heart-chrome",
+    "platform": "niconico",
+    "videoId": "sm23406151",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2014-04-25"
+  },
+  {
+    "id": "sm24446662",
+    "songId": "chika-et-cetera",
+    "platform": "niconico",
+    "videoId": "sm24446662",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2014-09-11"
+  },
+  {
+    "id": "sm25880040",
+    "songId": "warning-40mp",
+    "platform": "niconico",
+    "videoId": "sm25880040",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2015-03-27"
+  },
+  {
+    "id": "sm27612934",
+    "songId": "hane-no-nai-senaka-ni",
+    "platform": "niconico",
+    "videoId": "sm27612934",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2015-11-18"
+  },
+  {
+    "id": "sm31033750",
+    "songId": "heal-me",
+    "platform": "niconico",
+    "videoId": "sm31033750",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2017-04-15"
+  },
+  {
+    "id": "sm34322529",
+    "songId": "aimless-walker",
+    "platform": "niconico",
+    "videoId": "sm34322529",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2018-12-15"
   }
 ]
