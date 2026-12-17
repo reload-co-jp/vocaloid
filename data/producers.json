@@ -1720,5 +1720,82 @@
     "profile": "「ループザルーム」の作者。",
     "activeFrom": 2021,
     "relatedProducerIds": []
+  },
+  {
+    "id": "aoya",
+    "name": "青谷",
+    "profile": "「性格悪くてすみません。」に始まる「謝罪」シリーズなど、UTAU 重音テトの楽曲で知られる。",
+    "activeFrom": 2012,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "usushio-shisuu",
+    "name": "薄塩指数",
+    "profile": "「だめにんげんだ!」の作者。重音テトを起用した楽曲で知られる。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kashii-moimi",
+    "name": "香椎モイミ",
+    "profile": "「キャットラビング」の作者。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "mizuno-atsu",
+    "name": "水野あつ",
+    "profile": "「生きる」の作者。自身でも歌唱活動を行う。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "meiyo",
+    "name": "meiyo",
+    "profile": "「なにやってもうまくいかない」の作者。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "nosuke",
+    "name": "のすけ",
+    "profile": "「バカ通信」の作者。作詞・作曲に加えアニメーション MV も自ら手がける。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "naisho-no-pierce",
+    "name": "内緒のピアス",
+    "profile": "「プロポーズ」の作者。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "nbaji",
+    "name": "ンバヂ",
+    "profile": "「好きな惣菜発表ドラゴン」の作者。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "masarada",
+    "name": "マサラダ",
+    "profile": "「ちっちゃな私」の作者。作曲とアニメーション MV を自ら手がける。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kuro-usagi",
+    "name": "黒うさぎ",
+    "profile": "「全部夢だった！」の作者。音楽・絵・映像を自ら手がける。",
+    "activeFrom": 2024,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "fujiwara-hagane",
+    "name": "藤原ハガネ",
+    "profile": "「ニャルラト」「マンチキン」などの作者。重音テトSV を起用した楽曲で知られる。",
+    "activeFrom": 2024,
+    "relatedProducerIds": []
   }
 ]

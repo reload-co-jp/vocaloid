@@ -14083,5 +14083,323 @@
     "videoId": "kbNdx0yqbZE",
     "kind": "official",
     "label": "YouTube公式（DECO*27）"
+  },
+  {
+    "id": "sm10244728",
+    "songId": "ochame-kinou",
+    "platform": "niconico",
+    "videoId": "sm10244728",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-04-01"
+  },
+  {
+    "id": "sm29042782",
+    "songId": "seikaku-warukute-sumimasen",
+    "platform": "niconico",
+    "videoId": "sm29042782",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2016-06-13"
+  },
+  {
+    "id": "sm35310774",
+    "songId": "dame-ningen-da",
+    "platform": "niconico",
+    "videoId": "sm35310774",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2019-06-25",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/35310774/35310774.21241004.M"
+  },
+  {
+    "id": "sm38300091",
+    "songId": "cute-na-kanojo",
+    "platform": "niconico",
+    "videoId": "sm38300091",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2021-02-20",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/38300091/38300091.91558490.M"
+  },
+  {
+    "id": "sm38408292",
+    "songId": "mira",
+    "platform": "niconico",
+    "videoId": "sm38408292",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2021-03-12",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/38408292/38408292.59647004.M"
+  },
+  {
+    "id": "sm38833751",
+    "songId": "phony",
+    "platform": "niconico",
+    "videoId": "sm38833751",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2021-06-05",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/38833751/38833751.80872787.M"
+  },
+  {
+    "id": "sm39034813",
+    "songId": "cat-loving",
+    "platform": "niconico",
+    "videoId": "sm39034813",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2021-07-17",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/39034813/39034813.20703816.M"
+  },
+  {
+    "id": "sm39067316",
+    "songId": "ikiru-mizuno-atsu",
+    "platform": "niconico",
+    "videoId": "sm39067316",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2021-07-22",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/39067316/39067316.82409754.M"
+  },
+  {
+    "id": "sm39217773",
+    "songId": "marshall-maximizer",
+    "platform": "niconico",
+    "videoId": "sm39217773",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2021-08-21",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/39217773/39217773.82088901.M"
+  },
+  {
+    "id": "sm39257413",
+    "songId": "kyuukurarin",
+    "platform": "niconico",
+    "videoId": "sm39257413",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2021-08-29",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/39257413/39257413.83676498.M"
+  },
+  {
+    "id": "sm39428081",
+    "songId": "nani-yattemo-umaku-ikanai",
+    "platform": "niconico",
+    "videoId": "sm39428081",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2021-10-03",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/39428081/39428081.37914041.M"
+  },
+  {
+    "id": "sm39570961",
+    "songId": "elite",
+    "platform": "niconico",
+    "videoId": "sm39570961",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2021-11-03",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/39570961/39570961.80556196.M"
+  },
+  {
+    "id": "sm39735145",
+    "songId": "guru",
+    "platform": "niconico",
+    "videoId": "sm39735145",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2021-12-10",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/39735145/39735145.91180379.M"
+  },
+  {
+    "id": "sm39804594",
+    "songId": "ch4nge",
+    "platform": "niconico",
+    "videoId": "sm39804594",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2021-12-25",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/39804594/39804594.4127933.M"
+  },
+  {
+    "id": "sm40389473",
+    "songId": "isei-ni-ikoune",
+    "platform": "niconico",
+    "videoId": "sm40389473",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2022-04-29",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/40389473/40389473.21962806.M"
+  },
+  {
+    "id": "sm40452673",
+    "songId": "kugutsu-ashura",
+    "platform": "niconico",
+    "videoId": "sm40452673",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2022-05-11",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/40452673/40452673.30702104.M"
+  },
+  {
+    "id": "sm40564386",
+    "songId": "tokoshizume",
+    "platform": "niconico",
+    "videoId": "sm40564386",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2022-06-03",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/40564386/40564386.22796004.M"
+  },
+  {
+    "id": "sm40978472",
+    "songId": "think-tank",
+    "platform": "niconico",
+    "videoId": "sm40978472",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2022-08-25",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/40978472/40978472.92779437.M"
+  },
+  {
+    "id": "sm41050489",
+    "songId": "shinshoku",
+    "platform": "niconico",
+    "videoId": "sm41050489",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2022-09-08",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/41050489/41050489.13407749.M"
+  },
+  {
+    "id": "sm41193299",
+    "songId": "netsu-ijou",
+    "platform": "niconico",
+    "videoId": "sm41193299",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2022-10-08",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/41193299/41193299.68161621.M"
+  },
+  {
+    "id": "sm41383081",
+    "songId": "hanataba",
+    "platform": "niconico",
+    "videoId": "sm41383081",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2022-11-19",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/41383081/41383081.19577756.M"
+  },
+  {
+    "id": "sm41439538",
+    "songId": "chikyuu-no-ura",
+    "platform": "niconico",
+    "videoId": "sm41439538",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2022-11-29",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/41439538/41439538.51120943.M"
+  },
+  {
+    "id": "sm41824903",
+    "songId": "watashi-wa-watashitachi-wa",
+    "platform": "niconico",
+    "videoId": "sm41824903",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-02-20",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/41824903/41824903.77673833.M"
+  },
+  {
+    "id": "sm42210134",
+    "songId": "baka-tsuushin",
+    "platform": "niconico",
+    "videoId": "sm42210134",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-05-12",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/42210134/42210134.1253875.M"
+  },
+  {
+    "id": "sm42461482",
+    "songId": "propose-naisho-no-pierce",
+    "platform": "niconico",
+    "videoId": "sm42461482",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-07-10",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/42461482/42461482.15717210.M"
+  },
+  {
+    "id": "sm42515407",
+    "songId": "suki-na-souzai-happyou-dragon",
+    "platform": "niconico",
+    "videoId": "sm42515407",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-08-05",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/42515407/42515407.80315603.M"
+  },
+  {
+    "id": "sm42595400",
+    "songId": "chiccha-na-watashi",
+    "platform": "niconico",
+    "videoId": "sm42595400",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-08-08",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/42595400/42595400.50858449.M"
+  },
+  {
+    "id": "sm43354255",
+    "songId": "yumemiru-uroko",
+    "platform": "niconico",
+    "videoId": "sm43354255",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-02-04",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43354255/43354255.7891722.M"
+  },
+  {
+    "id": "sm44050675",
+    "songId": "zenbu-yume-datta",
+    "platform": "niconico",
+    "videoId": "sm44050675",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-09-01",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/44050675/44050675.92586431.M"
+  },
+  {
+    "id": "sm44301514",
+    "songId": "tetoris",
+    "platform": "niconico",
+    "videoId": "sm44301514",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-11-08",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/44301514/44301514.55424729.M"
+  },
+  {
+    "id": "sm44414922",
+    "songId": "iraira-shiteiru",
+    "platform": "niconico",
+    "videoId": "sm44414922",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-12-11",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/44414922/44414922.79584506.M"
+  },
+  {
+    "id": "sm44681459",
+    "songId": "nyarlat",
+    "platform": "niconico",
+    "videoId": "sm44681459",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2025-02-22",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/44681459/44681459.99916723.M"
   }
 ]
