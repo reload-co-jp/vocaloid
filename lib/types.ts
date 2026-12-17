@@ -69,3 +69,44 @@ export type Era = {
   description: string
   trends: string[]
 }
+
+/** 派生動画のカテゴリ（ニコニコ動画のタグで集計） */
+export type DerivativeKind =
+  "utattemita" | "ensoushitemita" | "odottemita" | "mmd" | "answer"
+
+export type DerivativeVideo = {
+  /** ニコニコ動画の動画 ID */
+  id: string
+  title: string
+  views: number
+  publishedAt?: PartialDate
+}
+
+export type DerivativeStats = {
+  /** 該当する動画の件数 */
+  count: number
+  /** 最も早く投稿された動画の投稿日 */
+  firstAt?: PartialDate
+  /** 再生数上位の動画 */
+  top: DerivativeVideo[]
+}
+
+/** 楽曲ごとの派生動画の集計（scripts/fetch-derivatives.mjs で生成） */
+export type SongDerivatives = {
+  songId: string
+  /** 集計に使った楽曲タグ */
+  tag: string
+  /** 楽曲タグが付いた動画の総数（本家・派生を問わない） */
+  tagTotal: number
+  /** 曲名が一般的な語で、別の意味の動画も多く件数に含まれている可能性がある */
+  ambiguous?: boolean
+  originalVideoId: string
+  /** コンテンツツリーで本家動画を親作品に登録している子作品の数 */
+  treeChildren: number | null
+} & Record<DerivativeKind, DerivativeStats>
+
+export type DerivativesDataset = {
+  fetchedAt: string
+  source: "niconico"
+  items: SongDerivatives[]
+}

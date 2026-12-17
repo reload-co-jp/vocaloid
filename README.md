@@ -106,6 +106,22 @@
 - `kind`: `original`（本家投稿）| `official`（公式の別アップロード）| `alternate`（別バージョン）
 - `thumbnailUrl`（任意・ニコニコ動画のみ）: サムネイル画像の URL。新しめの動画はサムネイル URL にハッシュが付き動画 ID から組み立てられないため、`https://ext.nicovideo.jp/api/getthumbinfo/<動画ID>` の `thumbnail_url` を記録する（末尾に `.M` を付けた 320×180 の大サイズが取得できる場合はそちらを使う）。省略時は動画 ID から組み立てた URL を使う
 
+### 派生動画（`data/derivatives.json`）
+
+楽曲ごとの「歌ってみた」「演奏してみた」「踊ってみた」「MMD」「アンサーソング」の件数と、再生数上位の動画を記録します。楽曲ページの「DERIVATIVES」セクションと、特集記事の `<DerivativeRanking kind="utattemita" />` で使われます。手で編集せず、スクリプトで生成してください。
+
+```sh
+node scripts/fetch-derivatives.mjs          # 全曲を集計（1時間ほどかかります）
+node scripts/fetch-derivatives.mjs melt     # 指定した楽曲だけ更新
+node scripts/fetch-derivatives.mjs --resume # 中断後、未集計の楽曲だけ集計
+```
+
+- 集計元はニコニコ動画の公開 API（スナップショット検索 API・`getthumbinfo`・コンテンツツリー API）。YouTube の派生動画は含みません
+- 楽曲タグは、曲名と本家動画のタグから候補を作り、「候補タグ AND 歌ってみた」の件数が最も多いものを採用します。「曲名(ボカロP名)」のように同名曲と区別されたタグが十分に使われている場合はそちらを優先します
+- 各カテゴリの件数は「楽曲タグ AND カテゴリタグ」のタグ完全一致検索の件数です。アンサーソングは、楽曲タグが付きタイトルかタグに「アンサー」を含む動画と、タイトルに曲名と「アンサー」を含む動画を合わせたものです
+- `treeChildren` は本家動画を親作品としてコンテンツツリーに登録している子作品の数です
+- 派生動画は投稿者以外による動画のため、埋め込みはせずリンクのみ掲載します
+
 ### ボカロP（`data/producers.json`）
 
 `relatedProducerIds` は片方に書けば双方向に表示されます。
