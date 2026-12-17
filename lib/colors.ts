@@ -6,6 +6,7 @@ export const voicebankColors: Record<string, string> = {
   巡音ルカ: "#e86b9a",
   GUMI: "#5fae4f",
   IA: "#9aa6c9",
+  MAYU: "#c9b3e6",
   重音テト: "#d0414f",
   可不: "#7fa7d6",
   星界: "#6b5bb8",

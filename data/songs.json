@@ -12079,5 +12079,126 @@
     "description": "藤原ハガネによる重音テトSVと初音ミクの楽曲。ボカコレ2025冬に投稿された。",
     "relatedSongIds": ["mesmerizer"],
     "featured": false
+  },
+  {
+    "id": "yuudachi-no-ribbon",
+    "title": "夕立のりぼん",
+    "producerIds": ["mikito-p"],
+    "date": "2012-11-07",
+    "voicebanks": ["MAYU"],
+    "genres": ["ロック", "ポップ"],
+    "description": "みきとPによる VOCALOID3 MAYU の楽曲。MAYU のデモソングとして発表され、ライブラリ発売前の MAYU の歌声を広く知らしめた。",
+    "relatedSongIds": ["ichizu-na-kataomoi", "ao-164"],
+    "featured": false
+  },
+  {
+    "id": "ao-164",
+    "title": "青",
+    "producerIds": ["164"],
+    "date": "2012-11-30",
+    "voicebanks": ["MAYU"],
+    "genres": ["ロック", "バラード"],
+    "description": "164 による MAYU のデモソング。イラストは鳥越タクミ。",
+    "relatedSongIds": ["mister-deja-vu", "yuudachi-no-ribbon"],
+    "featured": false
+  },
+  {
+    "id": "uso-to-nuigurumi",
+    "title": "嘘とぬいぐるみ",
+    "producerIds": ["dixie-flatline"],
+    "date": "2012-12-03",
+    "voicebanks": ["MAYU"],
+    "genres": ["ポップ"],
+    "description": "Dixie Flatline による MAYU の楽曲。",
+    "relatedSongIds": ["love-logic"],
+    "featured": false
+  },
+  {
+    "id": "love-logic",
+    "title": "Love Logic",
+    "producerIds": ["daniwell"],
+    "date": "2012-12-21",
+    "voicebanks": ["MAYU"],
+    "genres": ["ポップ", "エレクトロ"],
+    "description": "daniwell による MAYU の楽曲。MMD による PV とともに公開された。",
+    "relatedSongIds": ["uso-to-nuigurumi"],
+    "featured": false
+  },
+  {
+    "id": "mister-deja-vu",
+    "title": "ミスターデジャブ",
+    "producerIds": ["164"],
+    "date": "2013-02-21",
+    "voicebanks": ["MAYU"],
+    "genres": ["ロック"],
+    "description": "164 による MAYU の楽曲。",
+    "relatedSongIds": ["ao-164"],
+    "featured": false
+  },
+  {
+    "id": "maji-de-oko-dayo",
+    "title": "マジでぉこだょ？ァたし間違ってなぃ",
+    "producerIds": ["utata-p"],
+    "date": "2013-10-12",
+    "voicebanks": ["MAYU"],
+    "genres": ["ポップ", "ネタ曲"],
+    "description": "うたたPによる MAYU の楽曲。「一途な片思い、実らせたい小さな幸せ。」の続編で、作詞は鳥居羊、イラストは wogura。",
+    "relatedSongIds": ["ichizu-na-kataomoi"],
+    "featured": false
+  },
+  {
+    "id": "yuma-no-shitsumei",
+    "title": "ユマの失明",
+    "producerIds": ["kou-diarays"],
+    "date": "2014-01-24",
+    "voicebanks": ["MAYU"],
+    "genres": ["ロック", "物語音楽"],
+    "description": "コウ（Diarays）による MAYU の楽曲。物語シリーズ「忘却日記」の第三章にあたる。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "te-wo-tsunaidara-sayounara",
+    "title": "てをつないだらさようなら",
+    "producerIds": ["toa"],
+    "date": "2015-06-25",
+    "voicebanks": ["MAYU"],
+    "genres": ["ジャズ"],
+    "description": "とあによる MAYU の楽曲。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "tsuntsun-gokko",
+    "title": "ツンツンごっこ",
+    "producerIds": ["ezfg"],
+    "date": "2012-10-30",
+    "voicebanks": ["Mew"],
+    "genres": ["ポップ"],
+    "description": "EZFG による VOCALOID3 Mew の楽曲。",
+    "relatedSongIds": ["seiten-wo-ugatsu"],
+    "featured": false
+  },
+  {
+    "id": "marie-android",
+    "title": "マリー・アンドロイド",
+    "producerIds": ["aoyama-jinbee"],
+    "date": "2018-03-04",
+    "voicebanks": ["結月ゆかり"],
+    "genres": ["ポップ"],
+    "description": "青山ジンベエによる VOCALOID3 結月ゆかりの楽曲。作者の初投稿作で、曲・絵・動画をすべて自ら手がけた。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "ice-breaker",
+    "title": "Ice breaker",
+    "producerIds": ["nejishiki"],
+    "date": "2019-07-02",
+    "voicebanks": ["結月ゆかり", "IA"],
+    "genres": ["ポップ", "エレクトロ"],
+    "description": "ねじ式による結月ゆかりと IA の楽曲。",
+    "relatedSongIds": [],
+    "featured": false
   }
 ]

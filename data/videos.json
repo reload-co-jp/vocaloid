@@ -14401,5 +14401,106 @@
     "label": "オリジナル投稿",
     "publishedAt": "2025-02-22",
     "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/44681459/44681459.99916723.M"
+  },
+  {
+    "id": "sm19302098",
+    "songId": "yuudachi-no-ribbon",
+    "platform": "niconico",
+    "videoId": "sm19302098",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2012-11-07"
+  },
+  {
+    "id": "sm19473241",
+    "songId": "ao-164",
+    "platform": "niconico",
+    "videoId": "sm19473241",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2012-11-30"
+  },
+  {
+    "id": "sm19497806",
+    "songId": "uso-to-nuigurumi",
+    "platform": "niconico",
+    "videoId": "sm19497806",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2012-12-03"
+  },
+  {
+    "id": "sm19635653",
+    "songId": "love-logic",
+    "platform": "niconico",
+    "videoId": "sm19635653",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2012-12-21"
+  },
+  {
+    "id": "sm20147579",
+    "songId": "mister-deja-vu",
+    "platform": "niconico",
+    "videoId": "sm20147579",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2013-02-21"
+  },
+  {
+    "id": "sm22026707",
+    "songId": "maji-de-oko-dayo",
+    "platform": "niconico",
+    "videoId": "sm22026707",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2013-10-12"
+  },
+  {
+    "id": "sm22736655",
+    "songId": "yuma-no-shitsumei",
+    "platform": "niconico",
+    "videoId": "sm22736655",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2014-01-24"
+  },
+  {
+    "id": "sm26567316",
+    "songId": "te-wo-tsunaidara-sayounara",
+    "platform": "niconico",
+    "videoId": "sm26567316",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2015-06-25"
+  },
+  {
+    "id": "sm19235848",
+    "songId": "tsuntsun-gokko",
+    "platform": "niconico",
+    "videoId": "sm19235848",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2012-10-30",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/19235848/19235848.941013.M"
+  },
+  {
+    "id": "sm32831736",
+    "songId": "marie-android",
+    "platform": "niconico",
+    "videoId": "sm32831736",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2018-03-04"
+  },
+  {
+    "id": "sm35344830",
+    "songId": "ice-breaker",
+    "platform": "niconico",
+    "videoId": "sm35344830",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2019-07-02",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/35344830/35344830.50380611.M"
   }
 ]
