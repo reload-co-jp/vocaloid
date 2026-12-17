@@ -1636,5 +1636,89 @@
     "profile": "「ラストスコア」の作者。",
     "activeFrom": 2021,
     "relatedProducerIds": []
+  },
+  {
+    "id": "jon-yakitory",
+    "name": "jon-YAKITORY",
+    "profile": "「混沌ブギ」の作者。IA などを使った楽曲を2013年ごろから投稿している。",
+    "activeFrom": 2013,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "daibakuhasin",
+    "name": "大漠波新",
+    "profile": "「あいのうた」「のだ」「わかれみち」の作者。初音ミクと重音テトなど、複数の歌声合成ソフトを重ねた楽曲で知られる。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yukopi",
+    "name": "ゆこぴ",
+    "profile": "歌愛ユキを使った「強風オールバック」の作者。",
+    "activeFrom": 2018,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yugica",
+    "name": "ユギカ",
+    "profile": "鳴花ミコトを使った「エウレカレプリカ」の作者。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "natsuyama-yotsugi",
+    "name": "夏山よつぎ",
+    "profile": "「ころしちゃった!」の作者。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "satsuki-32ki",
+    "name": "サツキ",
+    "profile": "「メズマライザー」「オブソミート」の作者。初音ミクと重音テトSVを組み合わせた楽曲で知られる。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "nununu",
+    "name": "ぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬぬ",
+    "profile": "「み　む　かｩ　わ　ナ　イ　ス　ト　ラ　イ」の作者。",
+    "activeFrom": 2024,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "harokeru",
+    "name": "はろける",
+    "profile": "「キャンディークッキーチョコレート」の作者。",
+    "activeFrom": 2024,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "amala",
+    "name": "雨良 Amala",
+    "profile": "「ダイダイダイダイダイキライ」の作者。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "abaraya",
+    "name": "あばらや",
+    "profile": "「花弁、それにまつわる音声」の作者。",
+    "activeFrom": 2022,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "aliey-s",
+    "name": "Aliey:S",
+    "profile": "「アベリア」の作者。",
+    "activeFrom": 2022,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "rusino",
+    "name": "ルシノ",
+    "profile": "「ループザルーム」の作者。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
   }
 ]

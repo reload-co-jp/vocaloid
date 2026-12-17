@@ -61,7 +61,7 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
               <span className="banner__en">HISTORY</span>
             </Link>
             <Link className="banner banner--light" href="/producer/">
-              <span className="banner__ja">2007–2022 のクリエイター</span>
+              <span className="banner__ja">2007–2025 のクリエイター</span>
               <span className="banner__en">PRODUCERS</span>
             </Link>
           </div>

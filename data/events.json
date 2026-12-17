@@ -428,5 +428,68 @@
     "category": "culture",
     "songIds": [],
     "producerIds": []
+  },
+  {
+    "id": "vocacolle-2023-summer",
+    "date": "2023-08",
+    "title": "ボカコレ2023夏で「リレイアウター」が1位",
+    "description": "「The VOCALOID Collection ～2023 Summer～」の TOP100 ランキングで、稲葉曇「リレイアウター」が1位を獲得。大漠波新「あいのうた」など、初音ミクと重音テトを組み合わせた楽曲も注目を集めた。",
+    "category": "culture",
+    "songIds": ["relayouter", "ai-no-uta-daibakuhasin"],
+    "producerIds": ["inabakumori", "daibakuhasin"]
+  },
+  {
+    "id": "magical-mirai-2023",
+    "date": "2023-06-30",
+    "title": "「マジカルミライ 2023」テーマソング「HERO」公開",
+    "description": "Ayase が「マジカルミライ 2023」のテーマソング「HERO」を手がけた。",
+    "category": "live",
+    "songIds": ["hero-ayase"],
+    "producerIds": ["ayase"]
+  },
+  {
+    "id": "project-voltage",
+    "date": "2023-12-01",
+    "title": "「ポケモン feat. 初音ミク Project VOLTAGE」の楽曲がヒット",
+    "description": "ポケモンと初音ミクのコラボレーション企画「Project VOLTAGE 18 Types/Songs」から、DECO*27「ボルテッカー」、じん「JUVENILE」、かいりきベア「メロメロイド」などがニコニコ動画で100万再生を超えた。",
+    "category": "media",
+    "songIds": ["voltekker", "juvenile-jin", "meromeroid"],
+    "producerIds": ["deco27", "jin", "kairiki-bear"]
+  },
+  {
+    "id": "mesmerizer",
+    "date": "2024-04-27",
+    "title": "サツキ「メズマライザー」投稿",
+    "description": "初音ミクと重音テトSVが歌うサツキ「メズマライザー」が投稿され、ニコニコ動画で1000万再生を超える大ヒットとなった。",
+    "category": "song",
+    "songIds": ["mesmerizer"],
+    "producerIds": ["satsuki-32ki"]
+  },
+  {
+    "id": "donut-hole-2024",
+    "date": "2024-09-30",
+    "title": "ハチ「ドーナツホール 2024」公開",
+    "description": "ハチが2013年の「ドーナツホール」を新たに制作し直した「ドーナツホール 2024」を公開した。",
+    "category": "song",
+    "songIds": ["donut-hole"],
+    "producerIds": ["hachi"]
+  },
+  {
+    "id": "vocacolle-2025-winter",
+    "date": "2025-02",
+    "title": "ボカコレ2025冬で「花弁、それにまつわる音声」が1位",
+    "description": "「The VOCALOID Collection ～2025 Winter～」の TOP100 ランキングで、あばらや「花弁、それにまつわる音声」が1位を獲得した。",
+    "category": "culture",
+    "songIds": ["kaben-onsei"],
+    "producerIds": ["abaraya"]
+  },
+  {
+    "id": "decomiku-live",
+    "date": "2025-07-25",
+    "title": "「デコミク LIVE starring 初音ミク『Hello』」開催発表",
+    "description": "DECO*27 と OTOIRO による初音ミクのライブ「デコミク LIVE starring 初音ミク『Hello』」の2026年開催が発表された。発表と同時に新曲「チェリーポップ」が公開された。",
+    "category": "live",
+    "songIds": ["cherry-pop"],
+    "producerIds": ["deco27"]
   }
 ]
