@@ -1853,5 +1853,124 @@
     "profile": "氷山キヨテルの楽曲「jewelfish」の作者。",
     "activeFrom": 2009,
     "relatedProducerIds": []
+  },
+  {
+    "id": "sangnoksu",
+    "name": "상록수（Sangnoksu）",
+    "profile": "韓国のクリエイター。SeeU の楽曲「千年の詩」の作者。",
+    "activeFrom": 2011,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "momokashu",
+    "name": "モモカシュー",
+    "profile": "英語ライブラリ Oliver の楽曲「Tarantula」の作者。",
+    "activeFrom": 2013,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "circus-p",
+    "name": "CircusP",
+    "profile": "海外のクリエイター。英語・スペイン語のライブラリを使ったエレクトロ系の楽曲で知られる。",
+    "activeFrom": 2011,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "enujite",
+    "name": "エヌジテ",
+    "profile": "Sachiko と神威がくぽのデュエット曲「えにしの鎖」の作者。",
+    "activeFrom": 2016,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "aruku-hito",
+    "name": "歩く人",
+    "profile": "「ファニーダンサー」の作者。",
+    "activeFrom": 2018,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "arinami-kentarou",
+    "name": "有波健多郞",
+    "profile": "ミライ小町の楽曲「恋するfirefly」の作者。",
+    "activeFrom": 2018,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "shigure",
+    "name": "時雨",
+    "profile": "UTAU カゼヒキの楽曲「犯行前夜」の作者。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "youman",
+    "name": "youまん",
+    "profile": "「タイニーバニー」「ロスタルジー」など、鳴花ヒメの楽曲で知られる。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "umya",
+    "name": "うみゃ",
+    "profile": "伊織弓鶴の楽曲「オリヅル」の作者。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "szri",
+    "name": "szri",
+    "profile": "ポエトリーリーディングを取り入れた「アナフィラキシー」「クワイエット」の作者。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "17-percent",
+    "name": "17%",
+    "profile": "「ありがとうの歌」の作者。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ichica",
+    "name": "ichica",
+    "profile": "「複製された、」の作者。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kilonewton",
+    "name": "kilonewton",
+    "profile": "「52 Blue」の作者。",
+    "activeFrom": 2024,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "shikisai",
+    "name": "shikisai",
+    "profile": "花奏のデモソング「ニューワタシ革命」の作者。",
+    "activeFrom": 2024,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yab",
+    "name": "Yab.",
+    "profile": "「Escape!」の作者。",
+    "activeFrom": 2025,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "inoutsuha-sa",
+    "name": "いのうつはSA",
+    "profile": "「忘れものセンターにまたね！」の作者。",
+    "activeFrom": 2025,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "umicha",
+    "name": "海茶",
+    "profile": "琴葉姉妹の楽曲「幕を下ろそう、パレードへ」「巨人の肩から見下ろして」などの作者。",
+    "activeFrom": 2024,
+    "relatedProducerIds": []
   }
 ]

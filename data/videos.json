@@ -14683,5 +14683,243 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2011-09-20"
+  },
+  {
+    "id": "sm3443307",
+    "songId": "ice-field",
+    "platform": "niconico",
+    "videoId": "sm3443307",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-05-25"
+  },
+  {
+    "id": "sm16372621",
+    "songId": "sennen-no-uta",
+    "platform": "niconico",
+    "videoId": "sm16372621",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-12-08"
+  },
+  {
+    "id": "sm20984624",
+    "songId": "tarantula-oliver",
+    "platform": "niconico",
+    "videoId": "sm20984624",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2013-05-29"
+  },
+  {
+    "id": "sm21604460",
+    "songId": "silence-avanna",
+    "platform": "niconico",
+    "videoId": "sm21604460",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2013-08-16"
+  },
+  {
+    "id": "sm25458477",
+    "songId": "haywire",
+    "platform": "niconico",
+    "videoId": "sm25458477",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2015-01-30"
+  },
+  {
+    "id": "sm30069985",
+    "songId": "enishi-no-kusari",
+    "platform": "niconico",
+    "videoId": "sm30069985",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2016-11-19"
+  },
+  {
+    "id": "sm32172682",
+    "songId": "decode-niki",
+    "platform": "niconico",
+    "videoId": "sm32172682",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2017-10-28"
+  },
+  {
+    "id": "sm32610087",
+    "songId": "funny-dancer",
+    "platform": "niconico",
+    "videoId": "sm32610087",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2018-01-20"
+  },
+  {
+    "id": "sm33504705",
+    "songId": "yugiri-no-tabiji",
+    "platform": "niconico",
+    "videoId": "sm33504705",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2018-07-12"
+  },
+  {
+    "id": "sm33490927",
+    "songId": "usotsuki-wa-koi-no-hajimari",
+    "platform": "niconico",
+    "videoId": "sm33490927",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2018-07-08"
+  },
+  {
+    "id": "sm34143429",
+    "songId": "koisuru-firefly",
+    "platform": "niconico",
+    "videoId": "sm34143429",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2018-11-08"
+  },
+  {
+    "id": "sm31158346",
+    "songId": "hankou-zenya",
+    "platform": "niconico",
+    "videoId": "sm31158346",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2017-05-05"
+  },
+  {
+    "id": "sm37162961",
+    "songId": "tiny-bunny",
+    "platform": "niconico",
+    "videoId": "sm37162961",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2020-07-09",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/37162961/37162961.63049213.M"
+  },
+  {
+    "id": "sm37533899",
+    "songId": "orizuru-umya",
+    "platform": "niconico",
+    "videoId": "sm37533899",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2020-09-17",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/37533899/37533899.12062902.M"
+  },
+  {
+    "id": "sm41689719",
+    "songId": "hanasanai-kara",
+    "platform": "niconico",
+    "videoId": "sm41689719",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-01-23",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/41689719/41689719.14449648.M"
+  },
+  {
+    "id": "sm42574530",
+    "songId": "quiet-szri",
+    "platform": "niconico",
+    "videoId": "sm42574530",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-08-04",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/42574530/42574530.77396910.M"
+  },
+  {
+    "id": "sm42588211",
+    "songId": "arigatou-no-uta",
+    "platform": "niconico",
+    "videoId": "sm42588211",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-08-06",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/42588211/42588211.80259801.M"
+  },
+  {
+    "id": "sm42882507",
+    "songId": "fukusei-sareta",
+    "platform": "niconico",
+    "videoId": "sm42882507",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-10-13",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/42882507/42882507.47385502.M"
+  },
+  {
+    "id": "sm43427357",
+    "songId": "52-blue",
+    "platform": "niconico",
+    "videoId": "sm43427357",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-02-22",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43427357/43427357.74243176.M"
+  },
+  {
+    "id": "sm44312072",
+    "songId": "new-watashi-kakumei",
+    "platform": "niconico",
+    "videoId": "sm44312072",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-11-11",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/44312072/44312072.88237026.M"
+  },
+  {
+    "id": "sm44449110",
+    "songId": "souten-kanojo",
+    "platform": "niconico",
+    "videoId": "sm44449110",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-12-23",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/44449110/44449110.14473397.M"
+  },
+  {
+    "id": "sm44678896",
+    "songId": "escape-yab",
+    "platform": "niconico",
+    "videoId": "sm44678896",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2025-02-21",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/44678896/44678896.38360038.M"
+  },
+  {
+    "id": "sm45317076",
+    "songId": "wasuremono-center",
+    "platform": "niconico",
+    "videoId": "sm45317076",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2025-08-22",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/45317076/45317076.79253091.M"
+  },
+  {
+    "id": "sm45313702",
+    "songId": "maku-wo-orosou-parade-e",
+    "platform": "niconico",
+    "videoId": "sm45313702",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2025-08-23",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/45313702/45313702.769813.M"
+  },
+  {
+    "id": "sm45705344",
+    "songId": "sanpo-no-jama",
+    "platform": "niconico",
+    "videoId": "sm45705344",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2025-12-07",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/45705344/45705344.251124.M"
   }
 ]
