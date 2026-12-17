@@ -12332,5 +12332,102 @@
     "description": "*Luna による VOCALOID3 Rana の楽曲。足元を映した動画素材を多くの参加者から募って MV が作られた。",
     "relatedSongIds": ["heal-me"],
     "featured": false
+  },
+  {
+    "id": "night-of-the-magic",
+    "title": "Night of the Magic",
+    "producerIds": ["shu-t"],
+    "date": "2008-04-04",
+    "voicebanks": ["SweetAnn"],
+    "genres": ["ダンス", "エレクトロ"],
+    "description": "shu-t による英語ライブラリ SweetAnn のハウス曲。海外製 VOCALOID によるオリジナル曲の初期の例として知られる。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "green-green-midorimushi",
+    "title": "グリーングリーン～ミドリムシ～",
+    "producerIds": ["nem"],
+    "date": "2009-09-06",
+    "voicebanks": ["SONIKA", "GUMI"],
+    "genres": ["ポップ"],
+    "description": "Nem による英語ライブラリ SONIKA と GUMI の楽曲。SONIKA の調声は大人買いP。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "mikimiki-romantic-night",
+    "title": "ミキミキ★ロマンティックナイト",
+    "producerIds": ["samfree"],
+    "date": "2009-12-04",
+    "voicebanks": ["miki"],
+    "genres": ["ユーロビート", "電波ソング"],
+    "description": "samfree による SF-A2 開発コード miki の楽曲。各ライブラリのイメージソングとして作られた「SAM ナイトシリーズ」の一つ。",
+    "relatedSongIds": [
+      "neko-neko-super-fever-night",
+      "pikopiko-legend-of-the-night"
+    ],
+    "featured": false
+  },
+  {
+    "id": "jewelfish",
+    "title": "jewelfish",
+    "producerIds": ["reng"],
+    "date": "2009-12-04",
+    "voicebanks": ["氷山キヨテル"],
+    "genres": ["ロック"],
+    "description": "Re:nG による氷山キヨテルの楽曲。キヨテルの発売直後に投稿された。",
+    "relatedSongIds": ["guilty-verse"],
+    "featured": false
+  },
+  {
+    "id": "watashi-ga-aishita-geisha-girl",
+    "title": "私が愛したゲイシャガール",
+    "producerIds": ["kihirohito"],
+    "date": "2010-02-26",
+    "voicebanks": ["BIG-AL"],
+    "genres": ["和風", "ネタ曲"],
+    "description": "kihirohito による英語ライブラリ BIG-AL の楽曲。「BIG-AL」と「和風曲」という縛りで作られた。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "neko-neko-super-fever-night",
+    "title": "ネコネコ☆スーパーフィーバーナイト",
+    "producerIds": ["samfree"],
+    "date": "2010-10-23",
+    "voicebanks": ["猫村いろは"],
+    "genres": ["ユーロビート", "電波ソング"],
+    "description": "samfree による猫村いろはの楽曲。「SAM ナイトシリーズ」の一つ。イラストはたま。",
+    "relatedSongIds": [
+      "mikimiki-romantic-night",
+      "pikopiko-legend-of-the-night"
+    ],
+    "featured": false
+  },
+  {
+    "id": "pikopiko-legend-of-the-night",
+    "title": "ピコピコ☆レジェンドオブザナイト",
+    "producerIds": ["samfree"],
+    "date": "2010-12-08",
+    "voicebanks": ["歌手音ピコ"],
+    "genres": ["ユーロビート", "電波ソング"],
+    "description": "samfree による歌手音ピコの楽曲。「SAM ナイトシリーズ」の一つ。",
+    "relatedSongIds": [
+      "mikimiki-romantic-night",
+      "neko-neko-super-fever-night"
+    ],
+    "featured": false
+  },
+  {
+    "id": "odeko-ni-haeta-biwa",
+    "title": "おでこに生えたビワの性格が悪い",
+    "producerIds": ["manbou-p"],
+    "date": "2011-09-20",
+    "voicebanks": ["VY2"],
+    "genres": ["ロック", "ネタ曲"],
+    "description": "家の裏でマンボウが死んでるPによる VY2 の楽曲。",
+    "relatedSongIds": ["nenchakukei-danshi"],
+    "featured": false
   }
 ]

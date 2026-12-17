@@ -14610,5 +14610,78 @@
     "kind": "original",
     "label": "オリジナル投稿",
     "publishedAt": "2018-12-15"
+  },
+  {
+    "id": "sm2892055",
+    "songId": "night-of-the-magic",
+    "platform": "niconico",
+    "videoId": "sm2892055",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2008-04-04"
+  },
+  {
+    "id": "sm8133348",
+    "songId": "green-green-midorimushi",
+    "platform": "niconico",
+    "videoId": "sm8133348",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2009-09-06",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/8133348/8133348.99612571.M"
+  },
+  {
+    "id": "sm8995619",
+    "songId": "mikimiki-romantic-night",
+    "platform": "niconico",
+    "videoId": "sm8995619",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2009-12-04"
+  },
+  {
+    "id": "sm8991313",
+    "songId": "jewelfish",
+    "platform": "niconico",
+    "videoId": "sm8991313",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2009-12-04"
+  },
+  {
+    "id": "sm9838235",
+    "songId": "watashi-ga-aishita-geisha-girl",
+    "platform": "niconico",
+    "videoId": "sm9838235",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-02-26"
+  },
+  {
+    "id": "sm12517264",
+    "songId": "neko-neko-super-fever-night",
+    "platform": "niconico",
+    "videoId": "sm12517264",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-10-23"
+  },
+  {
+    "id": "sm12973212",
+    "songId": "pikopiko-legend-of-the-night",
+    "platform": "niconico",
+    "videoId": "sm12973212",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-12-08"
+  },
+  {
+    "id": "sm15658454",
+    "songId": "odeko-ni-haeta-biwa",
+    "platform": "niconico",
+    "videoId": "sm15658454",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-09-20"
   }
 ]

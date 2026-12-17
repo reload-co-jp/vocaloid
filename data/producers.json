@@ -1832,5 +1832,26 @@
     "profile": "東北ずん子の楽曲「羽のない背中に」の作者。",
     "activeFrom": 2015,
     "relatedProducerIds": []
+  },
+  {
+    "id": "shu-t",
+    "name": "shu-t",
+    "profile": "「Night of the Magic」の作者。SweetAnn などの英語ライブラリを使ったダンスミュージックで知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kihirohito",
+    "name": "kihirohito",
+    "profile": "「私が愛したゲイシャガール」の作者。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "reng",
+    "name": "Re:nG",
+    "profile": "氷山キヨテルの楽曲「jewelfish」の作者。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
   }
 ]
