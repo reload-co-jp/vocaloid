@@ -12,6 +12,8 @@ import {
   derivatives,
   derivativeSearchUrl,
   getDerivatives,
+  getSharedTagSongIds,
+  isReferenceOnly,
   youtubeSearchUrl,
 } from "@/lib/derivatives"
 import { formatDate, watchUrl } from "@/lib/format"
@@ -32,7 +34,8 @@ const ExternalLink: FC<{ href: string; children: React.ReactNode }> = ({
 export const SongDerivativesPanel: FC<{ song: Song }> = ({ song }) => {
   const d = getDerivatives(song.id)
   if (!d) return null
-  const total = derivatives.items.filter((o) => !o.ambiguous).length
+  const total = derivatives.items.filter((o) => !isReferenceOnly(o)).length
+  const sharedSongs = repo.getSongsByIds(getSharedTagSongIds(song.id))
   return (
     <div className="derivatives">
       <p className="derivatives__lead">
@@ -52,6 +55,17 @@ export const SongDerivativesPanel: FC<{ song: Song }> = ({ song }) => {
       {d.ambiguous && (
         <p className="derivatives__caution">
           曲名が一般的な言葉のため、この曲とは関係のない動画も件数に多く含まれています。件数は参考値としてご覧ください（順位は表示していません）。
+        </p>
+      )}
+      {sharedSongs.length > 0 && (
+        <p className="derivatives__caution">
+          ニコニコ動画のタグ検索ではひらがなとカタカナなどの表記が区別されないため、
+          {sharedSongs.map((s, i) => (
+            <span key={s.id}>
+              {i > 0 && "・"}「<Link href={songPath(s.id)}>{s.title}</Link>」
+            </span>
+          ))}
+          と同じタグで集計されています。両方の曲の動画が混ざった件数のため、参考値としてご覧ください（順位は表示していません）。
         </p>
       )}
       <ul className="derivatives__list">

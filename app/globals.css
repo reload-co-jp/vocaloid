@@ -1367,3 +1367,6 @@ h2 small {
   margin-bottom: 1rem;
   padding: 0.6rem 0.8rem;
 }
+.derivatives__caution a {
+  color: var(--link);
+}

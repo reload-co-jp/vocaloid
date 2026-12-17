@@ -7,6 +7,7 @@ import {
   derivativeRanking,
   derivatives,
   derivativeSearchUrl,
+  getSharedTagSongIds,
 } from "./derivatives"
 
 describe("derivatives dataset", () => {
@@ -28,6 +29,16 @@ describe("derivatives dataset", () => {
 })
 
 describe("derivative helpers", () => {
+  it("detects songs aggregated under the same tag", () => {
+    expect(getSharedTagSongIds("hug-kanzaki")).toEqual(["hug-mimi"])
+    expect(getSharedTagSongIds("hug-mimi")).toEqual(["hug-kanzaki"])
+    expect(getSharedTagSongIds("melt")).toEqual([])
+    expect(
+      derivativeRanking("utattemita", 1000).map((d) => d.songId)
+    ).not.toContain("hug-kanzaki")
+    expect(derivativeRank("hug-mimi", "utattemita")).toBeUndefined()
+  })
+
   it("ranks songs by count", () => {
     const ranking = derivativeRanking("utattemita", 5)
     for (let i = 1; i < ranking.length; i++) {
