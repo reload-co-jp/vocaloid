@@ -104,6 +104,7 @@
 
 - `platform`: `niconico` | `youtube`
 - `kind`: `original`（本家投稿）| `official`（公式の別アップロード）| `alternate`（別バージョン）
+- `thumbnailUrl`（任意・ニコニコ動画のみ）: サムネイル画像の URL。新しめの動画はサムネイル URL にハッシュが付き動画 ID から組み立てられないため、`https://ext.nicovideo.jp/api/getthumbinfo/<動画ID>` の `thumbnail_url` を記録する（末尾に `.M` を付けた 320×180 の大サイズが取得できる場合はそちらを使う）。省略時は動画 ID から組み立てた URL を使う
 
 ### ボカロP（`data/producers.json`）
 

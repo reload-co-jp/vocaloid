@@ -11,6 +11,7 @@ import {
   formatDot,
   platformLabel,
   videoThumbnail,
+  videoThumbnailSize,
   watchUrl,
   youtubeThumbnail,
 } from "@/lib/format"
@@ -138,9 +139,8 @@ export const SongThumbnail: FC<{ song: Song }> = ({ song }) => {
       <Jacket song={song} />
       {video && (
         <ThumbnailImage
-          src={videoThumbnail(video.platform, video.videoId)}
-          width={video.platform === "youtube" ? 480 : 130}
-          height={video.platform === "youtube" ? 360 : 100}
+          src={videoThumbnail(video)}
+          {...videoThumbnailSize(video)}
         />
       )}
     </span>

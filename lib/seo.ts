@@ -119,7 +119,7 @@ export const videoJsonLd = (video: Video, songTitle: string): JsonLdValue => {
     "@type": "VideoObject",
     name: `${songTitle}（${video.label}）`,
     description: `「${songTitle}」の${platformLabel[video.platform]}動画（${video.label}）`,
-    thumbnailUrl: videoThumbnail(video.platform, video.videoId),
+    thumbnailUrl: videoThumbnail(video),
     embedUrl: embedUrl(video.platform, video.videoId),
     url: watchUrl(video.platform, video.videoId),
     ...(uploadDate ? { uploadDate } : {}),

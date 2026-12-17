@@ -1,4 +1,4 @@
-import type { VideoPlatform } from "./types"
+import type { Video, VideoPlatform } from "./types"
 
 /** "2007-08-31" → "2007年8月31日"、"2012-01" → "2012年1月" */
 export const formatDate = (date: string): string => {
@@ -36,9 +36,17 @@ export const niconicoThumbnail = (videoId: string): string => {
 }
 
 export const videoThumbnail = (
-  platform: VideoPlatform,
-  videoId: string
+  video: Pick<Video, "platform" | "videoId" | "thumbnailUrl">
 ): string =>
-  platform === "youtube"
-    ? youtubeThumbnail(videoId)
-    : niconicoThumbnail(videoId)
+  video.platform === "youtube"
+    ? youtubeThumbnail(video.videoId)
+    : (video.thumbnailUrl ?? niconicoThumbnail(video.videoId))
+
+/** サムネイル画像の実寸（YouTube hqdefault は 4:3、ニコニコの .M は 16:9 の 320×180） */
+export const videoThumbnailSize = (
+  video: Pick<Video, "platform" | "thumbnailUrl">
+): { width: number; height: number } => {
+  if (video.platform === "youtube") return { width: 480, height: 360 }
+  if (video.thumbnailUrl?.endsWith(".M")) return { width: 320, height: 180 }
+  return { width: 130, height: 100 }
+}

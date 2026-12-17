@@ -215,6 +215,17 @@ export const validateDataset = (data: Dataset): string[] => {
       errors.push(`video ${v.id}: YouTube動画IDの形式が不正 "${v.videoId}"`)
     if (v.publishedAt && !dateRe.test(v.publishedAt))
       errors.push(`video ${v.id}: 日付形式が不正 "${v.publishedAt}"`)
+    if (v.thumbnailUrl !== undefined) {
+      const num = v.videoId.replace(/^\D+/, "")
+      if (v.platform !== "niconico")
+        errors.push(`video ${v.id}: thumbnailUrl はニコニコ動画のみ`)
+      else if (
+        !v.thumbnailUrl.startsWith(
+          `https://nicovideo.cdn.nimg.jp/thumbnails/${num}/${num}`
+        )
+      )
+        errors.push(`video ${v.id}: thumbnailUrl が動画IDと一致しない`)
+    }
   })
 
   data.producers.forEach((p) => {

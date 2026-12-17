@@ -35,6 +35,11 @@ export type Video = {
   kind: "original" | "official" | "alternate"
   label: string
   publishedAt?: PartialDate
+  /**
+   * サムネイル画像の URL（ニコニコ動画のみ・任意）。新しめの動画は URL にハッシュが付き
+   * 動画 ID から組み立てられないため、getthumbinfo API の thumbnail_url（大サイズは末尾 .M）を記録する
+   */
+  thumbnailUrl?: string
 }
 
 export type Producer = {
