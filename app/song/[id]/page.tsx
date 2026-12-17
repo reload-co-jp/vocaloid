@@ -1,5 +1,6 @@
 import { JsonLd } from "@/components/json-ld"
 import { InArticleAd } from "@/components/in-article-ad"
+import { SongDerivativesPanel } from "@/components/derivatives"
 import { absoluteUrl, pageMetadata, videoJsonLd } from "@/lib/seo"
 import type { Metadata } from "next"
 import Link from "next/link"
@@ -22,6 +23,7 @@ import {
 import { repo, yearOf } from "@/lib/data"
 import { formatDate, platformLabel, watchUrl } from "@/lib/format"
 import { getSpecialsBySong } from "@/lib/specials"
+import { getDerivatives } from "@/lib/derivatives"
 
 type Props = { params: Promise<{ id: string }> }
 
@@ -238,6 +240,16 @@ const Page = async ({ params }: Props) => {
       </Section>
 
       <InArticleAd />
+
+      {getDerivatives(song.id) && (
+        <Section
+          en="DERIVATIVES"
+          title="歌ってみた・演奏してみた・踊ってみた・アンサーソング"
+          id="derivatives"
+        >
+          <SongDerivativesPanel song={song} />
+        </Section>
+      )}
 
       {events.length > 0 && (
         <Section en="EVENTS" title="関連する出来事" id="events">
