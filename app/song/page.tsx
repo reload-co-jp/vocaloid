@@ -6,7 +6,7 @@ import { repo } from "@/lib/data"
 export const metadata: Metadata = pageMetadata({
   title: "楽曲データベース",
   description:
-    "2007〜2025年のボーカロイド代表曲を年代別に一覧。動画・ボカロP・関連楽曲へ移動できます。",
+    "2007〜2026年のボーカロイド代表曲を年代別に一覧。動画・ボカロP・関連楽曲へ移動できます。",
   path: "/song/",
 })
 

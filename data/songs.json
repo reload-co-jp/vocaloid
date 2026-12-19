@@ -12704,5 +12704,302 @@
     "description": "いよわによる VOCALOID6 春日部つむぎの楽曲。自作のアニメーション MV とともに公開された。",
     "relatedSongIds": ["kyuukurarin"],
     "featured": false
+  },
+  {
+    "id": "koko-jin",
+    "title": "個々々々々々人",
+    "producerIds": ["sohbana"],
+    "date": "2026-02-21",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "Sohbana による初音ミクの楽曲。ボカコレ2026冬 TOP100 ランキングに参加し、ニコニコ動画で100万再生を超えた。",
+    "relatedSongIds": [],
+    "featured": true,
+    "quote": {
+      "text": "個人戦、開幕",
+      "videoId": "sm45961898"
+    }
+  },
+  {
+    "id": "harmony-shiino-mirin",
+    "title": "ハーモニー",
+    "producerIds": ["shiino-mirin"],
+    "date": "2026-02-21",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "椎乃味醂による楽曲。原口沙輔を迎え、初音ミクが歌う。ボカコレ2026冬 TOP100 ランキングに参加し、ニコニコ動画で100万再生を超えた。",
+    "relatedSongIds": [],
+    "featured": true
+  },
+  {
+    "id": "urutaru",
+    "title": "うるたーる",
+    "producerIds": ["fujiwara-hagane"],
+    "date": "2026-02-21",
+    "voicebanks": ["重音テト", "雨衣"],
+    "genres": ["ポップ"],
+    "description": "藤原ハガネによる重音テトSV と雨衣の楽曲。猫を題材にした一曲で、ボカコレ2026冬 TOP100 ランキングに参加した。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "猫ってかわいいねって歌です。",
+      "videoId": "sm45972788"
+    }
+  },
+  {
+    "id": "split-dance",
+    "title": "スプリットダンス",
+    "producerIds": ["eipu"],
+    "date": "2026-02-13",
+    "voicebanks": ["初音ミク", "重音テト"],
+    "genres": ["ポップ", "ダンス"],
+    "description": "えいぷによる初音ミクと重音テトの楽曲。金属8g による映像と振付付きで公開され、ニコニコ動画で50万再生を超えた。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "koufukukei",
+    "title": "幸福刑",
+    "producerIds": ["lonepi"],
+    "date": "2026-01-28",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "LonePi が『プロジェクトセカイ カラフルステージ！ feat. 初音ミク』の「25時、ナイトコードで。」に書き下ろした楽曲。音楽・絵・動画を自ら手がけた。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "なにが君のため？",
+      "videoId": "sm45883571"
+    }
+  },
+  {
+    "id": "nekura-tune-circus",
+    "title": "ネクラチューンサーカス",
+    "producerIds": ["kairiki-bear"],
+    "date": "2026-01-10",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "かいりきベアによる『プロジェクトセカイ カラフルステージ！ feat. 初音ミク』の収録曲。イラストはのうが手がけた。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "kokuhaku-naisho-no-pierce",
+    "title": "告白",
+    "producerIds": ["naisho-no-pierce"],
+    "date": "2026-03-24",
+    "voicebanks": ["可不"],
+    "genres": ["ロック"],
+    "description": "内緒のピアスによる可不の楽曲。『プロジェクトセカイ カラフルステージ！ feat. 初音ミク』にも収録された。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "あなたのせいね",
+      "videoId": "sm46091306"
+    }
+  },
+  {
+    "id": "tabidachi-no-uta",
+    "title": "たびだちのうた",
+    "producerIds": ["karasuyasabou"],
+    "date": "2026-01-28",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "カラスヤサボウによる「ポケモン feat. 初音ミク Project VOLTAGE High↑」の楽曲。",
+    "relatedSongIds": ["voltekker"],
+    "featured": false
+  },
+  {
+    "id": "crossroad-kz",
+    "title": "クロスロード",
+    "producerIds": ["livetune"],
+    "date": "2026-03-09",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "エレクトロ"],
+    "description": "kz（livetune）と TAKU INOUE による「ポケモン feat. 初音ミク Project VOLTAGE High↑」の楽曲。",
+    "relatedSongIds": ["tabidachi-no-uta"],
+    "featured": false
+  },
+  {
+    "id": "legends-ryo",
+    "title": "LEGENDS",
+    "producerIds": ["ryo"],
+    "date": "2026-10-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "ロック"],
+    "description": "ryo（supercell）による「ポケモン feat. 初音ミク Project VOLTAGE High↑」の楽曲。作詞は ryo と Project VOLTAGE が手がけた。",
+    "relatedSongIds": ["melt"],
+    "featured": true,
+    "quote": {
+      "text": "伝説になりにきました。",
+      "videoId": "sm46932178"
+    }
+  },
+  {
+    "id": "aikotoba-5",
+    "title": "愛言葉Ⅴ",
+    "producerIds": ["deco27"],
+    "date": "2026-02-12",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "DECO*27 による「愛言葉」シリーズの5作目。初音ミクが歌う。",
+    "relatedSongIds": ["aikotoba-4", "aikotoba"],
+    "featured": true,
+    "quote": {
+      "text": "愛言葉は終わらせない",
+      "videoId": "sm45938997"
+    }
+  },
+  {
+    "id": "sennou",
+    "title": "洗脳",
+    "producerIds": ["deco27"],
+    "date": "2026-09-04",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "ロック"],
+    "description": "DECO*27 による初音ミクの楽曲。編曲は DECO*27 と Hayato Yamamoto が手がけた。",
+    "relatedSongIds": ["aikotoba-5"],
+    "featured": false
+  },
+  {
+    "id": "fushimi-gokko",
+    "title": "不死身ごっこ",
+    "producerIds": ["pinocchio-p"],
+    "date": "2026-01-23",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "ピノキオピーによる初音ミクの楽曲。アルバム『UNDERWORLD』の発売に先がけて公開された。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "utahime-shikkaku",
+    "title": "歌姫失格",
+    "producerIds": ["pinocchio-p"],
+    "date": "2026-05-15",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "ピノキオピーによる初音ミクの楽曲。「初音ミクを引退します」という説明文とともに公開され、話題を呼んだ。",
+    "relatedSongIds": ["fushimi-gokko"],
+    "featured": false,
+    "quote": {
+      "text": "初音ミクを引退します。",
+      "videoId": "sm46296464"
+    }
+  },
+  {
+    "id": "memory-daibakuhasin",
+    "title": "メモリー",
+    "producerIds": ["daibakuhasin"],
+    "date": "2026-05-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "大漠波新による楽曲。初音ミクV4X・初音ミクNT・初音ミクV6 の3つの初音ミクを重ねて歌わせた。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "trick-heart",
+    "title": "トリックハート",
+    "producerIds": ["mimi"],
+    "date": "2026-01-02",
+    "voicebanks": ["重音テト"],
+    "genres": ["ポップ"],
+    "description": "MIMI による重音テトSV の楽曲。イラスト・アニメーションは 3774. が手がけた。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "brahman",
+    "title": "ブラフマン",
+    "producerIds": ["niru-kajitsu"],
+    "date": "2026-02-11",
+    "voicebanks": ["梵そよぎ"],
+    "genres": ["ロック"],
+    "description": "煮ル果実による CeVIO AI 梵そよぎの楽曲。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "また踊らされてら",
+      "videoId": "sm45919615"
+    }
+  },
+  {
+    "id": "bassite-hikari",
+    "title": "罰して光",
+    "producerIds": ["nakiso"],
+    "date": "2026-02-06",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "なきそによる初音ミクの楽曲。イラストは鮫島ぬりえが手がけた。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "生まれ落ちてごめんね",
+      "videoId": "sm45915754"
+    }
+  },
+  {
+    "id": "saredo-kuuten",
+    "title": "されど空転",
+    "producerIds": ["nuyuri"],
+    "date": "2026-08-22",
+    "voicebanks": ["重音テト"],
+    "genres": ["ロック"],
+    "description": "ぬゆりによる重音テトSV の楽曲。ボカコレ2026夏 TOP100 ランキングに参加した。アルバム『NORMAL END』収録。",
+    "relatedSongIds": [],
+    "featured": false
+  },
+  {
+    "id": "ongaku-wa-tsuzuku",
+    "title": "音楽はつづく",
+    "producerIds": ["oster-project"],
+    "date": "2026-08-22",
+    "voicebanks": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "MEIKO",
+      "KAITO"
+    ],
+    "genres": ["ポップ"],
+    "description": "OSTER project による、初音ミク・鏡音リン・鏡音レン・巡音ルカ・MEIKO・KAITO の6人が歌う楽曲。ボカコレ2026夏 TOP100 ランキングに参加した。",
+    "relatedSongIds": ["koisuru-vocaloid"],
+    "featured": true,
+    "quote": {
+      "text": "世界にVOCALOIDがある限り",
+      "videoId": "sm46695967"
+    }
+  },
+  {
+    "id": "sekai-saigo-no-ongakutai",
+    "title": "世界最後の音楽隊",
+    "producerIds": ["natsuyama-yotsugi", "doopamine"],
+    "date": "2026-08-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "夏山よつぎとど～ぱみんによる初音ミクの楽曲。ボカコレ2026夏 TOP100 ランキングに参加した。美術はくさじろうが手がけた。",
+    "relatedSongIds": [],
+    "featured": false,
+    "quote": {
+      "text": "このセカイで最後のオンガクになるから！",
+      "videoId": "sm46700544"
+    }
+  },
+  {
+    "id": "override",
+    "title": "オーバーライド",
+    "producerIds": ["yoshida-yoru"],
+    "date": "2023-11-29",
+    "voicebanks": ["重音テト"],
+    "genres": ["ロック"],
+    "description": "吉田夜世による重音テトSV の楽曲。プログラミング用語を織り込んだ歌詞で、2026年に YouTube で1億再生を達成した。イラストはシシアが手がけた。",
+    "relatedSongIds": ["mesmerizer"],
+    "featured": true,
+    "quote": {
+      "text": "誰だこんな親クラス作ったのは",
+      "videoId": "sm43083649"
+    }
   }
 ]
