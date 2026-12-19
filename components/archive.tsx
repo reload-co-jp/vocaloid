@@ -1,6 +1,7 @@
 import Link from "next/link"
 import { Children, FC, ReactNode } from "react"
 import { JsonLd } from "@/components/json-ld"
+import { PipVideoFrame } from "@/components/pip-video-frame"
 import { ThumbnailImage } from "@/components/thumbnail-image"
 import { repo } from "@/lib/data"
 import { breadcrumbJsonLd } from "@/lib/seo"
@@ -277,16 +278,10 @@ export const VideoEmbed: FC<{ video: Video; title: string }> = ({
   title,
 }) => (
   <figure className="video">
-    <div className="video__frame">
-      <iframe
-        src={embedUrl(video.platform, video.videoId)}
-        title={`${title}（${platformLabel[video.platform]}・${video.label}）`}
-        loading="lazy"
-        allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
-        allowFullScreen
-        referrerPolicy="strict-origin-when-cross-origin"
-      />
-    </div>
+    <PipVideoFrame
+      src={embedUrl(video.platform, video.videoId)}
+      title={`${title}（${platformLabel[video.platform]}・${video.label}）`}
+    />
     <figcaption className="video__caption">
       <span className={`platform platform--${video.platform}`}>
         {platformLabel[video.platform]}
