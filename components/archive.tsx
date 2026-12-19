@@ -1,6 +1,7 @@
 import Link from "next/link"
 import { Children, FC, ReactNode } from "react"
 import { JsonLd } from "@/components/json-ld"
+import { PipVideoFrame } from "@/components/pip-video-frame"
 import { ThumbnailImage } from "@/components/thumbnail-image"
 import { repo } from "@/lib/data"
 import { breadcrumbJsonLd } from "@/lib/seo"
@@ -198,7 +199,7 @@ export const SongCards: FC<{ children: ReactNode }> = ({ children }) => (
 export const ProducerCard: FC<{ producer: Producer }> = ({ producer }) => {
   const songs = repo.getSongsByProducer(producer.id)
   return (
-    <article className="card">
+    <article className="card card--producer">
       <Link href={producerPath(producer.id)} className="card__link">
         <span className="card__meta">
           <span className="release__label">PRODUCER</span>
@@ -217,7 +218,7 @@ export const ProducerGrid: FC<{ producers: Producer[] }> = ({ producers }) =>
   producers.length === 0 ? (
     <p className="muted">該当するボカロPはまだいません。</p>
   ) : (
-    <ul className="grid">
+    <ul className="grid grid--cards">
       {producers.map((p) => (
         <li key={p.id}>
           <ProducerCard producer={p} />
@@ -277,16 +278,10 @@ export const VideoEmbed: FC<{ video: Video; title: string }> = ({
   title,
 }) => (
   <figure className="video">
-    <div className="video__frame">
-      <iframe
-        src={embedUrl(video.platform, video.videoId)}
-        title={`${title}（${platformLabel[video.platform]}・${video.label}）`}
-        loading="lazy"
-        allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
-        allowFullScreen
-        referrerPolicy="strict-origin-when-cross-origin"
-      />
-    </div>
+    <PipVideoFrame
+      src={embedUrl(video.platform, video.videoId)}
+      title={`${title}（${platformLabel[video.platform]}・${video.label}）`}
+    />
     <figcaption className="video__caption">
       <span className={`platform platform--${video.platform}`}>
         {platformLabel[video.platform]}
