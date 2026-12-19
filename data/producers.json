@@ -2000,5 +2000,12 @@
     "profile": "夏山よつぎとの共作「世界最後の音楽隊」の作者。",
     "activeFrom": 2020,
     "relatedProducerIds": ["natsuyama-yotsugi"]
+  },
+  {
+    "id": "yoshida-yoru",
+    "name": "吉田夜世",
+    "profile": "重音テトSV の「オーバーライド」の作者。作詞・作曲・動画・ミックスを自ら手がける。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
   }
 ]

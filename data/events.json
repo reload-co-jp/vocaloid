@@ -522,5 +522,75 @@
     "category": "song",
     "songIds": ["legends-ryo", "tabidachi-no-uta", "crossroad-kz"],
     "producerIds": ["ryo", "karasuyasabou", "livetune"]
+  },
+  {
+    "id": "youtube-100m-goodbye-sengen",
+    "date": "2022-07-27",
+    "title": "「グッバイ宣言」が YouTube で1億再生を達成",
+    "description": "Chinozo「グッバイ宣言」が YouTube で1億再生を達成した。投稿から835日での達成で、ボカロ曲として初めての1億再生となった。",
+    "category": "culture",
+    "songIds": ["goodbye-sengen"],
+    "producerIds": ["chinozo"]
+  },
+  {
+    "id": "youtube-100m-2024",
+    "date": "2024",
+    "title": "YouTube 1億再生の達成曲が相次ぐ",
+    "description": "CRUSHER-P「ECHO」、椎名もた「少女A」、きくお「愛して愛して愛して」、ゆこぴ「強風オールバック」、サツキ「メズマライザー」が YouTube で1億再生を達成した。「メズマライザー」は投稿から204日での達成だった。",
+    "category": "culture",
+    "songIds": [
+      "echo-crusher",
+      "shoujo-a",
+      "aishite-aishite-aishite",
+      "kyoufuu-all-back",
+      "mesmerizer"
+    ],
+    "producerIds": [
+      "crusher-p",
+      "shiina-mota",
+      "kikuo",
+      "yukopi",
+      "satsuki-32ki"
+    ]
+  },
+  {
+    "id": "youtube-100m-2025",
+    "date": "2025",
+    "title": "「ラビットホール」「テトリス」などが YouTube 1億再生",
+    "description": "DECO*27「ラビットホール」「モニタリング」、柊マグネタイト「テトリス」、Kanaria「KING」が YouTube で1億再生を達成した。",
+    "category": "culture",
+    "songIds": ["rabbit-hole", "monitoring-deco", "tetoris", "king-kanaria"],
+    "producerIds": ["deco27", "hiiragi-magnetite", "kanaria"]
+  },
+  {
+    "id": "youtube-100m-2026",
+    "date": "2026",
+    "title": "YouTube 1億再生の達成曲が17曲に",
+    "description": "いよわ「きゅうくらりん」、吉田夜世「オーバーライド」、FLAVOR FOLEY「BUTCHER VANITY」、jon-YAKITORY「混沌ブギ」、稲葉曇「ラグトレイン」「ロストアンブレラ」、DECO*27「ヴァンパイア」が YouTube で1億再生を達成し、達成曲は17曲となった。",
+    "category": "culture",
+    "songIds": [
+      "kyuukurarin",
+      "override",
+      "konton-boogie",
+      "lagtrain",
+      "lost-umbrella",
+      "vampire-deco"
+    ],
+    "producerIds": [
+      "iyowa",
+      "yoshida-yoru",
+      "jon-yakitory",
+      "inabakumori",
+      "deco27"
+    ]
+  },
+  {
+    "id": "youtube-100m-niconico-10m",
+    "date": "2026",
+    "title": "「メズマライザー」「きゅうくらりん」が YouTube 1億・ニコニコ1000万をともに達成",
+    "description": "それまで YouTube 1億再生の達成曲はいずれもニコニコ動画で1000万再生に届いておらず、日本と海外で好まれる楽曲の傾向の違いが指摘されていた。2026年にはサツキ「メズマライザー」、いよわ「きゅうくらりん」が両方を達成した。",
+    "category": "culture",
+    "songIds": ["mesmerizer", "kyuukurarin"],
+    "producerIds": ["satsuki-32ki", "iyowa"]
   }
 ]

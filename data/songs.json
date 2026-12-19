@@ -12986,5 +12986,20 @@
       "text": "このセカイで最後のオンガクになるから！",
       "videoId": "sm46700544"
     }
+  },
+  {
+    "id": "override",
+    "title": "オーバーライド",
+    "producerIds": ["yoshida-yoru"],
+    "date": "2023-11-29",
+    "voicebanks": ["重音テト"],
+    "genres": ["ロック"],
+    "description": "吉田夜世による重音テトSV の楽曲。プログラミング用語を織り込んだ歌詞で、2026年に YouTube で1億再生を達成した。イラストはシシアが手がけた。",
+    "relatedSongIds": ["mesmerizer"],
+    "featured": true,
+    "quote": {
+      "text": "誰だこんな親クラス作ったのは",
+      "videoId": "sm43083649"
+    }
   }
 ]

@@ -15131,5 +15131,23 @@
     "label": "オリジナル投稿",
     "publishedAt": "2026-08-22",
     "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/46700544/46700544.22706672.M"
+  },
+  {
+    "id": "sm43083649",
+    "songId": "override",
+    "platform": "niconico",
+    "videoId": "sm43083649",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-11-29",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43083649/43083649.94186123.M"
+  },
+  {
+    "id": "yt-LLjfal8jCYI",
+    "songId": "override",
+    "platform": "youtube",
+    "videoId": "LLjfal8jCYI",
+    "kind": "official",
+    "label": "YouTube公式（吉田夜世）"
   }
 ]
