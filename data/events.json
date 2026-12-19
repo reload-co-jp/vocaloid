@@ -491,5 +491,36 @@
     "category": "live",
     "songIds": ["cherry-pop"],
     "producerIds": ["deco27"]
+  },
+  {
+    "id": "vocacolle-2026-winter",
+    "date": "2026-02",
+    "title": "ボカコレ2026冬で「個々々々々々人」などが100万再生",
+    "description": "「The VOCALOID Collection ～2026 Winter～」が開催された。TOP100 ランキング参加曲から Sohbana「個々々々々々人」、椎乃味醂「ハーモニー」がニコニコ動画で100万再生を超えた。",
+    "category": "culture",
+    "songIds": ["koko-jin", "harmony-shiino-mirin", "urutaru"],
+    "producerIds": ["sohbana", "shiino-mirin", "fujiwara-hagane"]
+  },
+  {
+    "id": "vocacolle-2026-summer",
+    "date": "2026-08",
+    "title": "ボカコレ2026夏に OSTER project・ぬゆりらが参加",
+    "description": "「The VOCALOID Collection ～2026 Summer～」が開催された。TOP100 ランキングには OSTER project「音楽はつづく」、ぬゆり「されど空転」、夏山よつぎ × ど～ぱみん「世界最後の音楽隊」などが参加した。",
+    "category": "culture",
+    "songIds": [
+      "ongaku-wa-tsuzuku",
+      "saredo-kuuten",
+      "sekai-saigo-no-ongakutai"
+    ],
+    "producerIds": ["oster-project", "nuyuri", "natsuyama-yotsugi", "doopamine"]
+  },
+  {
+    "id": "pokemiku-legends",
+    "date": "2026-10-22",
+    "title": "ryo がポケミクに「LEGENDS」を書き下ろし",
+    "description": "「ポケモン feat. 初音ミク Project VOLTAGE High↑」の楽曲として、ryo（supercell）の「LEGENDS」が公開された。同年にはカラスヤサボウ「たびだちのうた」、kz と TAKU INOUE の「クロスロード」も同プロジェクトから公開されている。",
+    "category": "song",
+    "songIds": ["legends-ryo", "tabidachi-no-uta", "crossroad-kz"],
+    "producerIds": ["ryo", "karasuyasabou", "livetune"]
   }
 ]

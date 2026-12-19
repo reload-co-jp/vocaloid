@@ -6,7 +6,7 @@ import { repo } from "@/lib/data"
 export const metadata: Metadata = pageMetadata({
   title: "ボカロP図鑑",
   description:
-    "ryo（supercell）、ハチ、wowaka、DECO*27、じん など、2007〜2025年に活躍したボカロPのプロフィールと代表曲を紹介するボカロP図鑑。",
+    "ryo（supercell）、ハチ、wowaka、DECO*27、じん など、2007〜2026年に活躍したボカロPのプロフィールと代表曲を紹介するボカロP図鑑。",
   path: "/producer/",
 })
 

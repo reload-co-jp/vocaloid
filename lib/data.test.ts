@@ -7,8 +7,8 @@ describe("dataset", () => {
     expect(validateDataset(dataset)).toEqual([])
   })
 
-  it("covers every year from 2007 to 2025", () => {
-    for (let y = 2007; y <= 2025; y++) {
+  it("covers every year from 2007 to 2026", () => {
+    for (let y = 2007; y <= 2026; y++) {
       expect(repo.getEra(y)).toBeDefined()
       expect(repo.getSongsByYear(y).length).toBeGreaterThan(0)
       expect(repo.getEventsByYear(y).length).toBeGreaterThan(0)

@@ -1972,5 +1972,33 @@
     "profile": "琴葉姉妹の楽曲「幕を下ろそう、パレードへ」「巨人の肩から見下ろして」などの作者。",
     "activeFrom": 2024,
     "relatedProducerIds": []
+  },
+  {
+    "id": "sohbana",
+    "name": "Sohbana",
+    "profile": "初音ミクの「個々々々々々人」の作者。同曲はボカコレ2026冬で100万再生を超えた。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "shiino-mirin",
+    "name": "椎乃味醂",
+    "profile": "初音ミクの「ハーモニー」の作者。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "eipu",
+    "name": "えいぷ",
+    "profile": "初音ミクと重音テトの「スプリットダンス」の作者。",
+    "activeFrom": 2025,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "doopamine",
+    "name": "ど～ぱみん",
+    "profile": "夏山よつぎとの共作「世界最後の音楽隊」の作者。",
+    "activeFrom": 2020,
+    "relatedProducerIds": ["natsuyama-yotsugi"]
   }
 ]
