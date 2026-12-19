@@ -736,6 +736,13 @@ h2 small {
   color: var(--muted);
   font-size: 0.78rem;
 }
+.card--producer .card__sub {
+  -webkit-box-orient: vertical;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+}
 
 /* ================= 2 columns + sidebar ================= */
 .columns {
@@ -879,14 +886,14 @@ h2 small {
 }
 .era-nav ul {
   border-left: 1px solid var(--line);
-  display: flex;
-  flex-wrap: wrap;
+  border-top: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(4.75rem, 1fr));
   margin-bottom: 1.75rem;
 }
 .era-nav li {
   border-bottom: 1px solid var(--line);
   border-right: 1px solid var(--line);
-  border-top: 1px solid var(--line);
 }
 .era-nav a {
   color: var(--strong);
@@ -894,7 +901,17 @@ h2 small {
   font-family: var(--display);
   font-size: 1.05rem;
   letter-spacing: 0.06em;
-  padding: 0.35rem 1.2rem;
+  padding: 0.35rem 0.5rem;
+  text-align: center;
+}
+@media (max-width: 560px) {
+  .era-nav ul {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+  .era-nav a {
+    font-size: 0.95rem;
+    padding: 0.3rem 0;
+  }
 }
 .era-nav a:hover {
   background: var(--soft);
