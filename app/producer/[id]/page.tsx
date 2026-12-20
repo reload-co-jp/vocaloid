@@ -1,18 +1,25 @@
 import { absoluteUrl, itemListJsonLd, pageMetadata } from "@/lib/seo"
 import { InArticleAd } from "@/components/in-article-ad"
 import { JsonLd } from "@/components/json-ld"
+import { ProducerDerivativesPanel } from "@/components/derivatives"
 import type { Metadata } from "next"
+import Link from "next/link"
 import { notFound } from "next/navigation"
 import {
   Breadcrumbs,
+  eraPath,
   ProducerGrid,
   producerPath,
   Section,
   SongGrid,
   songPath,
+  specialPath,
   Timeline,
+  VideoEmbed,
 } from "@/components/archive"
-import { repo } from "@/lib/data"
+import { repo, yearOf } from "@/lib/data"
+import { formatDate } from "@/lib/format"
+import { getSpecialsByProducer } from "@/lib/specials"
 
 type Props = { params: Promise<{ id: string }> }
 
@@ -35,12 +42,41 @@ export const generateMetadata = async ({
   })
 }
 
+/** 楽曲数がこれを超え、複数年にわたる場合は投稿年ごとに分けて表示する */
+const GROUP_BY_YEAR_THRESHOLD = 6
+/** 同期のボカロPの表示数 */
+const CONTEMPORARIES_LIMIT = 8
+
 const Page = async ({ params }: Props) => {
   const producer = repo.getProducer((await params).id)
   if (!producer) notFound()
   const events = repo.getEventsByProducer(producer.id)
-
   const songs = repo.getSongsByProducer(producer.id)
+  const stats = repo.getProducerStats(producer.id)
+  const specials = await getSpecialsByProducer(
+    producer.id,
+    songs.map((s) => s.id)
+  )
+
+  const collaborators = repo.getCollaborators(producer.id)
+  const collaboratorIds = new Set(collaborators.map((c) => c.producer.id))
+  const related = repo
+    .getRelatedProducers(producer.id)
+    .filter((p) => !collaboratorIds.has(p.id))
+  const shownIds = new Set([...collaboratorIds, ...related.map((p) => p.id)])
+  const contemporaries = repo
+    .getContemporaries(producer.id)
+    .filter((p) => !shownIds.has(p.id))
+
+  // 代表曲の動画: featured の曲を優先し、なければ最初の曲
+  const pickupSong =
+    songs.find((s) => s.featured && repo.getVideosBySong(s.id).length > 0) ??
+    songs.find((s) => !s.explicit && repo.getVideosBySong(s.id).length > 0)
+  const pickupVideo = pickupSong && repo.getVideosBySong(pickupSong.id)[0]
+
+  const groupByYear =
+    songs.length > GROUP_BY_YEAR_THRESHOLD && stats.years.length > 1
+
   return (
     <>
       <JsonLd
@@ -70,15 +106,151 @@ const Page = async ({ params }: Props) => {
       <header className="page-header">
         <p className="page-header__eyebrow">PRODUCER</p>
         <h1 className="page-title">{producer.name}</h1>
-        <p className="muted">活動開始：{producer.activeFrom}年ごろ</p>
         <p className="lead">{producer.profile}</p>
       </header>
+
+      <div className="producer-layout">
+        <dl className="info producer-layout__info">
+          <dt>活動開始</dt>
+          <dd>
+            <Link href={`/producer/#y${producer.activeFrom}`}>
+              {producer.activeFrom}年ごろ
+            </Link>
+          </dd>
+          <dt>掲載楽曲</dt>
+          <dd>
+            <a href="#songs">{stats.songCount}曲</a>
+          </dd>
+          {stats.years.length > 0 && (
+            <>
+              <dt>投稿年</dt>
+              <dd>
+                <ul className="producer-years">
+                  {stats.years.map((y) => (
+                    <li key={y}>
+                      <Link href={eraPath(y)}>{y}</Link>
+                    </li>
+                  ))}
+                </ul>
+              </dd>
+            </>
+          )}
+          {stats.firstSong && (
+            <>
+              <dt>{stats.songCount > 1 ? "最初の掲載曲" : "掲載曲"}</dt>
+              <dd>
+                <Link href={songPath(stats.firstSong.id)}>
+                  「{stats.firstSong.title}」
+                </Link>
+                （
+                <time dateTime={stats.firstSong.date}>
+                  {formatDate(stats.firstSong.date)}
+                </time>
+                ）
+              </dd>
+            </>
+          )}
+          {stats.latestSong && stats.songCount > 1 && (
+            <>
+              <dt>最新の掲載曲</dt>
+              <dd>
+                <Link href={songPath(stats.latestSong.id)}>
+                  「{stats.latestSong.title}」
+                </Link>
+                （
+                <time dateTime={stats.latestSong.date}>
+                  {formatDate(stats.latestSong.date)}
+                </time>
+                ）
+              </dd>
+            </>
+          )}
+          {stats.voicebanks.length > 0 && (
+            <>
+              <dt>音声ライブラリ</dt>
+              <dd>
+                <ul className="producer-counts">
+                  {stats.voicebanks.map((v) => (
+                    <li key={v.name}>
+                      {v.name}
+                      {stats.songCount > 1 && <small>{v.count}曲</small>}
+                    </li>
+                  ))}
+                </ul>
+              </dd>
+            </>
+          )}
+          {stats.genres.length > 0 && (
+            <>
+              <dt>ジャンル</dt>
+              <dd>
+                <ul className="producer-counts">
+                  {stats.genres.slice(0, 8).map((g) => (
+                    <li key={g.name}>
+                      {g.name}
+                      {stats.songCount > 1 && <small>{g.count}曲</small>}
+                    </li>
+                  ))}
+                </ul>
+              </dd>
+            </>
+          )}
+          {collaborators.length > 0 && (
+            <>
+              <dt>共作</dt>
+              <dd>
+                {collaborators.map(({ producer: p }, i) => (
+                  <span key={p.id}>
+                    {i > 0 && "・"}
+                    <Link href={producerPath(p.id)}>{p.name}</Link>
+                  </span>
+                ))}
+              </dd>
+            </>
+          )}
+        </dl>
+        {pickupSong && pickupVideo && (
+          <div className="producer-layout__video">
+            <VideoEmbed video={pickupVideo} title={pickupSong.title} />
+            <p className="muted">
+              代表曲{" "}
+              <Link href={songPath(pickupSong.id)}>
+                「{pickupSong.title}」の楽曲ページへ →
+              </Link>
+            </p>
+          </div>
+        )}
+      </div>
 
       <InArticleAd />
 
       <Section en="SONGS" title="代表楽曲" id="songs">
-        <SongGrid songs={songs} />
+        {groupByYear ? (
+          stats.years.map((y) => (
+            <div key={y} className="producer-songs-year">
+              <h3 className="producer-songs-year__title">
+                <Link href={eraPath(y)}>{y}年</Link>
+                <small>
+                  {songs.filter((s) => yearOf(s.date) === y).length}曲
+                </small>
+              </h3>
+              <SongGrid songs={songs.filter((s) => yearOf(s.date) === y)} />
+            </div>
+          ))
+        ) : (
+          <SongGrid songs={songs} />
+        )}
       </Section>
+
+      {songs.length > 1 && (
+        <Section
+          en="DERIVATIVES"
+          title="歌ってみた・演奏してみた・踊ってみた"
+          id="derivatives"
+        >
+          <ProducerDerivativesPanel songIds={songs.map((s) => s.id)} />
+        </Section>
+      )}
 
       {events.length > 0 && (
         <Section en="EVENTS" title="関連する出来事" id="events">
@@ -86,9 +258,53 @@ const Page = async ({ params }: Props) => {
         </Section>
       )}
 
-      <Section en="RELATED" title="関連クリエイター" id="related">
-        <ProducerGrid producers={repo.getRelatedProducers(producer.id)} />
-      </Section>
+      {specials.length > 0 && (
+        <Section en="SPECIAL" title="このボカロPを取り上げた特集" id="specials">
+          <ul className="grid grid--cards">
+            {specials.map((sp) => (
+              <li key={sp.slug}>
+                <Link className="card special-card" href={specialPath(sp.slug)}>
+                  <span className="card__meta">{formatDate(sp.date)}</span>
+                  <span className="card__title">{sp.title}</span>
+                  <span className="card__sub">{sp.description}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
+
+      {collaborators.length > 0 && (
+        <Section en="COLLABORATION" title="共作したボカロP" id="collaborators">
+          <ProducerGrid producers={collaborators.map((c) => c.producer)} />
+        </Section>
+      )}
+
+      {related.length > 0 && (
+        <Section en="RELATED" title="関連クリエイター" id="related">
+          <ProducerGrid producers={related} />
+        </Section>
+      )}
+
+      {contemporaries.length > 0 && (
+        <Section
+          en="SAME YEAR"
+          title={`${producer.activeFrom}年に活動を始めたボカロP`}
+          id="contemporaries"
+          more={
+            contemporaries.length > CONTEMPORARIES_LIMIT
+              ? {
+                  href: `/producer/#y${producer.activeFrom}`,
+                  label: `すべて見る（${contemporaries.length}名）`,
+                }
+              : undefined
+          }
+        >
+          <ProducerGrid
+            producers={contemporaries.slice(0, CONTEMPORARIES_LIMIT)}
+          />
+        </Section>
+      )}
     </>
   )
 }

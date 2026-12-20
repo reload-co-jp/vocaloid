@@ -72,6 +72,51 @@ export const createRepository = (data: Dataset) => {
       )
       return repo.getProducers().filter((p) => ids.has(p.id))
     },
+    /** 掲載楽曲から集計したボカロPの活動データ */
+    getProducerStats: (id: string) => {
+      const songs = repo.getSongsByProducer(id)
+      const tally = (values: string[]) => {
+        const counts = new Map<string, number>()
+        values.forEach((v) => counts.set(v, (counts.get(v) ?? 0) + 1))
+        return [...counts]
+          .map(([name, count]) => ({ name, count }))
+          .sort((a, b) => b.count - a.count)
+      }
+      const years = [...new Set(songs.map((s) => yearOf(s.date)))].sort(
+        (a, b) => a - b
+      )
+      return {
+        songCount: songs.length,
+        years,
+        firstSong: songs[0],
+        latestSong: songs[songs.length - 1],
+        voicebanks: tally(songs.flatMap((s) => s.voicebanks)),
+        genres: tally(songs.flatMap((s) => s.genres)),
+      }
+    },
+    /** 楽曲で共作（連名）したボカロPと共作曲数 */
+    getCollaborators: (id: string) => {
+      const counts = new Map<string, number>()
+      repo
+        .getSongsByProducer(id)
+        .flatMap((s) => s.producerIds)
+        .filter((pid) => pid !== id)
+        .forEach((pid) => counts.set(pid, (counts.get(pid) ?? 0) + 1))
+      return [...counts]
+        .flatMap(([pid, count]) => {
+          const producer = producerMap.get(pid)
+          return producer ? [{ producer, count }] : []
+        })
+        .sort((a, b) => b.count - a.count)
+    },
+    /** 同じ年に活動を始めたボカロP */
+    getContemporaries: (id: string) => {
+      const p = producerMap.get(id)
+      if (!p) return []
+      return repo
+        .getProducers()
+        .filter((o) => o.id !== id && o.activeFrom === p.activeFrom)
+    },
     /** 明示的な関連 + 相手側から参照されている関連（双方向化） */
     getRelatedProducers: (id: string) => {
       const p = producerMap.get(id)

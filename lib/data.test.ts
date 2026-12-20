@@ -124,3 +124,39 @@ describe("formatDate", () => {
     expect(formatDate("2010")).toBe("2010年")
   })
 })
+
+describe("producer helpers", () => {
+  it("aggregates producer stats from songs", () => {
+    const [producer] = repo
+      .getProducers()
+      .sort(
+        (a, b) =>
+          repo.getSongsByProducer(b.id).length -
+          repo.getSongsByProducer(a.id).length
+      )
+    const songs = repo.getSongsByProducer(producer.id)
+    const stats = repo.getProducerStats(producer.id)
+    expect(stats.songCount).toBe(songs.length)
+    expect(stats.firstSong?.id).toBe(songs[0].id)
+    expect(stats.latestSong?.id).toBe(songs[songs.length - 1].id)
+    expect(stats.years).toEqual([...stats.years].sort((a, b) => a - b))
+    const counts = stats.voicebanks.map((v) => v.count)
+    expect(counts).toEqual([...counts].sort((a, b) => b - a))
+  })
+
+  it("finds co-credited producers in both directions", () => {
+    const song = dataset.songs.find((s) => s.producerIds.length > 1)
+    expect(song).toBeDefined()
+    const [a, b] = song!.producerIds
+    expect(repo.getCollaborators(a).map((c) => c.producer.id)).toContain(b)
+    expect(repo.getCollaborators(b).map((c) => c.producer.id)).toContain(a)
+    expect(repo.getCollaborators(a).map((c) => c.producer.id)).not.toContain(a)
+  })
+
+  it("lists producers who started in the same year", () => {
+    const p = repo.getProducers()[0]
+    const list = repo.getContemporaries(p.id)
+    expect(list.every((o) => o.activeFrom === p.activeFrom)).toBe(true)
+    expect(list.map((o) => o.id)).not.toContain(p.id)
+  })
+})

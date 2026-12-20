@@ -1453,3 +1453,66 @@ h2 small {
 .derivatives__caution a {
   color: var(--link);
 }
+
+/* ================= producer ================= */
+.card__count {
+  margin-left: auto;
+}
+.producer-layout {
+  align-items: start;
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  margin: 1.5rem 0 2rem;
+}
+@media (max-width: 800px) {
+  .producer-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.producer-layout__video .muted {
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+}
+.producer-layout__video a {
+  color: var(--link);
+}
+.producer-years,
+.producer-counts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.producer-counts small {
+  color: var(--muted);
+  font-size: 0.7rem;
+  margin-left: 0.25rem;
+}
+.producer-songs-year + .producer-songs-year {
+  margin-top: 1.75rem;
+}
+.producer-songs-year__title {
+  border-bottom: 1px solid var(--line);
+  color: var(--strong);
+  font-family: var(--display);
+  font-size: 1.15rem;
+  letter-spacing: 0.06em;
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.3rem;
+}
+.producer-songs-year__title a:hover {
+  color: var(--link);
+}
+.producer-songs-year__title small {
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 0.75rem;
+  letter-spacing: 0;
+  margin-left: 0.5rem;
+}
+.lead + .era-nav {
+  margin-top: 1.25rem;
+}

@@ -14,6 +14,7 @@ import {
   getDerivatives,
   getSharedTagSongIds,
   isReferenceOnly,
+  summarizeDerivatives,
   youtubeSearchUrl,
 } from "@/lib/derivatives"
 import { formatDate, watchUrl } from "@/lib/format"
@@ -168,5 +169,58 @@ export const DerivativeRanking: FC<{
         )
       })}
     </ol>
+  )
+}
+
+/** ボカロPページ: 楽曲の派生動画をカテゴリ別に合計 */
+export const ProducerDerivativesPanel: FC<{ songIds: string[] }> = ({
+  songIds,
+}) => {
+  const summary = summarizeDerivatives(songIds)
+  if (summary.songCount === 0) return null
+  const excluded = repo.getSongsByIds(summary.excludedSongIds)
+  return (
+    <div className="derivatives">
+      <p className="derivatives__lead">
+        掲載楽曲<strong>{summary.songCount}</strong>
+        曲について、ニコニコ動画の派生動画をカテゴリ別に合計した件数。
+      </p>
+      <ul className="derivatives__list">
+        {summary.kinds.map(({ key, label, total, top }) => {
+          const song = top && repo.getSong(top.songId)
+          return (
+            <li key={key} className="derivatives__item">
+              <div className="derivatives__head">
+                <span className="derivatives__label">{label}</span>
+                <span className="derivatives__count">
+                  {num(total)}
+                  <small>件</small>
+                </span>
+              </div>
+              {top && song && (
+                <p className="derivatives__note">
+                  最多:{" "}
+                  <Link href={`${songPath(song.id)}#derivatives`}>
+                    「{song.title}」
+                  </Link>
+                  （{num(top.count)}件）
+                </p>
+              )}
+            </li>
+          )
+        })}
+      </ul>
+      <p className="derivatives__source">
+        {formatDate(derivatives.fetchedAt)}
+        時点のニコニコ動画の集計（YouTube の動画は含みません）。
+        {excluded.length > 0 && (
+          <>
+            {excluded.map((s) => `「${s.title}」`).join("")}
+            は曲名が一般的な言葉であるなど件数が参考値のため、合計から除いています。
+          </>
+        )}
+        曲ごとの内訳は各楽曲ページをご覧ください。
+      </p>
+    </div>
   )
 }
