@@ -11099,7 +11099,7 @@
   {
     "id": "mizan",
     "title": "ミザン",
-    "producerIds": ["balloon"],
+    "producerIds": ["balloon", "nuyuri"],
     "date": "2022-04-22",
     "voicebanks": ["v flower", "歌愛ユキ"],
     "genres": ["ロック"],
