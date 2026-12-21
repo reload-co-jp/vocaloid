@@ -6001,7 +6001,8 @@
     "date": "2014-04-01",
     "voicebanks": ["GUMI"],
     "genres": ["エレクトロ"],
-    "description": "ギガの作曲、スズムの作詞による GUMI の楽曲。",
+    "description": "作曲・調声をギガ、作詞をスズムが手がけ、お菊が動画を担当したGUMIの楽曲。鏡音レンが歌う別バージョンも発表されている。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm23229863",
     "relatedSongIds": ["plus-boy", "luvoratorrrrry"],
     "featured": false
   },
@@ -6382,7 +6383,8 @@
     "date": "2014-09-30",
     "voicebanks": ["初音ミク"],
     "genres": ["ロック"],
-    "description": "ただのCo（si-o）による初音ミクの楽曲。",
+    "description": "ただのCoが「一年間ずっと頭の中で鳴り止まない音楽」をようやく形にしたと語る楽曲で、作曲と絵の両方を手がけている。音源の消失により、アルバム版とは音と歌詞が異なる形で投稿された。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm24582707",
     "relatedSongIds": ["yueni-you-enemy", "missile-killer"],
     "featured": false
   },
@@ -7538,7 +7540,8 @@
     "date": "2016-08-26",
     "voicebanks": ["初音ミク"],
     "genres": ["ロック"],
-    "description": "かいりきベアによる初音ミクの楽曲。",
+    "description": "「心＝ナンセンス」という一言を添えて投稿された、かいりきベアのロックナンバー。イラストはその後も多くの作品でタッグを組むのうが担当している。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm29525305",
     "relatedSongIds": ["alkali-rettousei", "hitosama-allergy"],
     "featured": false
   },
@@ -8074,7 +8077,8 @@
     "date": "2017-04-05",
     "voicebanks": ["IA"],
     "genres": ["ロック"],
-    "description": "カンザキイオリ、msy、のいずによる合作ユニット「白米ザムライ」の IA の楽曲。",
+    "description": "カンザキイオリが作詞作曲と動画、msyが編曲とイラスト、のいずがミックスを担当した合作で、「白米ザムライ」名義で投稿された。「それでいいんだよ」という言葉を添えたIAの楽曲。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm30968350",
     "relatedSongIds": ["adult-children", "inochi-ni-kirawarete-iru"],
     "featured": false,
     "quote": {
@@ -8113,7 +8117,8 @@
     "date": "2017-04-12",
     "voicebanks": ["初音ミク"],
     "genres": ["ロック"],
-    "description": "かいりきベアによる初音ミクの楽曲。",
+    "description": "「ナンダッテンダ。」と添えて投稿された、かいりきベアの楽曲。イラストはのうが担当し、ニンテンドー3DS用のテーマとしても配信された。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm31015274",
     "relatedSongIds": ["inai-inai-izonshou", "lemming-ming"],
     "featured": false,
     "quote": {
@@ -8901,7 +8906,8 @@
     "date": "2018-02-24",
     "voicebanks": ["鏡音リン"],
     "genres": ["ロック"],
-    "description": "カンザキイオリによる鏡音リンの楽曲。",
+    "description": "カンザキイオリが鏡音リンに歌わせたロックナンバー。作者自身が歌うセルフカバー版も公開されている。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm32787097",
     "relatedSongIds": ["hug-kanzaki", "ano-natsu-ga-houwa-suru"],
     "featured": false
   },
@@ -8978,7 +8984,8 @@
     "date": "2018-03-11",
     "voicebanks": ["初音ミク"],
     "genres": ["ロック"],
-    "description": "カンザキイオリによる初音ミクの楽曲。",
+    "description": "「まだ冬が調子に乗ってる」と添えて投稿された、カンザキイオリによる冬の楽曲。初音ミクが歌うロックナンバー。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm32866776",
     "relatedSongIds": ["ai-ga-areba"],
     "featured": false
   },
@@ -9001,7 +9008,8 @@
     "date": "2018-03-21",
     "voicebanks": ["初音ミク"],
     "genres": ["ロック"],
-    "description": "syudou による初音ミクの楽曲。",
+    "description": "作者が「馬鹿に飲ませる薬の曲」と紹介する、syudouの初期作。イラストはヤスタツが担当し、のちにアルバム『必死』にも収録された。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm32921716",
     "relatedSongIds": ["jama"],
     "featured": false
   },
@@ -9034,7 +9042,8 @@
     "date": "2018-04-07",
     "voicebanks": ["初音ミク"],
     "genres": ["ロック"],
-    "description": "カンザキイオリによる初音ミクの楽曲。",
+    "description": "自由をテーマにしたカンザキイオリの楽曲。作者は、どんな行動にも責任が伴う以上、自由はそれほど良い言葉ではないと語っている。2024年には同名の小説も刊行された。",
+    "descriptionSource": "https://realsound.jp/book/2024/08/post-1761010.html",
     "relatedSongIds": ["ai-ga-areba"],
     "featured": false
   },
@@ -9125,7 +9134,8 @@
     "date": "2018-05-25",
     "voicebanks": ["鏡音リン", "鏡音レン"],
     "genres": ["ロック"],
-    "description": "まふまふによる鏡音リン・レンの楽曲。",
+    "description": "まふまふが「近頃思うことがあった」として鏡音リン・レンに歌わせた楽曲で、前作「メリーバッドエンド」に続いて投稿された。SNSにあふれる言葉の掃き溜めや、わらべ歌「かごめかごめ」を踏まえた表現で、現代のネット社会の歪みを描いている。",
+    "descriptionSource": "https://zh.moegirl.org.cn/Hello_Distopia",
     "relatedSongIds": ["merry-bad-end"],
     "featured": false,
     "quote": {
@@ -9272,7 +9282,8 @@
     "date": "2018-07-16",
     "voicebanks": ["v flower"],
     "genres": ["エレクトロ"],
-    "description": "Guiano による v flower の楽曲。",
+    "description": "英題「I think I just died」。v flowerの歌声をエレクトロサウンドに乗せた楽曲で、MVはフリー素材の実写映像で構成されている。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm33536770",
     "relatedSongIds": ["super-hero-guiano"],
     "featured": false,
     "quote": {
@@ -9309,7 +9320,8 @@
     "date": "2018-07-19",
     "voicebanks": ["VY1", "初音ミク"],
     "genres": ["ロック"],
-    "description": "夏代孝明による VY1 と初音ミクの楽曲。",
+    "description": "VY1と初音ミクが歌う、夏代孝明のアルバム『Gänger』収録曲。ギターやベース、ドラムなどを生演奏で録ったバンドサウンドが特徴で、作者自身が歌うセルフカバー版も公開されている。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm33550626",
     "relatedSongIds": ["juggernaut"],
     "featured": false
   },
@@ -9497,7 +9509,8 @@
     "date": "2018-10-26",
     "voicebanks": ["v flower"],
     "genres": ["ロック"],
-    "description": "R Sound Design による v flower の楽曲。",
+    "description": "R Sound Designが詞・曲・映像を手がけたv flowerの楽曲で、アルバム『delights』に収録された。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm34078185",
     "relatedSongIds": ["flos"],
     "featured": false
   },
@@ -9578,7 +9591,8 @@
     "date": "2018-12-14",
     "voicebanks": ["初音ミク", "v flower"],
     "genres": ["ロック"],
-    "description": "いよわによる初音ミクと v flower の楽曲。",
+    "description": "いよわの6作目で、作者が「ピアノたっぷりの幸せな曲」と紹介する楽曲。初音ミクとv flowerが歌い、作者自身が手がけたアニメーションMVも特徴。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm34318335",
     "relatedSongIds": ["imawanokiwa"],
     "featured": false
   },
@@ -9634,7 +9648,8 @@
     "date": "2019-01-27",
     "voicebanks": ["IA", "Fukase"],
     "genres": ["バラード"],
-    "description": "傘村トータによる IA と Fukase の楽曲。",
+    "description": "傘村トータがIAとFukaseに歌わせたバラード。「本当に檻の中にいたのは、」という言葉を添えて投稿され、作者は以前の自作曲とあわせて聴くとより楽しめると案内している。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm34535947",
     "relatedSongIds": ["shokuzai", "seiten-wo-ugatsu"],
     "featured": false
   },
@@ -9695,7 +9710,8 @@
     "date": "2019-03-21",
     "voicebanks": ["鏡音リン"],
     "genres": ["ポップ"],
-    "description": "Peg による鏡音リンの楽曲。",
+    "description": "「知らなければ良かった。」という一言を添えて投稿された、Pegによる鏡音リンの楽曲。動画は沼田ゾンビが担当している。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm34812051",
     "relatedSongIds": [],
     "featured": false
   },
@@ -9730,7 +9746,8 @@
     "date": "2019-04-08",
     "voicebanks": ["v flower"],
     "genres": ["ロック"],
-    "description": "栗山夕璃（蜂屋ななし）による v flower の楽曲。",
+    "description": "蜂屋ななし（現・栗山夕璃）が「初めてのラブソング」と紹介するv flowerの楽曲。ベースやピアノ、ギターに演奏者を迎えたバンドサウンドで構成されている。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm34932948",
     "relatedSongIds": ["one-off-mind"],
     "featured": false
   },
@@ -9845,7 +9862,8 @@
     "date": "2019-08-09",
     "voicebanks": ["初音ミク"],
     "genres": ["ロック"],
-    "description": "DECO*27 による初音ミクの楽曲。",
+    "description": "DECO*27が作詞作曲し、Rockwellが編曲、OTOIROが映像を手がけた楽曲。のちに「ヴァンパイア」などでも続くDECO*27とRockwellの共同制作による一曲。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm35513173",
     "relatedSongIds": ["otome-kaibou"],
     "featured": false
   },
@@ -9868,7 +9886,8 @@
     "date": "2019-08-17",
     "voicebanks": ["初音ミク"],
     "genres": ["エレクトロ"],
-    "description": "r-906 による初音ミクの楽曲。",
+    "description": "r-906がたまたま耳にした「パノプティコン（一望監視施設）」という言葉を調べ、曲の内容にぴったりだとしてタイトルにした楽曲。「誰よりも近くにいるから」という言葉を添えて投稿された。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm35553134",
     "relatedSongIds": ["mikazuki-step", "manimani"],
     "featured": false
   },
@@ -10091,7 +10110,8 @@
     "date": "2020-01-03",
     "voicebanks": ["v flower"],
     "genres": ["ロック"],
-    "description": "柊キライによる v flower の楽曲。",
+    "description": "柊キライの8作目で、作者が「本質を見失わないで欲しい歌」と紹介する楽曲。絵と動画はWOOMAが担当している。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm36165193",
     "relatedSongIds": ["autophagy"],
     "featured": false
   },
@@ -10152,7 +10172,8 @@
     "date": "2020-03-26",
     "voicebanks": ["初音ミク"],
     "genres": ["エレクトロ"],
-    "description": "r-906 による初音ミクの楽曲。",
+    "description": "「一方的に愛を語らせてよ」という言葉を添えて投稿された、r-906の月をモチーフにした楽曲。三日月の由来にちなみ、陰暦三日の月が西の空に現れ始める時間帯に投稿された。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm36572789",
     "relatedSongIds": ["panopticon"],
     "featured": false
   },
@@ -10393,7 +10414,8 @@
     "date": "2020-09-27",
     "voicebanks": ["初音ミク", "v flower"],
     "genres": ["ロック"],
-    "description": "いよわによる初音ミクと v flower の楽曲。",
+    "description": "いよわの15作目で、作者が「選択肢だらけの人生を楽しく生きていきたい」と添えて投稿した楽曲。初音ミクとv flowerが歌い、作詞作曲から絵、動画までいよわ自身が手がけている。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm37583954",
     "relatedSongIds": ["sennen-ikiteru"],
     "featured": false
   },
@@ -10453,7 +10475,8 @@
     "date": "2020-11-26",
     "voicebanks": ["v flower"],
     "genres": ["ロック"],
-    "description": "柊キライによる v flower の楽曲。",
+    "description": "柊キライが歌い手めいちゃんのアルバム『大迷惑』に書き下ろした楽曲の、v flowerによる別バージョン。絵と動画はWOOMAが担当している。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm37872936",
     "relatedSongIds": ["rabuka"],
     "featured": false
   },
@@ -10749,7 +10772,8 @@
     "date": "2021-08-20",
     "voicebanks": ["初音ミク"],
     "genres": ["ロック"],
-    "description": "wotaku による初音ミクの楽曲。",
+    "description": "wotakuが作詞作編曲した、初音ミクの楽曲。歌い手のSHIKIによる版も同時に公開され、ちふりのイラストとCubeの映像によるMVが添えられている。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm39201056",
     "relatedSongIds": ["shanti"],
     "featured": false
   },
@@ -10863,7 +10887,8 @@
     "date": "2021-10-15",
     "voicebanks": ["初音ミク", "音街ウナ"],
     "genres": ["ロック"],
-    "description": "一二三とピノキオピーの共作による初音ミクと音街ウナの楽曲。",
+    "description": "12名のボカロPがあみだくじでペアを組んで制作したコンピレーションアルバム『キメラ』の収録曲。一二三が作曲とギター、ピノキオピーが作詞と編曲、映像を手がけ、初音ミクと音街ウナが歌う。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm39426308",
     "relatedSongIds": ["hana-ga-ochita-node"],
     "featured": false,
     "quote": {
@@ -11300,7 +11325,8 @@
     "date": "2022-10-26",
     "voicebanks": ["初音ミク"],
     "genres": ["ロック"],
-    "description": "いよわによる初音ミクの楽曲。",
+    "description": "ファッションブランドshabondamaとのコラボレーション楽曲で、いよわが楽曲と動画を手がけた初音ミクの楽曲。服飾デザインとキャラクターデザインにはみこいすが参加している。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm41284024",
     "relatedSongIds": ["sennen-ikiteru"],
     "featured": false
   },
@@ -12197,7 +12223,8 @@
     "date": "2024-09-01",
     "voicebanks": ["重音テト"],
     "genres": ["ロック"],
-    "description": "黒うさぎによる重音テトSVの楽曲。",
+    "description": "「どんなにカスのような心持ちでいても勝手に明日がくる」という言葉を添えて投稿された、黒うさぎの楽曲。重音テトが歌い、音楽から絵、映像まで黒うさぎが手がけている。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm44050675",
     "relatedSongIds": [],
     "featured": false
   },
@@ -12264,7 +12291,8 @@
     "date": "2012-12-03",
     "voicebanks": ["MAYU"],
     "genres": ["ポップ"],
-    "description": "Dixie Flatline による MAYU の楽曲。",
+    "description": "Dixie FlatlineがMAYUに歌わせた楽曲で、動画はべてが担当。のちにコンピレーションアルバム『EXIT TUNES PRESENTS Vocalospace feat.初音ミク』にも収録された。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm19497806",
     "relatedSongIds": ["love-logic"],
     "featured": false
   },
@@ -12286,7 +12314,8 @@
     "date": "2013-02-21",
     "voicebanks": ["MAYU"],
     "genres": ["ロック"],
-    "description": "164 による MAYU の楽曲。",
+    "description": "164がMAYUに歌わせたロックナンバーで、「何度目だろう、ソレを聞くの。」という言葉を添えて投稿された。コンピレーションアルバム『EXIT TUNES PRESENTS Vocalosensation feat.初音ミク』の収録曲。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm20147579",
     "relatedSongIds": ["ao-164"],
     "featured": false
   },
@@ -12319,7 +12348,8 @@
     "date": "2015-06-25",
     "voicebanks": ["MAYU"],
     "genres": ["ジャズ"],
-    "description": "とあによる MAYU の楽曲。",
+    "description": "とあがMAYUに歌わせた楽曲で、「ぜんぶしってるよ」という言葉を添えて投稿された。ジャズ風のサウンドに、MAYUの笑い声が織り交ぜられている。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm26567316",
     "relatedSongIds": [],
     "featured": false
   },
@@ -12330,7 +12360,8 @@
     "date": "2012-10-30",
     "voicebanks": ["Mew"],
     "genres": ["ポップ"],
-    "description": "EZFG による VOCALOID3 Mew の楽曲。",
+    "description": "EZFGがMewに歌わせたポップスで、のちにアルバム『サイバーサンダーサイダー』に収録された。KAITOが歌う別バージョンも公開されている。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm19235848",
     "relatedSongIds": ["seiten-wo-ugatsu"],
     "featured": false
   },
@@ -12352,7 +12383,8 @@
     "date": "2019-07-02",
     "voicebanks": ["結月ゆかり", "IA"],
     "genres": ["ポップ", "エレクトロ"],
-    "description": "ねじ式による結月ゆかりと IA の楽曲。",
+    "description": "ねじ式が結月ゆかりとIAに歌わせた楽曲で、8枚目のアルバム『nevertheless』の収録曲。依存するほど相手を愛したいという激しい想いを描いている。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm35344830",
     "relatedSongIds": [],
     "featured": false
   },
@@ -12473,7 +12505,8 @@
     "date": "2017-04-15",
     "voicebanks": ["マクネナナ"],
     "genres": ["エレクトロ"],
-    "description": "*Luna による VOCALOID3 マクネナナの楽曲。",
+    "description": "*Lunaがマクネナナに歌わせたエレクトロポップで、「ほんじつのゆめは」という言葉を添えて投稿された。調声はcilliaが担当し、別の歌声による版も公開されている。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm31033750",
     "relatedSongIds": ["aimless-walker"],
     "featured": false
   },
@@ -12581,7 +12614,8 @@
     "date": "2011-09-20",
     "voicebanks": ["VY2"],
     "genres": ["ロック", "ネタ曲"],
-    "description": "家の裏でマンボウが死んでるPによる VY2 の楽曲。",
+    "description": "作詞作曲のタカハシヨウとイラストの竜宮ツカサによる2人組ユニット、家の裏でマンボウが死んでるPがVY2に歌わせたロック。「散り際まで、憎らしく。」と添えて投稿され、がくっぽいどが歌う版もコンピレーションアルバムに収録された。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm15658454",
     "relatedSongIds": ["nenchakukei-danshi"],
     "featured": false
   },
@@ -12614,7 +12648,8 @@
     "date": "2013-05-29",
     "voicebanks": ["Oliver"],
     "genres": ["ロック"],
-    "description": "モモカシューによる英語ライブラリ Oliver の楽曲。",
+    "description": "モモカシューがOliverに歌わせた楽曲で、「怖いものを食べて、そして恐怖そのものになれ。」という言葉を添えて投稿された。少年の声を持つOliverが歌うダークな楽曲。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm20984624",
     "relatedSongIds": [],
     "featured": false
   },
@@ -12636,7 +12671,8 @@
     "date": "2015-01-30",
     "voicebanks": ["MAIKA", "初音ミク", "東北ずん子"],
     "genres": ["エレクトロ"],
-    "description": "CircusP によるスペイン語ライブラリ MAIKA と初音ミク・東北ずん子の楽曲。",
+    "description": "海外のボカロP CircusPによる英語詞の楽曲で、「I'm an absolute mess」と添えて投稿された。MAIKA、初音ミク、東北ずん子の声がボーカルエフェクトとして使われている。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm25458477",
     "relatedSongIds": [],
     "featured": false
   },
@@ -12702,7 +12738,8 @@
     "date": "2018-11-08",
     "voicebanks": ["ミライ小町"],
     "genres": ["ポップ"],
-    "description": "有波健多郞による VOCALOID4 ミライ小町の楽曲。",
+    "description": "有波健多郞の初投稿作で、作者は遠い惑星からやってきた異星人という設定で、ミライ小町に故郷の愛の歌を歌ってもらったと紹介している。やさしく響くラブソング。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm34143429",
     "relatedSongIds": [],
     "featured": false
   },
@@ -12735,7 +12772,8 @@
     "date": "2020-09-17",
     "voicebanks": ["伊織弓鶴"],
     "genres": ["ポップ"],
-    "description": "うみゃによる伊織弓鶴の楽曲。",
+    "description": "うみゃが歌声ソフトの伊織弓鶴を広めたいという思いで作った6曲目の楽曲。作曲とイラストの両方をうみゃが手がけ、新月の日に投稿された。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm37533899",
     "relatedSongIds": [],
     "featured": false
   },
@@ -13073,7 +13111,8 @@
     "date": "2026-02-11",
     "voicebanks": ["梵そよぎ"],
     "genres": ["ロック"],
-    "description": "煮ル果実による CeVIO AI 梵そよぎの楽曲。",
+    "description": "煮ル果実が梵そよぎに歌わせた楽曲で、「また踊らされてら」という言葉を添えて投稿された。ミニアルバム『OOPÁRK』の収録曲。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm45919615",
     "relatedSongIds": [],
     "featured": false,
     "quote": {
