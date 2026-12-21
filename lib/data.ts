@@ -3,6 +3,7 @@ import eventsJson from "@/data/events.json"
 import producersJson from "@/data/producers.json"
 import songsJson from "@/data/songs.json"
 import videosJson from "@/data/videos.json"
+import type { PlaylistTrack } from "./playlist"
 import type { Era, HistoryEvent, Producer, Song, Video } from "./types"
 
 export type Dataset = {
@@ -93,6 +94,31 @@ export const createRepository = (data: Dataset) => {
         videos[0]
       )
     },
+
+    /** その年のランダムプレイリストの候補（YouTube の公式動画がある曲。explicit は除く） */
+    getPlaylistTracks: (year: number): PlaylistTrack[] =>
+      repo
+        .getSongsByYear(year)
+        .filter((s) => !s.explicit)
+        .flatMap((s) => {
+          const video = data.videos.find(
+            (v) =>
+              v.songId === s.id &&
+              v.platform === "youtube" &&
+              v.kind !== "alternate"
+          )
+          if (!video) return []
+          return [
+            {
+              songId: s.id,
+              title: s.title,
+              producers: pick(producerMap, s.producerIds)
+                .map((p) => p.name)
+                .join("・"),
+              videoId: video.videoId,
+            },
+          ]
+        }),
 
     getProducers: () =>
       [...data.producers].sort(
