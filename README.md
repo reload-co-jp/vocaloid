@@ -128,6 +128,8 @@ node scripts/fetch-derivatives.mjs --resume # 中断後、未集計の楽曲だ�
 
 `genres`（作風・ジャンル）は紹介記事や百科事典などで調べたものを書き、出典 URL を `genresSource` に必ず添えてください。省略したボカロPは、ページ上で掲載曲のジャンルの集計を表示します。
 
+`style`（作風・楽曲の傾向）は、発表してきた曲の傾向を紹介記事などから要約して書き、出典 URL を `styleSource` に必ず添えてください。文章はそのまま引用せず、自分の言葉でまとめます。
+
 ### 出来事（`data/events.json`）・年代（`data/eras.json`）
 
 出来事は `songIds` / `producerIds` で楽曲・ボカロPと紐付けます。新しい年代を追加する場合は `eras.json` に年を追加すると、ERA ページ・年表・一覧に反映されます（その年の楽曲・出来事も追加してください）。

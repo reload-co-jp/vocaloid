@@ -175,3 +175,18 @@ describe("producer genres", () => {
     expect(errors).toContain(`producer ${p.id}: genres の出典 URL がありません`)
   })
 })
+
+describe("producer style", () => {
+  it("requires a source URL with a style description", () => {
+    const p = {
+      ...dataset.producers[0],
+      style: "ロックが中心。",
+      styleSource: undefined,
+    }
+    const errors = validateDataset({
+      ...dataset,
+      producers: [p, ...dataset.producers.slice(1)],
+    })
+    expect(errors).toContain(`producer ${p.id}: style の出典 URL がありません`)
+  })
+})

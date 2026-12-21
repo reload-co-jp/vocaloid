@@ -20,6 +20,8 @@
     "activeFrom": 2007,
     "genres": ["ポップ", "ジャズ", "ワルツ"],
     "genresSource": "https://www.last.fm/zh/music/%EF%BC%AF%EF%BC%B3%EF%BC%B4%EF%BC%A5%EF%BC%B2%E3%80%80%EF%BD%90%EF%BD%92%EF%BD%8F%EF%BD%8A%EF%BD%85%EF%BD%83%EF%BD%94",
+    "style": "ポップやジャズ、ワルツなど幅広いジャンルを手がける。",
+    "styleSource": "https://www.last.fm/zh/music/%EF%BC%AF%EF%BC%B3%EF%BC%B4%EF%BC%A5%EF%BC%B2%E3%80%80%EF%BD%90%EF%BD%92%EF%BD%8F%EF%BD%8A%EF%BD%85%EF%BD%83%EF%BD%94",
     "relatedProducerIds": ["malo", "yasuo-p"]
   },
   {
@@ -43,6 +45,8 @@
     "activeFrom": 2007,
     "genres": ["ポップロック", "ピアノロック"],
     "genresSource": "https://dic.pixiv.net/a/Ryo",
+    "style": "バンドサウンドとピアノを軸にした、ストレートなポップロックが特徴とされる。",
+    "styleSource": "https://dic.pixiv.net/a/Ryo",
     "relatedProducerIds": ["livetune", "doriko"]
   },
   {
@@ -52,6 +56,8 @@
     "activeFrom": 2008,
     "genres": ["バラード", "ロック", "エレクトロポップ"],
     "genresSource": "https://otakumode.com/news/54fe8d443e95192667961dab/Hatsune-Miku-VocaloP-Special-Feature-doriko-Kiritan-P-Creator-of-%E2%80%9CRomeo-and-Cinderella%E2%80%9D",
+    "style": "「歌に形はないけれど」「夕日坂」などの切ないバラードで知られ、「バラードの神」とも呼ばれる。一方で「ロミオとシンデレラ」のようなロック調の曲や、トランス、エレクトロポップまで幅広く手がける。",
+    "styleSource": "https://otakumode.com/news/54fe8d443e95192667961dab/Hatsune-Miku-VocaloP-Special-Feature-doriko-Kiritan-P-Creator-of-%E2%80%9CRomeo-and-Cinderella%E2%80%9D",
     "relatedProducerIds": ["ryo"]
   },
   {
@@ -61,6 +67,8 @@
     "activeFrom": 2008,
     "genres": ["物語音楽"],
     "genresSource": "https://dic.nicovideo.jp/t/a/%E6%82%AA%E3%83%8Ep",
+    "style": "曲調や調声よりもストーリー性で聴かせる「物語音楽」に定評がある。「悪ノ娘」「悪ノ召使」などは設定がつながった一つの世界を描き、小説・舞台・漫画にも展開した。終盤のどんでん返しも特徴とされる。",
+    "styleSource": "https://realsound.jp/2023/09/post-1431453.html",
     "relatedProducerIds": ["jin"]
   },
   {
@@ -70,6 +78,8 @@
     "activeFrom": 2007,
     "genres": ["高速ボカロ", "物語音楽", "音ゲー"],
     "genresSource": "https://dic.pixiv.net/a/cosMo",
+    "style": "高いテンポに乗せて物語性のある歌詞をまくし立てる高速曲で人気を集めた。あえて人間らしい歌い方を目指さず、歌唱に向かないジャンルにVOCALOIDを使う個性派で、音楽ゲームへの提供曲も多い。",
+    "styleSource": "https://dic.pixiv.net/a/cosMo",
     "relatedProducerIds": ["kurousa-p"]
   },
   {
@@ -79,6 +89,8 @@
     "activeFrom": 2008,
     "genres": ["エレクトロポップ", "電波ソング"],
     "genresSource": "https://dic.nicovideo.jp/a/%E3%83%A9%E3%83%9E%E3%83%BC%E3%82%BAp",
+    "style": "電子音の目立つポップでキャッチーな楽曲が中心。恋愛を扱いながら、食べ物にたとえるなどユーモラスな視点の歌詞が特徴とされる。",
+    "styleSource": "https://dic.nicovideo.jp/a/%E3%83%A9%E3%83%9E%E3%83%BC%E3%82%BAp",
     "relatedProducerIds": ["samfree"]
   },
   {
@@ -95,6 +107,8 @@
     "activeFrom": 2008,
     "genres": ["ユーロビート", "テクノ", "EDM"],
     "genresSource": "https://dic.pixiv.net/a/Samfree",
+    "style": "「ルカルカ★ナイトフィーバー」をはじめとする、アッパーでスピード感のあるユーロビート曲の評価が特に高い。一方でバラードやかわいい系、アニソン調まで幅広いジャンルを手がけた。",
+    "styleSource": "https://dic.pixiv.net/a/Samfree",
     "relatedProducerIds": ["agoaniki", "lamaze-p"]
   },
   {
@@ -104,6 +118,8 @@
     "activeFrom": 2008,
     "genres": ["バラード", "ポップス", "R&B"],
     "genresSource": "https://dic.nicovideo.jp/t/a/%E6%B5%81%E6%98%9Fp",
+    "style": "しっとりしたバラードから元気なポップス、クールなR&Bまで、さまざまな作風の楽曲を制作した。",
+    "styleSource": "https://dic.nicovideo.jp/t/a/%E6%B5%81%E6%98%9Fp",
     "relatedProducerIds": ["agoaniki"]
   },
   {
@@ -120,6 +136,8 @@
     "activeFrom": 2008,
     "genres": ["R&B", "ヒップホップ", "エレクトロニカ", "バラード"],
     "genresSource": "https://dic.pixiv.net/a/DixieFlatline",
+    "style": "エレクトロニカやバラードなどゆったりしたメロディに加え、ラップを織り交ぜたヒップホップやR&B系の楽曲を得意とする。音使いの丁寧さや歌詞の言葉選びに定評がある。",
+    "styleSource": "https://dic.pixiv.net/a/DixieFlatline",
     "relatedProducerIds": ["nori-p"]
   },
   {
@@ -129,6 +147,8 @@
     "activeFrom": 2009,
     "genres": ["ロック"],
     "genresSource": "https://www.ticket.co.jp/entx/?p=1367",
+    "style": "中毒性のあるロックサウンドで存在感を示し、イラストや映像も自作した。",
+    "styleSource": "https://www.ticket.co.jp/entx/?p=1367",
     "relatedProducerIds": ["wowaka", "deco27"]
   },
   {
@@ -138,6 +158,8 @@
     "activeFrom": 2008,
     "genres": ["ロック", "ギターロック"],
     "genresSource": "https://www.tunecore.co.jp/artists/deco27.com?lang=en",
+    "style": "ロックを土台に、フォークやエレクトロなど幅広いジャンルの要素を柔軟に取り入れたサウンドで知られる。",
+    "styleSource": "https://www.tunecore.co.jp/artists/deco27.com?lang=en",
     "relatedProducerIds": ["hachi", "wowaka"]
   },
   {
@@ -147,6 +169,8 @@
     "activeFrom": 2009,
     "genres": ["高速ロック", "ボカロ系ロック"],
     "genresSource": "https://realsound.jp/2019/04/post-350651_2.html",
+    "style": "高速のビートに早口の歌詞と高音域のボーカルを乗せた作風で、ボカロ曲の流行に大きな影響を与えた。促音や撥音など日本語の響きを生かした節回しにも独自性があると論じられている。",
+    "styleSource": "https://realsound.jp/2019/04/post-350651_2.html",
     "relatedProducerIds": ["hachi", "deco27"]
   },
   {
@@ -163,6 +187,8 @@
     "activeFrom": 2009,
     "genres": ["ロック", "ポップス", "ジャズ", "テクノ"],
     "genresSource": "https://dic.nicovideo.jp/a/junky",
+    "style": "投稿ペースは速くないものの、ロック、ジャズ、テクノと幅広いジャンルの楽曲を手がける。主に鏡音リンを使う。",
+    "styleSource": "https://dic.nicovideo.jp/a/junky",
     "relatedProducerIds": ["neru"]
   },
   {
@@ -179,6 +205,8 @@
     "activeFrom": 2007,
     "genres": ["ユーロビート", "ロック", "ダンスポップ"],
     "genresSource": "https://www.ragnet.co.jp/ranking-yuuyu-songs/2",
+    "style": "「ユーロアレンジの神」と称される一方、「天樂」のようなハードロックも手がける。「深海少女」のように静けさからサビで一気に開けるドラマチックなアレンジが特徴。",
+    "styleSource": "https://www.ragnet.co.jp/ranking-yuuyu-songs/2",
     "relatedProducerIds": ["nanou"]
   },
   {
@@ -188,6 +216,8 @@
     "activeFrom": 2009,
     "genres": ["ギターロック", "ボカロック"],
     "genresSource": "https://dic.pixiv.net/a/164",
+    "style": "自ら弾くテクニカルなギターと、静と動の対比や変拍子を効かせたアレンジが特徴で、VOCAROCK系の第一人者とされる。",
+    "styleSource": "https://dic.pixiv.net/a/164",
     "relatedProducerIds": ["40mp"]
   },
   {
@@ -197,6 +227,8 @@
     "activeFrom": 2009,
     "genres": ["J-POP", "バンドサウンド"],
     "genresSource": "https://utaten.com/specialArticle/index/4568",
+    "style": "爽やかなバンドサウンドが特徴とされ、「からくりピエロ」「トリノコシティ」などが代表曲。",
+    "styleSource": "https://utaten.com/specialArticle/index/4568",
     "relatedProducerIds": ["164"]
   },
   {
@@ -206,6 +238,8 @@
     "activeFrom": 2010,
     "genres": ["ボカロック", "ギターロック"],
     "genresSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/84592/3/",
+    "style": "ロックを軸にしたボカロックの担い手で、初期のギターロックから、疾走感のあるバンドサウンドや打ち込みを交えたサウンドへと変化してきた。ネガティブな感情を文学的な言葉で描く歌詞も特徴。",
+    "styleSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/84592/3/",
     "relatedProducerIds": ["junky", "rerulili"]
   },
   {
@@ -215,6 +249,8 @@
     "activeFrom": 2008,
     "genres": ["和風ロック", "ダーク"],
     "genresSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/93714/3/",
+    "style": "「千本桜」に代表される和風楽曲のイメージが強い一方、ピアノなどを組み合わせたダークでミステリアスな楽曲も作る。",
+    "styleSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/93714/3/",
     "relatedProducerIds": ["cosmo"]
   },
   {
@@ -224,6 +260,8 @@
     "activeFrom": 2011,
     "genres": ["ドラムンベース", "ロック", "物語音楽"],
     "genresSource": "https://dic.nicovideo.jp/a/%E3%81%98%E3%82%93%28%E8%87%AA%E7%84%B6%E3%81%AE%E6%95%B5p%29",
+    "style": "ドラムの音作りを前面に出した楽曲が特徴で、ドラムンベースにもロック調の曲にもドラムフレーズを多用する。楽曲群が一つの世界観を共有し、通して聴くと短編小説のような物語が浮かび上がる。",
+    "styleSource": "https://dic.nicovideo.jp/a/%E3%81%98%E3%82%93%28%E8%87%AA%E7%84%B6%E3%81%AE%E6%95%B5p%29",
     "relatedProducerIds": ["mothy", "kemu"]
   },
   {
@@ -233,6 +271,8 @@
     "activeFrom": 2011,
     "genres": ["高速ロック", "バンドサウンド", "物語音楽"],
     "genresSource": "https://realsound.jp/2020/09/post-613822.html",
+    "style": "wowakaの流れを汲む高速ロックに、高音圧のシンセとメタル寄りの重いギター・ドラムを加えた独自のサウンドを作った。",
+    "styleSource": "https://realsound.jp/2020/09/post-613822.html",
     "relatedProducerIds": ["jin"]
   },
   {
@@ -242,6 +282,8 @@
     "activeFrom": 2011,
     "genres": ["バンドサウンド", "ロック"],
     "genresSource": "https://dic.nicovideo.jp/a/%E3%81%BF%E3%81%8D%E3%81%A8p",
+    "style": "独自の目線とセンチメンタリズムをバンドサウンドで表現する楽曲が多い。初期はmikiを使った曲が中心だった。",
+    "styleSource": "https://dic.nicovideo.jp/a/%E3%81%BF%E3%81%8D%E3%81%A8p",
     "relatedProducerIds": ["rerulili"]
   },
   {
@@ -251,6 +293,8 @@
     "activeFrom": 2011,
     "genres": ["ポップ", "ダンスロック", "ファンク"],
     "genresSource": "https://www.ragnet.co.jp/ranking-rerulili-songs/2",
+    "style": "4つ打ちのノリのいい曲やファンキーなベースラインの曲から、ピアノが響くキラキラした曲まで曲調が多彩。韻を踏む言葉遊びやユーモアのある歌詞、転がるように変化する曲展開が持ち味。",
+    "styleSource": "https://www.ragnet.co.jp/ranking-rerulili-songs/2",
     "relatedProducerIds": ["mikito-p", "neru"]
   },
   {
@@ -260,6 +304,8 @@
     "activeFrom": 2007,
     "genres": ["エレクトロハウス", "エレクトロポップ"],
     "genresSource": "https://otakumode.com/otapedia/vocaloid/hatsune_miku/livetune",
+    "style": "アルペジオを多用した4つ打ちのエレクトロニックな曲が多い。",
+    "styleSource": "https://otakumode.com/otapedia/vocaloid/hatsune_miku/livetune",
     "relatedProducerIds": ["ryo"]
   },
   {
@@ -276,6 +322,8 @@
     "activeFrom": 2007,
     "genres": ["ポップス", "インスト"],
     "genresSource": "https://kai-you.net/article/38914",
+    "style": "明るいアイドル的な使われ方が多かった当時の初音ミクで、切ない曲調と、ミクを登場させない映像の「celluloid」を発表し、創作の幅を広げたと評価されている。もともとはインストを中心に作っていた。",
+    "styleSource": "https://kai-you.net/article/38914",
     "relatedProducerIds": []
   },
   {
@@ -299,6 +347,8 @@
     "activeFrom": 2008,
     "genres": ["J-POP", "ロック"],
     "genresSource": "https://www.ragnet.co.jp/ranking-halyosy-songs/2",
+    "style": "合唱曲のような雰囲気やロックサウンド、和風アレンジを取り入れた曲から、甘酸っぱい恋愛ソングまで手がける。",
+    "styleSource": "https://www.ragnet.co.jp/ranking-halyosy-songs/2",
     "relatedProducerIds": []
   },
   {
@@ -315,6 +365,8 @@
     "activeFrom": 2008,
     "genres": ["エレクトロ", "TKサウンド"],
     "genresSource": "https://www.ragnet.co.jp/ranking-signal-p-songs/2",
+    "style": "1990年代のTKサウンドを思わせる、派手なシンセを使ったダイナミックなエレクトロサウンドが特徴。複数のボーカロイドを使い分け、幅広いテーマの曲を手がける。",
+    "styleSource": "https://www.ragnet.co.jp/ranking-signal-p-songs/2",
     "relatedProducerIds": []
   },
   {
@@ -359,6 +411,8 @@
     "activeFrom": 2008,
     "genres": ["和風"],
     "genresSource": "https://tvtropes.org/pmwiki/pmwiki.php/Music/Hinayukki",
+    "style": "主にMEIKOとKAITOを使い、和風の作風で死や無常、命のはかなさを描く曲が多い。",
+    "styleSource": "https://tvtropes.org/pmwiki/pmwiki.php/Music/Hinayukki",
     "relatedProducerIds": []
   },
   {
@@ -368,6 +422,8 @@
     "activeFrom": 2008,
     "genres": ["物語音楽", "ロック", "ジャズ", "和風"],
     "genresSource": "https://www.ragnet.co.jp/ranking-hitoshizuku-yamasankakkei-songs/2",
+    "style": "やま△とのユニットで、ミュージカルを観ているような物語性の強い作品を発表している。ハードロック、スイングジャズ、大正ロマン風の和風曲など、曲ごとに音楽性が幅広い。",
+    "styleSource": "https://www.ragnet.co.jp/ranking-hitoshizuku-yamasankakkei-songs/2",
     "relatedProducerIds": []
   },
   {
@@ -382,6 +438,8 @@
     "name": "otetsu",
     "profile": "巡音ルカ発売日に投稿した「星屑ユートピア」で知られる。ルカの声を活かしたロック曲を多く発表した。",
     "activeFrom": 2009,
+    "style": "主に巡音ルカ、神威がくぽ、GUMIを使ってオリジナル曲を発表している。",
+    "styleSource": "https://dic.nicovideo.jp/a/otetsu",
     "relatedProducerIds": []
   },
   {
@@ -391,6 +449,8 @@
     "activeFrom": 2009,
     "genres": ["ポップ", "ゲーム音楽", "物語音楽"],
     "genresSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/83063/2",
+    "style": "宮沢賢治などの文学作品から影響を受けたとされ、明るい曲でも歌詞を追うと奥行きのある物語が見えてくる作風。",
+    "styleSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/83063/2",
     "relatedProducerIds": []
   },
   {
@@ -407,6 +467,8 @@
     "activeFrom": 2008,
     "genres": ["アコースティック", "ジャズ"],
     "genresSource": "https://www.ragnet.co.jp/ranking-jimmythumb-songs",
+    "style": "宇宙をテーマにした曲が複数あり、宇宙好きのリスナーにも支持されている。冥王星や小惑星探査機「はやぶさ」と結びついた作品もある。",
+    "styleSource": "https://dic.nicovideo.jp/a/%E3%82%B8%E3%83%9F%E3%83%BC%E3%82%B5%E3%83%A0p",
     "relatedProducerIds": []
   },
   {
@@ -416,6 +478,8 @@
     "activeFrom": 2009,
     "genres": ["バラード", "ポップス", "ロック"],
     "genresSource": "https://dic.pixiv.net/a/natsuP",
+    "style": "デビュー作「ZUTTO」などで知られるバラードの名手。ポップスやロックにも作風が広がり、振り切れた曲も手がける。",
+    "styleSource": "https://dic.pixiv.net/a/natsuP",
     "relatedProducerIds": []
   },
   {
@@ -425,6 +489,8 @@
     "activeFrom": 2009,
     "genres": ["ポップス"],
     "genresSource": "https://dic.nicovideo.jp/a/%E3%81%A8%E3%81%8Fp",
+    "style": "洗練されたポップスを中心に手がけ、「SPiCa」「ARiA」などが代表曲。",
+    "styleSource": "https://dic.nicovideo.jp/a/%E3%81%A8%E3%81%8Fp",
     "relatedProducerIds": []
   },
   {
@@ -434,6 +500,8 @@
     "activeFrom": 2008,
     "genres": ["ネタ曲", "コミックソング"],
     "genresSource": "https://www.ragnet.co.jp/ranking-owata-p-songs",
+    "style": "ネットのネタを取り入れたコミカルな楽曲が中心。一方で静謐で幻想的な曲も手がける。",
+    "styleSource": "https://www.ragnet.co.jp/ranking-owata-p-songs",
     "relatedProducerIds": []
   },
   {
@@ -443,6 +511,8 @@
     "activeFrom": 2009,
     "genres": ["ロック", "ポップ", "バラード"],
     "genresSource": "https://www.ragnet.co.jp/ranking-noboru-p-songs",
+    "style": "「白い雪のプリンセスは」のような壮大で疾走感のあるロックから、アイドルポップ調の曲、バラード調の曲まで手がける。",
+    "styleSource": "https://www.ragnet.co.jp/ranking-noboru-p-songs",
     "relatedProducerIds": []
   },
   {
@@ -452,6 +522,8 @@
     "activeFrom": 2009,
     "genres": ["ピアノロック", "バラード", "ポップ"],
     "genresSource": "https://dic.nicovideo.jp/a/%E8%9D%B6%E3%80%85p",
+    "style": "デビュー曲からピアノを軸にした作風で、ロック、バラード、ポップとさまざまな曲調にピアノとバンドサウンドを組み合わせる。",
+    "styleSource": "https://dic.nicovideo.jp/a/%E8%9D%B6%E3%80%85p",
     "relatedProducerIds": []
   },
   {
@@ -459,6 +531,8 @@
     "name": "すこっぷ",
     "profile": "「指切り」などの作者。和の情緒や切ない恋を描いた楽曲で知られる。",
     "activeFrom": 2009,
+    "style": "女の子特有の儚げな思いを綴るのが得意とされる。",
+    "styleSource": "https://www.ragnet.co.jp/ranking-scopscop-songs",
     "relatedProducerIds": []
   },
   {
@@ -466,6 +540,8 @@
     "name": "さつき が てんこもり",
     "profile": "「ネトゲ廃人シュプレヒコール」の作者。エレクトロ系のサウンドで知られる。",
     "activeFrom": 2008,
+    "style": "インターネット・ミームを風刺的にリミックスした作品やVOCALOID楽曲を多く投稿してきた。アニメ、アイドル、CMへの楽曲提供も行う作曲家・DJ。",
+    "styleSource": "https://ja.wikid.org/%E3%81%95%E3%81%A4%E3%81%8D_%E3%81%8C_%E3%81%A6%E3%82%93%E3%81%93%E3%82%82%E3%82%8A",
     "relatedProducerIds": []
   },
   {
@@ -475,6 +551,8 @@
     "activeFrom": 2009,
     "genres": ["ロック"],
     "genresSource": "https://dic.nicovideo.jp/a/%E3%82%86%E3%81%A1%E3%82%83p",
+    "style": "疾走感と爽快感のあるロック系の曲を発表し、自身のギター演奏も評価されている。",
+    "styleSource": "https://dic.nicovideo.jp/a/%E3%82%86%E3%81%A1%E3%82%83p",
     "relatedProducerIds": []
   },
   {
@@ -484,6 +562,8 @@
     "activeFrom": 2009,
     "genres": ["エレクトロポップ", "トランス", "ユーロビート"],
     "genresSource": "https://dic.nicovideo.jp/a/easypop",
+    "style": "エレクトロポップ、トランス、ユーロビートなどのダンストラックが中心。どこか懐かしくキャッチーな音作りと、素直で安心できるメロディに定評がある。",
+    "styleSource": "https://dic.nicovideo.jp/a/easypop",
     "relatedProducerIds": []
   },
   {
@@ -493,6 +573,8 @@
     "activeFrom": 2009,
     "genres": ["ポップ", "打ち込み", "社会風刺"],
     "genresSource": "https://www.ragnet.co.jp/pinocchiop-songs/8",
+    "style": "ポップな曲から少しダークな曲まであり、身近な日常をテーマにした曲や、世相を皮肉る社会風刺の曲が多い。楽曲だけでなく動画のイラストまで自ら手がける。",
+    "styleSource": "https://www.ragnet.co.jp/pinocchiop-songs/8",
     "relatedProducerIds": []
   },
   {
@@ -507,6 +589,8 @@
     "name": "じーざすP（ワンダフル☆オポチュニティ！）",
     "profile": "ユニット「ワンダフル☆オポチュニティ！」の作詞・作曲担当。鏡音リン・レンの「リモコン」で知られる。",
     "activeFrom": 2010,
+    "style": "鏡音リン・レンを使いこなし、幅広い楽曲を手がける。",
+    "styleSource": "https://dic.nicovideo.jp/a/%E3%83%AF%E3%83%B3%E3%83%80%E3%83%95%E3%83%AB%E2%98%86%E3%82%AA%E3%83%9D%E3%83%81%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%21",
     "relatedProducerIds": []
   },
   {
@@ -516,6 +600,8 @@
     "activeFrom": 2011,
     "genres": ["ギターロック", "バンドサウンド"],
     "genresSource": "https://www.ragnet.co.jp/ranking-tohma-songs/2",
+    "style": "退廃した世界を舞台にした歌詞が多い。",
+    "styleSource": "https://dic.pixiv.net/a/トーマp",
     "relatedProducerIds": []
   },
   {
@@ -539,6 +625,8 @@
     "activeFrom": 2011,
     "genres": ["ポップス", "アイドルポップ"],
     "genresSource": "https://dic.pixiv.net/a/MitchieM",
+    "style": "明るくキャッチーな作風を得意とし、企業やイベントとのタイアップ曲も多い。発声や息遣いを人間らしく作り込む調声で知られる。",
+    "styleSource": "https://dic.pixiv.net/a/MitchieM",
     "relatedProducerIds": []
   },
   {
@@ -548,6 +636,8 @@
     "activeFrom": 2011,
     "genres": ["エレクトロ", "ゲームアレンジ"],
     "genresSource": "https://dic.pixiv.net/a/EZFG",
+    "style": "ゲームアレンジ曲やVOCALOIDのオリジナル曲を投稿し、曲に合わせた映像の加工技術も見どころとされる。",
+    "styleSource": "https://dic.pixiv.net/a/EZFG",
     "relatedProducerIds": []
   },
   {
@@ -571,6 +661,8 @@
     "activeFrom": 2008,
     "genres": ["トランス"],
     "genresSource": "https://dic.nicovideo.jp/a/%E3%81%86%E3%81%9F%E3%81%9Fp",
+    "style": "高品質なトランス系の楽曲を中心とし、ミクトランスの先駆者とされる。ネタ的な動画でも曲には妥協しないことで知られる。",
+    "styleSource": "https://dic.nicovideo.jp/a/%E3%81%86%E3%81%9F%E3%81%9Fp",
     "relatedProducerIds": []
   },
   {
@@ -580,6 +672,8 @@
     "activeFrom": 2011,
     "genres": ["ラウドロック", "エモ", "ハウス"],
     "genresSource": "https://www.ragnet.co.jp/ranking-niki-songs",
+    "style": "Lilyを中心に使い、ラウドロック、エモ、ハウスなど多様なジャンルを得意とする。",
+    "styleSource": "https://www.ragnet.co.jp/ranking-niki-songs",
     "relatedProducerIds": []
   },
   {
@@ -589,6 +683,8 @@
     "activeFrom": 2010,
     "genres": ["J-POP", "恋愛ソング"],
     "genresSource": "https://www.ragnet.co.jp/honeyworks-songs/12",
+    "style": "青春の片思いや告白など、甘酸っぱい恋愛を描く楽曲が中心。楽曲同士が歌詞や映像でつながり、漫画化・小説化などのメディアミックスも行う。",
+    "styleSource": "https://dic.pixiv.net/a/HoneyWorks",
     "relatedProducerIds": []
   },
   {
@@ -598,6 +694,8 @@
     "activeFrom": 2011,
     "genres": ["和風", "エレクトロポップ"],
     "genresSource": "https://www.ragnet.co.jp/ranking-umetora-songs",
+    "style": "三味線や琴などの和楽器を取り入れた和風の曲や、エレクトロニックなサウンドの曲を手がける。",
+    "styleSource": "https://www.ragnet.co.jp/ranking-umetora-songs",
     "relatedProducerIds": []
   },
   {
@@ -607,6 +705,8 @@
     "activeFrom": 2010,
     "genres": ["ギターロック"],
     "genresSource": "https://www.ragnet.co.jp/ranking-koyori-songs/2",
+    "style": "ギターロックを軸にした楽曲を得意とし、「独りんぼエンヴィー」などが知られる。",
+    "styleSource": "https://www.ragnet.co.jp/ranking-koyori-songs/2",
     "relatedProducerIds": []
   },
   {
@@ -616,6 +716,8 @@
     "activeFrom": 2010,
     "genres": ["EDM", "エレクトロ", "ダンスミュージック"],
     "genresSource": "https://en.wikipedia.org/wiki/Giga_(musician)",
+    "style": "思わず身体が動き出すようなエレクトリックなアッパーチューンが持ち味で、初期のオリジナル曲からダンサブルなリズムが見られる。",
+    "styleSource": "https://www.ticketjam.jp/magazine/music/youtuber-music/vocaloid/119192/2",
     "relatedProducerIds": []
   },
   {
@@ -667,6 +769,8 @@
     "activeFrom": 2008,
     "genres": ["物語音楽"],
     "genresSource": "https://zh.moegirl.org.cn/%E5%9B%9A%E4%BA%BA%E7%B3%BB%E5%88%97",
+    "style": "監獄の囚人と少女の悲恋を描く「囚人」「紙飛行機」と、その前後の時代を描く連作で知られる。楽曲を軸に小説や漫画にも展開した。",
+    "styleSource": "https://zh.moegirl.org.cn/%E5%9B%9A%E4%BA%BA%E7%B3%BB%E5%88%97",
     "relatedProducerIds": ["hitoshizuku-p"]
   },
   {
@@ -690,6 +794,8 @@
     "activeFrom": 2010,
     "genres": ["ポストロック"],
     "genresSource": "https://dic.nicovideo.jp/a/keeno",
+    "style": "エレキギターの柔らかな響きに詞を乗せる「ポストロックの名手」とされる。",
+    "styleSource": "https://dic.nicovideo.jp/a/keeno",
     "relatedProducerIds": []
   },
   {
@@ -699,6 +805,8 @@
     "activeFrom": 2007,
     "genres": ["ポップ", "電波ソング"],
     "genresSource": "https://dic.pixiv.net/a/daniwellP",
+    "style": "中毒性の高い作品が多く、猫を題材にした曲も多い。",
+    "styleSource": "https://dic.pixiv.net/a/daniwellP",
     "relatedProducerIds": []
   },
   {
@@ -715,6 +823,8 @@
     "activeFrom": 2009,
     "genres": ["ロック"],
     "genresSource": "https://dic.nicovideo.jp/t/a/%E3%82%AF%E3%83%AF%E3%82%AC%E3%82%BFp",
+    "style": "ロック系の曲を発表し、自身のギター演奏やレベルの高いミックスが評価されている。",
+    "styleSource": "https://dic.nicovideo.jp/t/a/%E3%82%AF%E3%83%AF%E3%82%AC%E3%82%BFp",
     "relatedProducerIds": []
   },
   {
@@ -729,6 +839,8 @@
     "name": "椎名もた（ぽわぽわP）",
     "profile": "「パレットには君がいっぱい」の作者。チープでかわいらしいシンセサウンドと独特の言葉選びで知られる。",
     "activeFrom": 2009,
+    "style": "軽やかで現代的な言葉で甘く優しいロマンチックな色合いを描く歌詞と、特徴的な編曲スタイルで知られる。",
+    "styleSource": "https://zh.moegirl.org.cn/%E6%A4%8E%E5%90%8DMota",
     "relatedProducerIds": []
   },
   {
@@ -745,6 +857,8 @@
     "activeFrom": 2009,
     "genres": ["ロック", "エモ", "ガレージロック"],
     "genresSource": "https://www.radiostar.club/artist/%E6%A2%A8%E6%9C%AC%E3%81%86%E3%81%84",
+    "style": "初音ミクのみを使い、ハスキーな声に仕上げる調声で知られる。人生の暗い側面を描く曲を作る。",
+    "styleSource": "https://www.radiostar.club/artist/%E6%A2%A8%E6%9C%AC%E3%81%86%E3%81%84",
     "relatedProducerIds": []
   },
   {
@@ -761,6 +875,8 @@
     "activeFrom": 2008,
     "genres": ["ポップロック", "ギターロック"],
     "genresSource": "https://www.ragnet.co.jp/ranking-kei-songs",
+    "style": "ギターが疾走するバンドサウンドのポップロックやギターロックが中心。",
+    "styleSource": "https://www.ragnet.co.jp/ranking-kei-songs",
     "relatedProducerIds": []
   },
   {
@@ -784,6 +900,8 @@
     "activeFrom": 2009,
     "genres": ["ポップス", "ジャズ", "和風ロック"],
     "genresSource": "https://dic.nicovideo.jp/a/nem",
+    "style": "おしゃれで洗練されたポップスを多く手がける一方、ジャズテイストを強めた渋い曲も発表する。",
+    "styleSource": "https://dic.nicovideo.jp/a/nem",
     "relatedProducerIds": []
   },
   {
@@ -793,6 +911,8 @@
     "activeFrom": 2008,
     "genres": ["ポップロック", "トランス", "メタル"],
     "genresSource": "https://www.nautiljon.com/people/polyphonicbranch/cd.html",
+    "style": "ポップ/ロック寄りからトランス寄りのサウンドまで、幅広い作風で作曲している。",
+    "styleSource": "https://www.nautiljon.com/people/polyphonicbranch/cd.html",
     "relatedProducerIds": []
   },
   {
@@ -865,6 +985,8 @@
     "activeFrom": 2009,
     "genres": ["エレクトロハウス", "クラブミュージック", "ダンスミュージック"],
     "genresSource": "https://realsound.jp/2019/08/post-407920_2.html",
+    "style": "一貫してダンスミュージックとDJを軸に活動してきた。",
+    "styleSource": "https://realsound.jp/2019/08/post-407920_2.html",
     "relatedProducerIds": []
   },
   {
@@ -872,6 +994,8 @@
     "name": "ぺぺろんP",
     "profile": "「Guilty Verse」の作者。初音ミク発売直後から活動し、氷山キヨテルによるロック曲で知られる。",
     "activeFrom": 2007,
+    "style": "ほぼすべてのボーカロイドを使い、多くのジャンルや楽器を試してきた幅広い作風。",
+    "styleSource": "https://ofurotaimu.dreamwidth.org/2012/08/05",
     "relatedProducerIds": []
   },
   {
@@ -907,6 +1031,8 @@
     "name": "おにゅうP",
     "profile": "「般若心経ポップ」の作者。般若心経を初音ミクに歌わせたアレンジで知られる。",
     "activeFrom": 2008,
+    "style": "オリジナル曲のほか歌ってみた、合唱、アレンジなど幅広く投稿し、「ネタの皮を被ったガチ師」として親しまれている。",
+    "styleSource": "https://dic.nicovideo.jp/a/%E3%81%8A%E3%81%AB%E3%82%85%E3%81%86p",
     "relatedProducerIds": []
   },
   {
@@ -937,6 +1063,8 @@
     "activeFrom": 2010,
     "genres": ["電波ソング", "アンビエント", "ホラー"],
     "genresSource": "https://dic.pixiv.net/a/きくお",
+    "style": "電波系の曲からアンビエントまで幅広く手がけ、可愛らしい曲調の中に独創的な世界観を持つことに定評がある。",
+    "styleSource": "https://dic.pixiv.net/a/きくお",
     "relatedProducerIds": []
   },
   {
@@ -953,6 +1081,8 @@
     "activeFrom": 2010,
     "genres": ["和風", "ロック", "ポップス", "物語音楽"],
     "genresSource": "https://pedia.3rd-in.co.jp/wiki/%E3%81%A6%E3%81%AB%E3%82%92%E3%81%AF_%28%E9%9F%B3%E6%A5%BD%E5%AE%B6%29",
+    "style": "和風からロック、ポップスまで幅広く、推理・妖怪・恋愛などを題材にした物語性と、韻を踏んだ言葉遊びが持ち味。",
+    "styleSource": "https://pedia.3rd-in.co.jp/wiki/%E3%81%A6%E3%81%AB%E3%82%92%E3%81%AF_%28%E9%9F%B3%E6%A5%BD%E5%AE%B6%29",
     "relatedProducerIds": []
   },
   {
@@ -962,6 +1092,8 @@
     "activeFrom": 2009,
     "genres": ["ロック", "ネタ曲", "物語音楽"],
     "genresSource": "https://www.ragnet.co.jp/ranking-death-manbo-songs?disp=more",
+    "style": "独特な世界観の歌詞が人気で、シュールな展開とかっこいいロックサウンドのギャップや、ユーモアと切なさを織り交ぜた物語調の曲が特徴。",
+    "styleSource": "https://www.ragnet.co.jp/ranking-death-manbo-songs?disp=more",
     "relatedProducerIds": []
   },
   {
@@ -978,6 +1110,8 @@
     "activeFrom": 2008,
     "genres": ["ピアノ"],
     "genresSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/90662/3/",
+    "style": "東方Projectやアニソン、ボカロ曲のピアノアレンジ動画で知られるピアニストで、ボカロPとしてもオリジナル曲を発表している。",
+    "styleSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/90662/3/",
     "relatedProducerIds": []
   },
   {
@@ -994,6 +1128,8 @@
     "activeFrom": 2010,
     "genres": ["ロック"],
     "genresSource": "https://www.ragnet.co.jp/ranking-wada-takeaki-songs",
+    "style": "中毒性の高いハイセンスなロックサウンドが特徴で、ポップな曲調の中に不思議な世界観やダークな歌詞を潜ませる。",
+    "styleSource": "https://www.ragnet.co.jp/ranking-wada-takeaki-songs",
     "relatedProducerIds": []
   },
   {
@@ -1003,6 +1139,8 @@
     "activeFrom": 2009,
     "genres": ["ロック", "バンドサウンド"],
     "genresSource": "https://dic.pixiv.net/history/buzzG/8891612",
+    "style": "ロックバンドでの経験を生かした、重厚なギターとバンドサウンドを軸にしたメロディ作りが特徴。歌詞はサイケデリックなものから切なく繊細なものまで幅広い。",
+    "styleSource": "https://dic.pixiv.net/history/buzzG/8891612",
     "relatedProducerIds": []
   },
   {
@@ -1012,6 +1150,8 @@
     "activeFrom": 2009,
     "genres": ["ポップ", "物語音楽"],
     "genresSource": "https://dic.pixiv.net/a/150P",
+    "style": "かわいらしさを前面に押し出した曲と歌詞に定評がある。都市伝説・怪奇現象をモチーフにした「終焉ノ栞プロジェクト」にも参加した。",
+    "styleSource": "https://dic.pixiv.net/a/150P",
     "relatedProducerIds": ["mafumafu"]
   },
   {
@@ -1021,6 +1161,8 @@
     "activeFrom": 2010,
     "genres": ["エレクトロニカ", "テクノ", "ハウス", "ダブステップ"],
     "genresSource": "https://dic.pixiv.net/a/ATOLS",
+    "style": "ダブステップなどのエレクトロニカ・テクノ・ハウスを得意とする。",
+    "styleSource": "https://dic.pixiv.net/a/ATOLS",
     "relatedProducerIds": []
   },
   {
@@ -1030,6 +1172,8 @@
     "activeFrom": 2011,
     "genres": ["ロック", "ポップ"],
     "genresSource": "https://utaten.com/karaoke/mafumafu-song/",
+    "style": "ロック調の曲からアップテンポな曲、メルヘンでかわいい曲まで、さまざまなジャンルの曲を作る。",
+    "styleSource": "https://utaten.com/karaoke/mafumafu-song/",
     "relatedProducerIds": []
   },
   {
@@ -1037,6 +1181,8 @@
     "name": "コウ（Diarays）",
     "profile": "フリーゲーム「Ib」をテーマにした IA の楽曲「Ib」の作者。",
     "activeFrom": 2012,
+    "style": "所属するDiaraysは、フリーのホラーゲーム「Ib」を題材にした楽曲で知られる。",
+    "styleSource": "https://dic.pixiv.net/a/Diarays",
     "relatedProducerIds": []
   },
   {
@@ -1074,6 +1220,8 @@
     "activeFrom": 2012,
     "genres": ["ギターロック", "バラード"],
     "genresSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/72081",
+    "style": "歪んだエレキギターが印象的なバンドアレンジが中心。明るい曲調でも、ボーカロイドの声で儚さや切なさを感じさせる楽曲が多い。",
+    "styleSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/72081",
     "relatedProducerIds": ["orangestar"]
   },
   {
@@ -1083,6 +1231,8 @@
     "activeFrom": 2013,
     "genres": ["ボカロック"],
     "genresSource": "https://www.ragnet.co.jp/ranking-hinata-denko-songs",
+    "style": "独特の世界観を持つ語彙豊かな歌詞と、サムネイル1枚で勝負する投稿スタイルが特徴。「ブリキノダンス」はハイスピードで展開するボカロックの代表曲とされる。",
+    "styleSource": "https://www.ragnet.co.jp/ranking-hinata-denko-songs",
     "relatedProducerIds": []
   },
   {
@@ -1092,6 +1242,8 @@
     "activeFrom": 2013,
     "genres": ["メタル", "チップチューン", "テクノポップ"],
     "genresSource": "https://en.wikipedia.org/wiki/Maretu",
+    "style": "ヘヴィメタル、チップチューン、テクノポップを混ぜた作風とされる。",
+    "styleSource": "https://en.wikipedia.org/wiki/Maretu",
     "relatedProducerIds": ["rerulili", "kairiki-bear"]
   },
   {
@@ -1157,6 +1309,8 @@
     "activeFrom": 2013,
     "genres": ["ロック", "プログレッシブ・ハウス"],
     "genresSource": "https://ja.wikid.org/Orangestar",
+    "style": "夏をイメージさせる楽曲が特徴で、印象に残りやすく詩的なメロディを持つ。主にIAを使う。",
+    "styleSource": "https://ja.wikid.org/Orangestar",
     "relatedProducerIds": ["n-buna"]
   },
   {
@@ -1180,6 +1334,8 @@
     "activeFrom": 2014,
     "genres": ["ポップス", "バラード", "ピアノポップ"],
     "genresSource": "https://www.ragnet.co.jp/ranking-toa-songs",
+    "style": "ピアノの音色を生かした温かみのある4つ打ちのポップスやバラードが多く、別れや自己存在への悩みなど内省的な感情に寄り添う歌詞が特徴。",
+    "styleSource": "https://www.ragnet.co.jp/ranking-toa-songs",
     "relatedProducerIds": []
   },
   {
@@ -1189,6 +1345,8 @@
     "activeFrom": 2014,
     "genres": ["ギターロック"],
     "genresSource": "https://utaten.com/specialArticle/index/4555",
+    "style": "泣いているようなギターサウンドのロック寄りの楽曲を多く発表し、邦楽ロックの影響を受けた作風とされる。",
+    "styleSource": "https://utaten.com/specialArticle/index/4555",
     "relatedProducerIds": []
   },
   {
@@ -1212,6 +1370,8 @@
     "activeFrom": 2014,
     "genres": ["ロック"],
     "genresSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/88928/3/",
+    "style": "たたみかける言葉遊びの歌詞、リズミカルなビート、キレのいいカッティングギターが「ナナホシ節」とされる。",
+    "styleSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/88928/3/",
     "relatedProducerIds": []
   },
   {
@@ -1235,6 +1395,8 @@
     "activeFrom": 2015,
     "genres": ["ボカロック", "高速ロック"],
     "genresSource": "https://utaten.com/specialArticle/index/5813",
+    "style": "かっこいいのにどこか影のある、中毒性の高いロックサウンドが魅力。高速メロディの曲が多く、悩みや葛藤を綴る歌詞も特徴。",
+    "styleSource": "https://utaten.com/specialArticle/index/5813",
     "relatedProducerIds": ["maretu"]
   },
   {
@@ -1244,6 +1406,8 @@
     "activeFrom": 2015,
     "genres": ["ポップ", "ダンスポップ"],
     "genresSource": "https://zh.moegirl.org.cn/%E3%83%8A%E3%83%A6%E3%82%BF%E3%83%B3%E6%98%9F%E4%BA%BA",
+    "style": "3分前後の短い曲で、テンポが速く高音域の口ずさみやすいメロディが特徴。少女視点の恋愛を宇宙や天文の用語で描く歌詞が多い。",
+    "styleSource": "https://zh.moegirl.org.cn/%E3%83%8A%E3%83%A6%E3%82%BF%E3%83%B3%E6%98%9F%E4%BA%BA",
     "relatedProducerIds": []
   },
   {
@@ -1274,6 +1438,8 @@
     "activeFrom": 2015,
     "genres": ["ジャズ", "ラテン", "ボサノバ"],
     "genresSource": "https://dic.nicovideo.jp/a/gyari%28%E3%82%B3%E3%82%B3%E3%82%A2%E3%82%B7%E3%82%AC%E3%83%AC%E3%83%83%E3%83%88p%29",
+    "style": "ジャズセッション風の楽曲を得意とし、オリジナル曲とカバー曲の両方を制作している。",
+    "styleSource": "https://dic.nicovideo.jp/a/gyari%28%E3%82%B3%E3%82%B3%E3%82%A2%E3%82%B7%E3%82%AC%E3%83%AC%E3%83%83%E3%83%88p%29",
     "relatedProducerIds": []
   },
   {
@@ -1318,6 +1484,8 @@
     "activeFrom": 2016,
     "genres": ["エレクトロ", "ギターロック"],
     "genresSource": "https://www.last.fm/music/YASUHIRO/%E3%83%AF%E3%83%B3%E3%82%B9%E3%82%A2%E3%83%9D%E3%83%B3%E3%82%A2%E3%83%89%E3%83%AA%E3%83%BC%E3%83%A0",
+    "style": "テンポが速く中毒性の高い曲調で、エレクトロニックな音とギターを組み合わせる。歌い手やリズムゲームへの楽曲提供も行う。",
+    "styleSource": "https://www.last.fm/music/YASUHIRO/%E3%83%AF%E3%83%B3%E3%82%B9%E3%82%A2%E3%83%9D%E3%83%B3%E3%82%A2%E3%83%89%E3%83%AA%E3%83%BC%E3%83%A0",
     "relatedProducerIds": []
   },
   {
@@ -1325,6 +1493,8 @@
     "name": "SLAVE.V-V-R",
     "profile": "猫村いろはを用いた「このピアノでお前を8759632145回ぶん殴る」の作者。",
     "activeFrom": 2016,
+    "style": "大人っぽいピアノとギターリフ、ささやくようなボーカルの曲がある一方、毎回失敗する引退宣言など、コミカルな言動でも知られる。",
+    "styleSource": "https://www.ragnet.co.jp/vocaloid-sexy-songs/4",
     "relatedProducerIds": []
   },
   {
@@ -1334,6 +1504,8 @@
     "activeFrom": 2016,
     "genres": ["和風"],
     "genresSource": "https://zh.moegirl.org.cn/YurryCanon",
+    "style": "中毒性の高い「毒のある」曲が中心で、和風の曲もある。耳に残るメロディと最後のサビでの転調が特徴とされ、PVでは文字の多いカットで小説のような世界観を描く。",
+    "styleSource": "https://zh.moegirl.org.cn/YurryCanon",
     "relatedProducerIds": []
   },
   {
@@ -1343,6 +1515,8 @@
     "activeFrom": 2016,
     "genres": ["エレクトロ", "ロック", "ヒップホップ"],
     "genresSource": "https://www.ragnet.co.jp/ranking-lanndo-songs/2",
+    "style": "盛り上がる曲も静かで繊細な曲も作り、生きることの困難さを歌詞で表現している。",
+    "styleSource": "https://kai-you.net/article/86025",
     "relatedProducerIds": ["balloon", "wada-takeaki"]
   },
   {
@@ -1352,6 +1526,8 @@
     "activeFrom": 2016,
     "genres": ["ロック", "電波ソング"],
     "genresSource": "https://renote.net/reviews/4811",
+    "style": "ロックや電波系のエネルギッシュな曲調に、ユーモアとパワーが混ざった歌詞が持ち味。作詞作曲からイラスト、PV制作、調声まで自ら手がける。",
+    "styleSource": "https://renote.net/reviews/4811",
     "relatedProducerIds": []
   },
   {
@@ -1366,6 +1542,8 @@
     "name": "有機酸",
     "profile": "「lili.」「カトラリー」などの作者。のちにシンガーソングライター神山羊としても活動する。",
     "activeFrom": 2016,
+    "style": "短い物語を読んでいるようなストーリー性が特徴で、生活音やノイズを取り入れるなど音作りへのこだわりも強い。",
+    "styleSource": "https://www.ticketjam.jp/magazine/music/jpop/82324/2",
     "relatedProducerIds": []
   },
   {
@@ -1382,6 +1560,8 @@
     "activeFrom": 2017,
     "genres": ["シンセロック", "ポップロック"],
     "genresSource": "https://www.ragnet.co.jp/ranking-omoi-songs",
+    "style": "SakuraiとKimuraによる男女2人組で、シンセサイザーロックを主体としたサウンドを得意とする。",
+    "styleSource": "https://www.ragnet.co.jp/ranking-omoi-songs",
     "relatedProducerIds": []
   },
   {
@@ -1407,6 +1587,8 @@
     "activeFrom": 2017,
     "genres": ["ポップ", "ロック", "ダンスポップ"],
     "genresSource": "https://dic.nicovideo.jp/a/%E3%82%AD%E3%83%8E%E3%82%B7%E3%82%BF?from=niconews",
+    "style": "ロックやポップな曲調の楽曲が多く、音街ウナを使うボカロPの第一人者とされる。",
+    "styleSource": "https://dic.nicovideo.jp/a/%E3%82%AD%E3%83%8E%E3%82%B7%E3%82%BF?from=niconews",
     "relatedProducerIds": []
   },
   {
@@ -1414,6 +1596,8 @@
     "name": "カンザキイオリ",
     "profile": "「命に嫌われている。」「君の神様になりたい。」などの作者。生きることを正面から描く歌詞で共感を集めた。",
     "activeFrom": 2017,
+    "style": "死生観や社会へのメッセージを込めた楽曲で多くのリスナーを集めた。「あの夏が飽和する。」のような物語性の強い作品も多く、楽曲を小説化した作品も発表している。",
+    "styleSource": "https://www.ragnet.co.jp/ranking-kanzaki-iori-songs",
     "relatedProducerIds": []
   },
   {
@@ -1430,6 +1614,8 @@
     "activeFrom": 2017,
     "genres": ["ギターロック", "ポップス"],
     "genresSource": "https://www.ragnet.co.jp/ranking-natsushiro-takaaki-songs",
+    "style": "疾走感のあるさわやかなギターロックを中心に、アップテンポなダンスナンバーも手がける。前向きなメッセージの歌詞が多い。",
+    "styleSource": "https://www.ragnet.co.jp/ranking-natsushiro-takaaki-songs",
     "relatedProducerIds": []
   },
   {
@@ -1439,6 +1625,8 @@
     "activeFrom": 2017,
     "genres": ["ロック", "和風ロック", "ポップ"],
     "genresSource": "https://www.ragnet.co.jp/ranking-nejishiki-songs",
+    "style": "作詞作曲から編曲、全楽器の演奏まで一人でこなす。初期は毎週火曜日に新曲を投稿していたことから「火曜日P」とも呼ばれた。",
+    "styleSource": "https://dic.nicovideo.jp/a/%E3%81%AD%E3%81%98%E5%BC%8F%28%E7%81%AB%E6%9B%9C%E6%97%A5p%29",
     "relatedProducerIds": []
   },
   {
@@ -1455,6 +1643,8 @@
     "activeFrom": 2017,
     "genres": ["ロック", "バンドサウンド"],
     "genresSource": "https://www.ragnet.co.jp/ranking-tsumiki-songs",
+    "style": "エッジの効いたギターとタイトなロックアンサンブルによるスタイリッシュなサウンドで、緻密なサウンドデザインに定評がある。",
+    "styleSource": "https://www.ragnet.co.jp/ranking-tsumiki-songs",
     "relatedProducerIds": []
   },
   {
@@ -1471,6 +1661,8 @@
     "activeFrom": 2017,
     "genres": ["ボカロック", "和風ロック"],
     "genresSource": "https://realsound.jp/2025/08/post-2135893.html",
+    "style": "「ボカロック×和風」を自らの強みとし、和の音階を取り入れたロックサウンドの曲を多く手がける。アルバム『百鬼夜行』では全曲が妖怪をモチーフにしている。",
+    "styleSource": "https://realsound.jp/2025/08/post-2135893.html",
     "relatedProducerIds": []
   },
   {
@@ -1478,6 +1670,8 @@
     "name": "はるまきごはん",
     "profile": "「ドリームレス・ドリームス」「コバルトメモリーズ」などの作者。曲だけでなくイラストやアニメーションも自ら手がける。",
     "activeFrom": 2017,
+    "style": "繊細でどこか寂しげな、エモーショナルな作風とされる。",
+    "styleSource": "https://renote.net/reviews/13014",
     "relatedProducerIds": []
   },
   {
@@ -1494,6 +1688,8 @@
     "activeFrom": 2018,
     "genres": ["エレクトロポップ", "ピアノバラード"],
     "genresSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/118850/2",
+    "style": "澄んだピアノのメロディが楽曲に共通し、繊細なエレクトロポップやピアノバラードが多い。明るい曲調にほろ苦い歌詞を乗せ、孤独な人に寄り添う曲として親しまれている。",
+    "styleSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/118850/2",
     "relatedProducerIds": []
   },
   {
@@ -1501,6 +1697,8 @@
     "name": "syudou",
     "profile": "皮肉の効いた歌詞と中毒性のあるメロディで人気を集めた。「邪魔」「ビターチョコデコレーション」「コールボーイ」などの作者。",
     "activeFrom": 2018,
+    "style": "ダークな曲が多く、誰もが内心思っていても言えないことを淡々と歌にすると評される。",
+    "styleSource": "https://renote.net/reviews/9284",
     "relatedProducerIds": []
   },
   {
@@ -1517,6 +1715,8 @@
     "activeFrom": 2018,
     "genres": ["アンニュイ", "ポップ"],
     "genresSource": "https://renote.net/tags/29792",
+    "style": "ボカロ曲らしくないアンニュイなサウンドで、哀愁とリズム感を併せ持つ。日常を題材にしつつ小説のように膨らませた歌詞が評価され、主に歌愛ユキを使う。",
+    "styleSource": "https://renote.net/tags/29792",
     "relatedProducerIds": []
   },
   {
@@ -1526,6 +1726,8 @@
     "activeFrom": 2018,
     "genres": ["ロック", "ジャズ", "バンドサウンド"],
     "genresSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/110509/2",
+    "style": "ギターを生かしたバンドサウンドとジャジーで怪しげな曲調、中毒性のあるメロディが特徴。鏡音レンを使った曲が多く、1分で聴ける「60秒シリーズ」でも知られる。",
+    "styleSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/110509/2",
     "relatedProducerIds": []
   },
   {
@@ -1535,6 +1737,8 @@
     "activeFrom": 2017,
     "genres": ["EDM", "トロピカルハウス", "ピアノバラード", "アコースティック"],
     "genresSource": "https://kai-you.net/word/Guiano",
+    "style": "EDMやトロピカルハウス、アコースティックを横断する、海外アーティストからの影響を感じさせる楽曲で注目された。",
+    "styleSource": "https://kai-you.net/word/Guiano",
     "relatedProducerIds": []
   },
   {
@@ -1558,6 +1762,8 @@
     "activeFrom": 2017,
     "genres": ["ミクスチャーロック", "エレクトロロック"],
     "genresSource": "https://www.ragnet.co.jp/ranking-divela-songs",
+    "style": "疾走感のあるミクスチャーロックやエレクトロロックに、ダークでドラマチックな世界観を組み合わせる。",
+    "styleSource": "https://www.ragnet.co.jp/ranking-divela-songs",
     "relatedProducerIds": []
   },
   {
@@ -1567,6 +1773,8 @@
     "activeFrom": 2017,
     "genres": ["ロック", "ミクスチャー"],
     "genresSource": "https://realsound.jp/2024/03/post-1609501.html",
+    "style": "ロックを基調に、ミクスチャーやゲーム音楽、アニソン、ポップスなどバンドサウンド以外の要素が混ざったサウンドを作る。",
+    "styleSource": "https://realsound.jp/2024/03/post-1609501.html",
     "relatedProducerIds": []
   },
   {
@@ -1576,6 +1784,8 @@
     "activeFrom": 2018,
     "genres": ["ポップス", "エレクトロ", "ロック", "フューチャーベース"],
     "genresSource": "https://www.ragnet.co.jp/ranking-asterisk-luna-songs",
+    "style": "透明感のあるポップスとエレクトロニックサウンドを横断する作風で人気を集める。",
+    "styleSource": "https://www.ragnet.co.jp/ranking-asterisk-luna-songs",
     "relatedProducerIds": []
   },
   {
@@ -1592,6 +1802,8 @@
     "activeFrom": 2017,
     "genres": ["物語音楽", "合唱"],
     "genresSource": "https://realsound.jp/2021/03/post-715059_2.html",
+    "style": "物語を作ることを大切にし、作品同士が関連し合う連作を発表している。複数のボーカロイドによる合唱風の楽曲も特徴。",
+    "styleSource": "https://realsound.jp/2021/03/post-715059_2.html",
     "relatedProducerIds": []
   },
   {
@@ -1620,6 +1832,8 @@
     "name": "いよわ",
     "profile": "カラフルな自作の映像と、予測不能な展開の楽曲で知られる。「1000年生きてる」「きゅうくらりん」などの作者。",
     "activeFrom": 2018,
+    "style": "明るく楽しく聴こえる一方で、どこか切なく不安定な印象を残す曲調が特徴とされる。",
+    "styleSource": "https://renote.net/reviews/16967",
     "relatedProducerIds": []
   },
   {
@@ -1634,6 +1848,8 @@
     "name": "Ayase",
     "profile": "ボカロPとして「ラストリゾート」「幽霊東京」などを発表し、のちに YOASOBI のコンポーザーとしても活躍した。",
     "activeFrom": 2018,
+    "style": "「ラストリゾート」のようなメランコリーな雰囲気のディープなサウンドで知られ、YOASOBIのコンポーザーとしても活動する。",
+    "styleSource": "https://www.ragnet.co.jp/fashionable-vocaloid-songs/4",
     "relatedProducerIds": []
   },
   {
@@ -1657,6 +1873,8 @@
     "activeFrom": 2019,
     "genres": ["エレクトロスウィング", "ベースハウス", "R&B"],
     "genresSource": "https://www.ragnet.co.jp/ranking-wotaku-songs",
+    "style": "ダークで影のある曲が多く、エレクトロスウィングと中華風サウンドを融合した「シャンティ」、ベースハウス調の曲、R&B調のバラードなど幅広い。明るい夏曲もある。",
+    "styleSource": "https://www.ragnet.co.jp/ranking-wotaku-songs",
     "relatedProducerIds": []
   },
   {
@@ -1673,6 +1891,8 @@
     "activeFrom": 2019,
     "genres": ["ドラムンベース", "和風"],
     "genresSource": "https://vocaloid.com/en/creator/creator_007",
+    "style": "ドラムンベースをベースにした楽曲を中心に、ロックアンサンブルの楽曲なども手がける。",
+    "styleSource": "https://vocaloid.com/en/creator/creator_007",
     "relatedProducerIds": []
   },
   {
@@ -1682,6 +1902,8 @@
     "activeFrom": 2019,
     "genres": ["エレクトロ", "ロック", "ダブステップ"],
     "genresSource": "https://realsound.jp/2020/11/post-650648.html",
+    "style": "ワブルベースやEDM的なドロップなど、クラブミュージック由来の要素を取り入れたポップス/ロックが特徴とされる。",
+    "styleSource": "https://realsound.jp/2020/11/post-650648.html",
     "relatedProducerIds": []
   },
   {
@@ -1698,6 +1920,8 @@
     "activeFrom": 2019,
     "genres": ["J-POP", "ロック"],
     "genresSource": "https://realsound.jp/2020/10/post-646770.html",
+    "style": "怒りを根源に、負の感情を描く曲が中心。編曲からイラスト、動画まで一人で手がける。",
+    "styleSource": "https://realsound.jp/2020/10/post-646770.html",
     "relatedProducerIds": []
   },
   {
@@ -1707,6 +1931,8 @@
     "activeFrom": 2019,
     "genres": ["ロック", "エレクトロ", "ポップ"],
     "genresSource": "https://www.ragnet.co.jp/ranking-chinozo-songs",
+    "style": "元バンドマンらしい疾走感のあるロックサウンドが多い一方、エレクトロやダウナーな4つ打ち、チャイナテイストのポップなど曲調は幅広い。",
+    "styleSource": "https://www.ragnet.co.jp/ranking-chinozo-songs",
     "relatedProducerIds": []
   },
   {
@@ -1730,6 +1956,8 @@
     "activeFrom": 2019,
     "genres": ["J-POP", "ダークポップ"],
     "genresSource": "https://en.wikipedia.org/wiki/Kanaria_(musician)",
+    "style": "ダークでミステリアスな雰囲気とキャッチーなサビを持つ「QUEEN」で知られ、デビュー作「百鬼祭」は和風ポップス。",
+    "styleSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/123820/2",
     "relatedProducerIds": []
   },
   {
@@ -1760,6 +1988,8 @@
     "activeFrom": 2019,
     "genres": ["ピアノロック"],
     "genresSource": "https://www.ragnet.co.jp/cool-vocaloid-producer/6",
+    "style": "ピアノを前面に出した攻撃的で中毒性の高いサウンドが魅力で、作詞作曲からイラスト、映像制作まで自らこなす。",
+    "styleSource": "https://www.ragnet.co.jp/cool-vocaloid-producer/6",
     "relatedProducerIds": []
   },
   {
@@ -1774,6 +2004,8 @@
     "name": "Azari",
     "profile": "ミニマルで不穏なサウンドの「Shadow Shadow」「Who?」などの作者。",
     "activeFrom": 2021,
+    "style": "ダークな世界観で支持を集め、平熱感のあるメロディと重く響くベース、無機質なクラップ音で静かに緊張感を高めるサウンドが特徴。",
+    "styleSource": "https://www.ragnet.co.jp/ranking-azari-songs",
     "relatedProducerIds": []
   },
   {
@@ -1797,6 +2029,8 @@
     "activeFrom": 2021,
     "genres": ["ダークポップ"],
     "genresSource": "https://www.ragnet.co.jp/ranking-nakiso-songs",
+    "style": "報われない恋や執着、依存などの重いテーマを、明るくキャッチーなメロディに乗せたダークポップが特徴で、「ボカロ病みソング」の潮流を作った一人とされる。",
+    "styleSource": "https://www.ragnet.co.jp/ranking-nakiso-songs",
     "relatedProducerIds": []
   },
   {
@@ -1883,6 +2117,8 @@
     "activeFrom": 2019,
     "genres": ["エレクトロ", "EDM", "ダンスミュージック"],
     "genresSource": "https://ddnavi.com/article/d1460810/a/",
+    "style": "「メズマライザー」で注目を集め、続く「オブソミート」ではEDMをベースにストレートな歌詞を乗せた。",
+    "styleSource": "https://ddnavi.com/article/d1460810/a/",
     "relatedProducerIds": []
   },
   {
@@ -1948,6 +2184,8 @@
     "activeFrom": 2021,
     "genres": ["ダークポップ", "EDM", "シティポップ", "ゴシック"],
     "genresSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/80745/3",
+    "style": "はかなく美しいマイナー調のサウンドを基に、悲しみや満たされない感情を描く感傷的な歌詞が特徴。ジャンルにこだわらず幅広い曲を発表している。",
+    "styleSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/80745/3",
     "relatedProducerIds": []
   },
   {
@@ -1976,6 +2214,8 @@
     "name": "内緒のピアス",
     "profile": "「プロポーズ」の作者。",
     "activeFrom": 2023,
+    "style": "代表曲「プロポーズ」では、破滅願望や共依存的な愛を、静と動のコントラストの大きいサウンドで描いた。",
+    "styleSource": "https://www.ragnet.co.jp/vocaloid-sexy-songs",
     "relatedProducerIds": []
   },
   {

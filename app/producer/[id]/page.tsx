@@ -245,6 +245,22 @@ const Page = async ({ params }: Props) => {
         )}
       </div>
 
+      {producer.style && (
+        <Section en="STYLE" title="作風・楽曲の傾向" id="style">
+          <p className="producer-style">{producer.style}</p>
+          {producer.styleSource && (
+            <a
+              className="producer-source"
+              href={producer.styleSource}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              出典
+            </a>
+          )}
+        </Section>
+      )}
+
       <InArticleAd />
 
       <Section en="SONGS" title="代表楽曲" id="songs">

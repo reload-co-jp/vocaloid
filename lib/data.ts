@@ -287,6 +287,12 @@ export const validateDataset = (data: Dataset): string[] => {
         errors.push(`producer ${p.id}: genres の出典 URL がありません`)
     } else if (p.genresSource !== undefined)
       errors.push(`producer ${p.id}: genres がないのに genresSource がある`)
+    if (p.style !== undefined) {
+      if (!p.style.trim()) errors.push(`producer ${p.id}: style が空`)
+      if (!p.styleSource?.startsWith("https://"))
+        errors.push(`producer ${p.id}: style の出典 URL がありません`)
+    } else if (p.styleSource !== undefined)
+      errors.push(`producer ${p.id}: style がないのに styleSource がある`)
   })
 
   data.events.forEach((e) => {

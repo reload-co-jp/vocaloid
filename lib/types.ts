@@ -54,6 +54,13 @@ export type Producer = {
   genres?: string[]
   /** genres の出典 URL（genres を書くときは必須） */
   genresSource?: string
+  /**
+   * 発表してきた曲の傾向・作風の説明（紹介記事などを要約したもの）。
+   * 未調査のボカロPは省略する
+   */
+  style?: string
+  /** style の出典 URL（style を書くときは必須） */
+  styleSource?: string
   relatedProducerIds: string[]
 }
 
