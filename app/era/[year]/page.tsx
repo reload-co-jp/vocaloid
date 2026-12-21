@@ -14,6 +14,7 @@ import {
   Tags,
   Timeline,
 } from "@/components/archive"
+import { RandomPlaylist } from "@/components/random-playlist"
 import { repo } from "@/lib/data"
 
 type Props = { params: Promise<{ year: string }> }
@@ -74,6 +75,10 @@ const Page = async ({ params }: Props) => {
         <p className="lead">{era.description}</p>
         <Tags items={era.trends} label="この年の流行・ジャンル" />
       </header>
+
+      <Section en="PLAYLIST" title="ランダムプレイリスト" id="playlist">
+        <RandomPlaylist year={year} tracks={repo.getPlaylistTracks(year)} />
+      </Section>
 
       <Section en="SONGS" title="代表楽曲" id="songs">
         <SongGrid songs={songs} />
