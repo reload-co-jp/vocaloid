@@ -8,6 +8,8 @@ import {
   derivatives,
   derivativeSearchUrl,
   getSharedTagSongIds,
+  isReferenceOnly,
+  summarizeDerivatives,
 } from "./derivatives"
 
 describe("derivatives dataset", () => {
@@ -63,5 +65,25 @@ describe("derivative helpers", () => {
     expect(derivativeSearchUrl({ tag: "メルト" }, "answer")).toContain(
       "https://www.nicovideo.jp/search/"
     )
+  })
+})
+
+describe("summarizeDerivatives", () => {
+  it("sums counts and skips reference-only songs", () => {
+    const ids = derivatives.items.map((d) => d.songId)
+    const summary = summarizeDerivatives(ids)
+    const counted = derivatives.items.filter((d) => !isReferenceOnly(d))
+    expect(summary.songCount).toBe(counted.length)
+    const utatte = summary.kinds.find((k) => k.key === "utattemita")!
+    expect(utatte.total).toBe(
+      counted.reduce((sum, d) => sum + d.utattemita.count, 0)
+    )
+    expect(utatte.top?.songId).toBe(
+      derivativeRanking("utattemita", 1)[0].songId
+    )
+  })
+
+  it("returns zero songs for unknown ids", () => {
+    expect(summarizeDerivatives(["nope"]).songCount).toBe(0)
   })
 })

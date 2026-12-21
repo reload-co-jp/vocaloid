@@ -124,3 +124,87 @@ describe("formatDate", () => {
     expect(formatDate("2010")).toBe("2010年")
   })
 })
+
+describe("producer helpers", () => {
+  it("aggregates producer stats from songs", () => {
+    const [producer] = repo
+      .getProducers()
+      .sort(
+        (a, b) =>
+          repo.getSongsByProducer(b.id).length -
+          repo.getSongsByProducer(a.id).length
+      )
+    const songs = repo.getSongsByProducer(producer.id)
+    const stats = repo.getProducerStats(producer.id)
+    expect(stats.songCount).toBe(songs.length)
+    expect(stats.firstSong?.id).toBe(songs[0].id)
+    expect(stats.latestSong?.id).toBe(songs[songs.length - 1].id)
+    expect(stats.years).toEqual([...stats.years].sort((a, b) => a - b))
+    const counts = stats.voicebanks.map((v) => v.count)
+    expect(counts).toEqual([...counts].sort((a, b) => b - a))
+  })
+
+  it("finds co-credited producers in both directions", () => {
+    const song = dataset.songs.find((s) => s.producerIds.length > 1)
+    expect(song).toBeDefined()
+    const [a, b] = song!.producerIds
+    expect(repo.getCollaborators(a).map((c) => c.producer.id)).toContain(b)
+    expect(repo.getCollaborators(b).map((c) => c.producer.id)).toContain(a)
+    expect(repo.getCollaborators(a).map((c) => c.producer.id)).not.toContain(a)
+  })
+
+  it("lists producers who started in the same year", () => {
+    const p = repo.getProducers()[0]
+    const list = repo.getContemporaries(p.id)
+    expect(list.every((o) => o.activeFrom === p.activeFrom)).toBe(true)
+    expect(list.map((o) => o.id)).not.toContain(p.id)
+  })
+})
+
+describe("producer genres", () => {
+  it("requires a source URL with researched genres", () => {
+    const p = {
+      ...dataset.producers[0],
+      genres: ["ロック"],
+      genresSource: undefined,
+    }
+    const errors = validateDataset({
+      ...dataset,
+      producers: [p, ...dataset.producers.slice(1)],
+    })
+    expect(errors).toContain(`producer ${p.id}: genres の出典 URL がありません`)
+  })
+})
+
+describe("song description", () => {
+  it("rejects a non-https description source and duplicate genres", () => {
+    const s = {
+      ...dataset.songs[0],
+      genres: ["ポップ", "ポップ"],
+      descriptionSource: "http://example.com",
+    }
+    const errors = validateDataset({
+      ...dataset,
+      songs: [s, ...dataset.songs.slice(1)],
+    })
+    expect(errors).toContain(`song ${s.id}: genres が重複`)
+    expect(errors).toContain(
+      `song ${s.id}: descriptionSource が https:// で始まらない`
+    )
+  })
+})
+
+describe("producer style", () => {
+  it("requires a source URL with a style description", () => {
+    const p = {
+      ...dataset.producers[0],
+      style: "ロックが中心。",
+      styleSource: undefined,
+    }
+    const errors = validateDataset({
+      ...dataset,
+      producers: [p, ...dataset.producers.slice(1)],
+    })
+    expect(errors).toContain(`producer ${p.id}: style の出典 URL がありません`)
+  })
+})

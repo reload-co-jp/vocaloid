@@ -181,6 +181,18 @@ const Page = async ({ params }: Props) => {
               {song.genres.join("・")}。
             </p>
             <p>{song.description}</p>
+            {song.descriptionSource && (
+              <p>
+                <a
+                  className="producer-source"
+                  href={song.descriptionSource}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  出典
+                </a>
+              </p>
+            )}
             {song.quote && quoteSource && (
               <figure className="song-quote">
                 <blockquote

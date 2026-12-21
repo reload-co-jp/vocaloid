@@ -115,3 +115,33 @@ export const derivativeSearchUrl = (
     ? niconicoTagSearchUrl([d.tag, kind.tag])
     : niconicoKeywordSearchUrl([d.tag, "アンサー"])
 }
+
+/**
+ * ボカロPの楽曲の派生動画をカテゴリ別に合計する。
+ * 件数が参考値の曲（一般的な曲名・同じタグの別曲がある）は合計と最多曲から除く
+ */
+export const summarizeDerivatives = (songIds: string[]) => {
+  const items = songIds.flatMap((id) => {
+    const d = byId.get(id)
+    return d ? [d] : []
+  })
+  const counted = items.filter((d) => !isReferenceOnly(d))
+  return {
+    /** 集計対象の楽曲数 */
+    songCount: counted.length,
+    /** 件数が参考値のため除外した楽曲 */
+    excludedSongIds: items.filter(isReferenceOnly).map((d) => d.songId),
+    kinds: derivativeKinds.map(({ key, label }) => {
+      const top = [...counted].sort((a, b) => b[key].count - a[key].count)[0]
+      return {
+        key,
+        label,
+        total: counted.reduce((sum, d) => sum + d[key].count, 0),
+        top:
+          top && top[key].count > 0
+            ? { songId: top.songId, count: top[key].count }
+            : undefined,
+      }
+    }),
+  }
+}

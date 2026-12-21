@@ -72,6 +72,51 @@ export const createRepository = (data: Dataset) => {
       )
       return repo.getProducers().filter((p) => ids.has(p.id))
     },
+    /** 掲載楽曲から集計したボカロPの活動データ */
+    getProducerStats: (id: string) => {
+      const songs = repo.getSongsByProducer(id)
+      const tally = (values: string[]) => {
+        const counts = new Map<string, number>()
+        values.forEach((v) => counts.set(v, (counts.get(v) ?? 0) + 1))
+        return [...counts]
+          .map(([name, count]) => ({ name, count }))
+          .sort((a, b) => b.count - a.count)
+      }
+      const years = [...new Set(songs.map((s) => yearOf(s.date)))].sort(
+        (a, b) => a - b
+      )
+      return {
+        songCount: songs.length,
+        years,
+        firstSong: songs[0],
+        latestSong: songs[songs.length - 1],
+        voicebanks: tally(songs.flatMap((s) => s.voicebanks)),
+        genres: tally(songs.flatMap((s) => s.genres)),
+      }
+    },
+    /** 楽曲で共作（連名）したボカロPと共作曲数 */
+    getCollaborators: (id: string) => {
+      const counts = new Map<string, number>()
+      repo
+        .getSongsByProducer(id)
+        .flatMap((s) => s.producerIds)
+        .filter((pid) => pid !== id)
+        .forEach((pid) => counts.set(pid, (counts.get(pid) ?? 0) + 1))
+      return [...counts]
+        .flatMap(([pid, count]) => {
+          const producer = producerMap.get(pid)
+          return producer ? [{ producer, count }] : []
+        })
+        .sort((a, b) => b.count - a.count)
+    },
+    /** 同じ年に活動を始めたボカロP */
+    getContemporaries: (id: string) => {
+      const p = producerMap.get(id)
+      if (!p) return []
+      return repo
+        .getProducers()
+        .filter((o) => o.id !== id && o.activeFrom === p.activeFrom)
+    },
     /** 明示的な関連 + 相手側から参照されている関連（双方向化） */
     getRelatedProducers: (id: string) => {
       const p = producerMap.get(id)
@@ -191,6 +236,14 @@ export const validateDataset = (data: Dataset): string[] => {
     })
     if (!data.videos.some((v) => v.songId === s.id))
       errors.push(`song ${s.id}: 動画が1件もありません`)
+    if (s.genres.length === 0) errors.push(`song ${s.id}: genres が空`)
+    if (new Set(s.genres).size !== s.genres.length)
+      errors.push(`song ${s.id}: genres が重複`)
+    if (
+      s.descriptionSource !== undefined &&
+      !s.descriptionSource.startsWith("https://")
+    )
+      errors.push(`song ${s.id}: descriptionSource が https:// で始まらない`)
     if (s.explicit && s.featured)
       errors.push(`song ${s.id}: explicit の楽曲は featured にできません`)
     if (s.quote) {
@@ -233,6 +286,21 @@ export const validateDataset = (data: Dataset): string[] => {
       if (!producerIds.has(r))
         errors.push(`producer ${p.id}: 未知の関連P "${r}"`)
     })
+    if (p.genres !== undefined) {
+      if (p.genres.length === 0 || p.genres.some((g) => !g.trim()))
+        errors.push(`producer ${p.id}: genres が空`)
+      if (new Set(p.genres).size !== p.genres.length)
+        errors.push(`producer ${p.id}: genres が重複しています`)
+      if (!p.genresSource?.startsWith("https://"))
+        errors.push(`producer ${p.id}: genres の出典 URL がありません`)
+    } else if (p.genresSource !== undefined)
+      errors.push(`producer ${p.id}: genres がないのに genresSource がある`)
+    if (p.style !== undefined) {
+      if (!p.style.trim()) errors.push(`producer ${p.id}: style が空`)
+      if (!p.styleSource?.startsWith("https://"))
+        errors.push(`producer ${p.id}: style の出典 URL がありません`)
+    } else if (p.styleSource !== undefined)
+      errors.push(`producer ${p.id}: style がないのに styleSource がある`)
   })
 
   data.events.forEach((e) => {

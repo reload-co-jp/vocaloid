@@ -9,6 +9,8 @@ export type Song = {
   voicebanks: string[]
   genres: string[]
   description: string
+  /** description を紹介記事などで調べて書いたときの出典 URL */
+  descriptionSource?: string
   relatedSongIds: string[]
   featured?: boolean
   /** 下ネタ・性的な表現を含む楽曲。一覧や楽曲ページに注意表示を出し、おすすめには載せない */
@@ -47,6 +49,20 @@ export type Producer = {
   name: string
   profile: string
   activeFrom: number
+  /**
+   * 作風・得意とするジャンル（ボカロP紹介記事・百科事典などで調べたもの）。
+   * 未調査のボカロPは省略し、画面では楽曲のジャンルの集計を表示する
+   */
+  genres?: string[]
+  /** genres の出典 URL（genres を書くときは必須） */
+  genresSource?: string
+  /**
+   * 発表してきた曲の傾向・作風の説明（紹介記事などを要約したもの）。
+   * 未調査のボカロPは省略する
+   */
+  style?: string
+  /** style の出典 URL（style を書くときは必須） */
+  styleSource?: string
   relatedProducerIds: string[]
 }
 

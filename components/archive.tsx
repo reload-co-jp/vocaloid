@@ -204,6 +204,7 @@ export const ProducerCard: FC<{ producer: Producer }> = ({ producer }) => {
         <span className="card__meta">
           <span className="release__label">PRODUCER</span>
           {producer.activeFrom}〜
+          <span className="card__count">{songs.length}曲</span>
         </span>
         <span className="card__title">{producer.name}</span>
         <span className="card__sub">

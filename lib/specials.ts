@@ -46,3 +46,17 @@ export const getSpecialsBySong = async (
     return source.includes(`id="${songId}"`)
   })
 }
+
+/** ボカロPを取り上げている特集（relatedProducerIds、またはその楽曲を扱う特集） */
+export const getSpecialsByProducer = async (
+  producerId: string,
+  songIds: string[]
+): Promise<SpecialEntry[]> => {
+  const specials = await getSpecials()
+  return specials.filter((sp) => {
+    if (sp.relatedProducerIds?.includes(producerId)) return true
+    if (sp.relatedSongIds?.some((id) => songIds.includes(id))) return true
+    const source = fs.readFileSync(path.join(dir, `${sp.slug}.mdx`), "utf8")
+    return songIds.some((id) => source.includes(`id="${id}"`))
+  })
+}
