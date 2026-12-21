@@ -176,6 +176,24 @@ describe("producer genres", () => {
   })
 })
 
+describe("song description", () => {
+  it("rejects a non-https description source and duplicate genres", () => {
+    const s = {
+      ...dataset.songs[0],
+      genres: ["ポップ", "ポップ"],
+      descriptionSource: "http://example.com",
+    }
+    const errors = validateDataset({
+      ...dataset,
+      songs: [s, ...dataset.songs.slice(1)],
+    })
+    expect(errors).toContain(`song ${s.id}: genres が重複`)
+    expect(errors).toContain(
+      `song ${s.id}: descriptionSource が https:// で始まらない`
+    )
+  })
+})
+
 describe("producer style", () => {
   it("requires a source URL with a style description", () => {
     const p = {

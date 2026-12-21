@@ -65,10 +65,13 @@
   "voicebanks": ["初音ミク"],
   "genres": ["ポップ", "ロック"],
   "description": "楽曲の解説",
+  "descriptionSource": "https://example.com/article",
   "relatedSongIds": ["world-is-mine"],
   "featured": true
 }
 ```
+
+`genres` は1つ以上、重複なしで書きます。`description` を紹介記事などで調べて書いたときは、出典 URL を `descriptionSource` に添えてください（任意。楽曲解説に出典リンクが表示されます）。文章はそのまま引用せず、自分の言葉でまとめます。
 
 `quote` を書くと、楽曲解説に投稿者による動画説明文からの引用が出典リンク付きで表示されます（任意）。
 

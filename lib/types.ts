@@ -9,6 +9,8 @@ export type Song = {
   voicebanks: string[]
   genres: string[]
   description: string
+  /** description を紹介記事などで調べて書いたときの出典 URL */
+  descriptionSource?: string
   relatedSongIds: string[]
   featured?: boolean
   /** 下ネタ・性的な表現を含む楽曲。一覧や楽曲ページに注意表示を出し、おすすめには載せない */

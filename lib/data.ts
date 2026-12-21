@@ -236,6 +236,14 @@ export const validateDataset = (data: Dataset): string[] => {
     })
     if (!data.videos.some((v) => v.songId === s.id))
       errors.push(`song ${s.id}: 動画が1件もありません`)
+    if (s.genres.length === 0) errors.push(`song ${s.id}: genres が空`)
+    if (new Set(s.genres).size !== s.genres.length)
+      errors.push(`song ${s.id}: genres が重複`)
+    if (
+      s.descriptionSource !== undefined &&
+      !s.descriptionSource.startsWith("https://")
+    )
+      errors.push(`song ${s.id}: descriptionSource が https:// で始まらない`)
     if (s.explicit && s.featured)
       errors.push(`song ${s.id}: explicit の楽曲は featured にできません`)
     if (s.quote) {
