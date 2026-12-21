@@ -19,8 +19,8 @@ import {
 } from "@/components/archive"
 import { HeroCarousel, type HeroSlide } from "@/components/hero-carousel"
 import { jacketBackground } from "@/lib/colors"
-import { dataset, repo, yearOf } from "@/lib/data"
-import { formatDot } from "@/lib/format"
+import { dataset, repo } from "@/lib/data"
+import { formatDot, videoThumbnail, videoThumbnailSize } from "@/lib/format"
 import { getSpecials } from "@/lib/specials"
 
 export const metadata: Metadata = pageMetadata({
@@ -37,18 +37,23 @@ const Page = async () => {
     .slice(0, 3)
   const events = repo.getEvents()
 
-  const slides: HeroSlide[] = featured.map((song) => ({
-    id: song.id,
-    href: `/song/${song.id}/`,
-    title: song.title,
-    producer: repo
-      .getProducersByIds(song.producerIds)
-      .map((p) => p.name)
-      .join("・"),
-    voicebanks: song.voicebanks.join("・"),
-    date: formatDot(song.date),
-    year: yearOf(song.date),
-    background: jacketBackground(song.voicebanks),
+  const slides: HeroSlide[] = eras.map((era) => ({
+    year: era.year,
+    href: eraPath(era.year),
+    title: era.title,
+    summary: era.summary,
+    tiles: repo.getEraHighlightSongs(era.year).map((song) => {
+      const video = repo.getThumbnailVideo(song.id)
+      return {
+        id: song.id,
+        title: song.title,
+        background: jacketBackground(song.voicebanks),
+        thumbnail: video && {
+          src: videoThumbnail(video),
+          ...videoThumbnailSize(video),
+        },
+      }
+    }),
   }))
 
   return (

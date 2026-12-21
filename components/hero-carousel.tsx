@@ -2,27 +2,53 @@
 
 import Link from "next/link"
 import { FC, useCallback, useEffect, useState } from "react"
+import { ThumbnailImage } from "@/components/thumbnail-image"
+
+export type HeroTile = {
+  id: string
+  title: string
+  background: string
+  thumbnail?: { src: string; width: number; height: number }
+}
 
 export type HeroSlide = {
-  id: string
+  year: number
   href: string
   title: string
-  producer: string
-  voicebanks: string
-  date: string
-  year: number
-  background: string
+  summary: string
+  tiles: HeroTile[]
 }
 
 const INTERVAL = 6000
 
+/** 年代の代表曲のサムネイルを並べたコラージュ。読み込めないサムネイルは下のジャケット色が見える */
+const Collage: FC<{ tiles: HeroTile[]; load: boolean }> = ({ tiles, load }) => (
+  <div className="hero__collage" aria-hidden="true">
+    {tiles.map((tile) => (
+      <span
+        key={tile.id}
+        className="hero__tile"
+        style={{ background: tile.background }}
+      >
+        {load && tile.thumbnail && <ThumbnailImage {...tile.thumbnail} />}
+      </span>
+    ))}
+  </div>
+)
+
 export const HeroCarousel: FC<{ slides: HeroSlide[] }> = ({ slides }) => {
   const [index, setIndex] = useState(0)
   const [paused, setPaused] = useState(false)
+  // 表示したことのあるスライドと前後だけ画像を読み込む
+  const [seen, setSeen] = useState<Set<number>>(() => new Set([0]))
   const count = slides.length
 
   const go = useCallback(
-    (next: number) => setIndex(((next % count) + count) % count),
+    (next: number) => {
+      const i = ((next % count) + count) % count
+      setIndex(i)
+      setSeen((prev) => (prev.has(i) ? prev : new Set(prev).add(i)))
+    },
     [count]
   )
 
@@ -34,83 +60,94 @@ export const HeroCarousel: FC<{ slides: HeroSlide[] }> = ({ slides }) => {
   }, [index, paused, count, go])
 
   if (count === 0) return null
-  const at = (offset: number) => slides[(index + offset + count) % count]
+  const wrap = (i: number) => (i + count) % count
+  const near = (i: number) =>
+    seen.has(i) || i === wrap(index - 1) || i === wrap(index + 1)
 
   return (
     <section
       className="hero"
       aria-roledescription="carousel"
-      aria-label="おすすめ楽曲"
+      aria-label="年代別の代表曲"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       onFocus={() => setPaused(true)}
       onBlur={() => setPaused(false)}
     >
       <div className="hero__stage">
-        <div
-          className="hero__peek hero__peek--prev"
-          style={{ background: at(-1).background }}
-          aria-hidden="true"
-        />
+        {[-1, 1].map((offset) => {
+          const i = wrap(index + offset)
+          const tile = slides[i].tiles[0]
+          return (
+            <div
+              key={offset}
+              className={`hero__peek hero__peek--${offset < 0 ? "prev" : "next"}`}
+              aria-hidden="true"
+            >
+              {tile && (
+                <span
+                  className="hero__tile"
+                  style={{ background: tile.background }}
+                >
+                  {near(i) && tile.thumbnail && (
+                    <ThumbnailImage {...tile.thumbnail} />
+                  )}
+                </span>
+              )}
+            </div>
+          )
+        })}
         {slides.map((slide, i) => (
           <div
-            key={slide.id}
+            key={slide.year}
             className="hero__slide"
             role="group"
             aria-roledescription="slide"
             aria-label={`${i + 1} / ${count}`}
             aria-hidden={i !== index}
             data-active={i === index}
-            style={{ background: slide.background }}
           >
+            <Collage tiles={slide.tiles} load={near(i)} />
             <span className="hero__year" aria-hidden="true">
               {slide.year}
             </span>
-            <div className="hero__jacket" aria-hidden="true">
-              <span className="hero__jacket-title">{slide.title}</span>
-              <span className="hero__jacket-producer">{slide.producer}</span>
-            </div>
             <div className="hero__copy">
-              <p className="hero__eyebrow">
-                {slide.producer} feat. {slide.voicebanks}
+              <p className="hero__eyebrow">ERA {slide.year}</p>
+              <p className="hero__title">{slide.title}</p>
+              <p className="hero__summary">{slide.summary}</p>
+              <p className="hero__songs">
+                {slide.tiles.map((t) => `「${t.title}」`).join("")}
               </p>
-              <p className="hero__title">「{slide.title}」</p>
-              <p className="hero__date">{slide.date} Upload</p>
               <Link
                 className="hero__link"
                 href={slide.href}
                 tabIndex={i === index ? 0 : -1}
               >
-                楽曲ページで聴く
+                {slide.year}年のボカロを見る
               </Link>
             </div>
           </div>
         ))}
-        <div
-          className="hero__peek hero__peek--next"
-          style={{ background: at(1).background }}
-          aria-hidden="true"
-        />
         <button
           type="button"
           className="hero__arrow hero__arrow--prev"
           onClick={() => go(index - 1)}
-          aria-label="前のスライド"
+          aria-label="前の年"
         />
         <button
           type="button"
           className="hero__arrow hero__arrow--next"
           onClick={() => go(index + 1)}
-          aria-label="次のスライド"
+          aria-label="次の年"
         />
       </div>
       <div className="hero__bar">
         <ol className="hero__dots">
           {slides.map((slide, i) => (
-            <li key={slide.id}>
+            <li key={slide.year}>
               <button
                 type="button"
-                aria-label={`${slide.title}を表示`}
+                aria-label={`${slide.year}年を表示`}
                 aria-current={i === index}
                 onClick={() => go(i)}
               />
