@@ -126,6 +126,8 @@ node scripts/fetch-derivatives.mjs --resume # 中断後、未集計の楽曲だ�
 
 `relatedProducerIds` は片方に書けば双方向に表示されます。
 
+`genres`（作風・ジャンル）は紹介記事や百科事典などで調べたものを書き、出典 URL を `genresSource` に必ず添えてください。省略したボカロPは、ページ上で掲載曲のジャンルの集計を表示します。
+
 ### 出来事（`data/events.json`）・年代（`data/eras.json`）
 
 出来事は `songIds` / `producerIds` で楽曲・ボカロPと紐付けます。新しい年代を追加する場合は `eras.json` に年を追加すると、ERA ページ・年表・一覧に反映されます（その年の楽曲・出来事も追加してください）。

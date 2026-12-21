@@ -47,6 +47,13 @@ export type Producer = {
   name: string
   profile: string
   activeFrom: number
+  /**
+   * 作風・得意とするジャンル（ボカロP紹介記事・百科事典などで調べたもの）。
+   * 未調査のボカロPは省略し、画面では楽曲のジャンルの集計を表示する
+   */
+  genres?: string[]
+  /** genres の出典 URL（genres を書くときは必須） */
+  genresSource?: string
   relatedProducerIds: string[]
 }
 

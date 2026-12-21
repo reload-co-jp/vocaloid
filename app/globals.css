@@ -1516,3 +1516,8 @@ h2 small {
 .lead + .era-nav {
   margin-top: 1.25rem;
 }
+.producer-source {
+  display: inline-block;
+  font-size: 0.7rem;
+  margin-top: 0.25rem;
+}

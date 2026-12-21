@@ -278,6 +278,15 @@ export const validateDataset = (data: Dataset): string[] => {
       if (!producerIds.has(r))
         errors.push(`producer ${p.id}: 未知の関連P "${r}"`)
     })
+    if (p.genres !== undefined) {
+      if (p.genres.length === 0 || p.genres.some((g) => !g.trim()))
+        errors.push(`producer ${p.id}: genres が空`)
+      if (new Set(p.genres).size !== p.genres.length)
+        errors.push(`producer ${p.id}: genres が重複しています`)
+      if (!p.genresSource?.startsWith("https://"))
+        errors.push(`producer ${p.id}: genres の出典 URL がありません`)
+    } else if (p.genresSource !== undefined)
+      errors.push(`producer ${p.id}: genres がないのに genresSource がある`)
   })
 
   data.events.forEach((e) => {

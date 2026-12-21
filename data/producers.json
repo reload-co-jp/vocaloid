@@ -18,6 +18,8 @@
     "name": "OSTER project",
     "profile": "「恋スルVOC@LOID」などで知られる作曲家。ジャズやポップスを取り入れた軽快な楽曲で、初期のオリジナル曲シーンを支えた。",
     "activeFrom": 2007,
+    "genres": ["ポップ", "ジャズ", "ワルツ"],
+    "genresSource": "https://www.last.fm/zh/music/%EF%BC%AF%EF%BC%B3%EF%BC%B4%EF%BC%A5%EF%BC%B2%E3%80%80%EF%BD%90%EF%BD%92%EF%BD%8F%EF%BD%8A%EF%BD%85%EF%BD%83%EF%BD%94",
     "relatedProducerIds": ["malo", "yasuo-p"]
   },
   {
@@ -39,6 +41,8 @@
     "name": "ryo",
     "profile": "「メルト」「ワールドイズマイン」「ブラック★ロックシューター」などの作者。後にクリエイターユニット supercell を結成しメジャーデビュー。「メルト」はボカロオリジナル曲の流れを決定づけた一曲とされる。",
     "activeFrom": 2007,
+    "genres": ["ポップロック", "ピアノロック"],
+    "genresSource": "https://dic.pixiv.net/a/Ryo",
     "relatedProducerIds": ["livetune", "doriko"]
   },
   {
@@ -46,6 +50,8 @@
     "name": "doriko",
     "profile": "「歌に形はないけれど」「ロミオとシンデレラ」の作者。ピアノを軸にした叙情的なメロディで多くのファンを持つ。",
     "activeFrom": 2008,
+    "genres": ["バラード", "ロック", "エレクトロポップ"],
+    "genresSource": "https://otakumode.com/news/54fe8d443e95192667961dab/Hatsune-Miku-VocaloP-Special-Feature-doriko-Kiritan-P-Creator-of-%E2%80%9CRomeo-and-Cinderella%E2%80%9D",
     "relatedProducerIds": ["ryo"]
   },
   {
@@ -53,6 +59,8 @@
     "name": "mothy（悪ノP）",
     "profile": "「悪ノ娘」に始まる「悪ノ」シリーズの作者。楽曲同士が一つの物語世界を共有する構成で、のちに小説化もされた「物語音楽」の先駆的存在。",
     "activeFrom": 2008,
+    "genres": ["物語音楽"],
+    "genresSource": "https://dic.nicovideo.jp/t/a/%E6%82%AA%E3%83%8Ep",
     "relatedProducerIds": ["jin"]
   },
   {
@@ -60,6 +68,8 @@
     "name": "cosMo@暴走P",
     "profile": "「初音ミクの消失」の作者。人間には歌えないほどの超高速歌唱を前面に押し出し、ボーカロイドならではの表現を開拓した。",
     "activeFrom": 2007,
+    "genres": ["高速ボカロ", "物語音楽", "音ゲー"],
+    "genresSource": "https://dic.pixiv.net/a/cosMo",
     "relatedProducerIds": ["kurousa-p"]
   },
   {
@@ -67,6 +77,8 @@
     "name": "ラマーズP",
     "profile": "「ぽっぴっぽー」などで知られる。中毒性の高いユーモラスな楽曲で、ネタ曲・電波ソングの文脈を代表するクリエイター。",
     "activeFrom": 2008,
+    "genres": ["エレクトロポップ", "電波ソング"],
+    "genresSource": "https://dic.nicovideo.jp/a/%E3%83%A9%E3%83%9E%E3%83%BC%E3%82%BAp",
     "relatedProducerIds": ["samfree"]
   },
   {
@@ -81,6 +93,8 @@
     "name": "Samfree",
     "profile": "「ルカルカ★ナイトフィーバー」の作者。ダンスミュージック系の楽曲を数多く手がけ、踊ってみた文化とも結びついた。",
     "activeFrom": 2008,
+    "genres": ["ユーロビート", "テクノ", "EDM"],
+    "genresSource": "https://dic.pixiv.net/a/Samfree",
     "relatedProducerIds": ["agoaniki", "lamaze-p"]
   },
   {
@@ -88,6 +102,8 @@
     "name": "minato（流星P）",
     "profile": "「magnet」の作者（作詞はトゥライ）。初音ミクと巡音ルカのデュエットによる同曲は2009年を代表する楽曲の一つ。",
     "activeFrom": 2008,
+    "genres": ["バラード", "ポップス", "R&B"],
+    "genresSource": "https://dic.nicovideo.jp/t/a/%E6%B5%81%E6%98%9Fp",
     "relatedProducerIds": ["agoaniki"]
   },
   {
@@ -102,6 +118,8 @@
     "name": "Dixie Flatline",
     "profile": "「Just Be Friends」の作者。巡音ルカの落ち着いた声質を活かしたエレクトロポップで評価を得た。",
     "activeFrom": 2008,
+    "genres": ["R&B", "ヒップホップ", "エレクトロニカ", "バラード"],
+    "genresSource": "https://dic.pixiv.net/a/DixieFlatline",
     "relatedProducerIds": ["nori-p"]
   },
   {
@@ -109,6 +127,8 @@
     "name": "ハチ",
     "profile": "「結ンデ開イテ羅刹ト骸」「マトリョシカ」「パンダヒーロー」などの作者。自ら手がけるイラスト・PVを含めた独自の世界観で人気を博し、のちに米津玄師としてシンガーソングライター活動を展開。",
     "activeFrom": 2009,
+    "genres": ["ロック"],
+    "genresSource": "https://www.ticket.co.jp/entx/?p=1367",
     "relatedProducerIds": ["wowaka", "deco27"]
   },
   {
@@ -116,6 +136,8 @@
     "name": "DECO*27",
     "profile": "「二息歩行」の作者。キャッチーなメロディと心情を描く歌詞で2009年以降のシーンを牽引した。",
     "activeFrom": 2008,
+    "genres": ["ロック", "ギターロック"],
+    "genresSource": "https://www.tunecore.co.jp/artists/deco27.com?lang=en",
     "relatedProducerIds": ["hachi", "wowaka"]
   },
   {
@@ -123,6 +145,8 @@
     "name": "wowaka",
     "profile": "「裏表ラバーズ」「ローリンガール」の作者。高速で畳み掛けるロックサウンドは「高速ボカロック」の潮流を生み、後続の作り手に大きな影響を与えた。のちにバンド・ヒトリエを結成。",
     "activeFrom": 2009,
+    "genres": ["高速ロック", "ボカロ系ロック"],
+    "genresSource": "https://realsound.jp/2019/04/post-350651_2.html",
     "relatedProducerIds": ["hachi", "deco27"]
   },
   {
@@ -137,6 +161,8 @@
     "name": "Junky",
     "profile": "「メランコリック」の作者。鏡音リンの明るい声を活かしたポップな楽曲で人気を得た。",
     "activeFrom": 2009,
+    "genres": ["ロック", "ポップス", "ジャズ", "テクノ"],
+    "genresSource": "https://dic.nicovideo.jp/a/junky",
     "relatedProducerIds": ["neru"]
   },
   {
@@ -151,6 +177,8 @@
     "name": "ゆうゆ",
     "profile": "「桜の季節」「深海少女」などの作者。ギターを主体にしたドラマチックなロックサウンドで知られる。",
     "activeFrom": 2007,
+    "genres": ["ユーロビート", "ロック", "ダンスポップ"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-yuuyu-songs/2",
     "relatedProducerIds": ["nanou"]
   },
   {
@@ -158,6 +186,8 @@
     "name": "164",
     "profile": "「天ノ弱」の作者。GUMIを用いたギターロックで、2011年を代表するヒット曲を生んだ。",
     "activeFrom": 2009,
+    "genres": ["ギターロック", "ボカロック"],
+    "genresSource": "https://dic.pixiv.net/a/164",
     "relatedProducerIds": ["40mp"]
   },
   {
@@ -165,6 +195,8 @@
     "name": "40mP",
     "profile": "「からくりピエロ」の作者。切なさのあるポップなメロディで幅広い層に支持された。",
     "activeFrom": 2009,
+    "genres": ["J-POP", "バンドサウンド"],
+    "genresSource": "https://utaten.com/specialArticle/index/4568",
     "relatedProducerIds": ["164"]
   },
   {
@@ -172,6 +204,8 @@
     "name": "Neru",
     "profile": "「東京テディベア」の作者。鏡音リン・レンを用いた攻撃的なロックで、2010年代前半の鏡音曲を代表する作り手の一人。",
     "activeFrom": 2010,
+    "genres": ["ボカロック", "ギターロック"],
+    "genresSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/84592/3/",
     "relatedProducerIds": ["junky", "rerulili"]
   },
   {
@@ -179,6 +213,8 @@
     "name": "黒うさP",
     "profile": "「千本桜」の作者（WhiteFlame名義でも活動）。和風ロックの同曲はボカロの枠を超えて広く知られ、のちに舞台化・小説化もされた。",
     "activeFrom": 2008,
+    "genres": ["和風ロック", "ダーク"],
+    "genresSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/93714/3/",
     "relatedProducerIds": ["cosmo"]
   },
   {
@@ -186,6 +222,8 @@
     "name": "じん（自然の敵P）",
     "profile": "「カゲロウデイズ」の作者。楽曲群が一つの物語を構成する「カゲロウプロジェクト」を展開し、小説・漫画・アニメへとメディアを広げた。",
     "activeFrom": 2011,
+    "genres": ["ドラムンベース", "ロック", "物語音楽"],
+    "genresSource": "https://dic.nicovideo.jp/a/%E3%81%98%E3%82%93%28%E8%87%AA%E7%84%B6%E3%81%AE%E6%95%B5p%29",
     "relatedProducerIds": ["mothy", "kemu"]
   },
   {
@@ -193,6 +231,8 @@
     "name": "kemu",
     "profile": "「六兆年と一夜物語」の作者。2011年から GUMI や IA を用いた楽曲を発表し、物語性の強い高速ロックで支持を広げた。",
     "activeFrom": 2011,
+    "genres": ["高速ロック", "バンドサウンド", "物語音楽"],
+    "genresSource": "https://realsound.jp/2020/09/post-613822.html",
     "relatedProducerIds": ["jin"]
   },
   {
@@ -200,6 +240,8 @@
     "name": "みきとP",
     "profile": "「いーあるふぁんくらぶ」の作者。中華風のポップなサウンドと歌詞のユーモアで人気を得た。",
     "activeFrom": 2011,
+    "genres": ["バンドサウンド", "ロック"],
+    "genresSource": "https://dic.nicovideo.jp/a/%E3%81%BF%E3%81%8D%E3%81%A8p",
     "relatedProducerIds": ["rerulili"]
   },
   {
@@ -207,6 +249,8 @@
     "name": "れるりり",
     "profile": "「脳漿炸裂ガール」の作者。中毒性のある歌詞とテンポ感で、2012年後半を代表するヒット曲を生んだ。",
     "activeFrom": 2011,
+    "genres": ["ポップ", "ダンスロック", "ファンク"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-rerulili-songs/2",
     "relatedProducerIds": ["mikito-p", "neru"]
   },
   {
@@ -214,6 +258,8 @@
     "name": "livetune（kz）",
     "profile": "kz によるユニット。2007年から初音ミクを用いた楽曲を発表し、2012年には Google Chrome のCMに「Tell Your World」が起用された。",
     "activeFrom": 2007,
+    "genres": ["エレクトロハウス", "エレクトロポップ"],
+    "genresSource": "https://otakumode.com/otapedia/vocaloid/hatsune_miku/livetune",
     "relatedProducerIds": ["ryo"]
   },
   {
@@ -228,6 +274,8 @@
     "name": "baker",
     "profile": "「celluloid」の作者。2007年から初音ミクを用いたオリジナル曲を発表した黎明期のクリエイター。",
     "activeFrom": 2007,
+    "genres": ["ポップス", "インスト"],
+    "genresSource": "https://kai-you.net/article/38914",
     "relatedProducerIds": []
   },
   {
@@ -249,6 +297,8 @@
     "name": "halyosy",
     "profile": "「桜ノ雨」の作者。歌い手としても活動し、同曲は合唱曲として学校の卒業式でも歌われるようになった。",
     "activeFrom": 2008,
+    "genres": ["J-POP", "ロック"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-halyosy-songs/2",
     "relatedProducerIds": []
   },
   {
@@ -263,6 +313,8 @@
     "name": "シグナルP",
     "profile": "「サンドリヨン」の作編曲者。作詞の orange とともに、初音ミクと KAITO のデュエット曲を発表した。",
     "activeFrom": 2008,
+    "genres": ["エレクトロ", "TKサウンド"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-signal-p-songs/2",
     "relatedProducerIds": []
   },
   {
@@ -305,6 +357,8 @@
     "name": "hinayukki",
     "profile": "「番凩」の作者。MEIKO と KAITO のデュエット曲で知られる。",
     "activeFrom": 2008,
+    "genres": ["和風"],
+    "genresSource": "https://tvtropes.org/pmwiki/pmwiki.php/Music/Hinayukki",
     "relatedProducerIds": []
   },
   {
@@ -312,6 +366,8 @@
     "name": "ひとしずくP",
     "profile": "「soundless voice」の作者。鏡音リン・レンを中心とした物語性の強い楽曲で知られる。",
     "activeFrom": 2008,
+    "genres": ["物語音楽", "ロック", "ジャズ", "和風"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-hitoshizuku-yamasankakkei-songs/2",
     "relatedProducerIds": []
   },
   {
@@ -333,6 +389,8 @@
     "name": "sasakure.UK",
     "profile": "「ワンダーラスト」「ぼくらの16bit戦争」「＊ハロー、プラネット。」などの作者。電子音と独自の世界観で知られ、複数の楽曲が一つの世界観でつながっている。",
     "activeFrom": 2009,
+    "genres": ["ポップ", "ゲーム音楽", "物語音楽"],
+    "genresSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/83063/2",
     "relatedProducerIds": []
   },
   {
@@ -347,6 +405,8 @@
     "name": "ジミーサムP",
     "profile": "「from Y to Y」「No Logic」などの作者。繊細なバラードから軽快な曲まで幅広く手がけた。",
     "activeFrom": 2008,
+    "genres": ["アコースティック", "ジャズ"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-jimmythumb-songs",
     "relatedProducerIds": []
   },
   {
@@ -354,6 +414,8 @@
     "name": "natsuP",
     "profile": "「IMITATION BLACK」の作者。男性ボーカロイドによるヴィジュアル系バンド風の楽曲で知られる。",
     "activeFrom": 2009,
+    "genres": ["バラード", "ポップス", "ロック"],
+    "genresSource": "https://dic.pixiv.net/a/natsuP",
     "relatedProducerIds": []
   },
   {
@@ -361,6 +423,8 @@
     "name": "とくP",
     "profile": "「SPiCa」の作者。透明感のあるポップスで初音ミクの人気曲を生んだ。",
     "activeFrom": 2009,
+    "genres": ["ポップス"],
+    "genresSource": "https://dic.nicovideo.jp/a/%E3%81%A8%E3%81%8Fp",
     "relatedProducerIds": []
   },
   {
@@ -368,6 +432,8 @@
     "name": "オワタP（ガルナ）",
     "profile": "「トルコ行進曲 - オワタ＼(^o^)／」で知られ、「パラジクロロベンゼン」などの鏡音レン曲でも人気を集めた。",
     "activeFrom": 2008,
+    "genres": ["ネタ曲", "コミックソング"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-owata-p-songs",
     "relatedProducerIds": []
   },
   {
@@ -375,6 +441,8 @@
     "name": "のぼる↑",
     "profile": "「鎖の少女」の作者。テーマ性の強いロック曲で知られる。",
     "activeFrom": 2009,
+    "genres": ["ロック", "ポップ", "バラード"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-noboru-p-songs",
     "relatedProducerIds": []
   },
   {
@@ -382,6 +450,8 @@
     "name": "蝶々P（papiyon）",
     "profile": "「え？あぁ、そう。」「心拍数♯0822」などの作者。ポップな楽曲からバラードまで幅広く手がける。",
     "activeFrom": 2009,
+    "genres": ["ピアノロック", "バラード", "ポップ"],
+    "genresSource": "https://dic.nicovideo.jp/a/%E8%9D%B6%E3%80%85p",
     "relatedProducerIds": []
   },
   {
@@ -403,6 +473,8 @@
     "name": "ゆちゃP",
     "profile": "「Blackjack」「ポーカーフェイス」などトランプをテーマにした楽曲で知られる。",
     "activeFrom": 2009,
+    "genres": ["ロック"],
+    "genresSource": "https://dic.nicovideo.jp/a/%E3%82%86%E3%81%A1%E3%82%83p",
     "relatedProducerIds": []
   },
   {
@@ -410,6 +482,8 @@
     "name": "EasyPop",
     "profile": "「ハッピーシンセサイザ」の作者。明るくキャッチーなポップソングを多く手がける。",
     "activeFrom": 2009,
+    "genres": ["エレクトロポップ", "トランス", "ユーロビート"],
+    "genresSource": "https://dic.nicovideo.jp/a/easypop",
     "relatedProducerIds": []
   },
   {
@@ -417,6 +491,8 @@
     "name": "ピノキオP",
     "profile": "作詞・作曲に加え、動画のイラストも自ら手がけるボカロP。「からっぽのまにまに」などを発表した。",
     "activeFrom": 2009,
+    "genres": ["ポップ", "打ち込み", "社会風刺"],
+    "genresSource": "https://www.ragnet.co.jp/pinocchiop-songs/8",
     "relatedProducerIds": []
   },
   {
@@ -438,6 +514,8 @@
     "name": "トーマ",
     "profile": "「バビロン」「骸骨楽団とリリア」「エンヴィキャットウォーク」などの作者。作詞・作曲・イラストを一人で手がける。",
     "activeFrom": 2011,
+    "genres": ["ギターロック", "バンドサウンド"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-tohma-songs/2",
     "relatedProducerIds": []
   },
   {
@@ -459,6 +537,8 @@
     "name": "Mitchie M",
     "profile": "人間の歌手のように自然な初音ミクの歌唱表現で知られる。「FREELY TOMORROW」で一躍注目を集めた。",
     "activeFrom": 2011,
+    "genres": ["ポップス", "アイドルポップ"],
+    "genresSource": "https://dic.pixiv.net/a/MitchieM",
     "relatedProducerIds": []
   },
   {
@@ -466,6 +546,8 @@
     "name": "EZFG",
     "profile": "「サイバーサンダーサイダー」の作者。VY1 を用いたエレクトロ・ロック系の楽曲で知られる。",
     "activeFrom": 2011,
+    "genres": ["エレクトロ", "ゲームアレンジ"],
+    "genresSource": "https://dic.pixiv.net/a/EZFG",
     "relatedProducerIds": []
   },
   {
@@ -487,6 +569,8 @@
     "name": "うたたP",
     "profile": "「こちら、幸福安心委員会です。」の作者。エレクトロとロックを融合したサウンドで知られる。",
     "activeFrom": 2008,
+    "genres": ["トランス"],
+    "genresSource": "https://dic.nicovideo.jp/a/%E3%81%86%E3%81%9F%E3%81%9Fp",
     "relatedProducerIds": []
   },
   {
@@ -494,6 +578,8 @@
     "name": "niki",
     "profile": "「WAVE」の作者。Lily などを用いたロック・エレクトロ系の楽曲で知られる。",
     "activeFrom": 2011,
+    "genres": ["ラウドロック", "エモ", "ハウス"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-niki-songs",
     "relatedProducerIds": []
   },
   {
@@ -501,6 +587,8 @@
     "name": "HoneyWorks",
     "profile": "「告白予行練習」の作者。青春や恋愛を描いた楽曲で人気を集め、「告白実行委員会」シリーズを展開した。",
     "activeFrom": 2010,
+    "genres": ["J-POP", "恋愛ソング"],
+    "genresSource": "https://www.ragnet.co.jp/honeyworks-songs/12",
     "relatedProducerIds": []
   },
   {
@@ -508,6 +596,8 @@
     "name": "梅とら",
     "profile": "「威風堂々」の作者。複数のボーカロイドを起用したスタイリッシュな楽曲で知られる。",
     "activeFrom": 2011,
+    "genres": ["和風", "エレクトロポップ"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-umetora-songs",
     "relatedProducerIds": []
   },
   {
@@ -515,6 +605,8 @@
     "name": "koyori（電ポルP）",
     "profile": "「独りんぼエンヴィー」の作者。ロックとポップを軸にした楽曲で知られる。",
     "activeFrom": 2010,
+    "genres": ["ギターロック"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-koyori-songs/2",
     "relatedProducerIds": []
   },
   {
@@ -522,6 +614,8 @@
     "name": "ギガ（ギガP）",
     "profile": "「ギガンティックO.T.N」の作者。エレクトロ系のダンスミュージックで知られる。",
     "activeFrom": 2010,
+    "genres": ["EDM", "エレクトロ", "ダンスミュージック"],
+    "genresSource": "https://en.wikipedia.org/wiki/Giga_(musician)",
     "relatedProducerIds": []
   },
   {
@@ -571,6 +665,8 @@
     "name": "囚人P",
     "profile": "「囚人」「紙飛行機」の作者。鏡音リン・レンによる悲恋の物語を描き、のちに自ら小説化も手がけた。",
     "activeFrom": 2008,
+    "genres": ["物語音楽"],
+    "genresSource": "https://zh.moegirl.org.cn/%E5%9B%9A%E4%BA%BA%E7%B3%BB%E5%88%97",
     "relatedProducerIds": ["hitoshizuku-p"]
   },
   {
@@ -592,6 +688,8 @@
     "name": "keeno",
     "profile": "「glow」の作者。初音ミク・アペンドの Dark 音源を活かした静かなバラードで知られる。",
     "activeFrom": 2010,
+    "genres": ["ポストロック"],
+    "genresSource": "https://dic.nicovideo.jp/a/keeno",
     "relatedProducerIds": []
   },
   {
@@ -599,6 +697,8 @@
     "name": "daniwell",
     "profile": "「Nyanyanyanyanyanyanya!」の作者。同曲は海外で「Nyan Cat」の音楽として世界的に知られるようになった。",
     "activeFrom": 2007,
+    "genres": ["ポップ", "電波ソング"],
+    "genresSource": "https://dic.pixiv.net/a/daniwellP",
     "relatedProducerIds": []
   },
   {
@@ -613,6 +713,8 @@
     "name": "クワガタP",
     "profile": "「インタビュア」の作者。巡音ルカなどを用いたロック系の楽曲を発表している。",
     "activeFrom": 2009,
+    "genres": ["ロック"],
+    "genresSource": "https://dic.nicovideo.jp/t/a/%E3%82%AF%E3%83%AF%E3%82%AC%E3%82%BFp",
     "relatedProducerIds": []
   },
   {
@@ -641,6 +743,8 @@
     "name": "梨本うい（梨本P）",
     "profile": "「ペテン師が笑う頃に」の作者。作詞・作曲に加え、動画も自ら手がける。",
     "activeFrom": 2009,
+    "genres": ["ロック", "エモ", "ガレージロック"],
+    "genresSource": "https://www.radiostar.club/artist/%E6%A2%A8%E6%9C%AC%E3%81%86%E3%81%84",
     "relatedProducerIds": []
   },
   {
@@ -655,6 +759,8 @@
     "name": "KEI（ハヤシケイ）",
     "profile": "「ピエロ」「Hello, Worker」の作者。日常の感情に寄り添う楽曲で知られ、のちにアルバム「dialogue」でメジャーデビューした。",
     "activeFrom": 2008,
+    "genres": ["ポップロック", "ギターロック"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-kei-songs",
     "relatedProducerIds": []
   },
   {
@@ -676,6 +782,8 @@
     "name": "Nem",
     "profile": "「嗚呼、素晴らしきニャン生」の作者。GUMI を中心にポップな楽曲を発表している。",
     "activeFrom": 2009,
+    "genres": ["ポップス", "ジャズ", "和風ロック"],
+    "genresSource": "https://dic.nicovideo.jp/a/nem",
     "relatedProducerIds": []
   },
   {
@@ -683,6 +791,8 @@
     "name": "PolyphonicBranch",
     "profile": "「二次元ドリームフィーバー」の作者。電子音を活かした電波ソングやポップスで知られる。",
     "activeFrom": 2008,
+    "genres": ["ポップロック", "トランス", "メタル"],
+    "genresSource": "https://www.nautiljon.com/people/polyphonicbranch/cd.html",
     "relatedProducerIds": []
   },
   {
@@ -753,6 +863,8 @@
     "name": "八王子P",
     "profile": "「Sweet Devil」の作者。初音ミクを用いたエレクトロポップで知られる。",
     "activeFrom": 2009,
+    "genres": ["エレクトロハウス", "クラブミュージック", "ダンスミュージック"],
+    "genresSource": "https://realsound.jp/2019/08/post-407920_2.html",
     "relatedProducerIds": []
   },
   {
@@ -823,6 +935,8 @@
     "name": "きくお",
     "profile": "「僕をそんな目で見ないで」「天国へ行こう」などの作者。かわいらしさと狂気が同居する幻想的な楽曲で知られる。",
     "activeFrom": 2010,
+    "genres": ["電波ソング", "アンビエント", "ホラー"],
+    "genresSource": "https://dic.pixiv.net/a/きくお",
     "relatedProducerIds": []
   },
   {
@@ -837,6 +951,8 @@
     "name": "てにをは",
     "profile": "「番蝶」や「女学生探偵シリーズ」の作者。作詞・作曲に加えイラストも手がけ、作品は小説化もされた。",
     "activeFrom": 2010,
+    "genres": ["和風", "ロック", "ポップス", "物語音楽"],
+    "genresSource": "https://pedia.3rd-in.co.jp/wiki/%E3%81%A6%E3%81%AB%E3%82%92%E3%81%AF_%28%E9%9F%B3%E6%A5%BD%E5%AE%B6%29",
     "relatedProducerIds": []
   },
   {
@@ -844,6 +960,8 @@
     "name": "家の裏でマンボウが死んでるP",
     "profile": "タカハシヨウ（詞・曲）と竜宮ツカサ（イラスト）の2人組ユニット。「粘着系男子の１５年ネチネチ」などユーモラスで物語性のある楽曲で知られ、のちにメジャーデビューした。",
     "activeFrom": 2009,
+    "genres": ["ロック", "ネタ曲", "物語音楽"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-death-manbo-songs?disp=more",
     "relatedProducerIds": []
   },
   {
@@ -858,6 +976,8 @@
     "name": "まらしぃ",
     "profile": "ピアノ演奏動画で人気のピアニスト。「cat's dance」「アマツキツネ」など、ボーカロイドのオリジナル曲も発表している。",
     "activeFrom": 2008,
+    "genres": ["ピアノ"],
+    "genresSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/90662/3/",
     "relatedProducerIds": []
   },
   {
@@ -872,6 +992,8 @@
     "name": "和田たけあき（くらげP）",
     "profile": "「サヨナラチェーンソー」の作者。皮肉とユーモアのある歌詞のロック曲で知られる。",
     "activeFrom": 2010,
+    "genres": ["ロック"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-wada-takeaki-songs",
     "relatedProducerIds": []
   },
   {
@@ -879,6 +1001,8 @@
     "name": "buzzG",
     "profile": "「しわ」の作者。GUMI を用いたまっすぐなギターロックで知られる。",
     "activeFrom": 2009,
+    "genres": ["ロック", "バンドサウンド"],
+    "genresSource": "https://dic.pixiv.net/history/buzzG/8891612",
     "relatedProducerIds": []
   },
   {
@@ -886,6 +1010,8 @@
     "name": "150P",
     "profile": "「終焉ノ栞プロジェクト」の作曲者。作詞のスズムとともに、IA を用いた物語楽曲を展開した。",
     "activeFrom": 2009,
+    "genres": ["ポップ", "物語音楽"],
+    "genresSource": "https://dic.pixiv.net/a/150P",
     "relatedProducerIds": ["mafumafu"]
   },
   {
@@ -893,6 +1019,8 @@
     "name": "ATOLS",
     "profile": "「マカロン」の作者。初音ミクを用いたおしゃれなポップソングで知られる。",
     "activeFrom": 2010,
+    "genres": ["エレクトロニカ", "テクノ", "ハウス", "ダブステップ"],
+    "genresSource": "https://dic.pixiv.net/a/ATOLS",
     "relatedProducerIds": []
   },
   {
@@ -900,6 +1028,8 @@
     "name": "まふまふ",
     "profile": "歌い手としても活動し、IA を用いた「夕暮れ蝉日記」「仇返しシンドローム」などのオリジナル曲を発表した。",
     "activeFrom": 2011,
+    "genres": ["ロック", "ポップ"],
+    "genresSource": "https://utaten.com/karaoke/mafumafu-song/",
     "relatedProducerIds": []
   },
   {
@@ -942,6 +1072,8 @@
     "name": "n-buna（ナブナ）",
     "profile": "「ウミユリ海底譚」「夜明けと蛍」「メリュー」などの作者。夏や旅を思わせる文学的な歌詞と叙情的なギターロックで知られ、のちにバンド「ヨルシカ」を結成した。",
     "activeFrom": 2012,
+    "genres": ["ギターロック", "バラード"],
+    "genresSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/72081",
     "relatedProducerIds": ["orangestar"]
   },
   {
@@ -949,6 +1081,8 @@
     "name": "日向電工",
     "profile": "「ブリキノダンス」の作者。宗教や呪術を思わせるモチーフを用いた、独特のダンスロックで知られる。",
     "activeFrom": 2013,
+    "genres": ["ボカロック"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-hinata-denko-songs",
     "relatedProducerIds": []
   },
   {
@@ -956,6 +1090,8 @@
     "name": "MARETU",
     "profile": "「脳内革命ガール」「マインドブランド」「ダーリン」などの作者。歪んだ電子音と病的な世界観の歌詞で、多くのフォロワーを生んだ。",
     "activeFrom": 2013,
+    "genres": ["メタル", "チップチューン", "テクノポップ"],
+    "genresSource": "https://en.wikipedia.org/wiki/Maretu",
     "relatedProducerIds": ["rerulili", "kairiki-bear"]
   },
   {
@@ -1019,6 +1155,8 @@
     "name": "Orangestar（蜜柑星P）",
     "profile": "「アスノヨゾラ哨戒班」「DAYBREAK FRONTLINE」などの作者。IA を用いた、夏の情景と疾走感のあるロックで知られる。",
     "activeFrom": 2013,
+    "genres": ["ロック", "プログレッシブ・ハウス"],
+    "genresSource": "https://ja.wikid.org/Orangestar",
     "relatedProducerIds": ["n-buna"]
   },
   {
@@ -1040,6 +1178,8 @@
     "name": "とあ",
     "profile": "「ツギハギスタッカート」「アイシテ」などの作者。初音ミクを用いたキャッチーなエレクトロポップで知られる。",
     "activeFrom": 2014,
+    "genres": ["ポップス", "バラード", "ピアノポップ"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-toa-songs",
     "relatedProducerIds": []
   },
   {
@@ -1047,6 +1187,8 @@
     "name": "TOKOTOKO（西沢さんP）",
     "profile": "「夜もすがら君想ふ」の作者。和の情緒を取り入れた楽曲で知られる。",
     "activeFrom": 2014,
+    "genres": ["ギターロック"],
+    "genresSource": "https://utaten.com/specialArticle/index/4555",
     "relatedProducerIds": []
   },
   {
@@ -1068,6 +1210,8 @@
     "name": "ナナホシ管弦楽団",
     "profile": "岩見陸によるボカロP名義。「デリヘル呼んだら君が来た」の作者。",
     "activeFrom": 2014,
+    "genres": ["ロック"],
+    "genresSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/88928/3/",
     "relatedProducerIds": []
   },
   {
@@ -1089,6 +1233,8 @@
     "name": "かいりきベア",
     "profile": "「失敗作少女」「アルカリレットウセイ」などの作者。歪んだギターとたたみかけるようなロックで知られる。",
     "activeFrom": 2015,
+    "genres": ["ボカロック", "高速ロック"],
+    "genresSource": "https://utaten.com/specialArticle/index/5813",
     "relatedProducerIds": ["maretu"]
   },
   {
@@ -1096,6 +1242,8 @@
     "name": "ナユタン星人",
     "profile": "「エイリアンエイリアン」「ダンスロボットダンス」などの作者。宇宙をモチーフにしたテンポの速いポップなロックで知られる。",
     "activeFrom": 2015,
+    "genres": ["ポップ", "ダンスポップ"],
+    "genresSource": "https://zh.moegirl.org.cn/%E3%83%8A%E3%83%A6%E3%82%BF%E3%83%B3%E6%98%9F%E4%BA%BA",
     "relatedProducerIds": []
   },
   {
@@ -1124,6 +1272,8 @@
     "name": "GYARI（ココアシガレットP）",
     "profile": "「ボーカロイドたちがただ〇〇するだけ」シリーズの作者。単純なフレーズをボーカロイドたちにひたすら繰り返させる楽曲で知られる。",
     "activeFrom": 2015,
+    "genres": ["ジャズ", "ラテン", "ボサノバ"],
+    "genresSource": "https://dic.nicovideo.jp/a/gyari%28%E3%82%B3%E3%82%B3%E3%82%A2%E3%82%B7%E3%82%AC%E3%83%AC%E3%83%83%E3%83%88p%29",
     "relatedProducerIds": []
   },
   {
@@ -1166,6 +1316,8 @@
     "name": "YASUHIRO（康寛）",
     "profile": "「踊れオーケストラ」「厭世輪舞曲」などの作者。少女たちの物語を描く楽曲を「音絵本」として発表している。",
     "activeFrom": 2016,
+    "genres": ["エレクトロ", "ギターロック"],
+    "genresSource": "https://www.last.fm/music/YASUHIRO/%E3%83%AF%E3%83%B3%E3%82%B9%E3%82%A2%E3%83%9D%E3%83%B3%E3%82%A2%E3%83%89%E3%83%AA%E3%83%BC%E3%83%A0",
     "relatedProducerIds": []
   },
   {
@@ -1180,6 +1332,8 @@
     "name": "ユリイ・カノン",
     "profile": "「おどりゃんせ」「スーサイドパレヱド」などの作者。和の要素を取り入れたロックで知られる。",
     "activeFrom": 2016,
+    "genres": ["和風"],
+    "genresSource": "https://zh.moegirl.org.cn/YurryCanon",
     "relatedProducerIds": []
   },
   {
@@ -1187,6 +1341,8 @@
     "name": "ぬゆり",
     "profile": "「フラジール」「命ばっかり」などの作者。v flower や GUMI を用いたロックで知られる。",
     "activeFrom": 2016,
+    "genres": ["エレクトロ", "ロック", "ヒップホップ"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-lanndo-songs/2",
     "relatedProducerIds": ["balloon", "wada-takeaki"]
   },
   {
@@ -1194,6 +1350,8 @@
     "name": "カルロス袴田（サイゼP）",
     "profile": "「ちがう!!!」などの作者。初音ミクと音街ウナによるコミカルなロックンロールで知られる。",
     "activeFrom": 2016,
+    "genres": ["ロック", "電波ソング"],
+    "genresSource": "https://renote.net/reviews/4811",
     "relatedProducerIds": []
   },
   {
@@ -1222,6 +1380,8 @@
     "name": "Omoi",
     "profile": "「テオ」「ファイヴ」などの作者。曲・詞に加え映像も自ら手がける。",
     "activeFrom": 2017,
+    "genres": ["シンセロック", "ポップロック"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-omoi-songs",
     "relatedProducerIds": []
   },
   {
@@ -1236,6 +1396,8 @@
     "name": "R Sound Design",
     "profile": "「帝国少女」の作者。",
     "activeFrom": 2017,
+    "genres": ["エレクトロポップ", "ダンスロック"],
+    "genresSource": "https://www.ragnet.co.jp/fashionable-vocaloid-songs/10",
     "relatedProducerIds": []
   },
   {
@@ -1243,6 +1405,8 @@
     "name": "キノシタ",
     "profile": "「はやくそれになりたい！」「ポジティブ☆ダンスタイム」などの作者。音街ウナを用いた明るい楽曲で知られる。",
     "activeFrom": 2017,
+    "genres": ["ポップ", "ロック", "ダンスポップ"],
+    "genresSource": "https://dic.nicovideo.jp/a/%E3%82%AD%E3%83%8E%E3%82%B7%E3%82%BF?from=niconews",
     "relatedProducerIds": []
   },
   {
@@ -1264,6 +1428,8 @@
     "name": "夏代孝明",
     "profile": "歌い手・シンガーソングライター。初音ミクを用いた「ニア」を発表した。",
     "activeFrom": 2017,
+    "genres": ["ギターロック", "ポップス"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-natsushiro-takaaki-songs",
     "relatedProducerIds": []
   },
   {
@@ -1271,6 +1437,8 @@
     "name": "ねじ式",
     "profile": "「フリィダム ロリィタ」の作者。",
     "activeFrom": 2017,
+    "genres": ["ロック", "和風ロック", "ポップ"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-nejishiki-songs",
     "relatedProducerIds": []
   },
   {
@@ -1285,6 +1453,8 @@
     "name": "ツミキ",
     "profile": "初投稿曲「トウキョウダイバアフェイクショウ」で注目を集めた。",
     "activeFrom": 2017,
+    "genres": ["ロック", "バンドサウンド"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-tsumiki-songs",
     "relatedProducerIds": []
   },
   {
@@ -1299,6 +1469,8 @@
     "name": "一二三",
     "profile": "「花が落ちたので、」「猛独が襲う」の作者。",
     "activeFrom": 2017,
+    "genres": ["ボカロック", "和風ロック"],
+    "genresSource": "https://realsound.jp/2025/08/post-2135893.html",
     "relatedProducerIds": []
   },
   {
@@ -1320,6 +1492,8 @@
     "name": "MIMI",
     "profile": "ピアノを軸にした柔らかなサウンドで知られる。「マシュマリー」「ハナタバ」などの作者。",
     "activeFrom": 2018,
+    "genres": ["エレクトロポップ", "ピアノバラード"],
+    "genresSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/118850/2",
     "relatedProducerIds": []
   },
   {
@@ -1341,6 +1515,8 @@
     "name": "稲葉曇",
     "profile": "歌愛ユキを起用した透明感のある楽曲で知られる。「ロストアンブレラ」「ラグトレイン」などの作者。",
     "activeFrom": 2018,
+    "genres": ["アンニュイ", "ポップ"],
+    "genresSource": "https://renote.net/tags/29792",
     "relatedProducerIds": []
   },
   {
@@ -1348,6 +1524,8 @@
     "name": "すりぃ",
     "profile": "約1分の短い楽曲から活動を始め、鏡音レンを起用した中毒性の高いロックで人気を集めた。「テレキャスタービーボーイ」「エゴロック」などの作者。",
     "activeFrom": 2018,
+    "genres": ["ロック", "ジャズ", "バンドサウンド"],
+    "genresSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/110509/2",
     "relatedProducerIds": []
   },
   {
@@ -1355,6 +1533,8 @@
     "name": "Guiano",
     "profile": "「スーパーヒーロー」「死んでしまったのだろうか」などの作者。",
     "activeFrom": 2017,
+    "genres": ["EDM", "トロピカルハウス", "ピアノバラード", "アコースティック"],
+    "genresSource": "https://kai-you.net/word/Guiano",
     "relatedProducerIds": []
   },
   {
@@ -1376,6 +1556,8 @@
     "name": "DIVELA",
     "profile": "「METEOR」でマジカルミライ2018楽曲コンテストのグランプリを獲得した。「ぼかろころしあむ」などの作者。",
     "activeFrom": 2017,
+    "genres": ["ミクスチャーロック", "エレクトロロック"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-divela-songs",
     "relatedProducerIds": []
   },
   {
@@ -1383,6 +1565,8 @@
     "name": "煮ル果実",
     "profile": "v flower を中心に起用した独特の言葉選びの楽曲で知られる。「紗痲」「トラフィック・ジャム」などの作者。",
     "activeFrom": 2017,
+    "genres": ["ロック", "ミクスチャー"],
+    "genresSource": "https://realsound.jp/2024/03/post-1609501.html",
     "relatedProducerIds": []
   },
   {
@@ -1390,6 +1574,8 @@
     "name": "*Luna",
     "profile": "夏の情景を描いたギターロック「8.32」で注目を集めた。",
     "activeFrom": 2018,
+    "genres": ["ポップス", "エレクトロ", "ロック", "フューチャーベース"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-asterisk-luna-songs",
     "relatedProducerIds": []
   },
   {
@@ -1404,6 +1590,8 @@
     "name": "傘村トータ",
     "profile": "「生きること」をテーマにしたバラードで知られる。「贖罪」「あなたの夜が明けるまで」などの作者。",
     "activeFrom": 2017,
+    "genres": ["物語音楽", "合唱"],
+    "genresSource": "https://realsound.jp/2021/03/post-715059_2.html",
     "relatedProducerIds": []
   },
   {
@@ -1467,6 +1655,8 @@
     "name": "wotaku",
     "profile": "重厚なサウンドの「ジェヘナ」「マフィア」「シャンティ」などの作者。",
     "activeFrom": 2019,
+    "genres": ["エレクトロスウィング", "ベースハウス", "R&B"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-wotaku-songs",
     "relatedProducerIds": []
   },
   {
@@ -1481,6 +1671,8 @@
     "name": "r-906",
     "profile": "エレクトロを軸にした「パノプティコン」「三日月ステップ」「まにまに」などの作者。",
     "activeFrom": 2019,
+    "genres": ["ドラムンベース", "和風"],
+    "genresSource": "https://vocaloid.com/en/creator/creator_007",
     "relatedProducerIds": []
   },
   {
@@ -1488,6 +1680,8 @@
     "name": "柊キライ",
     "profile": "v flower を起用したダークでキャッチーな楽曲で知られる。「オートファジー」「ボッカデラベリタ」「ラブカ？」などの作者。",
     "activeFrom": 2019,
+    "genres": ["エレクトロ", "ロック", "ダブステップ"],
+    "genresSource": "https://realsound.jp/2020/11/post-650648.html",
     "relatedProducerIds": []
   },
   {
@@ -1502,6 +1696,8 @@
     "name": "john",
     "profile": "「春嵐」「ヒガン」などの作者。",
     "activeFrom": 2019,
+    "genres": ["J-POP", "ロック"],
+    "genresSource": "https://realsound.jp/2020/10/post-646770.html",
     "relatedProducerIds": []
   },
   {
@@ -1509,6 +1705,8 @@
     "name": "Chinozo",
     "profile": "v flower を起用した「グッバイ宣言」が大ヒットした。",
     "activeFrom": 2019,
+    "genres": ["ロック", "エレクトロ", "ポップ"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-chinozo-songs",
     "relatedProducerIds": []
   },
   {
@@ -1530,6 +1728,8 @@
     "name": "Kanaria",
     "profile": "GUMI を起用した「KING」が大ヒット。「エンヴィーベイビー」「QUEEN」など、短く中毒性の高い楽曲で知られる。",
     "activeFrom": 2019,
+    "genres": ["J-POP", "ダークポップ"],
+    "genresSource": "https://en.wikipedia.org/wiki/Kanaria_(musician)",
     "relatedProducerIds": []
   },
   {
@@ -1558,6 +1758,8 @@
     "name": "LonePi",
     "profile": "「ハイドレンジア」の作者。",
     "activeFrom": 2019,
+    "genres": ["ピアノロック"],
+    "genresSource": "https://www.ragnet.co.jp/cool-vocaloid-producer/6",
     "relatedProducerIds": []
   },
   {
@@ -1593,6 +1795,8 @@
     "name": "なきそ",
     "profile": "歌愛ユキを起用した「ド屑」の作者。",
     "activeFrom": 2021,
+    "genres": ["ダークポップ"],
+    "genresSource": "https://www.ragnet.co.jp/ranking-nakiso-songs",
     "relatedProducerIds": []
   },
   {
@@ -1677,6 +1881,8 @@
     "name": "サツキ",
     "profile": "「メズマライザー」「オブソミート」の作者。初音ミクと重音テトSVを組み合わせた楽曲で知られる。",
     "activeFrom": 2019,
+    "genres": ["エレクトロ", "EDM", "ダンスミュージック"],
+    "genresSource": "https://ddnavi.com/article/d1460810/a/",
     "relatedProducerIds": []
   },
   {
@@ -1740,6 +1946,8 @@
     "name": "香椎モイミ",
     "profile": "「キャットラビング」の作者。",
     "activeFrom": 2021,
+    "genres": ["ダークポップ", "EDM", "シティポップ", "ゴシック"],
+    "genresSource": "https://ticketjam.jp/magazine/music/youtuber-music/vocaloid/80745/3",
     "relatedProducerIds": []
   },
   {

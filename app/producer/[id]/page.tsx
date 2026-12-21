@@ -91,6 +91,7 @@ const Page = async ({ params }: Props) => {
             description: producer.profile,
             url: absoluteUrl(producerPath(producer.id)),
             jobTitle: "ボカロP",
+            ...(producer.genres ? { knowsAbout: producer.genres } : {}),
           },
           hasPart: itemListJsonLd(
             songs.map((s) => ({ name: s.title, path: songPath(s.id) }))
@@ -180,9 +181,31 @@ const Page = async ({ params }: Props) => {
               </dd>
             </>
           )}
+          {producer.genres && (
+            <>
+              <dt>作風・ジャンル</dt>
+              <dd>
+                <ul className="producer-counts">
+                  {producer.genres.map((g) => (
+                    <li key={g}>{g}</li>
+                  ))}
+                </ul>
+                {producer.genresSource && (
+                  <a
+                    className="producer-source"
+                    href={producer.genresSource}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    出典
+                  </a>
+                )}
+              </dd>
+            </>
+          )}
           {stats.genres.length > 0 && (
             <>
-              <dt>ジャンル</dt>
+              <dt>{producer.genres ? "掲載曲のジャンル" : "ジャンル"}</dt>
               <dd>
                 <ul className="producer-counts">
                   {stats.genres.slice(0, 8).map((g) => (

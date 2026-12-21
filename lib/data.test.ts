@@ -160,3 +160,18 @@ describe("producer helpers", () => {
     expect(list.map((o) => o.id)).not.toContain(p.id)
   })
 })
+
+describe("producer genres", () => {
+  it("requires a source URL with researched genres", () => {
+    const p = {
+      ...dataset.producers[0],
+      genres: ["ロック"],
+      genresSource: undefined,
+    }
+    const errors = validateDataset({
+      ...dataset,
+      producers: [p, ...dataset.producers.slice(1)],
+    })
+    expect(errors).toContain(`producer ${p.id}: genres の出典 URL がありません`)
+  })
+})
