@@ -41,6 +41,41 @@ export const createRepository = (data: Dataset) => {
     getFeaturedSongs: () => byDate(data.songs.filter((s) => s.featured)),
     getSongsByYear: (year: number) =>
       byDate(data.songs.filter((s) => yearOf(s.date) === year)),
+    /**
+     * その年の代表曲（トップのヒーロー用）。おすすめ・年表の出来事・他の楽曲からの関連付けの
+     * 多さで有名度を見積もり、explicit を除いて大きいサムネイルを持つ曲を優先する
+     */
+    getEraHighlightSongs: (year: number, limit = 6) => {
+      const eventSongIds = new Set(
+        data.events
+          .filter((e) => yearOf(e.date) === year)
+          .flatMap((e) => e.songIds)
+      )
+      const linked = new Map<string, number>()
+      data.songs.forEach((s) =>
+        s.relatedSongIds.forEach((id) =>
+          linked.set(id, (linked.get(id) ?? 0) + 1)
+        )
+      )
+      const hasLargeThumbnail = (id: string) =>
+        data.videos.some(
+          (v) =>
+            v.songId === id &&
+            ((v.platform === "youtube" && v.kind !== "alternate") ||
+              v.thumbnailUrl?.endsWith(".M"))
+        )
+      const score = (s: Song) =>
+        (s.featured ? 4 : 0) +
+        (eventSongIds.has(s.id) ? 3 : 0) +
+        (linked.get(s.id) ?? 0) +
+        (hasLargeThumbnail(s.id) ? 10 : 0)
+      return byDate(data.songs.filter((s) => yearOf(s.date) === year))
+        .filter((s) => !s.explicit)
+        .map((s) => ({ song: s, score: score(s) }))
+        .sort((a, b) => b.score - a.score)
+        .slice(0, limit)
+        .map((x) => x.song)
+    },
     getSongsByProducer: (producerId: string) =>
       byDate(data.songs.filter((s) => s.producerIds.includes(producerId))),
     getSongsByIds: (ids: string[]) => pick(songMap, ids),

@@ -62,6 +62,19 @@ describe("repository", () => {
     expect(platforms).toEqual(["niconico", "youtube"])
   })
 
+  it("picks well-known songs of the era for the hero collage", () => {
+    repo.getEras().forEach((era) => {
+      const songs = repo.getEraHighlightSongs(era.year)
+      expect(songs.length).toBeGreaterThan(0)
+      expect(songs.length).toBeLessThanOrEqual(6)
+      songs.forEach((s) => {
+        expect(s.date.startsWith(String(era.year))).toBe(true)
+        expect(s.explicit).toBeFalsy()
+      })
+    })
+    expect(repo.getEraHighlightSongs(2007).map((s) => s.id)).toContain("melt")
+  })
+
   it("returns explicit related songs first, without the song itself", () => {
     const related = repo.getRelatedSongs("melt").map((s) => s.id)
     expect(related.slice(0, 2)).toEqual(["world-is-mine", "koi-wa-sensou"])
