@@ -1138,7 +1138,12 @@ h2 small {
   aspect-ratio: 16 / 9;
   background: #000;
 }
-.pip,
+/* iframe はレイアウト側のホストで描画し、.video__frame の位置に重ねる */
+.pip--inline {
+  left: 0;
+  position: absolute;
+  top: 0;
+}
 .pip__frame {
   height: 100%;
 }
@@ -1148,7 +1153,7 @@ h2 small {
   height: 100%;
   width: 100%;
 }
-/* 再生中の動画が画面外に出たときの小窓表示 */
+/* 再生中の動画が画面外に出たとき・別ページへ移ったときの小窓表示 */
 .pip--floating {
   background: #000;
   bottom: calc(1rem + env(safe-area-inset-bottom));
