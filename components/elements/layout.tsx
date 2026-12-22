@@ -18,6 +18,7 @@ const navItems = [
   { href: "/song/", label: "SONG", ja: "楽曲" },
   { href: "/producer/", label: "PRODUCER", ja: "ボカロP" },
   { href: "/special/", label: "SPECIAL", ja: "特集" },
+  { href: "/playlist/", label: "PLAYLIST", ja: "リスト" },
   { href: "/search/", label: "SEARCH", ja: "検索" },
 ]
 

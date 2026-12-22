@@ -73,9 +73,17 @@ describe("RandomPlaylist", () => {
     expect(screen.getAllByRole("link")).toHaveLength(n)
   })
 
-  it("plays every song with playAll", () => {
+  it("plays every song in the given order with playAll", () => {
     render(<RandomPlaylist label="P" tracks={makeTracks(51)} playAll />)
-    play()
+    fireEvent.click(screen.getByRole("button", { name: "投稿順に再生" }))
+    expect(screen.getAllByRole("link").map((a) => a.textContent)).toEqual(
+      makeTracks(51).map((t) => t.title)
+    )
+  })
+
+  it("shuffles every song with playAll", () => {
+    render(<RandomPlaylist label="P" tracks={makeTracks(51)} playAll />)
+    fireEvent.click(screen.getByRole("button", { name: "シャッフルして再生" }))
     const titles = screen.getAllByRole("link").map((a) => a.textContent)
     expect(new Set(titles).size).toBe(51)
   })

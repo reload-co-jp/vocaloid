@@ -4,7 +4,7 @@ import { Breadcrumbs } from "@/components/archive"
 import { formatDate } from "@/lib/format"
 import { site } from "@/lib/site"
 
-const UPDATED_AT = "2026-12-15"
+const UPDATED_AT = "2026-12-22"
 
 export const metadata: Metadata = pageMetadata({
   title: "プライバシーポリシー",
@@ -107,6 +107,11 @@ const Page = () => (
           の公式埋め込み機能を利用して動画を掲載しています。埋め込まれた動画を表示・再生した場合、各サービスの提供事業者が
           Cookie
           等を通じて利用者の情報を収集することがあります。収集された情報の取り扱いについては、各サービスのプライバシーポリシーをご確認ください。
+        </p>
+
+        <h2>再生リストの保存について</h2>
+        <p>
+          「マイ再生リスト」に追加した曲の情報は、お使いのブラウザのローカルストレージに保存され、当サイトのサーバーには送信されません。再生リストのページで曲を削除するか、ブラウザのサイトデータを消去すると削除されます。
         </p>
 
         <h2>免責事項</h2>

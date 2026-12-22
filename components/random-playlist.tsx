@@ -1,28 +1,23 @@
 "use client"
 
 import Link from "next/link"
-import { FC, useState } from "react"
-import { PipVideoFrame, useIsPipActive } from "@/components/pip-video-frame"
-import {
-  pickRandom,
-  playlistEmbedUrl,
-  type PlaylistTrack,
-} from "@/lib/playlist"
+import { FC } from "react"
+import { AddToPlaylistButton } from "@/components/add-to-playlist-button"
+import { PipVideoFrame } from "@/components/pip-video-frame"
+import { pickRandom, type PlaylistTrack } from "@/lib/playlist"
+import { usePlayback } from "@/lib/use-playback"
 
 /** ランダムに選ぶときの曲数 */
 const RANDOM_COUNT = 10
 
-/** 最後に再生したプレイリスト。小窓で再生したままページに戻ったときの復元に使う */
-let lastPlayed: { label: string; playlist: PlaylistTrack[] } | null = null
-
-const embedUrl = (playlist: PlaylistTrack[]) =>
-  playlistEmbedUrl(playlist.map((t) => t.videoId))
+const isSameOrder = (a: PlaylistTrack[], b: PlaylistTrack[]) =>
+  a.length === b.length && a.every((t, i) => t.videoId === b[i].videoId)
 
 type Props = {
   /** 選曲の範囲の名前（「2012年」「ロック」「DECO*27」など） */
   label: string
   tracks: PlaylistTrack[]
-  /** true なら曲数を絞らず、全曲をシャッフルして再生する */
+  /** true なら曲数を絞らず全曲を再生する。tracks の順（投稿順）でも再生できる */
   playAll?: boolean
 }
 
@@ -38,20 +33,15 @@ export const RandomPlaylist: FC<Props> = ({
   playAll = false,
 }) => {
   const playsAll = playAll || tracks.length <= RANDOM_COUNT
-  const isPipActive = useIsPipActive()
-  const [playlist, setPlaylist] = useState<PlaylistTrack[] | null>(() =>
-    lastPlayed?.label === label && isPipActive(embedUrl(lastPlayed.playlist))
-      ? lastPlayed.playlist
-      : null
-  )
+  const { playback, play } = usePlayback(label)
+  const playlist = playback?.tracks
 
   const shuffle = () => {
     const picked = pickRandom(tracks, playsAll ? tracks.length : RANDOM_COUNT)
     // 曲が少ないと同じ並びになりやすく、押しても何も変わらないため1曲ずらす
-    if (playlist && embedUrl(picked) === embedUrl(playlist))
+    if (playlist && isSameOrder(picked, playlist))
       picked.push(...picked.splice(0, 1))
-    lastPlayed = { label, playlist: picked }
-    setPlaylist(picked)
+    play(picked)
   }
 
   const buttonLabel = playsAll
@@ -67,12 +57,16 @@ export const RandomPlaylist: FC<Props> = ({
   return (
     <div className="playlist">
       <div className="playlist__controls">
-        <button
-          type="button"
-          className="playlist__button"
-          onClick={shuffle}
-          disabled={playlist !== null && tracks.length === 1}
-        >
+        {playAll && tracks.length > 1 && (
+          <button
+            type="button"
+            className="playlist__button"
+            onClick={() => play(tracks)}
+          >
+            投稿順に再生
+          </button>
+        )}
+        <button type="button" className="playlist__button" onClick={shuffle}>
           {buttonLabel}
         </button>
         <span className="muted playlist__note">
@@ -80,18 +74,21 @@ export const RandomPlaylist: FC<Props> = ({
           {playsAll ? "をすべて再生" : "から選曲"}
         </span>
       </div>
-      {playlist && playlist.length > 0 && (
+      {playback && playback.tracks.length > 0 && (
         <div className="playlist__body">
           <PipVideoFrame
-            src={embedUrl(playlist)}
-            title={`${label}のランダムプレイリスト`}
+            src={playback.src}
+            title={`${label}の${playAll ? "全曲" : "ランダム"}プレイリスト`}
             autoplay
           />
           <ol className="playlist__tracks" aria-label="再生順">
-            {playlist.map((t) => (
+            {playback.tracks.map((t) => (
               <li key={t.songId}>
-                <Link href={`/song/${t.songId}/`}>{t.title}</Link>
-                <span className="muted"> / {t.producers}</span>
+                <span className="playlist__song">
+                  <Link href={`/song/${t.songId}/`}>{t.title}</Link>
+                  <span className="muted"> / {t.producers}</span>
+                </span>
+                <AddToPlaylistButton track={t} />
               </li>
             ))}
           </ol>

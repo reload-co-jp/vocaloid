@@ -134,29 +134,30 @@ export const createRepository = (data: Dataset) => {
       )
     },
 
-    /** songs のうちランダムプレイリストの候補になる曲（YouTube の公式動画がある曲。explicit は除く） */
+    /** 再生リストに入れる情報。YouTube の公式動画がない曲は undefined */
+    getPlaylistTrack: (song: Song): PlaylistTrack | undefined => {
+      const video = data.videos.find(
+        (v) =>
+          v.songId === song.id &&
+          v.platform === "youtube" &&
+          v.kind !== "alternate"
+      )
+      return (
+        video && {
+          songId: song.id,
+          title: song.title,
+          producers: pick(producerMap, song.producerIds)
+            .map((p) => p.name)
+            .join("・"),
+          videoId: video.videoId,
+        }
+      )
+    },
+    /** songs のうち自動で作るプレイリストの候補になる曲（YouTube の公式動画がある曲。explicit は除く） */
     getPlaylistTracks: (songs: Song[]): PlaylistTrack[] =>
       songs
         .filter((s) => !s.explicit)
-        .flatMap((s) => {
-          const video = data.videos.find(
-            (v) =>
-              v.songId === s.id &&
-              v.platform === "youtube" &&
-              v.kind !== "alternate"
-          )
-          if (!video) return []
-          return [
-            {
-              songId: s.id,
-              title: s.title,
-              producers: pick(producerMap, s.producerIds)
-                .map((p) => p.name)
-                .join("・"),
-              videoId: video.videoId,
-            },
-          ]
-        }),
+        .flatMap((s) => repo.getPlaylistTrack(s) ?? []),
 
     getProducers: () =>
       [...data.producers].sort(

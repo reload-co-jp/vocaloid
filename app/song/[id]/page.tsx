@@ -1,3 +1,4 @@
+import { AddToPlaylistButton } from "@/components/add-to-playlist-button"
 import { JsonLd } from "@/components/json-ld"
 import { InArticleAd } from "@/components/in-article-ad"
 import { SongCovers } from "@/components/covers"
@@ -64,6 +65,7 @@ const Page = async ({ params }: Props) => {
   const events = repo.getEventsBySong(song.id)
   const games = repo.getGamesBySong(song.id)
   const covers = getCovers(song.id)
+  const track = repo.getPlaylistTrack(song)
 
   const producers = repo.getProducersByIds(song.producerIds)
   const era = repo.getEra(year)
@@ -190,6 +192,12 @@ const Page = async ({ params }: Props) => {
               </ul>
             </dd>
           </dl>
+          {track && (
+            <p className="song-layout__playlist">
+              <AddToPlaylistButton track={track} variant="text" />
+              <Link href="/playlist/">再生リストを見る →</Link>
+            </p>
+          )}
           <p>{song.description}</p>
           <p className="song-layout__jump">
             <a href="#about">楽曲解説を読む ↓</a>

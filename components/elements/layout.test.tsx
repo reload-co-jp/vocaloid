@@ -20,6 +20,7 @@ describe("Nav", () => {
       "SONG",
       "PRODUCER",
       "SPECIAL",
+      "PLAYLIST",
       "SEARCH",
     ]) {
       expect(screen.getByRole("link", { name: label })).toBeInTheDocument()
