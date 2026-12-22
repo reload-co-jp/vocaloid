@@ -13198,5 +13198,3988 @@
       "text": "誰だこんな親クラス作ったのは",
       "videoId": "sm43083649"
     }
+  },
+  {
+    "id": "nostalogic",
+    "title": "Nostalogic",
+    "producerIds": ["yuukiss"],
+    "date": "2010-03-01",
+    "voicebanks": ["MEIKO"],
+    "genres": ["エレクトロ"],
+    "description": "yuukissによるMEIKOの楽曲。2008年にショート版が公開され、2010年に実写の踊りを交えたフル版が完成した。2014年には MEIKO の10周年に合わせた「MEIKO-SAN mix」も投稿されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "sweet-magic",
+    "title": "スイートマジック",
+    "producerIds": ["junky"],
+    "date": "2011-04-02",
+    "voicebanks": ["初音ミク", "鏡音リン", "鏡音レン", "MEIKO", "KAITO"],
+    "genres": ["ポップ"],
+    "description": "Junkyによる初音ミク・鏡音リン・鏡音レン・MEIKO・KAITOの楽曲。「プロジェクトセカイ」収録に合わせて新しい歌唱とアニメーションによる動画が公開された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "next-nest",
+    "title": "ネクストネスト",
+    "producerIds": ["satsuki-ga-tenkomori"],
+    "date": "2014-06-28",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "さつき が てんこもりによる初音ミクの楽曲。初音ミク「マジカルミライ 2014」のテーマソング。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "forward-rsd",
+    "title": "Forward",
+    "producerIds": ["r-sound-design"],
+    "date": "2020-12-11",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "R&B"],
+    "description": "R Sound Designによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「Vivid BAD SQUAD」への書き下ろし楽曲。ボカコレ2020冬に参加した。イラストはBerryVerrineが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "idol-shineitai",
+    "title": "アイドル新鋭隊",
+    "producerIds": ["mitchie-m"],
+    "date": "2020-09-09",
+    "voicebanks": ["初音ミク", "鏡音リン", "巡音ルカ", "MEIKO"],
+    "genres": ["ポップ"],
+    "description": "Mitchie Mによる初音ミク・鏡音リン・巡音ルカ・MEIKOの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。懐かしい雰囲気の「新鋭隊コール」が入るアイドルソング。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "keitai-renwa",
+    "title": "携帯恋話",
+    "producerIds": ["mafumafu"],
+    "date": "2020-10-15",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "まふまふによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「25時、ナイトコードで。」への書き下ろし楽曲。イラストは森倉円が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "breath-your-breath",
+    "title": "ブレス・ユア・ブレス",
+    "producerIds": ["wada-takeaki"],
+    "date": "2019-05-31",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "和田たけあきによる初音ミクの楽曲。初音ミク「マジカルミライ 2019」のテーマソング。イラストはチェリ子が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "wah-wah-world",
+    "title": "ワーワーワールド",
+    "producerIds": ["giga", "mitchie-m"],
+    "date": "2020-08-05",
+    "voicebanks": ["初音ミク", "鏡音リン"],
+    "genres": ["ポップ", "エレクトロ"],
+    "description": "ギガとMitchie Mによる初音ミク・鏡音リンの楽曲。「プロジェクトセカイ」のリリースに向けて書き下ろされたテーマソング。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "alive-ichinose-rupo",
+    "title": "alive",
+    "producerIds": ["ichinose-rupo"],
+    "date": "2020-09-30",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ロック"],
+    "description": "市瀬るぽによる鏡音リンの楽曲。「プロジェクトセカイ」の第1回楽曲コンテストの採用曲で、サービス開始時からゲームに収録されている。イラストはおむたつが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "on-the-rocks",
+    "title": "on the rocks",
+    "producerIds": ["oster-project"],
+    "date": "2014-07-08",
+    "voicebanks": ["MEIKO", "KAITO"],
+    "genres": ["ジャズ"],
+    "description": "OSTER projectによるMEIKO・KAITOの楽曲。「プロジェクトセカイ」にも収録されている。イラストはぶーたが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "aoku-kakero",
+    "title": "青く駆けろ！",
+    "producerIds": ["marasy"],
+    "date": "2020-08-13",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "まらしぃによる初音ミクの楽曲。「プロジェクトセカイ」にも収録されている。イラストは長谷梨加が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "more-jump-more",
+    "title": "モア！ジャンプ！モア！",
+    "producerIds": ["nayutan"],
+    "date": "2023-07-31",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "ナユタン星人による初音ミクの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "rad-dogs",
+    "title": "RAD DOGS",
+    "producerIds": ["hachioji-p"],
+    "date": "2022-08-10",
+    "voicebanks": ["初音ミク", "鏡音リン", "鏡音レン"],
+    "genres": ["エレクトロ"],
+    "description": "八王子Pによる初音ミク・鏡音リン・鏡音レンの楽曲。「プロジェクトセカイ」のユニット「Vivid BAD SQUAD」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "nijiiro-stories",
+    "title": "ニジイロストーリーズ",
+    "producerIds": ["oster-project"],
+    "date": "2020-12-20",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "OSTER projectによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「ワンダーランズ×ショウタイム」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "once-upon-a-dream",
+    "title": "ワンスアポンアドリーム",
+    "producerIds": ["yasuhiro"],
+    "date": "2021-03-08",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ポップ"],
+    "description": "YASUHIROによる鏡音リンの楽曲。「プロジェクトセカイ」のユニット「ワンダーランズ×ショウタイム」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "tenshi-no-clover",
+    "title": "天使のクローバー",
+    "producerIds": ["divela"],
+    "date": "2021-03-30",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ポップ"],
+    "description": "DIVELAによる鏡音リンの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。イラストはしろくろが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "dreamin-chuchu",
+    "title": "どりーみんチュチュ",
+    "producerIds": ["emon"],
+    "date": "2014-02-28",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "emonによる巡音ルカの楽曲。『初音ミク Project DIVA MEGA39’s』の本編にも新規収録曲として加わった。イラストはモゲラッタが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "brand-new-day-iruka",
+    "title": "Brand New Day",
+    "producerIds": ["iruka-ice"],
+    "date": "2020-11-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "いるかアイスによる初音ミクの楽曲。BPM185 のハッピーハードコアで、第1回「プロセカNEXT」に採用された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "from-tokyo",
+    "title": "フロムトーキョー",
+    "producerIds": ["natsushiro-takaaki"],
+    "date": "2021-07-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "夏代孝明による初音ミクの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hatsune-miku-no-gekishou",
+    "title": "初音ミクの激唱",
+    "producerIds": ["cosmo"],
+    "date": "2010-07-09",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "高速曲"],
+    "description": "cosMo@暴走Pによる初音ミクの楽曲。「初音ミクの消失」から2年を経て「最高速・最高圧縮の喜びの歌」として発表された。『初音ミク -Project DIVA- 2nd』以来、音楽ゲームの難関曲として知られる。",
+    "relatedSongIds": ["shoushitsu"]
+  },
+  {
+    "id": "ichi-164",
+    "title": "「１」",
+    "producerIds": ["164"],
+    "date": "2021-04-30",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["ロック"],
+    "description": "164による巡音ルカの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "ice-drop",
+    "title": "アイスドロップ",
+    "producerIds": ["aqu3ra"],
+    "date": "2021-08-18",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "Aqu3raによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "saisei-picon",
+    "title": "再生",
+    "producerIds": ["picon"],
+    "date": "2021-09-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "バラード"],
+    "description": "ピコンによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「25時、ナイトコードで。」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kanade-tomosu-sora",
+    "title": "カナデトモスソラ",
+    "producerIds": ["nekobolo"],
+    "date": "2022-02-10",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "ササノマリイによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「25時、ナイトコードで。」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "tokio-funka",
+    "title": "トキヲ・ファンカ",
+    "producerIds": ["takamatt"],
+    "date": "2013-05-27",
+    "voicebanks": ["GUMI"],
+    "genres": ["ポップ"],
+    "description": "takamattによるGUMIの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "utakata-mirai",
+    "title": "泡沫未来",
+    "producerIds": ["negi-shower-p"],
+    "date": "2021-02-26",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "エレクトロ"],
+    "description": "加賀（ネギシャワーP）による初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "miku-anamanaguchi",
+    "title": "Miku",
+    "producerIds": ["anamanaguchi"],
+    "date": "2017-03-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "Anamanaguchiによる初音ミクの楽曲。「初音ミク」本人が自己紹介する英語詞の楽曲で、アメリカのバンド Anamanaguchi が制作した。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "stage-of-sekai",
+    "title": "STAGE OF SEKAI",
+    "producerIds": ["harihara-tsubasa"],
+    "date": "2021-12-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "針原翼による初音ミクの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。イラストは安夏が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "showtime-ruler",
+    "title": "ショウタイム・ルーラー",
+    "producerIds": ["karasuya-sabou"],
+    "date": "2021-10-29",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ジャズ", "ロック"],
+    "description": "烏屋茶房による鏡音リンの楽曲。「プロジェクトセカイ」のユニット「ワンダーランズ×ショウタイム」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "soudatta",
+    "title": "そうだった！！",
+    "producerIds": ["takenoko-shounen"],
+    "date": "2021-04-24",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "タケノコ少年による初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。ボカコレ2021春に参加した。イラストはぬくぬくにぎりめしが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "glory-steady-go",
+    "title": "Glory Steady Go!",
+    "producerIds": ["kinoshita"],
+    "date": "2021-08-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "キノシタによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「ワンダーランズ×ショウタイム」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "ryuusei-no-pulse",
+    "title": "流星のパルス",
+    "producerIds": ["luna"],
+    "date": "2021-09-20",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["ロック"],
+    "description": "*Lunaによる鏡音レンの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "mirai-yuukisan",
+    "title": "ミライ",
+    "producerIds": ["yuukisan"],
+    "date": "2021-12-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "有機酸による初音ミクの楽曲。「プロジェクトセカイ」のユニット「Vivid BAD SQUAD」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "flyer-chinozo",
+    "title": "Flyer!",
+    "producerIds": ["chinozo"],
+    "date": "2022-02-16",
+    "voicebanks": ["v flower"],
+    "genres": ["ロック", "ポップ"],
+    "description": "Chinozoによるv flowerの楽曲。「プロジェクトセカイ」のユニット「Vivid BAD SQUAD」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "sick-of-house",
+    "title": "しっくおぶはうす！",
+    "producerIds": ["ozone"],
+    "date": "2021-07-18",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["ポップ"],
+    "description": "オゾンによる鏡音リン・鏡音レンの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hatsune-tenchi-kaibyaku-shinwa",
+    "title": "初音天地開闢神話",
+    "producerIds": ["cosmo"],
+    "date": "2021-08-20",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "高速曲"],
+    "description": "cosMo@暴走Pによる初音ミクの楽曲。初音ミク「マジカルミライ 2021」のテーマソング。イラストは乃希が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "sarihitotachi-no-waltz",
+    "title": "去り人達のワルツ",
+    "producerIds": ["mothy"],
+    "date": "2022-02-28",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["物語音楽"],
+    "description": "mothyによる鏡音リンの楽曲。「プロジェクトセカイ」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "worldwide-wonder",
+    "title": "ワールドワイドワンダー",
+    "producerIds": ["tokotoko"],
+    "date": "2021-12-18",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "TOKOTOKOによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。イラストはさいねが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "pa3-sensation",
+    "title": "PaⅢ.SENSATION",
+    "producerIds": ["yunosuke"],
+    "date": "2016-09-15",
+    "voicebanks": ["初音ミク", "鏡音リン", "GUMI"],
+    "genres": ["エレクトロ"],
+    "description": "雄之助による初音ミク・鏡音リン・GUMIの楽曲。題名は「パッショネート スリー ドット センセーション」と読む。作詞は牛肉、調声は攻が担当。イラストはヘレミアが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "order-made",
+    "title": "オーダーメイド",
+    "producerIds": ["kasamura-tota"],
+    "date": "2022-04-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "傘村トータによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。イラストは半額酸素が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "tricolage",
+    "title": "トリコロージュ",
+    "producerIds": ["niru-kajitsu"],
+    "date": "2022-02-26",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "煮ル果実による初音ミクの楽曲。「プロジェクトセカイ」のユニット「25時、ナイトコードで。」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kimiiro-marine-snow",
+    "title": "君色マリンスノウ",
+    "producerIds": ["carlos-hakamada"],
+    "date": "2021-12-28",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "カルロス袴田による初音ミクの楽曲。北海道のイベント「SNOW MIKU 2022」のテーマソング。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "metamo-ribbon",
+    "title": "メタモリボン",
+    "producerIds": ["emon"],
+    "date": "2022-03-19",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "emonによる鏡音リンの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。イラストは北極まぐが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "if-yurii",
+    "title": "イフ",
+    "producerIds": ["yurii-kanon"],
+    "date": "2022-05-08",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "ユリイ・カノンによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。イラストはあわしまが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hoshizora-no-melody",
+    "title": "星空のメロディー",
+    "producerIds": ["polyphonicbranch"],
+    "date": "2022-06-28",
+    "voicebanks": ["初音ミク", "鏡音リン", "鏡音レン", "MEIKO", "KAITO"],
+    "genres": ["ポップ"],
+    "description": "ぽりふぉによる初音ミク・鏡音リン・鏡音レン・MEIKO・KAITOの楽曲。「プロジェクトセカイ」のユニット「ワンダーランズ×ショウタイム」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "judas-sukoyaka",
+    "title": "ジウダス",
+    "producerIds": ["sukoyaka-daiseidou"],
+    "date": "2021-11-27",
+    "voicebanks": ["KAITO"],
+    "genres": ["ロック"],
+    "description": "すこやか大聖堂によるKAITOの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "machi-jon",
+    "title": "街",
+    "producerIds": ["jon-yakitory"],
+    "date": "2022-08-12",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "jon-YAKITORYによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「Vivid BAD SQUAD」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "piano-forte-scandal",
+    "title": "ピアノ×フォルテ×スキャンダル",
+    "producerIds": ["oster-project"],
+    "date": "2008-12-20",
+    "voicebanks": ["MEIKO"],
+    "genres": ["ジャズ"],
+    "description": "OSTER projectによるMEIKOの楽曲。ピアノを軸にしたジャズ調の MEIKO の代表曲のひとつ。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "eighty-eight-stars",
+    "title": "88☆彡",
+    "producerIds": ["marasy", "kemu"],
+    "date": "2022-04-21",
+    "voicebanks": ["初音ミク", "KAITO"],
+    "genres": ["ポップ"],
+    "description": "まらしぃとkemuによる初音ミク・KAITOの楽曲。「プロジェクトセカイ」のユニット「ワンダーランズ×ショウタイム」への書き下ろし楽曲。まらしぃと堀江晶太（kemu）の共作で、題名は「88☆彡」と書く。イラストはののこが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "oneself-twinfield",
+    "title": "ONESELF",
+    "producerIds": ["twinfield"],
+    "date": "2022-01-31",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "Twinfieldによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "goodbye-circus-p",
+    "title": "Goodbye",
+    "producerIds": ["circus-p"],
+    "date": "2014-10-15",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "CircusPによる初音ミクの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "cosmo-spice",
+    "title": "コスモスパイス",
+    "producerIds": ["pinocchio-p"],
+    "date": "2022-01-26",
+    "voicebanks": ["初音ミク", "鏡音リン", "鏡音レン"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "ピノキオピーによる初音ミク・鏡音リン・鏡音レンの楽曲。「カップヌードル×プロジェクトセカイ」コラボレーションのために書き下ろされた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "tokugawa-cup-noodle-kinshirei",
+    "title": "徳川カップヌードル禁止令",
+    "producerIds": ["mitchie-m"],
+    "date": "2022-02-16",
+    "voicebanks": ["鏡音レン", "KAITO"],
+    "genres": ["和風", "ネタ曲"],
+    "description": "Mitchie Mによる鏡音レン・KAITOの楽曲。「カップヌードル×プロジェクトセカイ」コラボレーションのために書き下ろされた。カップヌードルが禁じられた江戸を思わせる題名の和風のネタ曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "journey-deco",
+    "title": "Journey",
+    "producerIds": ["deco27"],
+    "date": "2022-09-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "DECO*27による初音ミクの楽曲。「プロジェクトセカイ」の2周年アニバーサリーソング。イラストはおむたつが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "voices-yuyoyuppe",
+    "title": "Voices",
+    "producerIds": ["yuyoyuppe"],
+    "date": "2022-09-07",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["ロック"],
+    "description": "ゆよゆっぺによる巡音ルカの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。イラストはPANが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "awake-now",
+    "title": "Awake Now",
+    "producerIds": ["yunosuke"],
+    "date": "2022-05-31",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "雄之助による初音ミクの楽曲。「プロジェクトセカイ」のユニット「Vivid BAD SQUAD」への書き下ろし楽曲。イラストはsowitiが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "copycat-circus-p",
+    "title": "Copycat",
+    "producerIds": ["circus-p"],
+    "date": "2016-05-18",
+    "voicebanks": ["GUMI"],
+    "genres": ["エレクトロ"],
+    "description": "CircusPによるGUMIの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "fraulein-bibliotheca",
+    "title": "フロイライン＝ビブリォチカ",
+    "producerIds": ["nyanyannya"],
+    "date": "2015-03-11",
+    "voicebanks": ["MEIKO"],
+    "genres": ["物語音楽"],
+    "description": "nyanyannyaによるMEIKOの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "dream-place",
+    "title": "DREAM PLACE",
+    "producerIds": ["easypop"],
+    "date": "2022-10-20",
+    "voicebanks": ["初音ミク", "鏡音リン", "巡音ルカ"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "EasyPopによる初音ミク・鏡音リン・巡音ルカの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "mikansei-sanka",
+    "title": "未完成讃歌",
+    "producerIds": ["shaito"],
+    "date": "2022-03-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "しゃいとによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "the-wall",
+    "title": "the WALL",
+    "producerIds": ["buzzg"],
+    "date": "2024-04-12",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "buzzGによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "highlight-kira",
+    "title": "Highlight",
+    "producerIds": ["kira"],
+    "date": "2020-12-11",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "KIRAによる初音ミクの楽曲。「HATSUNE MIKU EXPO 2021 Online」に合わせて公開された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "parasol-cider",
+    "title": "パラソルサイダー",
+    "producerIds": ["nanahoshi"],
+    "date": "2022-08-18",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "ナナホシ管弦楽団による初音ミクの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "change-me",
+    "title": "Change me",
+    "producerIds": ["shu-t"],
+    "date": "2009-11-05",
+    "voicebanks": ["MEIKO"],
+    "genres": ["ロック"],
+    "description": "shu-tによるMEIKOの楽曲。2009年の MEIKO の誕生日に合わせて投稿され、『初音ミク -Project DIVA- 2nd』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "yy-23exe",
+    "title": "YY",
+    "producerIds": ["23exe"],
+    "date": "2019-10-09",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "23.exeによる初音ミクの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kashika",
+    "title": "仮死化",
+    "producerIds": ["ryouryou"],
+    "date": "2022-12-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "遼遼による初音ミクの楽曲。「プロジェクトセカイ」のユニット「Vivid BAD SQUAD」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "lonely-universe",
+    "title": "ロンリーユニバース",
+    "producerIds": ["aqu3ra"],
+    "date": "2019-04-06",
+    "voicebanks": ["初音ミク", "v flower"],
+    "genres": ["エレクトロ"],
+    "description": "Aqu3raによる初音ミク・v flowerの楽曲。「プロジェクトセカイ」にも収録されている。イラストはY_Yが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "deichuu-ni-saku",
+    "title": "泥中に咲く",
+    "producerIds": ["harihara-tsubasa"],
+    "date": "2018-12-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "バラード"],
+    "description": "針原翼による初音ミクの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "attakaito",
+    "title": "あったかいと",
+    "producerIds": ["halyosy"],
+    "date": "2016-02-14",
+    "voicebanks": ["KAITO"],
+    "genres": ["ポップ"],
+    "description": "halyosyによるKAITOの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "soredemo-iindayo",
+    "title": "それでもいいんだよ",
+    "producerIds": ["ponchi"],
+    "date": "2022-05-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "Ponchi♪による初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "utsuro-wo-augu",
+    "title": "虚ろを扇ぐ",
+    "producerIds": ["shishi-shiji"],
+    "date": "2022-09-28",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "獅子志司による初音ミクの楽曲。「プロジェクトセカイ」のユニット「Vivid BAD SQUAD」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hoshizora-orchestra",
+    "title": "星空オーケストラ",
+    "producerIds": ["mizuno-atsu"],
+    "date": "2023-01-20",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "バラード"],
+    "description": "水野あつによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「ワンダーランズ×ショウタイム」への書き下ろし楽曲。イラストはメレが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "rainy-snowdrop",
+    "title": "レイニースノードロップ",
+    "producerIds": ["reng"],
+    "date": "2021-08-27",
+    "voicebanks": ["KAITO"],
+    "genres": ["バラード"],
+    "description": "Re:nGによるKAITOの楽曲。「プロジェクトセカイ」にも収録されている。イラストはへいわが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "amara-daimirai-dennou",
+    "title": "ÅMARA(大未来電脳)",
+    "producerIds": ["sasakure-uk"],
+    "date": "2022-10-11",
+    "voicebanks": ["初音ミク", "KAITO"],
+    "genres": ["エレクトロ"],
+    "description": "sasakure.UKによる初音ミク・KAITOの楽曲。「プロジェクトセカイ」2周年の高難易度書き下ろし楽曲で、歌唱には有形ランペイジの mami によるコーラスも加わる。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "pheles",
+    "title": "フェレス",
+    "producerIds": ["kuriyama-yuri"],
+    "date": "2022-03-19",
+    "voicebanks": ["初音ミク", "MEIKO"],
+    "genres": ["ジャズ", "ロック"],
+    "description": "栗山夕璃による初音ミク・MEIKOの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "ichi-ni-no-san-de",
+    "title": "いちにのさんで",
+    "producerIds": ["nogumi"],
+    "date": "2022-07-31",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "nogumiによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "float-planner",
+    "title": "フロート・プランナー",
+    "producerIds": ["heavenz"],
+    "date": "2023-03-11",
+    "voicebanks": ["初音ミク", "鏡音リン"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "Heavenzによる初音ミク・鏡音リンの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "watashi-no-koi-wa-hellfire",
+    "title": "私の恋はヘルファイア",
+    "producerIds": ["slave-vvr"],
+    "date": "2021-11-02",
+    "voicebanks": ["MEIKO"],
+    "genres": ["ロック"],
+    "description": "SLAVE.V-V-RによるMEIKOの楽曲。MEIKO の17周年に先駆けて公開された書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "afterglow-jimmy",
+    "title": "Afterglow",
+    "producerIds": ["jimmythumb-p"],
+    "date": "2013-03-04",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["ロック"],
+    "description": "ジミーサムPによる巡音ルカの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "flyway",
+    "title": "Flyway",
+    "producerIds": ["halyosy"],
+    "date": "2023-01-29",
+    "voicebanks": ["鏡音レン", "KAITO"],
+    "genres": ["ロック"],
+    "description": "halyosyによる鏡音レン・KAITOの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。イラストはしのたろうが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hidamari-no-setsuna",
+    "title": "陽だまりのセツナ",
+    "producerIds": ["akano-wai"],
+    "date": "2022-09-10",
+    "voicebanks": ["初音ミク", "巡音ルカ"],
+    "genres": ["ポップ"],
+    "description": "赤乃わいによる初音ミク・巡音ルカの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。イラストはpotgが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "whats-up-pop",
+    "title": "What's up? Pop!",
+    "producerIds": ["capchii"],
+    "date": "2022-07-31",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "Capchiiによる初音ミクの楽曲。「プロジェクトセカイ」の高難易度楽曲コンテスト「プロセカULTIMATE」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hitsuji-ga-ippiki",
+    "title": "ひつじがいっぴき",
+    "producerIds": ["peg"],
+    "date": "2023-03-02",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["エレクトロ"],
+    "description": "Pegによる鏡音リンの楽曲。「プロジェクトセカイ」のユニット「Vivid BAD SQUAD」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "mahou-mitai-na-music",
+    "title": "魔法みたいなミュージック！",
+    "producerIds": ["oster-project"],
+    "date": "2018-10-13",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ジャズ", "ポップ"],
+    "description": "OSTER projectによる初音ミクの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "sharing-the-world",
+    "title": "Sharing The World",
+    "producerIds": ["bighead"],
+    "date": "2014-08-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "BIGHEADによる初音ミクの楽曲。初音ミクの海外公演「HATSUNE MIKU EXPO」のために制作された英語詞の楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "decade-dixie",
+    "title": "Decade",
+    "producerIds": ["dixie-flatline"],
+    "date": "2018-03-10",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "Dixie Flatlineによる初音ミクの楽曲。公式チャンネルでは360度動画の MV が公開された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "attract-light",
+    "title": "アトラクトライト",
+    "producerIds": ["luna"],
+    "date": "2019-04-13",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["ロック"],
+    "description": "*Lunaによる鏡音レンの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hakoniwa-no-coral",
+    "title": "箱庭のコラル",
+    "producerIds": ["koyori"],
+    "date": "2023-05-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "koyoriによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「ワンダーランズ×ショウタイム」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "buta-ni-natte-yeah",
+    "title": "豚になってyeah yeah",
+    "producerIds": ["neru"],
+    "date": "2020-04-15",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["ロック"],
+    "description": "Neruによる鏡音レンの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "tenshi-no-tsubasa-a4",
+    "title": "天使の翼。",
+    "producerIds": ["a4"],
+    "date": "2022-10-07",
+    "voicebanks": ["可不"],
+    "genres": ["ポップ"],
+    "description": "A4。による可不の楽曲。ボカコレ2022秋 ルーキーランキングに参加した。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "snowmix",
+    "title": "SnowMix♪",
+    "producerIds": ["marasy"],
+    "date": "2022-12-23",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "まらしぃによる初音ミクの楽曲。北海道のイベント「SNOW MIKU 2023」のテーマソング。イラストはおむたつが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "sekai-kafu-otsukai",
+    "title": "星界ちゃんと可不ちゃんのおつかい合騒曲",
+    "producerIds": ["minamino-minami"],
+    "date": "2022-10-08",
+    "voicebanks": ["可不"],
+    "genres": ["ネタ曲"],
+    "description": "南ノ南による可不の楽曲。題名どおり、可不と星界の「おつかい」を描く掛け合いの楽曲。ボカコレ2022秋 TOP100 ランキングに参加した。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "yaminabe",
+    "title": "ヤミナベ!!!!",
+    "producerIds": ["cosmo"],
+    "date": "2022-05-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["高速曲", "エレクトロ"],
+    "description": "cosMo@暴走Pによる初音ミクの楽曲。「プロジェクトセカイ」の高難易度楽曲コンテスト「プロセカULTIMATE」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "epilogue-ni-kimi-wa-inai",
+    "title": "エピローグに君はいない",
+    "producerIds": ["satou-genzairyou"],
+    "date": "2022-10-07",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "佐藤原材料による初音ミクの楽曲。第13回「プロセカNEXT」の採用曲。ボカコレ2022秋 ルーキーランキングに参加した。イラストはmoimoiが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "mr-showtime",
+    "title": "Mr. Showtime",
+    "producerIds": ["hitoshizuku-p", "yama-sankaku"],
+    "date": "2023-03-19",
+    "voicebanks": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "MEIKO",
+      "KAITO"
+    ],
+    "genres": ["ジャズ", "ポップ"],
+    "description": "ひとしずくPとやま△によるクリプトンのバーチャル・シンガー6人の楽曲。「プロジェクトセカイ」のユニット「ワンダーランズ×ショウタイム」への書き下ろし楽曲。イラストは鈴ノ助が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "vampires-pathos",
+    "title": "Vampire's ∞ pathoS",
+    "producerIds": ["hitoshizuku-p", "yama-sankaku"],
+    "date": "2019-08-03",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["ロック", "物語音楽"],
+    "description": "ひとしずくPとやま△による鏡音レンの楽曲。2017年の同人アルバム「VILLAINS & HEROES ～Side:V～」収録曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "be-the-music",
+    "title": "Be The MUSIC!",
+    "producerIds": ["kinoshita"],
+    "date": "2023-04-02",
+    "voicebanks": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "MEIKO",
+      "KAITO"
+    ],
+    "genres": ["ポップ"],
+    "description": "キノシタによるクリプトンのバーチャル・シンガー6人の楽曲。「プロジェクトセカイ」への書き下ろし楽曲のバーチャル・シンガー版。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "where-shall-we-go",
+    "title": "Where shall we go?",
+    "producerIds": ["merokuru"],
+    "date": "2022-11-26",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["ポップ"],
+    "description": "めろくるによる鏡音リン・鏡音レンの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "nanchoukei-danshi",
+    "title": "難聴系男子が倒せない",
+    "producerIds": ["lamaze-p"],
+    "date": "2016-07-05",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ポップ"],
+    "description": "ラマーズPによる鏡音リンの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "blue-star-8-ouji",
+    "title": "Blue Star",
+    "producerIds": ["hachioji-p"],
+    "date": "2016-05-13",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "八王子Pによる初音ミクの楽曲。「HATSUNE MIKU EXPO 2016」のテーマソング。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "snowman-halyosy",
+    "title": "スノーマン",
+    "producerIds": ["halyosy"],
+    "date": "2023-12-01",
+    "voicebanks": ["KAITO"],
+    "genres": ["バラード", "ポップ"],
+    "description": "halyosyによるKAITOの楽曲。2013年発売の『初音ミク Project mirai 2』で発表された楽曲で、2023年に再録音版の MV が公開された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "engeki-nanou",
+    "title": "演劇",
+    "producerIds": ["nanou"],
+    "date": "2023-07-19",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "バラード"],
+    "description": "ナノウによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「25時、ナイトコードで。」への書き下ろし楽曲。イラストはカンミ缶が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "nemurase-hime-kara-no-okurimono",
+    "title": "眠らせ姫からの贈り物",
+    "producerIds": ["mothy"],
+    "date": "2011-05-23",
+    "voicebanks": ["初音ミク"],
+    "genres": ["物語音楽"],
+    "description": "mothyによる初音ミクの楽曲。「眠らせ姫」を主人公にした、毒と眠りをめぐる物語音楽。「悪ノ大罪」シリーズの一編。イラストは壱加が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "aioi-yairi",
+    "title": "相生",
+    "producerIds": ["yairi"],
+    "date": "2023-08-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "やいりによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。イラストは秋赤音が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kitty-tsumiki",
+    "title": "キティ",
+    "producerIds": ["tsumiki"],
+    "date": "2025-04-26",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "ツミキによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「25時、ナイトコードで。」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "blue-planet-deco",
+    "title": "ブループラネット",
+    "producerIds": ["deco27"],
+    "date": "2023-08-31",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "DECO*27による初音ミクの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "na-mo-naki-kakumei",
+    "title": "名も無き革命",
+    "producerIds": ["cyan-kino"],
+    "date": "2023-01-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "シアン・キノによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "wonder-style",
+    "title": "Wonder Style",
+    "producerIds": ["colate"],
+    "date": "2020-07-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "colateによる初音ミクの楽曲。オンラインイベント「HATSUNE MIKU Digital Stars 2020」の公式テーマソング。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "underwater-hylen",
+    "title": "UNDERWATER",
+    "producerIds": ["hylen"],
+    "date": "2023-04-07",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "Hylenによる初音ミクの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "eternal-aria",
+    "title": "エターナルアリア",
+    "producerIds": ["adeliae"],
+    "date": "2023-01-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "Adeliaeによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。イラストはからながれが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "im-mine",
+    "title": "アイムマイン",
+    "producerIds": ["halyosy"],
+    "date": "2023-10-05",
+    "voicebanks": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "MEIKO",
+      "KAITO"
+    ],
+    "genres": ["ポップ"],
+    "description": "halyosyによるクリプトンのバーチャル・シンガー6人の楽曲。「プロジェクトセカイ」のバーチャル・シンガー6人のために書き下ろされたユニットソング。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "jinsei-gcmstyle",
+    "title": "人生",
+    "producerIds": ["gcmstyle"],
+    "date": "2022-07-29",
+    "voicebanks": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "MEIKO",
+      "KAITO"
+    ],
+    "genres": ["エレクトロ", "高速曲"],
+    "description": "gcmstyleによるクリプトンのバーチャル・シンガー6人の楽曲。「プロジェクトセカイ」の高難易度楽曲コンテスト「プロセカULTIMATE」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "gekokujou-misumi",
+    "title": "下剋上",
+    "producerIds": ["misumi"],
+    "date": "2023-09-14",
+    "voicebanks": ["可不"],
+    "genres": ["エレクトロ"],
+    "description": "Misumiによる可不の楽曲。「プロジェクトセカイ」のユニット「Vivid BAD SQUAD」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "teammate-honeyworks",
+    "title": "チームメイト",
+    "producerIds": ["honeyworks"],
+    "date": "2023-06-28",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "HoneyWorksによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。イラストはのれんが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hoshi-wo-tsunagu",
+    "title": "星を繋ぐ",
+    "producerIds": ["40mp"],
+    "date": "2023-07-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "40mPによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "wagamama-hime",
+    "title": "我儘姫",
+    "producerIds": ["fujiwo"],
+    "date": "2021-05-14",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "ふじをによる初音ミクの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "akuyaku-ni-kiss-scene-wo",
+    "title": "悪役にキスシーンを",
+    "producerIds": ["40mp"],
+    "date": "2017-11-08",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "40mPによる初音ミクの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "zunda-party-night",
+    "title": "ずんだパーリナイ",
+    "producerIds": ["namiguru"],
+    "date": "2023-03-18",
+    "voicebanks": ["ずんだもん"],
+    "genres": ["エレクトロ", "ネタ曲"],
+    "description": "なみぐるによるずんだもんの楽曲。ずんだもんが歌うパーティーチューン。ボカコレ2023春 ルーキーランキングに参加した。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "stardust-medley",
+    "title": "スターダストメドレー",
+    "producerIds": ["kisara"],
+    "date": "2023-03-19",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "きさらによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。ボカコレ2023春 TOP100 ランキングに参加した。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "shinpaku-pairing",
+    "title": "心拍ペアリング",
+    "producerIds": ["yukino-ito"],
+    "date": "2023-02-01",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "雪乃イトによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。イラストはHaるが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "purpose-doriko",
+    "title": "purpose",
+    "producerIds": ["doriko"],
+    "date": "2023-10-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "dorikoによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。イラストはてんぱが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "twilight-light",
+    "title": "トワイライトライト",
+    "producerIds": ["toa"],
+    "date": "2023-11-02",
+    "voicebanks": ["初音ミク", "鏡音リン"],
+    "genres": ["ポップ"],
+    "description": "とあによる初音ミク・鏡音リンの楽曲。「プロジェクトセカイ」のユニット「25時、ナイトコードで。」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kirapipi-kirapika",
+    "title": "キラピピ★キラピカ",
+    "producerIds": ["nyanyannya"],
+    "date": "2023-08-29",
+    "voicebanks": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "MEIKO",
+      "KAITO"
+    ],
+    "genres": ["ポップ"],
+    "description": "nyanyannyaによるクリプトンのバーチャル・シンガー6人の楽曲。「プロジェクトセカイ」のユニット「ワンダーランズ×ショウタイム」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hello-builder",
+    "title": "Hello Builder",
+    "producerIds": ["utsu-p"],
+    "date": "2022-03-02",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "鬱Pによる初音ミクの楽曲。「HATSUNE MIKU Digital Stars 2022」に合わせて公開された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "un-lock-muryoku-p",
+    "title": "Un-Lock",
+    "producerIds": ["muryoku-p"],
+    "date": "2023-09-22",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["ロック"],
+    "description": "無力Pによる巡音ルカの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろしイメージ楽曲で、アルバム「セカイノオト vol.1」に収録された。イラストはAOが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "bottle-cake",
+    "title": "ボトルケーキ",
+    "producerIds": ["live-p"],
+    "date": "2023-08-25",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ポップ"],
+    "description": "ライブPによる鏡音リンの楽曲。「プロジェクトセカイ」のユニットのイメージソングとして書き下ろされ、アルバム「セカイノオト vol.1」に収録された。イラストはおやまだやまが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "filament-fever",
+    "title": "フィラメントフィーバー",
+    "producerIds": ["kuriyama-yuri"],
+    "date": "2023-11-29",
+    "voicebanks": ["初音ミク", "MEIKO"],
+    "genres": ["ジャズ", "ロック"],
+    "description": "栗山夕璃による初音ミク・MEIKOの楽曲。「プロジェクトセカイ」のユニット「ワンダーランズ×ショウタイム」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "beyond-the-way",
+    "title": "Beyond the way",
+    "producerIds": ["giga"],
+    "date": "2024-01-07",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["エレクトロ"],
+    "description": "ギガによる鏡音リン・鏡音レンの楽曲。「プロジェクトセカイ」のユニット「Vivid BAD SQUAD」への書き下ろし楽曲。イラストはろるあが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "disco-no-39",
+    "title": "Disco No.39",
+    "producerIds": ["rulmry"],
+    "date": "2023-05-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "エレクトロ"],
+    "description": "Rulmry.による初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "warera-stain-busters",
+    "title": "我らステインバスターズ！",
+    "producerIds": ["mashima-yuro"],
+    "date": "2023-07-07",
+    "voicebanks": ["初音ミク", "鏡音リン"],
+    "genres": ["ポップ"],
+    "description": "真島ゆろによる初音ミク・鏡音リンの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "blender-komedawara",
+    "title": "blender",
+    "producerIds": ["komedawara", "r-sound-design"],
+    "date": "2024-03-28",
+    "voicebanks": ["初音ミク", "MEIKO"],
+    "genres": ["エレクトロ"],
+    "description": "こめだわらとR Sound Designによる初音ミク・MEIKOの楽曲。「プロジェクトセカイ」のユニット「Vivid BAD SQUAD」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "arqetype",
+    "title": "ARQETYPE",
+    "producerIds": ["sohbana"],
+    "date": "2023-11-10",
+    "voicebanks": ["MEIKO"],
+    "genres": ["エレクトロ"],
+    "description": "SohbanaによるMEIKOの楽曲。「プロジェクトセカイ」のユニットのイメージソングとして書き下ろされ、アルバム「セカイノオト vol.1」に収録された。イラストは中村真綿が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "circus-panic",
+    "title": "CIRCUS PANIC!!!",
+    "producerIds": ["satsuki-32ki"],
+    "date": "2023-05-04",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ジャズ", "ポップ"],
+    "description": "サツキによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。イラストはききのきが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "nijuugoji-no-jounetsu",
+    "title": "25時の情熱",
+    "producerIds": ["kanzaki-iori"],
+    "date": "2024-05-02",
+    "voicebanks": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "MEIKO",
+      "KAITO"
+    ],
+    "genres": ["ロック", "バラード"],
+    "description": "カンザキイオリによるクリプトンのバーチャル・シンガー6人の楽曲。「プロジェクトセカイ」のユニット「25時、ナイトコードで。」への書き下ろし楽曲。イラストはまのでまりなが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "sekai-wo-terasu-tetrad",
+    "title": "世界を照らすテトラッド",
+    "producerIds": ["oster-project"],
+    "date": "2024-02-09",
+    "voicebanks": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "MEIKO",
+      "KAITO"
+    ],
+    "genres": ["ジャズ", "ポップ"],
+    "description": "OSTER projectによるクリプトンのバーチャル・シンガー6人の楽曲。「プロジェクトセカイ」のユニット「ワンダーランズ×ショウタイム」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "lucky-orb",
+    "title": "ラッキー☆オーブ",
+    "producerIds": ["emon"],
+    "date": "2018-12-14",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "emonによる初音ミクの楽曲。「HATSUNE MIKU EXPO」5周年の記念楽曲。",
+    "relatedSongIds": ["blue-star-8-ouji", "intergalactic-bound"]
+  },
+  {
+    "id": "limbo-shiino-mirin",
+    "title": "limbo",
+    "producerIds": ["shiino-mirin"],
+    "date": "2024-03-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "椎乃味醂による初音ミクの楽曲。「プロジェクトセカイ」のユニットのイメージソングとして書き下ろされ、アルバム「セカイノオト vol.1」に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kinmokusei-kujira",
+    "title": "金木犀",
+    "producerIds": ["kujira"],
+    "date": "2019-12-16",
+    "voicebanks": ["v flower"],
+    "genres": ["ロック", "ポップ"],
+    "description": "くじらによるv flowerの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "imaginary-love-story",
+    "title": "imaginary love story",
+    "producerIds": ["synthion"],
+    "date": "2023-05-17",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "Synthionによる初音ミクの楽曲。「HATSUNE MIKU EXPO 2023 VR」のテーマソング。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "crazy-umetora",
+    "title": "CR詠ZY",
+    "producerIds": ["umetora"],
+    "date": "2023-12-15",
+    "voicebanks": ["初音ミク", "巡音ルカ", "GUMI", "IA", "鏡音リン"],
+    "genres": ["エレクトロ"],
+    "description": "梅とらによる初音ミク・巡音ルカ・GUMI・IA・鏡音リンの楽曲。「プロジェクトセカイ」のユニット「Vivid BAD SQUAD」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "regulus-yuuyu",
+    "title": "レグルス",
+    "producerIds": ["yuuyu"],
+    "date": "2024-02-18",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ロック"],
+    "description": "ゆうゆによる鏡音リンの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。イラストはバツムラアイコが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "cool-me-down",
+    "title": "Cool Me Down",
+    "producerIds": ["mwk"],
+    "date": "2023-07-29",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["エレクトロ"],
+    "description": "Mwkによる巡音ルカの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "on-and-on-merokuru",
+    "title": "On&On",
+    "producerIds": ["merokuru"],
+    "date": "2023-07-21",
+    "voicebanks": ["MEIKO"],
+    "genres": ["エレクトロ"],
+    "description": "めろくるによるMEIKOの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "yuukou-ichi-f",
+    "title": "幽光、1/fのゆらめき",
+    "producerIds": ["unohana-roku"],
+    "date": "2023-08-19",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "卯花ロクによる初音ミクの楽曲。「プロジェクトセカイ」のユニットのイメージソングとして書き下ろされ、アルバム「セカイノオト vol.1」に収録された。イラストは房野聖が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "tokimeki-jet-coaster",
+    "title": "ときめきジェットコースター",
+    "producerIds": ["picco"],
+    "date": "2024-05-10",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "piccoによる初音ミクの楽曲。「プロジェクトセカイ」のユニットのイメージソングとして書き下ろされ、アルバム「セカイノオト vol.1」に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "showtime-audience",
+    "title": "ショウタイム×オーディエンス",
+    "producerIds": ["sena-wataru"],
+    "date": "2023-11-24",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "瀬名航による初音ミクの楽曲。「プロジェクトセカイ」のユニットのイメージソングとして書き下ろされ、アルバム「セカイノオト vol.1」に収録された。イラストはアルセチカが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "suresure",
+    "title": "すれすれ",
+    "producerIds": ["scop"],
+    "date": "2024-08-08",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "すこっぷによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。イラストは猫目トヲルが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "syndrome-miyamori",
+    "title": "心泥夢(syndrome)",
+    "producerIds": ["miyamori-bungaku"],
+    "date": "2023-08-05",
+    "voicebanks": ["初音ミク"],
+    "genres": ["高速曲", "ポップ"],
+    "description": "宮守文学による初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。ボカコレ2023夏 TOP100 ランキングに参加した。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "twilight-melody",
+    "title": "Twilight Melody",
+    "producerIds": ["circus-p"],
+    "date": "2023-12-15",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "CircusPによる初音ミクの楽曲。英語版『HATSUNE MIKU: COLORFUL STAGE!』向けに「プロジェクトセカイ」へ書き下ろされた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "overcode-ienu",
+    "title": "オーバーコード",
+    "producerIds": ["ienu"],
+    "date": "2023-08-04",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "いえぬによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。ボカコレ2023夏 ルーキーランキングに参加した。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "opera-space-opera",
+    "title": "オペラ！スペースオペラ！",
+    "producerIds": ["nayutan"],
+    "date": "2024-08-16",
+    "voicebanks": ["初音ミク", "鏡音リン"],
+    "genres": ["ロック", "ポップ"],
+    "description": "ナユタン星人による初音ミク・鏡音リンの楽曲。「プロジェクトセカイ」のユニット「ワンダーランズ×ショウタイム」への書き下ろし楽曲。イラストは3774.が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "cyberpunk-dead-boy",
+    "title": "サイバーパンクデッドボーイ",
+    "producerIds": ["maiki-p"],
+    "date": "2024-02-04",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "マイキPによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「ワンダーランズ×ショウタイム」への書き下ろし楽曲。イラストはくろうめが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "supernova-yunosuke",
+    "title": "Supernova",
+    "producerIds": ["yunosuke", "haruno"],
+    "date": "2024-08-10",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "雄之助と春野による初音ミクの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "leader-kashii",
+    "title": "LEADER",
+    "producerIds": ["kashii-moimi"],
+    "date": "2024-08-05",
+    "voicebanks": ["KAITO"],
+    "genres": ["ロック", "ジャズ"],
+    "description": "香椎モイミによるKAITOの楽曲。「プロジェクトセカイ」のユニットのイメージソングとして書き下ろされ、アルバム「セカイノオト vol.1」に収録された。イラストは秋吉が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "odorobo",
+    "title": "おどロボ",
+    "producerIds": ["umicha", "tara-reito"],
+    "date": "2023-08-04",
+    "voicebanks": ["ずんだもん"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "海茶と多良レイトによるずんだもんの楽曲。ボカコレ2023夏 ルーキーランキングに参加した。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "redland-marker",
+    "title": "レッドランドマーカー",
+    "producerIds": ["twinfield"],
+    "date": "2022-11-03",
+    "voicebanks": ["MEIKO"],
+    "genres": ["エレクトロ"],
+    "description": "TwinfieldによるMEIKOの楽曲。MEIKO の18周年に先駆けて公開された書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "happy-cheat-day",
+    "title": "ハッピーチートデー",
+    "producerIds": ["rerulili"],
+    "date": "2023-12-20",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "れるりりによる初音ミクの楽曲。北海道のイベント「SNOW MIKU 2024」のテーマソング。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "intergalactic-bound",
+    "title": "Intergalactic Bound",
+    "producerIds": ["yunosuke", "circus-p"],
+    "date": "2024-01-12",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "雄之助とCircusPによる初音ミクの楽曲。「HATSUNE MIKU EXPO」10周年記念のテーマ曲で、たなかまさあきによるアニメーション MV が制作された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "jouou-8-ouji",
+    "title": "嬢王",
+    "producerIds": ["hachioji-p"],
+    "date": "2024-03-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "八王子Pによる初音ミクの楽曲。「プロジェクトセカイ」3周年記念の高難易度書き下ろし楽曲。イラストはdaichiが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "garnet-no-namida",
+    "title": "ガーネットの涙",
+    "producerIds": ["kashii-moimi"],
+    "date": "2022-02-17",
+    "voicebanks": ["KAITO"],
+    "genres": ["ジャズ", "ポップ"],
+    "description": "香椎モイミによるKAITOの楽曲。「プロジェクトセカイ」にも収録されている。イラストはこのはなヒランコが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "juurokusai-no-shinzou",
+    "title": "十六歳の心臓",
+    "producerIds": ["takoyakikzy"],
+    "date": "2023-11-24",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "TakoyakiKZYによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "seibai-itaaaaasu",
+    "title": "成敗いたAAAAAす！",
+    "producerIds": ["jesus-p"],
+    "date": "2024-12-27",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["和風", "ロック"],
+    "description": "じーざすPによる鏡音リン・鏡音レンの楽曲。「プロジェクトセカイ」のユニット「ワンダーランズ×ショウタイム」への書き下ろし楽曲。イラストはグライダーが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "killer-natsushiro",
+    "title": "キラー",
+    "producerIds": ["natsushiro-takaaki"],
+    "date": "2024-11-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "夏代孝明による初音ミクの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。2026年12月にはリミックス版「キラー（REMIX）」も「プロジェクトセカイ」に追加された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "fuel-utsu-p",
+    "title": "フューエル",
+    "producerIds": ["utsu-p"],
+    "date": "2024-10-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "鬱Pによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「Vivid BAD SQUAD」への書き下ろし楽曲。イラストはろるあが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "meikyoushisui-tabiji",
+    "title": "明鏡止水",
+    "producerIds": ["tabiji"],
+    "date": "2023-11-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["和風"],
+    "description": "旅路による初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "acotoba",
+    "title": "アコトバ",
+    "producerIds": ["haraguchi-sasuke"],
+    "date": "2023-12-08",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "エレクトロ"],
+    "description": "原口沙輔による初音ミクの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "ogyarinaizer",
+    "title": "おぎゃりないざー",
+    "producerIds": ["ponchi"],
+    "date": "2023-10-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "Ponchi♪による初音ミクの楽曲。「プロジェクトセカイ」の高難易度楽曲コンテスト「プロセカULTIMATE」への応募を経て、ゲームに収録された。イラストは金子あるが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "daijobu-desuka",
+    "title": "ダイジョブですか？",
+    "producerIds": ["cosmo"],
+    "date": "2023-10-03",
+    "voicebanks": ["初音ミク"],
+    "genres": ["高速曲", "エレクトロ"],
+    "description": "cosMo@暴走Pによる初音ミクの楽曲。「プロジェクトセカイ」の高難易度楽曲コンテスト「プロセカULTIMATE」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "memoria-aira",
+    "title": "メモリア",
+    "producerIds": ["aira"],
+    "date": "2023-10-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "Airaによる初音ミクの楽曲。「プロジェクトセカイ」の高難易度楽曲コンテスト「プロセカULTIMATE」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "neppuu",
+    "title": "熱風",
+    "producerIds": ["kemu"],
+    "date": "2024-10-01",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "kemuによる初音ミクの楽曲。「プロジェクトセカイ」の4周年アニバーサリーソング。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "rumor-police",
+    "title": "ルーマー",
+    "producerIds": ["police-piccadilly"],
+    "date": "2019-09-13",
+    "voicebanks": ["GUMI"],
+    "genres": ["ポップ"],
+    "description": "ポリスピカデリーによるGUMIの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "watashi-wa-ame",
+    "title": "私は雨",
+    "producerIds": ["inabakumori"],
+    "date": "2024-04-19",
+    "voicebanks": ["歌愛ユキ"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "稲葉曇による歌愛ユキの楽曲。「プロジェクトセカイ」のユニット「25時、ナイトコードで。」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "silver-collector",
+    "title": "シルバーコレクター",
+    "producerIds": ["shu"],
+    "date": "2024-01-30",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["ポップ"],
+    "description": "Shuによる巡音ルカの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。イラストは檀上大空が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "rekka-niki",
+    "title": "烈火",
+    "producerIds": ["niki"],
+    "date": "2024-12-24",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "nikiによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「Vivid BAD SQUAD」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hashiru-tooku-todoku",
+    "title": "はしる! とおく! とどく!",
+    "producerIds": ["usushio-shisuu"],
+    "date": "2024-12-19",
+    "voicebanks": ["重音テト"],
+    "genres": ["ポップ"],
+    "description": "薄塩指数による重音テトの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "yoka-ni-mitorete",
+    "title": "余花にみとれて",
+    "producerIds": ["keeno"],
+    "date": "2026-02-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード", "ロック"],
+    "description": "keenoによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「25時、ナイトコードで。」への書き下ろし楽曲。イラストはにーなが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "i-know-ainou",
+    "title": "I know 愛脳.",
+    "producerIds": ["yoshida-yoru"],
+    "date": "2024-01-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "吉田夜世による初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "emperple",
+    "title": "エンパープル",
+    "producerIds": ["harumaki-gohan"],
+    "date": "2024-10-09",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "はるまきごはんによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「25時、ナイトコードで。」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "haven-niru",
+    "title": "ヘイヴン",
+    "producerIds": ["niru-kajitsu"],
+    "date": "2025-02-01",
+    "voicebanks": ["v flower"],
+    "genres": ["ロック"],
+    "description": "煮ル果実によるv flowerの楽曲。「プロジェクトセカイ」のユニット「Vivid BAD SQUAD」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "liar-dancer",
+    "title": "ライアーダンサー",
+    "producerIds": ["masarada"],
+    "date": "2023-06-15",
+    "voicebanks": ["重音テト"],
+    "genres": ["ポップ"],
+    "description": "マサラダによる重音テトの楽曲。重音テトが歌うマサラダの代表曲のひとつ。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "gousei-suru-mirai",
+    "title": "合成するミライ",
+    "producerIds": ["ashu"],
+    "date": "2024-02-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "阿修による初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。ボカコレ2024冬 ルーキーランキングに参加した。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "igaku",
+    "title": "イガク",
+    "producerIds": ["haraguchi-sasuke"],
+    "date": "2024-02-23",
+    "voicebanks": ["重音テト"],
+    "genres": ["エレクトロ"],
+    "description": "原口沙輔による重音テトの楽曲。ボカコレ2024冬に投稿され、重音テトの代表的なヒット曲のひとつとなった。",
+    "relatedSongIds": ["hito-mania"]
+  },
+  {
+    "id": "achikochi-date-san",
+    "title": "あちこちデートさん",
+    "producerIds": ["dagashi-ogata"],
+    "date": "2024-02-22",
+    "voicebanks": ["めろう"],
+    "genres": ["ポップ"],
+    "description": "駄菓子O型によるめろうの楽曲。歌唱は歌声合成ソフト NEUTRINO の「めろう」。ボカコレ2024冬 ルーキーランキングに参加した。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "merry-go-round-negi",
+    "title": "メリーゴーラウンド",
+    "producerIds": ["negi-shower-p"],
+    "date": "2024-02-23",
+    "voicebanks": ["初音ミク", "KAITO"],
+    "genres": ["ポップ"],
+    "description": "加賀（ネギシャワーP）による初音ミク・KAITOの楽曲。第21回「プロセカNEXT」への応募楽曲。ボカコレ2024冬 TOP100 ランキングに参加した。イラストはからながれが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "mikaboshi",
+    "title": "みかぼし",
+    "producerIds": ["satooru"],
+    "date": "2015-02-23",
+    "voicebanks": ["KAITO"],
+    "genres": ["和風"],
+    "description": "3106。によるKAITOの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "natsuyoru-no-uta",
+    "title": "夏夜ノ唄",
+    "producerIds": ["hirata-yoshihisa"],
+    "date": "2024-08-23",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["バラード", "和風"],
+    "description": "平田義久による鏡音レンの楽曲。「プロジェクトセカイ」のユニットのイメージソングとして書き下ろされ、アルバム「セカイノオト vol.1」に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kimi-to-boku-no-resonance",
+    "title": "きみとぼくのレゾナンス",
+    "producerIds": ["naname-ue-p"],
+    "date": "2020-08-07",
+    "voicebanks": ["MEIKO"],
+    "genres": ["ポップ"],
+    "description": "斜め上PによるMEIKOの楽曲。MEIKO の15周年テーマソングとして制作された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "soredemo-bokura-wa-utau",
+    "title": "それでも僕らは歌うことをやめない",
+    "producerIds": ["aoki-gou"],
+    "date": "2024-11-14",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "葵木ゴウによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。イラストは涼夜ちもが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "antenna-39",
+    "title": "アンテナ39",
+    "producerIds": ["hiiragi-magnetite"],
+    "date": "2024-08-09",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "エレクトロ"],
+    "description": "柊マグネタイトによる初音ミクの楽曲。初音ミク「マジカルミライ 2024」のテーマソング。イラストはあさが手がけた。",
+    "relatedSongIds": ["lustrous-luna"]
+  },
+  {
+    "id": "suisei-no-ginga",
+    "title": "彗星ノ銀河",
+    "producerIds": ["matsushita-leo"],
+    "date": "2024-04-20",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "マツシタレオによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "unpoison",
+    "title": "Unpoison",
+    "producerIds": ["sodeno-arawa"],
+    "date": "2023-12-17",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "袖野あらわによる初音ミクの楽曲。「プロジェクトセカイ」のユニットのイメージソングとして書き下ろされ、アルバム「セカイノオト vol.1」に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "culture-tsumiki",
+    "title": "カルチャ",
+    "producerIds": ["tsumiki"],
+    "date": "2022-10-15",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "ツミキによる初音ミクの楽曲。「プロジェクトセカイ」にも収録されている。イラストはウエダツバサが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "layer-note",
+    "title": "レイヤーノート",
+    "producerIds": ["yoshida-yoshiyuki"],
+    "date": "2024-05-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "吉田ヨシユキによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "all-save-challenge",
+    "title": "オールセーブチャレンジ",
+    "producerIds": ["kashii-moimi"],
+    "date": "2025-04-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "香椎モイミによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「ワンダーランズ×ショウタイム」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "elevens-police",
+    "title": "イレヴンス",
+    "producerIds": ["police-piccadilly"],
+    "date": "2025-05-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "エレクトロ"],
+    "description": "ポリスピカデリーによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。イラストはA.YAMIが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kyomu-san",
+    "title": "虚無さん",
+    "producerIds": ["shimon"],
+    "date": "2025-05-06",
+    "voicebanks": ["v flower"],
+    "genres": ["ロック"],
+    "description": "¿?shimonによるv flowerの楽曲。「プロジェクトセカイ」のユニット「25時、ナイトコードで。」への書き下ろし楽曲。イラストはくろうめが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "main-character-luna",
+    "title": "メインキャラクター",
+    "producerIds": ["luna"],
+    "date": "2016-04-23",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["ロック"],
+    "description": "*Lunaによる鏡音レンの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "seimeisei-syndrome",
+    "title": "生命性シンドロウム",
+    "producerIds": ["camellia"],
+    "date": "2024-10-11",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "高速曲"],
+    "description": "かめりあによる初音ミクの楽曲。「プロジェクトセカイ」への高難易度の書き下ろし楽曲。イラストはモズが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "mousou-aspartame",
+    "title": "妄想アスパルテーム",
+    "producerIds": ["picco"],
+    "date": "2023-02-01",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "piccoによる初音ミクの楽曲。「プロジェクトセカイ」にも収録されている。イラストはSuper♡Dryが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "nouten-muratashiyuu",
+    "title": "脳天",
+    "producerIds": ["murata-shiyuu"],
+    "date": "2024-06-06",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["エレクトロ"],
+    "description": "ムラタシユウによる鏡音リンの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "sono-oto-ga-naru-nara",
+    "title": "その音が鳴るなら",
+    "producerIds": ["ishifuro"],
+    "date": "2025-02-28",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "石風呂による初音ミクの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "boku-no-kamisama-habu",
+    "title": "ぼくのかみさま",
+    "producerIds": ["habu-maigo"],
+    "date": "2024-12-04",
+    "voicebanks": ["v flower"],
+    "genres": ["ロック", "和風"],
+    "description": "羽生まゐごによるv flowerの楽曲。「プロジェクトセカイ」のユニット「ワンダーランズ×ショウタイム」への書き下ろし楽曲。イラストは内田晟が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "magical-cure-love-shot",
+    "title": "M@GICAL☆CURE! LOVE ♥ SHOT!",
+    "producerIds": ["sawtowne"],
+    "date": "2024-04-13",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "SAWTOWNEによる初音ミクの楽曲。MIKU EXPO 10周年記念コンテストの優勝曲で、ファンのコールを録音して取り入れている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "parry-miyamori",
+    "title": "パリィ",
+    "producerIds": ["miyamori-bungaku"],
+    "date": "2024-05-17",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["ジャズ"],
+    "description": "宮守文学による鏡音リン・鏡音レンの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "fusion-deco",
+    "title": "フュージョン",
+    "producerIds": ["deco27"],
+    "date": "2025-02-15",
+    "voicebanks": ["鏡音レン", "KAITO"],
+    "genres": ["エレクトロ"],
+    "description": "DECO*27による鏡音レン・KAITOの楽曲。「プロジェクトセカイ」への書き下ろし楽曲。イラストはゆっ子が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hana-obore",
+    "title": "花溺れ",
+    "producerIds": ["shikisai"],
+    "date": "2024-03-28",
+    "voicebanks": ["初音ミク"],
+    "genres": ["和風"],
+    "description": "shikisaiによる初音ミクの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "eyelid-nuyuri",
+    "title": "アイリッド",
+    "producerIds": ["nuyuri"],
+    "date": "2025-08-09",
+    "voicebanks": ["v flower"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "ぬゆりによるv flowerの楽曲。「プロジェクトセカイ」のユニット「ワンダーランズ×ショウタイム」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "soko-ni-aru-hikari",
+    "title": "そこに在る、光。",
+    "producerIds": ["deco27"],
+    "date": "2025-01-17",
+    "voicebanks": ["初音ミク", "鏡音リン", "巡音ルカ", "MEIKO"],
+    "genres": ["ロック"],
+    "description": "DECO*27による初音ミク・鏡音リン・巡音ルカ・MEIKOの楽曲。『劇場版プロジェクトセカイ 壊れたセカイと歌えないミク』に関連して発表された、ユニット「25時、ナイトコードで。」の楽曲。イラストはrhythmyeが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "natsu-ni-toumei",
+    "title": "夏に透明",
+    "producerIds": ["twinfield"],
+    "date": "2024-09-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "エレクトロ"],
+    "description": "Twinfieldによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "secret-seeker",
+    "title": "シークレット・シーカー",
+    "producerIds": ["yamagishi-koji"],
+    "date": "2024-09-28",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "ヤマギシコージによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "star-daibakuhasin",
+    "title": "スター",
+    "producerIds": ["daibakuhasin"],
+    "date": "2025-10-19",
+    "voicebanks": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "MEIKO",
+      "KAITO"
+    ],
+    "genres": ["ロック"],
+    "description": "大漠波新によるクリプトンのバーチャル・シンガー6人の楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "nisemono-ningen-40",
+    "title": "偽物人間40号",
+    "producerIds": ["shimon"],
+    "date": "2021-06-05",
+    "voicebanks": ["v flower"],
+    "genres": ["ロック"],
+    "description": "¿?shimonによるv flowerの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hajimari-no-mirai",
+    "title": "はじまりの未来",
+    "producerIds": ["40mp", "sasakure-uk"],
+    "date": "2024-12-28",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "40mPとsasakure.UKによる初音ミクの楽曲。『劇場版プロジェクトセカイ 壊れたセカイと歌えないミク』のオープニング主題歌。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "story-deco",
+    "title": "SToRY",
+    "producerIds": ["deco27"],
+    "date": "2025-01-17",
+    "voicebanks": ["初音ミク", "鏡音リン", "巡音ルカ", "MEIKO"],
+    "genres": ["ロック"],
+    "description": "DECO*27による初音ミク・鏡音リン・巡音ルカ・MEIKOの楽曲。『劇場版プロジェクトセカイ 壊れたセカイと歌えないミク』に関連して発表された、ユニット「Leo/need」の楽曲。イラストはtonoshiが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "fun-deco",
+    "title": "FUN!!",
+    "producerIds": ["deco27"],
+    "date": "2025-01-17",
+    "voicebanks": ["初音ミク", "鏡音リン", "巡音ルカ", "MEIKO"],
+    "genres": ["ポップ"],
+    "description": "DECO*27による初音ミク・鏡音リン・巡音ルカ・MEIKOの楽曲。『劇場版プロジェクトセカイ 壊れたセカイと歌えないミク』に関連して発表された、ユニット「MORE MORE JUMP！」の楽曲。イラストはHaるが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "fire-dance-deco",
+    "title": "ファイアダンス",
+    "producerIds": ["deco27"],
+    "date": "2025-01-17",
+    "voicebanks": ["初音ミク", "鏡音レン", "MEIKO", "KAITO"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "DECO*27による初音ミク・鏡音レン・MEIKO・KAITOの楽曲。『劇場版プロジェクトセカイ 壊れたセカイと歌えないミク』に関連して発表された、ユニット「Vivid BAD SQUAD」の楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "smile-symphony",
+    "title": "スマイル*シンフォニー",
+    "producerIds": ["deco27"],
+    "date": "2025-01-17",
+    "voicebanks": ["初音ミク", "鏡音リン", "鏡音レン", "KAITO"],
+    "genres": ["ポップ"],
+    "description": "DECO*27による初音ミク・鏡音リン・鏡音レン・KAITOの楽曲。『劇場版プロジェクトセカイ 壊れたセカイと歌えないミク』に関連して発表された、ユニット「ワンダーランズ×ショウタイム」の楽曲。イラストはへいわが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hello-sekai",
+    "title": "ハローセカイ",
+    "producerIds": ["deco27"],
+    "date": "2025-02-09",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "DECO*27による初音ミクの楽曲。『劇場版プロジェクトセカイ 壊れたセカイと歌えないミク』のために書き下ろされた楽曲。イラストはおむたつが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "worlders",
+    "title": "Worlders",
+    "producerIds": ["jin"],
+    "date": "2025-01-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "じんによる初音ミクの楽曲。『劇場版プロジェクトセカイ 壊れたセカイと歌えないミク』のエンディング主題歌。",
+    "relatedSongIds": ["hajimari-no-mirai", "hello-sekai"]
+  },
+  {
+    "id": "anti-you",
+    "title": "アンチユー",
+    "producerIds": ["chinozo"],
+    "date": "2025-02-18",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "Chinozoによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "accelerate-yoshida",
+    "title": "アクセラレイト",
+    "producerIds": ["yoshida-yoru"],
+    "date": "2025-08-06",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "吉田夜世による初音ミクの楽曲。「プロジェクトセカイ」のユニット「Vivid BAD SQUAD」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "pentatonic-syudou",
+    "title": "ペンタトニック",
+    "producerIds": ["syudou", "balloon"],
+    "date": "2025-10-01",
+    "voicebanks": ["初音ミク", "v flower"],
+    "genres": ["ロック"],
+    "description": "syudouとバルーンによる初音ミク・v flowerの楽曲。「プロジェクトセカイ」の5周年アニバーサリーソング。",
+    "relatedSongIds": ["neppuu", "journey-deco"]
+  },
+  {
+    "id": "rulebu",
+    "title": "ルルブ",
+    "producerIds": ["fujiwara-hagane"],
+    "date": "2024-11-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "藤原ハガネによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。イラストは残響室が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "planet-hero",
+    "title": "プラネットヒーロー",
+    "producerIds": ["dada-daizu", "iruka-ice"],
+    "date": "2024-12-14",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "打打だいずといるかアイスによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "manhattan-wotaku",
+    "title": "マンハッタン",
+    "producerIds": ["wotaku"],
+    "date": "2023-08-11",
+    "voicebanks": ["MEIKO"],
+    "genres": ["ジャズ"],
+    "description": "wotakuによるMEIKOの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "yoshiwara-lament-sairaiban",
+    "title": "吉原ラメント 再来盤",
+    "producerIds": ["asa"],
+    "date": "2023-08-18",
+    "voicebanks": ["重音テト"],
+    "genres": ["和風", "ロック"],
+    "description": "亜沙による重音テトの楽曲。亜沙の代表曲「吉原ラメント」を、同じ重音テトの歌唱で作り直した再録版。イラストははむメロンが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "queen-of-heart",
+    "title": "クイーンオブハート",
+    "producerIds": ["kanon69"],
+    "date": "2014-07-21",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["ジャズ", "物語音楽"],
+    "description": "奏音69による巡音ルカの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "crystal-snow",
+    "title": "クリスタルスノウ",
+    "producerIds": ["aqu3ra"],
+    "date": "2025-01-10",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "Aqu3raによる初音ミクの楽曲。北海道のイベント「SNOW MIKU 2025」のテーマソング。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "call-awao",
+    "title": "Call!!",
+    "producerIds": ["awao"],
+    "date": "2023-05-30",
+    "voicebanks": ["KAITO"],
+    "genres": ["ポップ"],
+    "description": "沫尾によるKAITOの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "dna-azari",
+    "title": "D/N/A",
+    "producerIds": ["azari"],
+    "date": "2025-03-28",
+    "voicebanks": ["初音ミク", "鏡音リン", "巡音ルカ", "MEIKO"],
+    "genres": ["エレクトロ"],
+    "description": "Azariによる初音ミク・鏡音リン・巡音ルカ・MEIKOの楽曲。「プロジェクトセカイ」のユニット「25時、ナイトコードで。」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "sono-e-no-namae-wa",
+    "title": "その絵の名前は",
+    "producerIds": ["papiyon"],
+    "date": "2026-02-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "バラード"],
+    "description": "蝶々Pによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「25時、ナイトコードで。」への書き下ろし楽曲。イラストはmikumaが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "yuke-sekikomi",
+    "title": "征け",
+    "producerIds": ["sekikomi-gohan"],
+    "date": "2025-11-19",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["ロック"],
+    "description": "せきこみごはんによる鏡音リン・鏡音レンの楽曲。「プロジェクトセカイ」のユニット「ワンダーランズ×ショウタイム」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "sympathy-eve",
+    "title": "Sympathy",
+    "producerIds": ["eve"],
+    "date": "2025-03-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "Eveによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。イラストは煮たかが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hoshizora-melancholia",
+    "title": "星宙メランコリア",
+    "producerIds": ["yuichi-nagao"],
+    "date": "2025-01-23",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "yuichi NAGAOによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "polar-star-karasuya",
+    "title": "Polar Star",
+    "producerIds": ["karasuya-sabou"],
+    "date": "2026-05-29",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["ポップ"],
+    "description": "烏屋茶房による鏡音リン・鏡音レンの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。イラストは火種が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "snow-fairy-story",
+    "title": "Snow Fairy Story",
+    "producerIds": ["40mp"],
+    "date": "2015-01-31",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "40mPによる初音ミクの楽曲。北海道のイベント「SNOW MIKU 2015」のテーマソング。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "yuki-ga-tokeru-mae-ni",
+    "title": "雪がとける前に",
+    "producerIds": ["doriko"],
+    "date": "2016-01-08",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "dorikoによる初音ミクの楽曲。北海道のイベント「SNOW MIKU 2016」のテーマソング。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "shikakui-chikyuu-wo-maruku-suru",
+    "title": "四角い地球を丸くする",
+    "producerIds": ["tokotoko"],
+    "date": "2017-12-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "TOKOTOKOによる初音ミクの楽曲。北海道のイベント「SNOW MIKU 2018」のテーマソング。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "ai-snow-miku",
+    "title": "アイ",
+    "producerIds": ["deco27"],
+    "date": "2019-01-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "DECO*27による初音ミクの楽曲。北海道のイベント「SNOW MIKU 2019」のテーマソング。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "pokapoka-no-hoshi",
+    "title": "ぽかぽかの星",
+    "producerIds": ["harumaki-gohan"],
+    "date": "2019-12-21",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "はるまきごはんによる初音ミクの楽曲。北海道のイベント「SNOW MIKU 2020」のテーマソング。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "fondant-step",
+    "title": "Fondant Step",
+    "producerIds": ["heavenz"],
+    "date": "2021-01-26",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "Heavenzによる初音ミクの楽曲。北海道のイベント「SNOW MIKU 2021」のテーマソング。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "connecting-halyosy",
+    "title": "Connecting",
+    "producerIds": ["halyosy"],
+    "date": "2014-12-05",
+    "voicebanks": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "MEIKO",
+      "KAITO"
+    ],
+    "genres": ["ポップ"],
+    "description": "halyosyによるクリプトンのバーチャル・シンガー6人の楽曲。「プロジェクトセカイ」にも収録されている。イラストはたまが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "tokyo-summer-session",
+    "title": "東京サマーセッション",
+    "producerIds": ["honeyworks"],
+    "date": "2015-07-24",
+    "voicebanks": ["GUMI", "v flower"],
+    "genres": ["ロック", "ポップ"],
+    "description": "HoneyWorksによるGUMI・v flowerの楽曲。夏のデートを描いた掛け合いの歌。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "fish-and-tips",
+    "title": "フィッシュアンドTips",
+    "producerIds": ["doopamine"],
+    "date": "2025-01-18",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "ど～ぱみんによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。イラストは爆発電波が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "tensai-rock",
+    "title": "天才ロック",
+    "producerIds": ["karasuyasabou"],
+    "date": "2017-11-04",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ロック"],
+    "description": "カラスヤサボウによる鏡音リンの楽曲。「プロジェクトセカイ」にも収録されている。イラストはLAMが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "niwashi-no-ohanashi-ni-yoruto",
+    "title": "庭師のおはなしによると",
+    "producerIds": ["inoutsuha-sa"],
+    "date": "2025-02-21",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "いのうつはSAによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。ボカコレ2025冬 ルーキーランキングに参加した。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kousenka",
+    "title": "光線歌",
+    "producerIds": ["guiano"],
+    "date": "2025-06-11",
+    "voicebanks": ["重音テト"],
+    "genres": ["エレクトロ"],
+    "description": "Guianoによる重音テトの楽曲。「プロジェクトセカイ」のユニット「Vivid BAD SQUAD」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "arinomama-no-story-wo",
+    "title": "ありのままのストーリーを",
+    "producerIds": ["noboru"],
+    "date": "2025-07-29",
+    "voicebanks": ["初音ミク", "夏色花梨", "音街ウナ", "GUMI"],
+    "genres": ["ロック", "ポップ"],
+    "description": "のぼる↑による初音ミク・夏色花梨・音街ウナ・GUMIの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。イラストはぴろ瀬が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "exprowl",
+    "title": "エクスプロウル",
+    "producerIds": ["hare-ichiban"],
+    "date": "2025-02-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "晴いちばんによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。ボカコレ2025冬 TOP100 ランキングに参加した。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "waraetara-ee-yan",
+    "title": "笑えたらえーやん！",
+    "producerIds": ["inno"],
+    "date": "2025-03-21",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["ポップ"],
+    "description": "innoによる鏡音リン・鏡音レンの楽曲。「プロジェクトセカイ」にも収録されている。イラストは甘味みかんが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "marionette-dancer-hiragi",
+    "title": "マリオネットダンサー",
+    "producerIds": ["hiragi"],
+    "date": "2025-02-21",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "ひらぎによる初音ミクの楽曲。ボカコレ2025冬 ルーキーランキングに参加した。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "konomanma-de-ikou",
+    "title": "このまんまでいこう",
+    "producerIds": ["kei"],
+    "date": "2026-02-21",
+    "voicebanks": ["初音ミク", "巡音ルカ"],
+    "genres": ["ロック"],
+    "description": "ハヤシケイによる初音ミク・巡音ルカの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。ボカコレ2026冬に参加した。イラストは愛乃嘘子が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "toumei-na-palette",
+    "title": "透明なパレット",
+    "producerIds": ["aqu3ra"],
+    "date": "2025-12-26",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "エレクトロ"],
+    "description": "Aqu3raによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "sanchi-chokusou",
+    "title": "SAN値直葬",
+    "producerIds": ["steaka"],
+    "date": "2024-12-20",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "高速曲"],
+    "description": "STEAKAによる初音ミクの楽曲。「プロジェクトセカイ」の高難易度楽曲コンテスト「プロセカULTIMATE」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "sayonara-tengoku-mata-kite-jigoku",
+    "title": "サヨナラ天国また来て地獄",
+    "producerIds": ["john"],
+    "date": "2025-09-10",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "johnによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「ワンダーランズ×ショウタイム」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "lustrous-luna",
+    "title": "ラストラス",
+    "producerIds": ["luna"],
+    "date": "2025-06-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "*Lunaによる初音ミクの楽曲。初音ミク「マジカルミライ 2025」のテーマソング。イラストはおむたつが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "lily-lala",
+    "title": "リリィララ",
+    "producerIds": ["zangi"],
+    "date": "2025-05-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "ざんぎによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。イラストはくさじろうが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "blood-doll-fuyuu",
+    "title": "ブラッドドール",
+    "producerIds": ["fuyuu"],
+    "date": "2025-05-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "フユウによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。イラストは薬屋が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "anata-no-sora-ga-naku-no-nara",
+    "title": "あなたの空が泣くのなら",
+    "producerIds": ["yuji"],
+    "date": "2025-10-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "ユジーによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "tobidase-wandapyoi",
+    "title": "とびだせ！わんだぴょい",
+    "producerIds": ["namiguru"],
+    "date": "2026-02-26",
+    "voicebanks": ["鏡音リン", "ずんだもん"],
+    "genres": ["ポップ", "ネタ曲"],
+    "description": "なみぐるによる鏡音リン・ずんだもんの楽曲。「プロジェクトセカイ」のユニット「ワンダーランズ×ショウタイム」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "venus-nanahoshi",
+    "title": "ヴィーナス",
+    "producerIds": ["nanahoshi"],
+    "date": "2024-06-22",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["ロック"],
+    "description": "ナナホシ管弦楽団による巡音ルカの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hito-mania",
+    "title": "人マニア",
+    "producerIds": ["haraguchi-sasuke"],
+    "date": "2023-08-06",
+    "voicebanks": ["重音テト"],
+    "genres": ["エレクトロ"],
+    "description": "原口沙輔による重音テトの楽曲。原口沙輔の名を広めた代表曲。重音テトを起用し、ボカコレ2023夏に投稿された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "mu-sekinin-shuugoutai",
+    "title": "㋰責任集合体",
+    "producerIds": ["masarada"],
+    "date": "2024-05-11",
+    "voicebanks": ["重音テト"],
+    "genres": ["エレクトロ"],
+    "description": "マサラダによる重音テトの楽曲。題名は「無責任集合体」と読む。「ライアーダンサー」と並ぶマサラダの代表曲。",
+    "relatedSongIds": ["liar-dancer"]
+  },
+  {
+    "id": "genten-daibakuhasin",
+    "title": "げんてん",
+    "producerIds": ["daibakuhasin"],
+    "date": "2024-10-17",
+    "voicebanks": ["MEIKO"],
+    "genres": ["ロック"],
+    "description": "大漠波新によるMEIKOの楽曲。MEIKO の20周年に先駆けて公開された書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kindokei",
+    "title": "金時計",
+    "producerIds": ["takoyakikzy"],
+    "date": "2025-06-06",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "TakoyakiKZYによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hoshi-ni-ichiban-chikai-basho",
+    "title": "星に一番近い場所",
+    "producerIds": ["tokotoko"],
+    "date": "2026-05-18",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["ロック"],
+    "description": "TOKOTOKOによる鏡音リン・鏡音レンの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。イラストはたまが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "anata-shika-mienaino",
+    "title": "あなたしか見えないの",
+    "producerIds": ["r-906"],
+    "date": "2024-04-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "r-906による初音ミクの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "colorful-foundation",
+    "title": "カラフルファンデーション",
+    "producerIds": ["mikito-p"],
+    "date": "2026-03-19",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "みきとPによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "fighter-jon",
+    "title": "ファイター",
+    "producerIds": ["jon-yakitory"],
+    "date": "2025-11-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "jon-YAKITORYによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「Vivid BAD SQUAD」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "denkou-setsuka",
+    "title": "電光刹歌",
+    "producerIds": ["camellia"],
+    "date": "2026-07-17",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "高速曲"],
+    "description": "かめりあによる初音ミクの楽曲。ソニックと初音ミクのコラボレーション企画「Project ONSOKU」の一曲で、『ソニックレーシング クロスワールド』への収録に向けて公開された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "treasure-garden",
+    "title": "トレジャーガーデン",
+    "producerIds": ["ponchi"],
+    "date": "2025-09-15",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "Ponchi♪による初音ミクの楽曲。ソニックと初音ミクのコラボレーション企画「Project ONSOKU」の一曲で、『ソニックレーシング クロスワールド』への収録に向けて公開された。イラストは夢ノ内が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "jet-black-yunosuke",
+    "title": "ジェットブラック",
+    "producerIds": ["yunosuke"],
+    "date": "2025-09-08",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "雄之助による初音ミクの楽曲。ソニックと初音ミクのコラボレーション企画「Project ONSOKU」の一曲で、『ソニックレーシング クロスワールド』への収録に向けて公開された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "we-are-pico-pico-hammers",
+    "title": "ウィーアーピコピコハンマーズ!!!!",
+    "producerIds": ["cosmo"],
+    "date": "2026-07-16",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "高速曲"],
+    "description": "cosMo@暴走Pによる初音ミクの楽曲。ソニックと初音ミクのコラボレーション企画「Project ONSOKU」の一曲で、『ソニックレーシング クロスワールド』への収録に向けて公開された。エミーと初音ミクのイメージソング。イラストはくるみつが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "saiai-jinsei-runner",
+    "title": "最愛人生ランナー",
+    "producerIds": ["kairiki-bear"],
+    "date": "2025-08-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "かいりきベアによる初音ミクの楽曲。ソニックと初音ミクのコラボレーション企画「Project ONSOKU」の一曲で、『ソニックレーシング クロスワールド』への収録に向けて公開された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "zero-point-34",
+    "title": "0.0000034",
+    "producerIds": ["musanuriyu"],
+    "date": "2024-12-13",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "むさぬりゆによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "erase-or-zero",
+    "title": "erase or zero",
+    "producerIds": ["hzedge"],
+    "date": "2008-05-14",
+    "voicebanks": ["鏡音レン", "KAITO"],
+    "genres": ["エレクトロ"],
+    "description": "HzEdgeによる鏡音レン・KAITOの楽曲。2008年に投稿された鏡音レンと KAITO のデュエット曲で、『初音ミク Project DIVA MEGA39’s』にも収録されている。",
+    "relatedSongIds": ["on-the-rocks"]
+  },
+  {
+    "id": "hanamusubi-kuriyama",
+    "title": "花結び",
+    "producerIds": ["kuriyama-yuri"],
+    "date": "2025-12-08",
+    "voicebanks": ["v flower", "重音テト"],
+    "genres": ["ロック", "和風"],
+    "description": "栗山夕璃によるv flower・重音テトの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "dream-kiss",
+    "title": "ドリーム・キス",
+    "producerIds": ["toiki"],
+    "date": "2025-09-26",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "吐息.による初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "internet-junk-junkie",
+    "title": "Internet Junk Junkie",
+    "producerIds": ["capchii"],
+    "date": "2025-09-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "Capchiiによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "ramune-aqu3ra",
+    "title": "ラムネ",
+    "producerIds": ["aqu3ra"],
+    "date": "2019-07-16",
+    "voicebanks": ["v flower"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "Aqu3raによるv flowerの楽曲。「プロジェクトセカイ」にも収録されている。イラストは藍色ソーダが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kuronuri-sekai-ate-shokan",
+    "title": "黒塗り世界宛て書簡",
+    "producerIds": ["furokuro"],
+    "date": "2022-04-01",
+    "voicebanks": ["重音テト"],
+    "genres": ["エレクトロ"],
+    "description": "フロクロによる重音テトの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "eien-hanahadashii",
+    "title": "永遠甚だしい",
+    "producerIds": ["shishi-shiji"],
+    "date": "2020-08-01",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "獅子志司による初音ミクの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hedgehog-noz",
+    "title": "ヘッジホッグ",
+    "producerIds": ["noz"],
+    "date": "2021-04-24",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ロック"],
+    "description": "Noz.による鏡音リンの楽曲。ボカコレ2021春に参加した。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hikaku-shoukougun",
+    "title": "比較症候群",
+    "producerIds": ["aoki-gou"],
+    "date": "2020-06-10",
+    "voicebanks": ["音街ウナ"],
+    "genres": ["ロック"],
+    "description": "葵木ゴウによる音街ウナの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "fraulein-ojousama",
+    "title": "フロイライン＝オジョウサマ",
+    "producerIds": ["nyanyannya"],
+    "date": "2022-08-27",
+    "voicebanks": ["MEIKO"],
+    "genres": ["物語音楽", "ネタ曲"],
+    "description": "nyanyannyaによるMEIKOの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "touka-suru-ondo",
+    "title": "透過する温度",
+    "producerIds": ["nekobolo"],
+    "date": "2026-01-21",
+    "voicebanks": ["KAITO"],
+    "genres": ["エレクトロ"],
+    "description": "ササノマリイによるKAITOの楽曲。「プロジェクトセカイ」のユニット「Vivid BAD SQUAD」への書き下ろし楽曲。イラストはあさが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "ribbon-sabio",
+    "title": "Ribbon",
+    "producerIds": ["sabio"],
+    "date": "2025-08-22",
+    "voicebanks": ["重音テト"],
+    "genres": ["ポップ"],
+    "description": "sabioによる重音テトの楽曲。ボカコレ2025夏 ルーキーランキングに参加した。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "shiawase-for-you",
+    "title": "SHIAWASE FOR YOU!",
+    "producerIds": ["iyowa"],
+    "date": "2026-01-09",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "いよわによる初音ミクの楽曲。北海道のイベント「SNOW MIKU 2026」のテーマソング。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "aria-nachipi",
+    "title": "アリア",
+    "producerIds": ["nachipi"],
+    "date": "2025-11-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "なちぴによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hao-deco",
+    "title": "ハオ",
+    "producerIds": ["deco27"],
+    "date": "2024-06-14",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "DECO*27による初音ミクの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "t-shi-no-hanashi-wo-shinjiruna",
+    "title": "T氏の話を信じるな",
+    "producerIds": ["pinocchio-p"],
+    "date": "2025-06-27",
+    "voicebanks": ["初音ミク", "重音テト"],
+    "genres": ["エレクトロ"],
+    "description": "ピノキオピーによる初音ミク・重音テトの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "stardust-rain-steaka",
+    "title": "スターダストレイン",
+    "producerIds": ["steaka"],
+    "date": "2026-08-15",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "STEAKAによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "lemon-melon-cookie",
+    "title": "LEMON MELON COOKIE",
+    "producerIds": ["tak"],
+    "date": "2025-01-15",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "TAKによる初音ミクの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "tenran-no-ice-heaven",
+    "title": "天藍のアイスヘヴン",
+    "producerIds": ["iruka-ice"],
+    "date": "2025-11-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "いるかアイスによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kugutsu-no-utsutsu",
+    "title": "傀儡のうつつ",
+    "producerIds": ["shishi-shiji"],
+    "date": "2026-04-07",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "獅子志司による初音ミクの楽曲。「プロジェクトセカイ」のユニット「ワンダーランズ×ショウタイム」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "douka-ai",
+    "title": "導火愛",
+    "producerIds": ["tonbi"],
+    "date": "2026-01-16",
+    "voicebanks": ["MEIKO"],
+    "genres": ["ジャズ", "ポップ"],
+    "description": "TonbiによるMEIKOの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。イラストはアルセチカが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "strata-de-machiawase",
+    "title": "ストラタでまちあわせ",
+    "producerIds": ["mekimeki-jizou"],
+    "date": "2026-01-31",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["ポップ"],
+    "description": "メキメキ地蔵による巡音ルカの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "sekai-no-arukikata",
+    "title": "世界の歩き方",
+    "producerIds": ["yurii-kanon"],
+    "date": "2026-04-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "ユリイ・カノンによる初音ミクの楽曲。「プロジェクトセカイ」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "haneuta",
+    "title": "羽歌",
+    "producerIds": ["ryouryou"],
+    "date": "2026-05-16",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "遼遼による初音ミクの楽曲。「プロジェクトセカイ」のユニット「Vivid BAD SQUAD」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "ai-maker",
+    "title": "アイ・メイカー！",
+    "producerIds": ["makishi-ukyou"],
+    "date": "2025-10-30",
+    "voicebanks": ["MEIKO"],
+    "genres": ["ポップ"],
+    "description": "マキシウキョウによるMEIKOの楽曲。MEIKO の21周年に先駆けて公開された書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "tabi-ni-kaeru",
+    "title": "旅に帰る",
+    "producerIds": ["kanzaki-iori"],
+    "date": "2026-07-17",
+    "voicebanks": ["初音ミク", "重音テト"],
+    "genres": ["ロック", "バラード"],
+    "description": "カンザキイオリによる初音ミク・重音テトの楽曲。「プロジェクトセカイ」のワールドリンクイベントへの書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "dreamers-beat",
+    "title": "ドリーマーズビート",
+    "producerIds": ["40mp"],
+    "date": "2026-05-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "40mPによる初音ミクの楽曲。ゲーム内では各ユニットのメンバーと鏡音リン・レンが歌う、「プロジェクトセカイ」への書き下ろし楽曲。イラストはたまが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hatsune-kyousoukyoku-01",
+    "title": "初音狂奏曲第01番「彗惺」",
+    "producerIds": ["yomii"],
+    "date": "2026-02-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["高速曲"],
+    "description": "よみぃによる初音ミクの楽曲。「プロジェクトセカイ」の高難易度楽曲コンテスト「プロセカULTIMATE」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "gimme-more",
+    "title": "Gimme more!",
+    "producerIds": ["merokuru"],
+    "date": "2026-07-07",
+    "voicebanks": ["初音ミク", "鏡音リン", "巡音ルカ", "MEIKO"],
+    "genres": ["ポップ", "エレクトロ"],
+    "description": "めろくるによる初音ミク・鏡音リン・巡音ルカ・MEIKOの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hikari-no-atsumekata",
+    "title": "ひかりのあつめかた",
+    "producerIds": ["makarori"],
+    "date": "2026-02-20",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "まかろりによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。ボカコレ2026冬 ルーキーランキングに参加した。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "lapse-kuura",
+    "title": "ラプス",
+    "producerIds": ["kr-kuura"],
+    "date": "2026-02-20",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "kr-KuuRaによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。ボカコレ2026冬 ルーキーランキングに参加した。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "rem-balloon",
+    "title": "レム",
+    "producerIds": ["balloon"],
+    "date": "2026-07-31",
+    "voicebanks": ["v flower", "重音テト"],
+    "genres": ["ロック"],
+    "description": "バルーンによるv flower・重音テトの楽曲。「プロジェクトセカイ」への書き下ろし楽曲で、映像はアボガド6が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "abnormality-dancin-girl",
+    "title": "アブノーマリティ･ダンシンガール",
+    "producerIds": ["guchiri"],
+    "date": "2021-02-27",
+    "voicebanks": ["v flower"],
+    "genres": ["ロック", "ポップ"],
+    "description": "ぐちりによるv flowerの楽曲。ぐちりの代表曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "demon-lord",
+    "title": "デーモンロード",
+    "producerIds": ["kanaria"],
+    "date": "2023-07-14",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "Kanariaによる初音ミクの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "perfect-green",
+    "title": "PERFECT GREEN。",
+    "producerIds": ["a4"],
+    "date": "2026-12-11",
+    "voicebanks": ["鏡音リン", "可不"],
+    "genres": ["エレクトロ"],
+    "description": "A4。による鏡音リン・可不の楽曲。「プロジェクトセカイ」のユニット「Vivid BAD SQUAD」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "doomer-tokyo-manaka",
+    "title": "ドゥーマー",
+    "producerIds": ["tokyo-manaka"],
+    "date": "2025-08-22",
+    "voicebanks": ["重音テト"],
+    "genres": ["エレクトロ"],
+    "description": "東京真中による重音テトの楽曲。ボカコレ2025夏 ルーキーランキングに参加した。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "suitei-love-song",
+    "title": "推定ラブソング",
+    "producerIds": ["ako"],
+    "date": "2025-02-13",
+    "voicebanks": ["KAITO"],
+    "genres": ["ジャズ"],
+    "description": "あ子によるKAITOの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "psi-r-906",
+    "title": "プシ",
+    "producerIds": ["r-906"],
+    "date": "2022-12-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "r-906による初音ミクの楽曲。「プロジェクトセカイ」にも収録されている。イラストははきゅが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "ultimate-beam",
+    "title": "ULTIM@TE☆BE∀M!!",
+    "producerIds": ["xi"],
+    "date": "2026-09-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "xiによる初音ミクの楽曲。「プロジェクトセカイ Championship 2026」の決勝のために書き下ろされた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "anti-sainou",
+    "title": "アンチサイノウ",
+    "producerIds": ["syudou"],
+    "date": "2026-08-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "syudouによる初音ミクの楽曲。「プロジェクトセカイ」のワールドリンクイベントへの書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "tenbin-yubisaki-de-furete",
+    "title": "天秤、指先で触れて",
+    "producerIds": ["unohana-roku"],
+    "date": "2026-08-07",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "卯花ロクによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。イラストは房野聖が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "piccone",
+    "title": "ピッコーン！！",
+    "producerIds": ["shiina-mota"],
+    "date": "2013-09-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "椎名もたによる初音ミクの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "de-los-santos",
+    "title": "デロスサントス",
+    "producerIds": ["yamamoto"],
+    "date": "2026-02-21",
+    "voicebanks": ["重音テト"],
+    "genres": ["ネタ曲", "エレクトロ"],
+    "description": "山本による重音テトの楽曲。ボカコレ2026冬 TOP100 ランキングに参加した。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "ichioku-nen-koishiteru",
+    "title": "一億年恋してる",
+    "producerIds": ["inoutsuha-sa"],
+    "date": "2026-02-20",
+    "voicebanks": ["ついなちゃん"],
+    "genres": ["電波ソング", "ポップ"],
+    "description": "いのうつはSAによるついなちゃんの楽曲。ボカコレ2026冬 ルーキーランキングに参加した。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kimi-ni-okuru-mirai",
+    "title": "君に贈る未来",
+    "producerIds": ["kise-non"],
+    "date": "2026-05-31",
+    "voicebanks": ["初音ミク", "鏡音リン"],
+    "genres": ["ポップ"],
+    "description": "木瀬のんによる初音ミク・鏡音リンの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "sora-ni-menjite",
+    "title": "空に免じて",
+    "producerIds": ["kasamura-tota"],
+    "date": "2026-06-19",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "傘村トータによる初音ミクの楽曲。初音ミク「マジカルミライ 2026」のテーマソング。イラストはメレが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "seikai-amala",
+    "title": "正解",
+    "producerIds": ["amala"],
+    "date": "2026-09-13",
+    "voicebanks": ["重音テト"],
+    "genres": ["ロック"],
+    "description": "雨良 Amalaによる重音テトの楽曲。「プロジェクトセカイ」のユニット「Vivid BAD SQUAD」への書き下ろし楽曲。イラストは村カルキが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kinosei-imie",
+    "title": "きのせい",
+    "producerIds": ["imie"],
+    "date": "2026-05-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "imieによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "haisou-tota",
+    "title": "敗走",
+    "producerIds": ["kasamura-tota"],
+    "date": "2019-12-02",
+    "voicebanks": ["KAITO"],
+    "genres": ["バラード"],
+    "description": "傘村トータによるKAITOの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "no-more-fiction",
+    "title": "ノーモアフィクション",
+    "producerIds": ["hare-ichiban"],
+    "date": "2026-11-13",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "晴いちばんによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "heredity-satsuki",
+    "title": "ヘレディティ",
+    "producerIds": ["satsuki-32ki"],
+    "date": "2026-09-20",
+    "voicebanks": ["初音ミク", "GUMI", "IA", "v flower", "可不", "重音テト"],
+    "genres": ["ロック", "ジャズ"],
+    "description": "サツキによる初音ミク・GUMI・IA・v flower・可不・重音テトの楽曲。「プロジェクトセカイ」のユニット「ワンダーランズ×ショウタイム」への書き下ろし楽曲。イラストはLuvが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hoshi-tokidoki-hikari",
+    "title": "星、ときどき光",
+    "producerIds": ["abaraya"],
+    "date": "2026-10-18",
+    "voicebanks": ["v flower"],
+    "genres": ["ロック"],
+    "description": "あばらやによるv flowerの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kowarechatta",
+    "title": "こわれちゃった！！",
+    "producerIds": ["takenoko-shounen"],
+    "date": "2026-02-21",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "ロック"],
+    "description": "タケノコ少年による初音ミクの楽曲。「プロジェクトセカイ」の高難易度楽曲コンテスト「プロセカULTIMATE」への応募を経て、ゲームに収録された。ボカコレ2026冬 TOP100 ランキングに参加した。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "palette-yuyoyuppe",
+    "title": "Palette",
+    "producerIds": ["yuyoyuppe"],
+    "date": "2009-04-23",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["ロック"],
+    "description": "ゆよゆっぺによる巡音ルカの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "discotic-blue",
+    "title": "ディスコティックブルー",
+    "producerIds": ["rulmry"],
+    "date": "2026-07-28",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "Rulmry.による初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "slow-light-pantarei",
+    "title": "スロウライト",
+    "producerIds": ["pantarei"],
+    "date": "2026-07-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "パンタレイによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。イラストは魔界の住民が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "predator-ryouryou",
+    "title": "プレデター",
+    "producerIds": ["ryouryou"],
+    "date": "2019-03-31",
+    "voicebanks": ["v flower"],
+    "genres": ["ロック"],
+    "description": "遼遼によるv flowerの楽曲。「プロジェクトセカイ」にも収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "mutation-mokuro",
+    "title": "ミューテーション",
+    "producerIds": ["mokuro"],
+    "date": "2026-08-21",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "もくろによる初音ミクの楽曲。「プロジェクトセカイ」の楽曲コンテスト「プロセカNEXT」への応募を経て、ゲームに収録された。ボカコレ2026夏 ルーキーランキングに参加した。イラストは見境ないが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "dancer-in-the-bunny",
+    "title": "ダンサーインザバニー",
+    "producerIds": ["miyamori-bungaku"],
+    "date": "2026-12-20",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ジャズ", "ポップ"],
+    "description": "宮守文学による初音ミクの楽曲。「プロジェクトセカイ」のユニット「ワンダーランズ×ショウタイム」への書き下ろし楽曲。イラストはなな獅子が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "ageage-again",
+    "title": "アゲアゲアゲイン",
+    "producerIds": ["mitchie-m"],
+    "date": "2013-10-04",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "Mitchie Mによる初音ミクの楽曲。『初音ミク Project DIVA MEGA39’s』の本編に収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "weekender-girl",
+    "title": "Weekender Girl",
+    "producerIds": ["livetune", "hachioji-p"],
+    "date": "2012-08-16",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "livetuneと八王子Pによる初音ミクの楽曲。kz（livetune）と八王子Pの共作で、『初音ミク -Project DIVA- f』に向けて制作された。『初音ミク Project DIVA MEGA39’s』の本編に収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "lol-lots-of-laugh",
+    "title": "LOL -lots of laugh-",
+    "producerIds": ["ken"],
+    "date": "2009-08-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "KeNによる初音ミクの楽曲。『初音ミク Project DIVA MEGA39’s』の本編に収録されている。イラストはほにゃららが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "ooedo-julia-night",
+    "title": "大江戸ジュリアナイト",
+    "producerIds": ["mitchie-m"],
+    "date": "2017-09-01",
+    "voicebanks": ["初音ミク", "KAITO"],
+    "genres": ["和風", "エレクトロ"],
+    "description": "Mitchie Mによる初音ミク・KAITOの楽曲。『初音ミク Project DIVA MEGA39’s』の本編に収録されている。イラストは竜宮ツカサが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "colorful-melody",
+    "title": "カラフル×メロディ",
+    "producerIds": ["doriko"],
+    "date": "2010-07-02",
+    "voicebanks": ["初音ミク", "鏡音リン"],
+    "genres": ["ポップ", "ロック"],
+    "description": "dorikoによる初音ミク・鏡音リンの楽曲。『初音ミク -Project DIVA- 2nd』に向けて制作された。『初音ミク Project DIVA MEGA39’s』の本編に収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "catch-the-wave",
+    "title": "Catch the Wave",
+    "producerIds": ["livetune"],
+    "date": "2019-08-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "livetuneによる初音ミクの楽曲。『初音ミク Project DIVA MEGA39’s』のテーマソング。",
+    "relatedSongIds": ["decorator-livetune", "yellow-livetune"]
+  },
+  {
+    "id": "sadistic-music-factory",
+    "title": "Sadistic.Music∞Factory",
+    "producerIds": ["cosmo"],
+    "date": "2012-08-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "高速曲"],
+    "description": "cosMo@暴走Pによる初音ミクの楽曲。『初音ミク -Project DIVA- f』に書き下ろされた、超高速の楽曲。『初音ミク Project DIVA MEGA39’s』の本編に収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "gemini-dixie",
+    "title": "ジェミニ",
+    "producerIds": ["dixie-flatline"],
+    "date": "2008-03-07",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["ポップ", "バラード"],
+    "description": "Dixie Flatlineによる鏡音リン・鏡音レンの楽曲。『初音ミク Project DIVA MEGA39’s』の本編に収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "jitterbug-hachiya",
+    "title": "ジターバグ",
+    "producerIds": ["kuriyama-yuri"],
+    "date": "2019-10-13",
+    "voicebanks": ["初音ミク", "MEIKO"],
+    "genres": ["ジャズ"],
+    "description": "栗山夕璃による初音ミク・MEIKOの楽曲。MEIKO の15周年を祝って投稿された。『初音ミク Project DIVA MEGA39’s』の本編に収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "decorator-livetune",
+    "title": "DECORATOR",
+    "producerIds": ["livetune"],
+    "date": "2014-02-20",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "livetuneによる初音ミクの楽曲。『初音ミク -Project DIVA- F 2nd』のオープニングテーマ。『初音ミク Project DIVA MEGA39’s』の本編に収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hajimemashite-chikyuujin-san",
+    "title": "はじめまして地球人さん",
+    "producerIds": ["pinocchio-p"],
+    "date": "2015-07-02",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "ピノキオピーによる初音ミクの楽曲。『初音ミク Project DIVA MEGA39’s』の本編に収録されている。イラストはエジエレキが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "black-gold-otetsu",
+    "title": "ブラックゴールド",
+    "producerIds": ["otetsu"],
+    "date": "2010-12-20",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["ロック"],
+    "description": "otetsuによる巡音ルカの楽曲。『初音ミク Project DIVA MEGA39’s』の本編に収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "yumeyume-deco",
+    "title": "ゆめゆめ",
+    "producerIds": ["deco27"],
+    "date": "2012-01-12",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "ロック"],
+    "description": "DECO*27による初音ミクの楽曲。ニンテンドー3DS『初音ミク and Future Stars Project mirai』に向けて制作された。『初音ミク Project DIVA MEGA39’s』のダウンロードコンテンツに収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "sekiranun-graffiti",
+    "title": "積乱雲グラフィティ",
+    "producerIds": ["ryo"],
+    "date": "2011-08-15",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "ryoによる初音ミクの楽曲。『初音ミク -Project DIVA- extend』と、テレビ東京の番組『ドリームクリエイター』のタイアップ曲。『初音ミク Project DIVA MEGA39’s』のダウンロードコンテンツに収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "electro-saturator",
+    "title": "エレクトロサチュレイタ",
+    "producerIds": ["tilt-six"],
+    "date": "2013-01-12",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "tilt-sixによる初音ミクの楽曲。tilt-six の初投稿曲。『初音ミク Project DIVA MEGA39’s』のダウンロードコンテンツに収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "haihahaini",
+    "title": "ハイハハイニ",
+    "producerIds": ["tennen"],
+    "date": "2009-03-16",
+    "voicebanks": ["KAITO"],
+    "genres": ["ロック"],
+    "description": "テンネンによるKAITOの楽曲。『初音ミク Project DIVA MEGA39’s』のダウンロードコンテンツに収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kowase-kowase",
+    "title": "壊セ壊セ",
+    "producerIds": ["elvn"],
+    "date": "2010-12-17",
+    "voicebanks": ["MEIKO"],
+    "genres": ["ロック"],
+    "description": "E.L.V.NによるMEIKOの楽曲。『初音ミク -Project DIVA- F 2nd』にも収録された MEIKO のロックナンバー。『初音ミク Project DIVA MEGA39’s』のダウンロードコンテンツに収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "denparadigm",
+    "title": "デンパラダイム",
+    "producerIds": ["lumo"],
+    "date": "2013-04-24",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "電波ソング"],
+    "description": "lumoによる初音ミクの楽曲。『Project DIVA Arcade』の楽曲募集に寄せられた、秋葉原と渋谷を対比する電波系ポップ。『初音ミク Project DIVA MEGA39’s』のダウンロードコンテンツに収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kyodai-shoujo",
+    "title": "巨大少女",
+    "producerIds": ["40mp"],
+    "date": "2009-05-26",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "40mPによる初音ミクの楽曲。『初音ミク Project DIVA MEGA39’s』のダウンロードコンテンツに収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "summer-idol",
+    "title": "サマーアイドル",
+    "producerIds": ["oster-project"],
+    "date": "2012-08-08",
+    "voicebanks": ["初音ミク", "鏡音リン"],
+    "genres": ["ポップ", "ロック"],
+    "description": "OSTER projectによる初音ミク・鏡音リンの楽曲。『初音ミク Project DIVA MEGA39’s』のダウンロードコンテンツに収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "boukyaku-shinjuu",
+    "title": "忘却心中",
+    "producerIds": ["opa"],
+    "date": "2007-11-22",
+    "voicebanks": ["MEIKO"],
+    "genres": ["ジャズ", "ロック"],
+    "description": "OPAによるMEIKOの楽曲。2007年に投稿された、MEIKO の最初期の代表曲のひとつ。『初音ミク Project DIVA MEGA39’s』のダウンロードコンテンツに収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "yellow-livetune",
+    "title": "Yellow",
+    "producerIds": ["livetune"],
+    "date": "2010-07-02",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "livetuneによる初音ミクの楽曲。『初音ミク -Project DIVA- 2nd』のタイアップソングとして書き下ろされた。『初音ミク Project DIVA MEGA39’s』のダウンロードコンテンツに収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "sing-and-smile",
+    "title": "SING＆SMILE",
+    "producerIds": ["reng"],
+    "date": "2007-12-05",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "Re:nGによる初音ミクの楽曲。『初音ミク Project DIVA MEGA39’s』のダウンロードコンテンツに収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "systematic-love",
+    "title": "システマティック・ラヴ",
+    "producerIds": ["camellia"],
+    "date": "2012-12-20",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "かめりあによる初音ミクの楽曲。『初音ミク Project DIVA MEGA39’s』のダウンロードコンテンツに収録されている。イラストはマクロが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "knife-rerulili",
+    "title": "Knife",
+    "producerIds": ["rerulili"],
+    "date": "2010-10-04",
+    "voicebanks": ["初音ミク", "鏡音リン", "鏡音レン"],
+    "genres": ["和風", "ロック"],
+    "description": "れるりりによる初音ミク・鏡音リン・鏡音レンの楽曲。きらびやかな江戸を舞台にした冒険活劇を、三重の人の映像とともに描く。『初音ミク Project DIVA MEGA39’s』のダウンロードコンテンツに収録されている。イラストはエビナが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "rinrin-signal",
+    "title": "リンリンシグナル",
+    "producerIds": ["signal-p"],
+    "date": "2008-01-07",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["エレクトロ"],
+    "description": "シグナルPによる鏡音リン・鏡音レンの楽曲。MEGA39’s には Append 音声による「-Append Mix-」が収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "rosary-pale",
+    "title": "Rosary Pale",
+    "producerIds": ["shinjou-p"],
+    "date": "2009-01-04",
+    "voicebanks": ["KAITO"],
+    "genres": ["ロック"],
+    "description": "新城PによるKAITOの楽曲。『初音ミク Project DIVA MEGA39’s』のダウンロードコンテンツに収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "koiiro-byoutou",
+    "title": "恋色病棟",
+    "producerIds": ["oster-project"],
+    "date": "2009-06-16",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "OSTER projectによる初音ミクの楽曲。『初音ミク Project DIVA MEGA39’s』のダウンロードコンテンツに収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "nekomimi-switch",
+    "title": "ねこみみスイッチ",
+    "producerIds": ["daniwell"],
+    "date": "2009-09-15",
+    "voicebanks": ["初音ミク"],
+    "genres": ["テクノポップ", "ポップ"],
+    "description": "daniwellによる初音ミクの楽曲。『初音ミク Project DIVA MEGA39’s』のダウンロードコンテンツに収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kipple-industry",
+    "title": "キップル・インダストリー",
+    "producerIds": ["millstones"],
+    "date": "2011-02-05",
+    "voicebanks": ["初音ミク"],
+    "genres": ["テクノポップ", "ポップ"],
+    "description": "millstonesによる初音ミクの楽曲。『初音ミク Project DIVA MEGA39’s』のダウンロードコンテンツに収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "yume-no-tsuzuki-dixie",
+    "title": "夢の続き",
+    "producerIds": ["dixie-flatline"],
+    "date": "2009-08-12",
+    "voicebanks": ["初音ミク", "鏡音リン", "鏡音レン", "巡音ルカ"],
+    "genres": ["バラード", "ポップ"],
+    "description": "Dixie Flatlineによる初音ミク・鏡音リン・鏡音レン・巡音ルカの楽曲。ゴスペルを意識したコーラスが特徴。『初音ミク Project DIVA MEGA39’s』のダウンロードコンテンツに収録されている。イラストはもけおが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "megane-ultra-noob",
+    "title": "MEGANE",
+    "producerIds": ["ultra-noob"],
+    "date": "2010-01-20",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["エレクトロ"],
+    "description": "Ultra-Noobによる巡音ルカの楽曲。眼鏡のレンズに指紋を付けられたときの気持ちを歌にしたという。『初音ミク Project DIVA MEGA39’s』のダウンロードコンテンツに収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "marginal-oster",
+    "title": "マージナル",
+    "producerIds": ["oster-project"],
+    "date": "2008-12-15",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "ジャズ"],
+    "description": "OSTER projectによる初音ミクの楽曲。『初音ミク Project DIVA MEGA39’s』のダウンロードコンテンツに収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "paris-eiga-shoujo",
+    "title": "巴里映画少女",
+    "producerIds": ["apfel-note"],
+    "date": "2013-04-06",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "apfel noteによる初音ミクの楽曲。『Project DIVA Arcade』の楽曲募集で選ばれた、渋谷系を思わせる楽曲。『初音ミク Project DIVA MEGA39’s』のダウンロードコンテンツに収録されている。イラストはばずが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "fukigen-waltz",
+    "title": "フキゲンワルツ",
+    "producerIds": ["oster-project"],
+    "date": "2008-04-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ジャズ"],
+    "description": "OSTER projectによる初音ミクの楽曲。『初音ミク Project DIVA MEGA39’s』のダウンロードコンテンツに収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "promise-samfree",
+    "title": "Promise",
+    "producerIds": ["samfree"],
+    "date": "2008-01-06",
+    "voicebanks": ["初音ミク", "鏡音リン"],
+    "genres": ["エレクトロ"],
+    "description": "Samfreeによる初音ミク・鏡音リンの楽曲。『初音ミク Project DIVA MEGA39’s』のダウンロードコンテンツに収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "adolescence-signal",
+    "title": "アドレサンス",
+    "producerIds": ["signal-p"],
+    "date": "2008-12-26",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["ポップ", "物語音楽"],
+    "description": "シグナルPによる鏡音リン・鏡音レンの楽曲。「サンドリヨン」の鏡音版として制作された。題名はフランス語で思春期を意味する。『初音ミク Project DIVA MEGA39’s』のダウンロードコンテンツに収録されている。イラストは田村ヒロが手がけた。",
+    "relatedSongIds": ["cendrillon"]
+  },
+  {
+    "id": "stay-with-me-shu-t",
+    "title": "Stay with me",
+    "producerIds": ["shu-t"],
+    "date": "2012-08-28",
+    "voicebanks": ["MEIKO"],
+    "genres": ["ポップ"],
+    "description": "shu-tによるMEIKOの楽曲。『初音ミク -Project DIVA- f』のタイアップソングで、クリスマスを待つ気持ちを歌う。『初音ミク Project DIVA MEGA39’s』のダウンロードコンテンツに収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kuyamu-to-kaite-mirai",
+    "title": "悔やむと書いてミライ",
+    "producerIds": ["mafumafu"],
+    "date": "2020-09-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "まふまふによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「25時、ナイトコードで。」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "needle-deco",
+    "title": "needLe",
+    "producerIds": ["deco27"],
+    "date": "2020-09-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "DECO*27による初音ミクの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。イラストは岩十が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "color-of-drops",
+    "title": "Color of Drops",
+    "producerIds": ["40mp"],
+    "date": "2021-01-29",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["ポップ"],
+    "description": "40mPによる巡音ルカの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "aino-material",
+    "title": "アイノマテリアル",
+    "producerIds": ["junky"],
+    "date": "2021-05-21",
+    "voicebanks": ["MEIKO"],
+    "genres": ["ポップ"],
+    "description": "JunkyによるMEIKOの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。イラストはajimitaが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "peaky-peaky",
+    "title": "Peaky Peaky",
+    "producerIds": ["mikito-p"],
+    "date": "2022-02-18",
+    "voicebanks": ["KAITO"],
+    "genres": ["ロック"],
+    "description": "みきとPによるKAITOの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。イラストはのうが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "aoiro-enogu",
+    "title": "青色絵具",
+    "producerIds": ["kujira"],
+    "date": "2022-01-20",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "くじらによる初音ミクの楽曲。「カップヌードル×プロジェクトセカイ」コラボレーションのために書き下ろされた。イラストは陰諧が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kimi-no-yoru-wo-kure",
+    "title": "君の夜をくれ",
+    "producerIds": ["furukawa-honpo"],
+    "date": "2022-08-29",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["ロック", "バラード"],
+    "description": "古川本舗による巡音ルカの楽曲。「プロジェクトセカイ」のユニット「25時、ナイトコードで。」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "teratera-wada",
+    "title": "てらてら",
+    "producerIds": ["wada-takeaki"],
+    "date": "2022-07-21",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "和田たけあきによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。イラストはRellaが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hurray-honeyworks",
+    "title": "フレー",
+    "producerIds": ["honeyworks"],
+    "date": "2022-08-31",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "HoneyWorksによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。イラストは富岡二郎が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "motto-junky",
+    "title": "MOTTO!!!",
+    "producerIds": ["junky"],
+    "date": "2024-01-15",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "Junkyによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。イラストはLunarが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "jumpin-over",
+    "title": "JUMPIN’ OVER !",
+    "producerIds": ["r-906"],
+    "date": "2024-02-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "r-906による初音ミクの楽曲。「プロジェクトセカイ」のユニット「MORE MORE JUMP！」への書き下ろし楽曲。イラストは米室が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "integral-luna",
+    "title": "インテグラル",
+    "producerIds": ["luna"],
+    "date": "2024-03-01",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "*Lunaによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「Leo/need」への書き下ろし楽曲。イラストはメレが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "ultra-c-giga",
+    "title": "ULTRA C",
+    "producerIds": ["giga", "teddyloid"],
+    "date": "2024-07-07",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "ギガとTeddyLoidによる初音ミクの楽曲。「プロジェクトセカイ」のユニット「Vivid BAD SQUAD」への書き下ろし楽曲。作詞は Reol が担当した。イラストはスオウが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kazatte",
+    "title": "飾って",
+    "producerIds": ["oonuma-parsley"],
+    "date": "2025-08-28",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "大沼パセリによる鏡音レンの楽曲。「プロジェクトセカイ」のユニット「25時、ナイトコードで。」への書き下ろし楽曲。イラストはSPIKEが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "crash-the-party",
+    "title": "CRASH THE PARTY",
+    "producerIds": ["kira"],
+    "date": "2026-04-16",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["エレクトロ"],
+    "description": "KIRAによる巡音ルカの楽曲。「プロジェクトセカイ」のユニット「Vivid BAD SQUAD」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "emerald-kitani",
+    "title": "エメラルド",
+    "producerIds": ["kitani-tatsuya"],
+    "date": "2026-09-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "キタニタツヤによる初音ミクの楽曲。ゲーム内の5ユニットの代表メンバーと初音ミクが歌う、「プロジェクトセカイ」への書き下ろし楽曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hikari-mizuno",
+    "title": "光",
+    "producerIds": ["mizuno-atsu"],
+    "date": "2026-07-09",
+    "voicebanks": ["MEIKO"],
+    "genres": ["バラード"],
+    "description": "水野あつによるMEIKOの楽曲。「プロジェクトセカイ」のユニット「25時、ナイトコードで。」への書き下ろし楽曲。イラストはまかぎが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "all-in-one-wada",
+    "title": "オールイン・ワン",
+    "producerIds": ["wada-takeaki"],
+    "date": "2026-06-20",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["ロック"],
+    "description": "和田たけあきによる鏡音レンの楽曲。「プロジェクトセカイ」のユニット「ワンダーランズ×ショウタイム」への書き下ろし楽曲。イラストはへいわが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hoshi-wo-sagashite",
+    "title": "星を探して♭♭",
+    "producerIds": ["haraguchi-sasuke"],
+    "date": "2026-11-08",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["エレクトロ"],
+    "description": "原口沙輔による巡音ルカの楽曲。「プロジェクトセカイ」のユニット「25時、ナイトコードで。」への書き下ろし楽曲。イラストはs!onが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "sekai-deco",
+    "title": "セカイ",
+    "producerIds": ["deco27", "kemu"],
+    "date": "2020-09-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "DECO*27とkemuによる初音ミクの楽曲。DECO*27 と堀江晶太（kemu）による「プロジェクトセカイ」のテーマソングで、サービス開始時から収録されている。",
+    "relatedSongIds": ["journey-deco", "wah-wah-world"]
   }
 ]

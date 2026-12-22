@@ -61,6 +61,7 @@ const Page = async ({ params }: Props) => {
     ? videos.find((v) => v.id === song.quote?.videoId)
     : undefined
   const events = repo.getEventsBySong(song.id)
+  const games = repo.getGamesBySong(song.id)
 
   const producers = repo.getProducersByIds(song.producerIds)
   const era = repo.getEra(year)
@@ -151,6 +152,22 @@ const Page = async ({ params }: Props) => {
                 <dt>注意</dt>
                 <dd>
                   <ExplicitBadge /> 下ネタ・性的な表現を含みます
+                </dd>
+              </>
+            )}
+            {games.length > 0 && (
+              <>
+                <dt>収録ゲーム</dt>
+                <dd>
+                  <ul className="info__games">
+                    {games.map((g) => (
+                      <li key={g.id}>
+                        <Link href={specialPath(g.specialSlug)}>
+                          {g.shortName}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
                 </dd>
               </>
             )}

@@ -1,11 +1,20 @@
 import erasJson from "@/data/eras.json"
 import eventsJson from "@/data/events.json"
+import gamesJson from "@/data/games.json"
 import genresJson from "@/data/genres.json"
 import producersJson from "@/data/producers.json"
 import songsJson from "@/data/songs.json"
 import videosJson from "@/data/videos.json"
 import type { PlaylistTrack } from "./playlist"
-import type { Era, Genre, HistoryEvent, Producer, Song, Video } from "./types"
+import type {
+  Era,
+  Game,
+  Genre,
+  HistoryEvent,
+  Producer,
+  Song,
+  Video,
+} from "./types"
 
 export type Dataset = {
   songs: Song[]
@@ -14,6 +23,7 @@ export type Dataset = {
   events: HistoryEvent[]
   eras: Era[]
   genres: Genre[]
+  games: Game[]
 }
 
 export const dataset: Dataset = {
@@ -23,6 +33,7 @@ export const dataset: Dataset = {
   events: eventsJson as HistoryEvent[],
   eras: erasJson as Era[],
   genres: genresJson as Genre[],
+  games: gamesJson as Game[],
 }
 
 export const yearOf = (date: string): number => Number(date.slice(0, 4))
@@ -292,6 +303,15 @@ export const createRepository = (data: Dataset) => {
     getEventsByProducer: (producerId: string) =>
       byDate(data.events.filter((e) => e.producerIds.includes(producerId))),
 
+    getGame: (id: string) => data.games.find((g) => g.id === id),
+    /** その楽曲を収録しているゲーム（発売・配信開始日順） */
+    getGamesBySong: (songId: string) =>
+      data.games
+        .filter((g) =>
+          g.groups.some((x) => x.songs.some((t) => t.songId === songId))
+        )
+        .sort((a, b) => compareDate(a.releasedAt, b.releasedAt)),
+
     getEras: () => [...data.eras].sort((a, b) => a.year - b.year),
     getEra: (year: number) => data.eras.find((e) => e.year === year),
   }
@@ -337,6 +357,10 @@ export const validateDataset = (data: Dataset): string[] => {
   unique(
     "genre",
     data.genres.map((g) => g.id)
+  )
+  unique(
+    "game",
+    data.games.map((g) => g.id)
   )
   data.songs.forEach((s) => songIds.add(s.id))
 
@@ -466,6 +490,26 @@ export const validateDataset = (data: Dataset): string[] => {
     e.producerIds.forEach((p) => {
       if (!producerIds.has(p))
         errors.push(`event ${e.id}: 未知の producer "${p}"`)
+    })
+  })
+
+  data.games.forEach((g) => {
+    ;[g.releasedAt, g.asOf].forEach((d) => {
+      if (!dateRe.test(d)) errors.push(`game ${g.id}: 日付形式が不正 "${d}"`)
+    })
+    if (!g.source.startsWith("https://"))
+      errors.push(`game ${g.id}: source が https:// で始まらない`)
+    g.groups.forEach((group) => {
+      if (group.songs.length === 0)
+        errors.push(`game ${g.id}: 「${group.label}」に収録曲がありません`)
+      group.songs.forEach((t) => {
+        if (!t.title.trim())
+          errors.push(
+            `game ${g.id}: 「${group.label}」に曲名が空の曲があります`
+          )
+        if (t.songId !== undefined && !songIds.has(t.songId))
+          errors.push(`game ${g.id}: 未知の song "${t.songId}"`)
+      })
     })
   })
 

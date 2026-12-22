@@ -2455,5 +2455,803 @@
     "profile": "重音テトSV の「オーバーライド」の作者。作詞・作曲・動画・ミックスを自ら手がける。",
     "activeFrom": 2020,
     "relatedProducerIds": []
+  },
+  {
+    "id": "ichinose-rupo",
+    "name": "市瀬るぽ",
+    "profile": "鏡音リンの「alive」の作者。",
+    "activeFrom": 2011,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "iruka-ice",
+    "name": "いるかアイス",
+    "profile": "「Brand New Day」「プラネットヒーロー」「天藍のアイスヘヴン」などの作者。",
+    "activeFrom": 2015,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "aqu3ra",
+    "name": "Aqu3ra",
+    "profile": "「ラムネ」「アイスドロップ」「クリスタルスノウ」「透明なパレット」などの作者。",
+    "activeFrom": 2018,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "negi-shower-p",
+    "name": "加賀（ネギシャワーP）",
+    "profile": "「泡沫未来」「メリーゴーラウンド」などの作者。",
+    "activeFrom": 2016,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "anamanaguchi",
+    "name": "Anamanaguchi",
+    "profile": "チップチューンを取り入れたロックで知られるアメリカのバンド。初音ミクの「Miku」の作者。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "harihara-tsubasa",
+    "name": "針原翼（はりーP）",
+    "profile": "「泥中に咲く」「STAGE OF SEKAI」などの作者。",
+    "activeFrom": 2012,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "takenoko-shounen",
+    "name": "タケノコ少年",
+    "profile": "「そうだった！！」「こわれちゃった！！」などの作者。",
+    "activeFrom": 2015,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ozone",
+    "name": "オゾン",
+    "profile": "鏡音リン・鏡音レンの「しっくおぶはうす！」の作者。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yunosuke",
+    "name": "雄之助",
+    "profile": "「Awake Now」「Intergalactic Bound」「Supernova」「ジェットブラック」などの作者。",
+    "activeFrom": 2014,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "sukoyaka-daiseidou",
+    "name": "すこやか大聖堂",
+    "profile": "KAITOの「ジウダス」の作者。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "twinfield",
+    "name": "Twinfield",
+    "profile": "「ONESELF」「レッドランドマーカー」「夏に透明」などの作者。",
+    "activeFrom": 2016,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "shaito",
+    "name": "しゃいと",
+    "profile": "初音ミクの「未完成讃歌」の作者。",
+    "activeFrom": 2014,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "23exe",
+    "name": "23.exe",
+    "profile": "初音ミクの「YY」の作者。",
+    "activeFrom": 2014,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ryouryou",
+    "name": "遼遼",
+    "profile": "「プレデター」「仮死化」「羽歌」などの作者。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ponchi",
+    "name": "Ponchi♪",
+    "profile": "「それでもいいんだよ」「おぎゃりないざー」「トレジャーガーデン」などの作者。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "nogumi",
+    "name": "nogumi",
+    "profile": "初音ミクの「いちにのさんで」の作者。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "akano-wai",
+    "name": "赤乃わい",
+    "profile": "初音ミク・巡音ルカの「陽だまりのセツナ」の作者。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "capchii",
+    "name": "Capchii",
+    "profile": "「What's up? Pop!」「Internet Junk Junkie」などの作者。",
+    "activeFrom": 2015,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "bighead",
+    "name": "BIGHEAD",
+    "profile": "海外のボカロP。初音ミクの「Sharing The World」の作者。",
+    "activeFrom": 2014,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "a4",
+    "name": "A4。",
+    "profile": "「天使の翼。」「PERFECT GREEN。」などの作者。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "minamino-minami",
+    "name": "南ノ南",
+    "profile": "可不の「星界ちゃんと可不ちゃんのおつかい合騒曲」の作者。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "satou-genzairyou",
+    "name": "佐藤原材料",
+    "profile": "初音ミクの「エピローグに君はいない」の作者。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yama-sankaku",
+    "name": "やま△",
+    "profile": "ひとしずくPとともに「ひとしずく×やま△」名義で活動するクリエイター。「Vampire's ∞ pathoS」「Mr. Showtime」などの作者。",
+    "activeFrom": 2019,
+    "relatedProducerIds": ["hitoshizuku-p"]
+  },
+  {
+    "id": "merokuru",
+    "name": "めろくる",
+    "profile": "「Where shall we go?」「On&On」「Gimme more!」などの作者。",
+    "activeFrom": 2022,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yairi",
+    "name": "やいり",
+    "profile": "初音ミクの「相生」の作者。",
+    "activeFrom": 2011,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "cyan-kino",
+    "name": "シアン・キノ",
+    "profile": "初音ミクの「名も無き革命」の作者。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "colate",
+    "name": "colate",
+    "profile": "初音ミクの「Wonder Style」の作者。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "hylen",
+    "name": "Hylen",
+    "profile": "初音ミクの「UNDERWATER」の作者。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "adeliae",
+    "name": "Adeliae",
+    "profile": "初音ミクの「エターナルアリア」の作者。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "gcmstyle",
+    "name": "gcmstyle（アンメルツP）",
+    "profile": "「人生」の作者。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "fujiwo",
+    "name": "ふじを",
+    "profile": "初音ミクの「我儘姫」の作者。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "namiguru",
+    "name": "なみぐる",
+    "profile": "「ずんだパーリナイ」「とびだせ！わんだぴょい」などの作者。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kisara",
+    "name": "きさら",
+    "profile": "初音ミクの「スターダストメドレー」の作者。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yukino-ito",
+    "name": "雪乃イト",
+    "profile": "初音ミクの「心拍ペアリング」の作者。",
+    "activeFrom": 2022,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "muryoku-p",
+    "name": "無力P",
+    "profile": "巡音ルカの「Un-Lock」の作者。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "live-p",
+    "name": "ライブP",
+    "profile": "鏡音リンの「ボトルケーキ」の作者。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "rulmry",
+    "name": "Rulmry.",
+    "profile": "「Disco No.39」「ディスコティックブルー」などの作者。",
+    "activeFrom": 2022,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "mashima-yuro",
+    "name": "真島ゆろ",
+    "profile": "初音ミク・鏡音リンの「我らステインバスターズ！」の作者。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "komedawara",
+    "name": "こめだわら",
+    "profile": "初音ミク・MEIKOの「blender」の作者。",
+    "activeFrom": 2024,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kujira",
+    "name": "くじら",
+    "profile": "「金木犀」「青色絵具」などの作者。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "synthion",
+    "name": "Synthion",
+    "profile": "初音ミクの「imaginary love story」の作者。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "mwk",
+    "name": "Mwk",
+    "profile": "巡音ルカの「Cool Me Down」の作者。",
+    "activeFrom": 2013,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "unohana-roku",
+    "name": "卯花ロク",
+    "profile": "「幽光、1/fのゆらめき」「天秤、指先で触れて」などの作者。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "picco",
+    "name": "picco",
+    "profile": "「妄想アスパルテーム」「ときめきジェットコースター」などの作者。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "sena-wataru",
+    "name": "瀬名航",
+    "profile": "初音ミクの「ショウタイム×オーディエンス」の作者。",
+    "activeFrom": 2012,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "miyamori-bungaku",
+    "name": "宮守文学",
+    "profile": "「心泥夢(syndrome)」「パリィ」「ダンサーインザバニー」などの作者。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ienu",
+    "name": "いえぬ",
+    "profile": "初音ミクの「オーバーコード」の作者。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "haruno",
+    "name": "春野",
+    "profile": "初音ミクの「Supernova」の作者。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "takoyakikzy",
+    "name": "TakoyakiKZY",
+    "profile": "「十六歳の心臓」「金時計」などの作者。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "tabiji",
+    "name": "旅路",
+    "profile": "初音ミクの「明鏡止水」の作者。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "haraguchi-sasuke",
+    "name": "原口沙輔",
+    "profile": "「人マニア」「アコトバ」「イガク」「星を探して♭♭」などの作者。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "aira",
+    "name": "Aira",
+    "profile": "初音ミクの「メモリア」の作者。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "shu",
+    "name": "Shu",
+    "profile": "巡音ルカの「シルバーコレクター」の作者。",
+    "activeFrom": 2024,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ashu",
+    "name": "阿修",
+    "profile": "初音ミクの「合成するミライ」の作者。",
+    "activeFrom": 2024,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "dagashi-ogata",
+    "name": "駄菓子O型",
+    "profile": "めろうの「あちこちデートさん」の作者。",
+    "activeFrom": 2022,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "satooru",
+    "name": "3106。",
+    "profile": "KAITOの「みかぼし」の作者。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "hirata-yoshihisa",
+    "name": "平田義久",
+    "profile": "鏡音レンの「夏夜ノ唄」の作者。",
+    "activeFrom": 2016,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "naname-ue-p",
+    "name": "斜め上P",
+    "profile": "MEIKOの「きみとぼくのレゾナンス」の作者。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "aoki-gou",
+    "name": "葵木ゴウ",
+    "profile": "「比較症候群」「それでも僕らは歌うことをやめない」などの作者。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "matsushita-leo",
+    "name": "マツシタレオ",
+    "profile": "初音ミクの「彗星ノ銀河」の作者。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "sodeno-arawa",
+    "name": "袖野あらわ",
+    "profile": "初音ミクの「Unpoison」の作者。",
+    "activeFrom": 2022,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yoshida-yoshiyuki",
+    "name": "吉田ヨシユキ",
+    "profile": "初音ミクの「レイヤーノート」の作者。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "shimon",
+    "name": "¿?shimon",
+    "profile": "「偽物人間40号」「虚無さん」などの作者。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "murata-shiyuu",
+    "name": "ムラタシユウ",
+    "profile": "鏡音リンの「脳天」の作者。",
+    "activeFrom": 2018,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "sawtowne",
+    "name": "SAWTOWNE",
+    "profile": "海外のボカロP。初音ミクの「M@GICAL☆CURE! LOVE ♥ SHOT!」の作者。",
+    "activeFrom": 2024,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yamagishi-koji",
+    "name": "ヤマギシコージ",
+    "profile": "初音ミクの「シークレット・シーカー」の作者。",
+    "activeFrom": 2022,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "dada-daizu",
+    "name": "打打だいず",
+    "profile": "初音ミクの「プラネットヒーロー」の作者。",
+    "activeFrom": 2024,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "asa",
+    "name": "亜沙",
+    "profile": "重音テトの「吉原ラメント 再来盤」の作者。",
+    "activeFrom": 2012,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kanon69",
+    "name": "奏音69",
+    "profile": "巡音ルカの「クイーンオブハート」の作者。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "awao",
+    "name": "沫尾",
+    "profile": "KAITOの「Call!!」の作者。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yuichi-nagao",
+    "name": "yuichi NAGAO",
+    "profile": "初音ミクの「星宙メランコリア」の作者。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "karasuya-sabou",
+    "name": "烏屋茶房",
+    "profile": "「ショウタイム・ルーラー」「Polar Star」などの作者。",
+    "activeFrom": 2011,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "hare-ichiban",
+    "name": "晴いちばん",
+    "profile": "「エクスプロウル」「ノーモアフィクション」などの作者。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "inno",
+    "name": "inno",
+    "profile": "鏡音リン・鏡音レンの「笑えたらえーやん！」の作者。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "hiragi",
+    "name": "ひらぎ",
+    "profile": "初音ミクの「マリオネットダンサー」の作者。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "steaka",
+    "name": "STEAKA",
+    "profile": "「SAN値直葬」「スターダストレイン」などの作者。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "zangi",
+    "name": "ざんぎ",
+    "profile": "初音ミクの「リリィララ」の作者。",
+    "activeFrom": 2025,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "fuyuu",
+    "name": "フユウ",
+    "profile": "初音ミクの「ブラッドドール」の作者。",
+    "activeFrom": 2025,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "musanuriyu",
+    "name": "むさぬりゆ",
+    "profile": "初音ミクの「0.0000034」の作者。",
+    "activeFrom": 2024,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "hzedge",
+    "name": "HzEdge（クリスタルP）",
+    "profile": "鏡音レン・KAITOの「erase or zero」の作者。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "toiki",
+    "name": "吐息.",
+    "profile": "初音ミクの「ドリーム・キス」の作者。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "furokuro",
+    "name": "フロクロ",
+    "profile": "重音テトの「黒塗り世界宛て書簡」の作者。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "noz",
+    "name": "Noz.",
+    "profile": "鏡音リンの「ヘッジホッグ」の作者。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "sabio",
+    "name": "sabio",
+    "profile": "重音テトの「Ribbon」の作者。",
+    "activeFrom": 2025,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "nachipi",
+    "name": "なちぴ",
+    "profile": "初音ミクの「アリア」の作者。",
+    "activeFrom": 2024,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "tak",
+    "name": "TAK",
+    "profile": "初音ミクの「LEMON MELON COOKIE」の作者。",
+    "activeFrom": 2025,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "tonbi",
+    "name": "Tonbi",
+    "profile": "MEIKOの「導火愛」の作者。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "mekimeki-jizou",
+    "name": "メキメキ地蔵",
+    "profile": "巡音ルカの「ストラタでまちあわせ」の作者。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "makishi-ukyou",
+    "name": "マキシウキョウ",
+    "profile": "MEIKOの「アイ・メイカー！」の作者。",
+    "activeFrom": 2025,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yomii",
+    "name": "よみぃ",
+    "profile": "初音ミクの「初音狂奏曲第01番「彗惺」」の作者。",
+    "activeFrom": 2013,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "makarori",
+    "name": "まかろり",
+    "profile": "初音ミクの「ひかりのあつめかた」の作者。",
+    "activeFrom": 2024,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kr-kuura",
+    "name": "kr-KuuRa",
+    "profile": "初音ミクの「ラプス」の作者。",
+    "activeFrom": 2024,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "guchiri",
+    "name": "ぐちり",
+    "profile": "v flowerの「アブノーマリティ･ダンシンガール」の作者。",
+    "activeFrom": 2018,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "tokyo-manaka",
+    "name": "東京真中",
+    "profile": "重音テトの「ドゥーマー」の作者。",
+    "activeFrom": 2024,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ako",
+    "name": "あ子",
+    "profile": "KAITOの「推定ラブソング」の作者。",
+    "activeFrom": 2025,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "xi",
+    "name": "xi",
+    "profile": "初音ミクの「ULTIM@TE☆BE∀M!!」の作者。",
+    "activeFrom": 2026,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yamamoto",
+    "name": "山本",
+    "profile": "重音テトの「デロスサントス」の作者。",
+    "activeFrom": 2026,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kise-non",
+    "name": "木瀬のん",
+    "profile": "初音ミク・鏡音リンの「君に贈る未来」の作者。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "imie",
+    "name": "imie",
+    "profile": "初音ミクの「きのせい」の作者。",
+    "activeFrom": 2018,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "pantarei",
+    "name": "パンタレイ",
+    "profile": "初音ミクの「スロウライト」の作者。",
+    "activeFrom": 2026,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "mokuro",
+    "name": "もくろ",
+    "profile": "初音ミクの「ミューテーション」の作者。",
+    "activeFrom": 2026,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ken",
+    "name": "KeN",
+    "profile": "初音ミクの「LOL -lots of laugh-」の作者。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "tilt-six",
+    "name": "tilt-six",
+    "profile": "初音ミクの「エレクトロサチュレイタ」の作者。",
+    "activeFrom": 2013,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "tennen",
+    "name": "テンネン",
+    "profile": "KAITOの「ハイハハイニ」の作者。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "elvn",
+    "name": "E.L.V.N",
+    "profile": "MEIKOの「壊セ壊セ」の作者。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "lumo",
+    "name": "lumo",
+    "profile": "初音ミクの「デンパラダイム」の作者。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "opa",
+    "name": "OPA",
+    "profile": "MEIKOの「忘却心中」の作者。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "shinjou-p",
+    "name": "新城P",
+    "profile": "KAITOの「Rosary Pale」の作者。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "millstones",
+    "name": "millstones",
+    "profile": "初音ミクの「キップル・インダストリー」の作者。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ultra-noob",
+    "name": "Ultra-Noob",
+    "profile": "巡音ルカの「MEGANE」の作者。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "apfel-note",
+    "name": "apfel note",
+    "profile": "「巴里映画少女」の作者。",
+    "activeFrom": 2013,
+    "relatedProducerIds": ["lumo"]
+  },
+  {
+    "id": "furukawa-honpo",
+    "name": "古川本舗",
+    "profile": "巡音ルカの「君の夜をくれ」の作者。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "teddyloid",
+    "name": "TeddyLoid",
+    "profile": "音楽プロデューサー・DJ。初音ミクの「ULTRA C」の作者。",
+    "activeFrom": 2024,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "tara-reito",
+    "name": "多良レイト",
+    "profile": "ずんだもんの「おどロボ」の作者。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
   }
 ]
