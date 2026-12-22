@@ -14,7 +14,14 @@ describe("Title", () => {
 describe("Nav", () => {
   it("renders links to each section", () => {
     render(<Nav />)
-    for (const label of ["HISTORY", "ERA", "SONG", "PRODUCER", "SPECIAL"]) {
+    for (const label of [
+      "HISTORY",
+      "ERA",
+      "SONG",
+      "PRODUCER",
+      "SPECIAL",
+      "SEARCH",
+    ]) {
       expect(screen.getByRole("link", { name: label })).toBeInTheDocument()
     }
   })

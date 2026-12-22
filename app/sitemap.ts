@@ -14,6 +14,7 @@ const sitemap = (): MetadataRoute.Sitemap => {
     "/producer/",
     "/genre/",
     "/special/",
+    "/search/",
     "/privacy/",
     ...repo.getEras().map((e) => `/era/${e.year}/`),
     ...repo.getProducerYears().map((y) => `/producer/year/${y}/`),

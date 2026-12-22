@@ -8,6 +8,7 @@ import {
   Section,
   YearCards,
 } from "@/components/archive"
+import { SearchForm } from "@/components/search-form"
 import { repo } from "@/lib/data"
 
 export const metadata: Metadata = pageMetadata({
@@ -33,8 +34,9 @@ const Page = () => (
     <h1 className="page-title">ボカロP図鑑</h1>
     <p className="lead">
       掲載ボカロP {repo.getProducers().length}{" "}
-      名を紹介しています。ジャンルか活動開始年を選んでください。
+      名を紹介しています。曲名・ボカロP名で検索するか、ジャンルか活動開始年を選んでください。
     </p>
+    <SearchForm />
     <Section title="ジャンルから探す" id="genre">
       <GenreNav path={genreProducerPath} />
     </Section>
