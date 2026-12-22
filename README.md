@@ -29,6 +29,7 @@
 | `/genre/[id]/producer/`  | ジャンルごとのボカロP一覧                                                              |
 | `/special/`              | 特集一覧                                                                               |
 | `/special/[slug]/`       | 特集記事（MDX）                                                                        |
+| `/search/`               | 曲とボカロPの検索（`/search-index.json` を読み込みブラウザ上で検索）                   |
 | `/sitemap.xml` ほか      | SEO 用のサイトマップ・robots.txt                                                       |
 
 ## ディレクトリ構成

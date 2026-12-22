@@ -8,6 +8,7 @@ import {
   Section,
   YearCards,
 } from "@/components/archive"
+import { SearchForm } from "@/components/search-form"
 import { repo } from "@/lib/data"
 
 export const metadata: Metadata = pageMetadata({
@@ -23,8 +24,9 @@ const Page = () => (
     <h1 className="page-title">楽曲データベース</h1>
     <p className="lead">
       収録楽曲 {repo.getSongs().length}{" "}
-      曲を掲載しています。ジャンルか投稿年を選んでください。
+      曲を掲載しています。曲名・ボカロP名で検索するか、ジャンルか投稿年を選んでください。
     </p>
+    <SearchForm />
     <Section title="ジャンルから探す" id="genre">
       <GenreNav path={genrePath} />
     </Section>

@@ -178,6 +178,15 @@ button {
     letter-spacing: 0.08em;
   }
 }
+/* スマートフォンでも全項目が横スクロールなしで収まるようにする */
+@media (max-width: 480px) {
+  .site-nav a {
+    padding: 0.5rem 0.35rem;
+  }
+  .site-nav__en {
+    letter-spacing: 0.04em;
+  }
+}
 
 /* ================= main / sections ================= */
 .site-main {
@@ -1750,4 +1759,87 @@ h2 small {
   .playlist__body {
     grid-template-columns: 1fr;
   }
+}
+
+/* ================= search ================= */
+.search-form {
+  display: flex;
+  gap: 0.5rem;
+  max-width: 36rem;
+}
+.search-form__input {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  flex: 1;
+  /* 16px 未満だと iOS でフォーカス時に拡大される */
+  font: inherit;
+  font-size: 1rem;
+  min-width: 0;
+  padding: 0.5rem 1.1rem;
+}
+.search-form__button {
+  background: var(--accent);
+  border-radius: 999px;
+  color: #fff;
+  flex: none;
+  font-weight: 700;
+  padding: 0.5rem 1.25rem;
+}
+.search-form__button:hover {
+  opacity: 0.85;
+}
+.lead + .search-form {
+  margin-top: 1.25rem;
+}
+.search-status {
+  font-size: 0.85rem;
+  margin-top: 0.75rem;
+}
+.search-results {
+  margin-top: 2rem;
+}
+.search-results__title {
+  border-bottom: 1px solid var(--line);
+  font-size: 1.15rem;
+  padding-bottom: 0.4rem;
+}
+.search-results__title small {
+  color: var(--muted);
+  font-size: 0.75rem;
+  margin-left: 0.5rem;
+}
+.search-results li {
+  border-bottom: 1px solid var(--line);
+}
+.search-results li a {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.1rem 1rem;
+  justify-content: space-between;
+  padding: 0.6rem 0.25rem;
+}
+.search-results li a:hover {
+  background: var(--soft);
+}
+.search-results__name {
+  color: var(--strong);
+  font-weight: 700;
+}
+.search-results__name .explicit-badge {
+  margin-left: 0.5rem;
+}
+.search-results__meta {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+.search-results__more {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  display: block;
+  margin: 1.25rem auto 0;
+  padding: 0.5rem 1.5rem;
+}
+.search-results__more:hover {
+  background: var(--soft);
 }
