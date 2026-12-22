@@ -130,6 +130,44 @@ describe("repository", () => {
   })
 })
 
+describe("year pages", () => {
+  it("puts every song and producer on exactly one year page", () => {
+    const songs = repo.getSongYears().flatMap((y) => repo.getSongsByYear(y))
+    expect(songs).toEqual(repo.getSongs())
+    const producers = repo
+      .getProducerYears()
+      .flatMap((y) => repo.getProducersByActiveFrom(y))
+    expect(producers).toEqual(repo.getProducers())
+  })
+
+  it("reserves the id used by the year page URLs", () => {
+    const errors = validateDataset({
+      ...dataset,
+      songs: [...dataset.songs, { ...dataset.songs[0], id: "year" }],
+    })
+    expect(errors).toContain(
+      'song: id "year" は年代別ページの URL で使用しています'
+    )
+  })
+})
+
+describe("year trends", () => {
+  it("requires a trend text for every year page", () => {
+    const [era, ...rest] = dataset.eras
+    const errors = validateDataset({
+      ...dataset,
+      eras: [
+        { ...era, songTrend: undefined, producerTrend: undefined },
+        ...rest,
+      ],
+    })
+    expect(errors).toEqual([
+      `era ${era.year}: songTrend（楽曲の傾向）がありません`,
+      `era ${era.year}: producerTrend（ボカロPの傾向）がありません`,
+    ])
+  })
+})
+
 describe("formatDate", () => {
   it("formats partial dates", () => {
     expect(formatDate("2007-08-31")).toBe("2007年8月31日")

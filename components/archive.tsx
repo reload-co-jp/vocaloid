@@ -1,9 +1,9 @@
 import Link from "next/link"
-import { Children, FC, ReactNode } from "react"
+import { Children, FC, Fragment, ReactNode } from "react"
 import { JsonLd } from "@/components/json-ld"
 import { PipVideoFrame } from "@/components/pip-video-frame"
 import { ThumbnailImage } from "@/components/thumbnail-image"
-import { repo } from "@/lib/data"
+import { repo, songStats } from "@/lib/data"
 import { breadcrumbJsonLd } from "@/lib/seo"
 import { jacketBackground } from "@/lib/colors"
 import {
@@ -20,6 +20,8 @@ import type { HistoryEvent, Producer, Song, Video } from "@/lib/types"
 
 export const songPath = (id: string) => `/song/${id}/`
 export const producerPath = (id: string) => `/producer/${id}/`
+export const songYearPath = (year: number) => `/song/year/${year}/`
+export const producerYearPath = (year: number) => `/producer/year/${year}/`
 export const eraPath = (year: number) => `/era/${year}/`
 export const specialPath = (slug: string) => `/special/${slug}/`
 
@@ -323,21 +325,115 @@ export const SongVideo: FC<{ id: string }> = ({ id }) => {
   )
 }
 
-export const EraNav: FC<{ current?: number }> = ({ current }) => (
-  <nav aria-label="年代" className="era-nav">
+/** 年ごとのページへ移動するナビゲーション */
+export const YearNav: FC<{
+  label: string
+  years: number[]
+  path: (year: number) => string
+  current?: number
+}> = ({ label, years, path, current }) => (
+  <nav aria-label={label} className="era-nav">
     <ul>
-      {repo.getEras().map((era) => (
-        <li key={era.year}>
+      {years.map((year) => (
+        <li key={year}>
           <Link
-            href={eraPath(era.year)}
-            aria-current={era.year === current ? "page" : undefined}
+            href={path(year)}
+            aria-current={year === current ? "page" : undefined}
           >
-            {era.year}
+            {year}
           </Link>
         </li>
       ))}
     </ul>
   </nav>
+)
+
+const TREND_ITEMS_LIMIT = 6
+
+/** 年ごとのページに載せる傾向・特徴の解説と、掲載曲の集計 */
+export const YearTrend: FC<{
+  text?: string
+  /** 集計の対象になる楽曲 */
+  songs: Song[]
+  /** 集計の対象の説明 */
+  note: string
+  /** 流行・ジャンルのタグ */
+  tags?: string[]
+}> = ({ text, songs, note, tags }) => {
+  const stats = songStats(songs)
+  return (
+    <Section en="TREND" title="傾向と特徴" id="trend">
+      {text && <p className="year-trend__text">{text}</p>}
+      {tags && <Tags items={tags} label="この年の流行・ジャンル" />}
+      <dl className="info year-trend__info">
+        {[
+          { label: "ジャンル", items: stats.genres },
+          { label: "音声ライブラリ", items: stats.voicebanks },
+        ].map(({ label, items }) => (
+          <Fragment key={label}>
+            <dt>{label}</dt>
+            <dd>
+              <ul className="producer-counts">
+                {items.slice(0, TREND_ITEMS_LIMIT).map((item) => (
+                  <li key={item.name}>
+                    {item.name}
+                    <small>{item.count}曲</small>
+                  </li>
+                ))}
+              </ul>
+            </dd>
+          </Fragment>
+        ))}
+      </dl>
+      <p className="muted year-trend__note">{note}</p>
+    </Section>
+  )
+}
+
+/** 前後の年のページへのリンク */
+export const YearPager: FC<{
+  years: number[]
+  path: (year: number) => string
+  current: number
+}> = ({ years, path, current }) => {
+  const index = years.indexOf(current)
+  const prev = years[index - 1]
+  const next = years[index + 1]
+  return (
+    <nav aria-label="前後の年代" className="pager">
+      {prev ? <Link href={path(prev)}>← {prev}年</Link> : <span />}
+      {next ? <Link href={path(next)}>{next}年 →</Link> : <span />}
+    </nav>
+  )
+}
+
+/** 一覧のトップに並べる、年ごとのページへの入口カード */
+export const YearCards: FC<{
+  items: {
+    year: number
+    href: string
+    title: string
+    count: string
+    /** 掲載内容の例（曲名・ボカロP名など） */
+    summary: string
+  }[]
+}> = ({ items }) => (
+  <ul className="grid grid--cards">
+    {items.map((item) => (
+      <li key={item.year} id={`y${item.year}`}>
+        <article className="card">
+          <Link href={item.href} className="card__link">
+            <span className="card__meta">
+              <span className="release__label">{item.year}</span>
+              <span className="card__count">{item.count}</span>
+            </span>
+            <span className="card__title">{item.title}</span>
+            <span className="card__sub">{item.summary}</span>
+          </Link>
+        </article>
+      </li>
+    ))}
+  </ul>
 )
 
 /** サムネイル付きの動画カード（YouTube 公式動画のみ） */

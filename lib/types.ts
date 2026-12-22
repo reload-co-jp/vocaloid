@@ -84,6 +84,10 @@ export type Era = {
   summary: string
   description: string
   trends: string[]
+  /** その年に投稿された楽曲の傾向・特徴（/song/year/[year]/ に表示。楽曲がある年は必須） */
+  songTrend?: string
+  /** その年に活動を始めたボカロPの傾向・特徴（/producer/year/[year]/ に表示。該当者がいる年は必須） */
+  producerTrend?: string
 }
 
 /** 派生動画のカテゴリ（ニコニコ動画のタグで集計） */

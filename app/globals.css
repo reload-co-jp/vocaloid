@@ -1522,8 +1522,19 @@ h2 small {
   letter-spacing: 0;
   margin-left: 0.5rem;
 }
-.lead + .era-nav {
+.lead + .era-nav,
+.lead + .grid {
   margin-top: 1.25rem;
+}
+.year-trend__text {
+  line-height: 1.9;
+  max-width: 48rem;
+}
+.year-trend__info {
+  margin: 1.25rem 0 0.5rem;
+}
+.year-trend__note {
+  font-size: 0.75rem;
 }
 .producer-style {
   max-width: 48rem;
