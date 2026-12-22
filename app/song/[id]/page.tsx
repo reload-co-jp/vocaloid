@@ -1,5 +1,6 @@
 import { JsonLd } from "@/components/json-ld"
 import { InArticleAd } from "@/components/in-article-ad"
+import { SongCovers } from "@/components/covers"
 import { SongDerivativesPanel } from "@/components/derivatives"
 import { absoluteUrl, pageMetadata, videoJsonLd } from "@/lib/seo"
 import type { Metadata } from "next"
@@ -22,6 +23,7 @@ import {
   Timeline,
   VideoEmbed,
 } from "@/components/archive"
+import { getCovers } from "@/lib/covers"
 import { repo, yearOf } from "@/lib/data"
 import { formatDate, platformLabel, watchUrl } from "@/lib/format"
 import { getSpecialsBySong } from "@/lib/specials"
@@ -62,6 +64,7 @@ const Page = async ({ params }: Props) => {
     : undefined
   const events = repo.getEventsBySong(song.id)
   const games = repo.getGamesBySong(song.id)
+  const covers = getCovers(song.id)
 
   const producers = repo.getProducersByIds(song.producerIds)
   const era = repo.getEra(year)
@@ -275,6 +278,12 @@ const Page = async ({ params }: Props) => {
           </div>
         </div>
       </Section>
+
+      {covers.length > 0 && (
+        <Section en="COVERS" title="有名なカバー（歌ってみた）" id="covers">
+          <SongCovers covers={covers} explicit={song.explicit} />
+        </Section>
+      )}
 
       <InArticleAd />
 

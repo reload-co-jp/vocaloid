@@ -175,3 +175,24 @@ export type DerivativesDataset = {
   source: "niconico"
   items: SongDerivatives[]
 }
+
+/** 有名なカバー動画（歌ってみた）。scripts/fetch-covers.mjs で収集し、YouTube の動画は手で選ぶ */
+export type Cover = {
+  songId: string
+  platform: VideoPlatform
+  videoId: string
+  /** 投稿時の動画タイトル */
+  title: string
+  /** 投稿者名・チャンネル名 */
+  author?: string
+  publishedAt?: PartialDate
+  /** 収集した時点の再生数（ニコニコ動画のみ） */
+  views?: number
+  /** ID から組み立てられないサムネイル画像の URL（ニコニコ動画のみ） */
+  thumbnailUrl?: string
+}
+
+export type CoversDataset = {
+  fetchedAt: string
+  items: Cover[]
+}
