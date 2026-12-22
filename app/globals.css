@@ -1454,6 +1454,64 @@ h2 small {
   background: #000;
 }
 
+/* 有名なカバー動画 */
+.covers {
+  display: grid;
+  gap: 1.5rem 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.cover {
+  min-width: 0;
+}
+.cover__open {
+  aspect-ratio: 16 / 9;
+  background: #000;
+  border: 0;
+  cursor: pointer;
+  display: block;
+  overflow: hidden;
+  padding: 0;
+  position: relative;
+  width: 100%;
+}
+.cover__open img {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+.cover__play {
+  align-items: center;
+  background: rgb(0 0 0 / 0.65);
+  border-radius: 50%;
+  color: #fff;
+  display: flex;
+  font-size: 1.1rem;
+  height: 3rem;
+  inset: 0;
+  justify-content: center;
+  margin: auto;
+  padding-left: 0.2rem;
+  position: absolute;
+  width: 3rem;
+}
+.cover__open:hover .cover__play {
+  background: var(--link);
+}
+.cover__title {
+  color: var(--strong);
+  font-size: 0.85rem;
+  font-weight: bold;
+  margin-top: 0.5rem;
+  overflow-wrap: anywhere;
+}
+.cover .video__caption {
+  margin-top: 0.25rem;
+}
+
 /* 派生動画（歌ってみた・演奏してみた・踊ってみた・MMD・アンサーソング） */
 .derivatives__lead {
   margin-bottom: 1rem;
