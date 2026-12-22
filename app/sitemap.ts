@@ -16,7 +16,6 @@ const sitemap = (): MetadataRoute.Sitemap => {
     "/special/",
     "/privacy/",
     ...repo.getEras().map((e) => `/era/${e.year}/`),
-    ...repo.getSongYears().map((y) => `/song/year/${y}/`),
     ...repo.getProducerYears().map((y) => `/producer/year/${y}/`),
     ...repo.getGenres().flatMap((g) => [
       ...Array.from(

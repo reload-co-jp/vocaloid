@@ -20,7 +20,6 @@ import type { HistoryEvent, Producer, Song, Video } from "@/lib/types"
 
 export const songPath = (id: string) => `/song/${id}/`
 export const producerPath = (id: string) => `/producer/${id}/`
-export const songYearPath = (year: number) => `/song/year/${year}/`
 export const producerYearPath = (year: number) => `/producer/year/${year}/`
 export const genrePath = (id: string, page = 1) =>
   page > 1 ? `/genre/${id}/page/${page}/` : `/genre/${id}/`
@@ -397,14 +396,11 @@ export const YearTrend: FC<{
   songs: Song[]
   /** 集計の対象の説明 */
   note: string
-  /** 流行・ジャンルのタグ */
-  tags?: string[]
-}> = ({ text, songs, note, tags }) => {
+}> = ({ text, songs, note }) => {
   const stats = songStats(songs)
   return (
     <Section en="TREND" title="傾向と特徴" id="trend">
       {text && <p className="year-trend__text">{text}</p>}
-      {tags && <Tags items={tags} label="この年の流行・ジャンル" />}
       <dl className="info year-trend__info">
         {[
           { label: "ジャンル", items: stats.genres },

@@ -13,6 +13,7 @@ import {
   Timeline,
   YearNav,
   YearPager,
+  YearTrend,
 } from "@/components/archive"
 import { RandomPlaylist } from "@/components/random-playlist"
 import { repo } from "@/lib/data"
@@ -29,10 +30,14 @@ export const generateMetadata = async ({
 }: Props): Promise<Metadata> => {
   const era = repo.getEra(Number((await params).year))
   if (!era) return {}
-  const songs = repo.getSongsByYear(era.year).slice(0, 4)
+  const songs = repo.getSongsByYear(era.year)
+  const examples = repo
+    .getEraHighlightSongs(era.year, 4)
+    .map((s) => `「${s.title}」`)
+    .join("")
   return pageMetadata({
-    title: `${era.year}年のボカロ ${era.title}`,
-    description: `${era.summary}${songs.map((s) => `「${s.title}」`).join("")}など${era.year}年の代表曲・ボカロP・出来事を紹介。`,
+    title: `${era.year}年のボカロ曲一覧 ${era.title}`,
+    description: `${era.summary}${examples}など${era.year}年のボカロ曲${songs.length}曲の一覧と、出来事・ボカロPを紹介。`,
     path: eraPath(era.year),
     image: `${eraPath(era.year)}og.png`,
   })
@@ -72,14 +77,20 @@ const Page = async ({ params }: Props) => {
         <Tags items={era.trends} label="この年の流行・ジャンル" />
       </header>
 
+      <YearTrend
+        text={era.songTrend}
+        songs={songs}
+        note={`当サイトに掲載している${year}年の楽曲${songs.length}曲の集計（多い順）。`}
+      />
+
       <Section en="PLAYLIST" title="ランダムプレイリスト" id="playlist">
         <RandomPlaylist
           label={`${year}年`}
-          tracks={repo.getPlaylistTracks(repo.getSongsByYear(year))}
+          tracks={repo.getPlaylistTracks(songs)}
         />
       </Section>
 
-      <Section en="SONGS" title="代表楽曲" id="songs">
+      <Section en="SONGS" title={`楽曲一覧（${songs.length}曲）`} id="songs">
         <SongGrid songs={songs} />
       </Section>
 

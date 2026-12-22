@@ -337,7 +337,7 @@ export const validateDataset = (data: Dataset): string[] => {
         errors.push(
           `${kind}: id "${id}" は英小文字・数字・ハイフンのみ使用できます`
         )
-      // /song/year/[year]/・/producer/year/[year]/ と URL が衝突するため
+      // /song/year/[year]/（/era/[year]/ への転送）・/producer/year/[year]/ と URL が衝突するため
       if ((kind === "song" || kind === "producer") && id === "year")
         errors.push(`${kind}: id "year" は年代別ページの URL で使用しています`)
     })

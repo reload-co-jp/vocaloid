@@ -17,7 +17,6 @@ import {
   Section,
   SongGrid,
   songPath,
-  songYearPath,
   specialPath,
   Tags,
   Timeline,
@@ -102,7 +101,7 @@ const Page = async ({ params }: Props) => {
       <Breadcrumbs
         items={[
           { label: "SONG", href: "/song/" },
-          { label: `${year}年`, href: songYearPath(year) },
+          { label: `${year}年`, href: eraPath(year) },
           { label: song.title },
         ]}
       />

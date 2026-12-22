@@ -2,10 +2,10 @@ import { pageMetadata } from "@/lib/seo"
 import type { Metadata } from "next"
 import {
   Breadcrumbs,
+  eraPath,
   genrePath,
   GenreNav,
   Section,
-  songYearPath,
   YearCards,
 } from "@/components/archive"
 import { repo } from "@/lib/data"
@@ -32,7 +32,7 @@ const Page = () => (
       <YearCards
         items={repo.getSongYears().map((year) => ({
           year,
-          href: songYearPath(year),
+          href: eraPath(year),
           title: repo.getEra(year)?.title ?? `${year}年の楽曲`,
           count: `${repo.getSongsByYear(year).length}曲`,
           summary: `${repo
