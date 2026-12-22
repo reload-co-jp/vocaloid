@@ -24,6 +24,9 @@
 | `/producer/`             | ボカロP図鑑（活動開始年別ページへの入口）                          |
 | `/producer/year/[year]/` | 活動開始年ごとのボカロP一覧                                        |
 | `/producer/[id]/`        | プロフィール・活動データ・代表曲・派生動画・特集・関連クリエイター |
+| `/genre/`                | ジャンル一覧                                                       |
+| `/genre/[id]/`           | ジャンルごとの楽曲一覧（60曲ごとに `page/[n]/` へ分割）            |
+| `/genre/[id]/producer/`  | ジャンルごとのボカロP一覧                                          |
 | `/special/`              | 特集一覧                                                           |
 | `/special/[slug]/`       | 特集記事（MDX）                                                    |
 | `/sitemap.xml` ほか      | SEO 用のサイトマップ・robots.txt                                   |
@@ -40,6 +43,7 @@
 │   ├── videos.json
 │   ├── producers.json
 │   ├── events.json
+│   ├── genres.json
 │   └── eras.json
 ├── lib/
 │   ├── types.ts          # データの型定義
@@ -73,7 +77,7 @@
 }
 ```
 
-`genres` は1つ以上、重複なしで書きます。`description` を紹介記事などで調べて書いたときは、出典 URL を `descriptionSource` に添えてください（任意。楽曲解説に出典リンクが表示されます）。文章はそのまま引用せず、自分の言葉でまとめます。
+`genres` は1つ以上、重複なしで書きます。新しいジャンルを使うときは `data/genres.json` に `id`（URL に使用）と `name` を追加してください（未定義のジャンルはテストで検出）。`description` を紹介記事などで調べて書いたときは、出典 URL を `descriptionSource` に添えてください（任意。楽曲解説に出典リンクが表示されます）。文章はそのまま引用せず、自分の言葉でまとめます。
 
 `quote` を書くと、楽曲解説に投稿者による動画説明文からの引用が出典リンク付きで表示されます（任意）。
 
@@ -134,6 +138,8 @@ node scripts/fetch-derivatives.mjs --resume # 中断後、未集計の楽曲だ�
 `genres`（作風・ジャンル）は紹介記事や百科事典などで調べたものを書き、出典 URL を `genresSource` に必ず添えてください。省略したボカロPは、ページ上で掲載曲のジャンルの集計を表示します。
 
 `style`（作風・楽曲の傾向）は、発表してきた曲の傾向を紹介記事などから要約して書き、出典 URL を `styleSource` に必ず添えてください。文章はそのまま引用せず、自分の言葉でまとめます。
+
+ジャンル別のボカロP一覧（`/genre/[id]/producer/`）には、そのジャンルの楽曲を掲載しているか、`genres` に `genres.json` と同じ名前が書かれているボカロPを、該当曲数の多い順に掲載します。
 
 ### 出来事（`data/events.json`）・年代（`data/eras.json`）
 

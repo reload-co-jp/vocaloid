@@ -151,6 +151,55 @@ describe("year pages", () => {
   })
 })
 
+describe("genre pages", () => {
+  it("lists every song on a page of each of its genres", () => {
+    for (const s of repo.getSongs())
+      for (const name of s.genres)
+        expect(repo.getSongsByGenre(name)).toContain(s)
+  })
+
+  it("lists producers by songs or researched genres, most songs first", () => {
+    const [a, b, c, d] = dataset.producers.map((p) => ({
+      ...p,
+      genres: undefined as string[] | undefined,
+    }))
+    const song = (id: string, producerId: string, genre: string) => ({
+      ...dataset.songs[0],
+      id,
+      producerIds: [producerId],
+      genres: [genre],
+    })
+    const r = createRepository({
+      ...dataset,
+      producers: [{ ...a, genres: ["ジャズ"] }, b, c, d],
+      songs: [
+        song("s1", b.id, "ジャズ"),
+        song("s2", c.id, "ジャズ"),
+        song("s3", c.id, "ジャズ"),
+        song("s4", d.id, "ロック"),
+      ],
+    })
+    expect(r.getProducersByGenre("ジャズ").map((p) => p.id)).toEqual([
+      c.id,
+      b.id,
+      a.id,
+    ])
+  })
+
+  it("rejects undefined and unused genres", () => {
+    const [s, ...rest] = dataset.songs
+    const errors = validateDataset({
+      ...dataset,
+      songs: [{ ...s, genres: [...s.genres, "未定義"] }, ...rest],
+      genres: [...dataset.genres, { id: "unused", name: "未使用" }],
+    })
+    expect(errors).toEqual([
+      "genre unused: 該当する楽曲がありません",
+      `song ${s.id}: genres.json に未定義のジャンル "未定義"`,
+    ])
+  })
+})
+
 describe("year trends", () => {
   it("requires a trend text for every year page", () => {
     const [era, ...rest] = dataset.eras

@@ -1,6 +1,13 @@
 /** 日付は "YYYY" / "YYYY-MM" / "YYYY-MM-DD" のいずれか */
 export type PartialDate = string
 
+/** 楽曲のジャンル（ジャンル別ページの URL に id を使う） */
+export type Genre = {
+  id: string
+  /** songs.json / producers.json の genres に書く名前 */
+  name: string
+}
+
 export type Song = {
   id: string
   title: string

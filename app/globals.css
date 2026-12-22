@@ -937,6 +937,43 @@ h2 small {
   color: var(--link);
 }
 
+.genre-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 1.75rem;
+}
+.genre-nav .chip {
+  font-size: 0.82rem;
+  padding: 0.2rem 0.75rem;
+}
+.genre-nav .chip[aria-current="page"] {
+  background: #000;
+  border-color: #000;
+  color: #fff;
+}
+.genre-card {
+  padding: 0.9rem 1rem;
+}
+.genre-card h2 {
+  font-size: 1.05rem;
+  margin-bottom: 0.4rem;
+}
+.genre-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+}
+.pager__pages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.9rem;
+  justify-content: center;
+}
+.pager__pages [aria-current="page"] {
+  color: var(--muted);
+}
+
 /* ================= timeline ================= */
 .timeline {
   border-left: 1px solid var(--line);
