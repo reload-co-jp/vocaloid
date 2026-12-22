@@ -9,7 +9,8 @@ import {
   type PlaylistTrack,
 } from "@/lib/playlist"
 
-const COUNTS = [5, 10, 20] as const
+/** ランダムに選ぶときの曲数 */
+const RANDOM_COUNT = 10
 
 /** 最後に再生したプレイリスト。小窓で再生したままページに戻ったときの復元に使う */
 let lastPlayed: { label: string; playlist: PlaylistTrack[] } | null = null
@@ -18,55 +19,65 @@ const embedUrl = (playlist: PlaylistTrack[]) =>
   playlistEmbedUrl(playlist.map((t) => t.videoId))
 
 type Props = {
-  /** 選曲の範囲の名前（「2012年」「ロック」など） */
+  /** 選曲の範囲の名前（「2012年」「ロック」「DECO*27」など） */
   label: string
   tracks: PlaylistTrack[]
+  /** true なら曲数を絞らず、全曲をシャッフルして再生する */
+  playAll?: boolean
 }
 
 /**
- * 年代やジャンルの曲からランダムに数曲を選んでプレイリストを作り、YouTube の埋め込みで連続再生する。
+ * 曲をシャッフルしたプレイリストを作り、YouTube の埋め込みで連続再生する。
+ * 候補からランダムに10曲を選ぶ。playAll のときと候補が10曲以下のときは全曲を再生する。
  * 再生中に画面外へスクロールしたり別ページへ移ったりすると、小窓で再生を続ける。
  * 選曲はクリック時にのみ行い、静的書き出しの HTML とのハイドレーションのずれを避ける
  */
-export const RandomPlaylist: FC<Props> = ({ label, tracks }) => {
-  const counts = COUNTS.filter((n) => n <= tracks.length)
-  // 候補が最小の曲数に満たないときは、全曲を選択肢にする
-  const options = counts.length > 0 ? counts : [tracks.length]
+export const RandomPlaylist: FC<Props> = ({
+  label,
+  tracks,
+  playAll = false,
+}) => {
+  const playsAll = playAll || tracks.length <= RANDOM_COUNT
   const isPipActive = useIsPipActive()
   const [playlist, setPlaylist] = useState<PlaylistTrack[] | null>(() =>
     lastPlayed?.label === label && isPipActive(embedUrl(lastPlayed.playlist))
       ? lastPlayed.playlist
       : null
   )
-  const [count, setCount] = useState<number>(playlist?.length ?? options[0])
 
   const shuffle = () => {
-    const picked = pickRandom(tracks, count)
+    const picked = pickRandom(tracks, playsAll ? tracks.length : RANDOM_COUNT)
+    // 曲が少ないと同じ並びになりやすく、押しても何も変わらないため1曲ずらす
+    if (playlist && embedUrl(picked) === embedUrl(playlist))
+      picked.push(...picked.splice(0, 1))
     lastPlayed = { label, playlist: picked }
     setPlaylist(picked)
   }
 
+  const buttonLabel = playsAll
+    ? tracks.length === 1
+      ? "再生"
+      : playlist
+        ? "シャッフルし直して再生"
+        : "シャッフルして再生"
+    : playlist
+      ? "選び直して再生"
+      : `ランダムに${RANDOM_COUNT}曲を選んで再生`
+
   return (
     <div className="playlist">
       <div className="playlist__controls">
-        <label className="playlist__count">
-          曲数
-          <select
-            value={count}
-            onChange={(e) => setCount(Number(e.target.value))}
-          >
-            {options.map((n) => (
-              <option key={n} value={n}>
-                {n}曲
-              </option>
-            ))}
-          </select>
-        </label>
-        <button type="button" className="playlist__button" onClick={shuffle}>
-          {playlist ? "選び直して再生" : "ランダムに選んで再生"}
+        <button
+          type="button"
+          className="playlist__button"
+          onClick={shuffle}
+          disabled={playlist !== null && tracks.length === 1}
+        >
+          {buttonLabel}
         </button>
         <span className="muted playlist__note">
-          {label}の YouTube 公式動画がある{tracks.length}曲から選曲
+          {label}の YouTube 公式動画がある{tracks.length}曲
+          {playsAll ? "をすべて再生" : "から選曲"}
         </span>
       </div>
       {playlist && playlist.length > 0 && (

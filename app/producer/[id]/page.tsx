@@ -2,6 +2,7 @@ import { absoluteUrl, itemListJsonLd, pageMetadata } from "@/lib/seo"
 import { InArticleAd } from "@/components/in-article-ad"
 import { JsonLd } from "@/components/json-ld"
 import { ProducerDerivativesPanel } from "@/components/derivatives"
+import { RandomPlaylist } from "@/components/random-playlist"
 import type { Metadata } from "next"
 import Link from "next/link"
 import { notFound } from "next/navigation"
@@ -54,6 +55,7 @@ const Page = async ({ params }: Props) => {
   if (!producer) notFound()
   const events = repo.getEventsByProducer(producer.id)
   const songs = repo.getSongsByProducer(producer.id)
+  const tracks = repo.getPlaylistTracks(songs)
   const stats = repo.getProducerStats(producer.id)
   const specials = await getSpecialsByProducer(
     producer.id,
@@ -266,6 +268,12 @@ const Page = async ({ params }: Props) => {
       )}
 
       <InArticleAd />
+
+      {tracks.length > 1 && (
+        <Section en="PLAYLIST" title="全曲シャッフル再生" id="playlist">
+          <RandomPlaylist label={producer.name} tracks={tracks} playAll />
+        </Section>
+      )}
 
       <Section en="SONGS" title="代表楽曲" id="songs">
         {groupByYear ? (

@@ -103,7 +103,7 @@ export const GenreSongs = ({ id, page }: { id: string; page: number }) => {
           )}
         </Section>
       )}
-      {tracks.length > 1 && (
+      {tracks.length > 0 && (
         <Section en="PLAYLIST" title="ランダムプレイリスト" id="playlist">
           <RandomPlaylist label={genre.name} tracks={tracks} />
         </Section>
