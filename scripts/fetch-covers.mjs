@@ -23,7 +23,8 @@ const songs = readJson("data/songs.json")
 const producers = new Map(
   readJson("data/producers.json").map((p) => [p.id, p.name])
 )
-const siteVideoIds = new Set(readJson("data/videos.json").map((v) => v.videoId))
+const videos = readJson("data/videos.json")
+const siteVideoIds = new Set(videos.map((v) => v.videoId))
 const derivatives = new Map(
   readJson("data/derivatives.json").items.map((d) => [d.songId, d])
 )
@@ -37,9 +38,32 @@ const MIN_VIEWS = 10000
 
 /** カバーではない動画・複数曲をまとめた動画・無断転載とみなす語 */
 const EXCLUDE_TITLE =
-  /踊って|踊りま|ダンス|振付|MMD|演奏して|弾いて|叩いて|吹いて|ピアノ|ギター|ベース|ドラム|替え?歌|カラオケ|off ?vocal|作業用|メドレー|まとめ|選手権|比較|聴き比べ|聞き比べ|聞いてみた|聴いてみた|人力|音MAD|転載|歌わせ|歌ってもら|UTAU|重音テト|初音ミク feat|アンサー|BGM|[1-9１-９][0-9０-９]曲/i
+  /合わせてみた|ニコカラ|(?<!NO)MAD|描いた|描いて|手描き|吐いて|語って|にしてみた|cv[:：]|Live from|踊って|踊りま|ダンス|振付|MMD|演奏して|弾いて|叩いて|吹いて|ピアノ|ギター|ベース|ドラム|替え?歌|カラオケ|off ?vocal|作業用|メドレー|まとめ|選手権|比較|聴き比べ|聞き比べ|聞いてみた|聴いてみた|人力|音MAD|転載|歌わせ|歌ってもら|UTAU|重音テト|初音ミク feat|アンサー|BGM|[1-9１-９][0-9０-９]曲/i
 const EXCLUDE_TAG =
   /^(踊ってみた|MMD|VOCALOIDカバー曲?|ボカロカバー|UTAUカバー曲?|人力VOCALOID|音MAD|作業用BGM|歌ってみたメドレー|替え歌.*|無断転載.*|転載.*|.*メドレー|カラオケ|ニコカラ|R-18)$/i
+
+/** 自動の条件では除けない、カバーではない動画（公式 PV・手描き PV・別の曲・本人のライブなど） */
+const EXCLUDE_IDS = new Set([
+  "sm22553759",
+  "sm3459828",
+  "sm23070170",
+  "sm24064499",
+  "sm24904967",
+  "sm24802519",
+  "sm1541093",
+  "sm25089482",
+  "sm16565150",
+  "sm27071257",
+  "sm21561427",
+  "sm21685499",
+  "sm30535774",
+  "sm32247678",
+  "sm36300100",
+  "sm33779730",
+  "sm38800792",
+  "sm30627439",
+  "sm32496055",
+])
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 
@@ -135,17 +159,25 @@ const collectNiconico = async (song) => {
   const shared = [...derivatives.values()].some(
     (o) => o.songId !== song.id && normalize(o.tag) === normalize(tag)
   )
-  // 同名の別の曲が混ざるおそれがあるときは、ボカロP名の記載がある動画に限る
+  // 同名の別の曲が混ざるおそれがあるときは、ボカロP名か本家動画の記載がある動画に限る
   const needsProducer =
     !d ||
     d.ambiguous ||
     shared ||
+    // 短い曲名は同名の別の曲が多い（「曲名(ボカロP名)」のタグで区別されている場合を除く）
+    (title.length <= 4 && normalize(tag) === title) ||
     songs.some(
       (o) => o.id !== song.id && normalize(baseTitle(o.title)) === title
     )
   const names = song.producerIds.map((id) =>
     normalize(baseTitle(producers.get(id) ?? ""))
   )
+  // 動画説明文などに、ボカロP名か本家動画の ID があれば同じ曲とみなす
+  const originalIds = videos
+    .filter((v) => v.songId === song.id)
+    .map((v) => normalize(v.videoId))
+  const isSameSong = (text) =>
+    [...names, ...originalIds].some((x) => x && text.includes(x))
   // 曲名を含む別の曲（「ピエロ」に対する「からくりピエロ」など）
   const longerTitles = songs
     .map((o) => normalize(baseTitle(o.title)))
@@ -164,10 +196,9 @@ const collectNiconico = async (song) => {
       !EXCLUDE_TITLE.test(t.replace(song.title, "")) &&
       !v.tags.split(" ").some((x) => EXCLUDE_TAG.test(x)) &&
       !siteVideoIds.has(v.contentId) &&
+      !EXCLUDE_IDS.has(v.contentId) &&
       (!needsProducer ||
-        names.some((name) =>
-          normalize(`${t} ${v.tags} ${v.description ?? ""}`).includes(name)
-        ))
+        isSameSong(normalize(`${t} ${v.tags} ${v.description ?? ""}`)))
     )
   })
   const result = []
