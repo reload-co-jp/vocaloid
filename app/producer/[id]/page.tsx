@@ -8,6 +8,7 @@ import { notFound } from "next/navigation"
 import {
   Breadcrumbs,
   eraPath,
+  GenreName,
   ProducerGrid,
   producerPath,
   producerYearPath,
@@ -188,7 +189,9 @@ const Page = async ({ params }: Props) => {
               <dd>
                 <ul className="producer-counts">
                   {producer.genres.map((g) => (
-                    <li key={g}>{g}</li>
+                    <li key={g}>
+                      <GenreName name={g} />
+                    </li>
                   ))}
                 </ul>
                 {producer.genresSource && (
@@ -211,7 +214,7 @@ const Page = async ({ params }: Props) => {
                 <ul className="producer-counts">
                   {stats.genres.slice(0, 8).map((g) => (
                     <li key={g.name}>
-                      {g.name}
+                      <GenreName name={g.name} />
                       {stats.songCount > 1 && <small>{g.count}曲</small>}
                     </li>
                   ))}

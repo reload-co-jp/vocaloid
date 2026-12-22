@@ -1,6 +1,13 @@
 import { pageMetadata } from "@/lib/seo"
 import type { Metadata } from "next"
-import { Breadcrumbs, producerYearPath, YearCards } from "@/components/archive"
+import {
+  Breadcrumbs,
+  genreProducerPath,
+  GenreNav,
+  producerYearPath,
+  Section,
+  YearCards,
+} from "@/components/archive"
 import { repo } from "@/lib/data"
 
 export const metadata: Metadata = pageMetadata({
@@ -26,17 +33,22 @@ const Page = () => (
     <h1 className="page-title">ボカロP図鑑</h1>
     <p className="lead">
       掲載ボカロP {repo.getProducers().length}{" "}
-      名を活動開始年ごとに紹介しています。年を選んでください。
+      名を紹介しています。ジャンルか活動開始年を選んでください。
     </p>
-    <YearCards
-      items={repo.getProducerYears().map((year) => ({
-        year,
-        href: producerYearPath(year),
-        title: `${year}年に活動開始`,
-        count: `${repo.getProducersByActiveFrom(year).length}名`,
-        summary: exampleNames(year),
-      }))}
-    />
+    <Section title="ジャンルから探す" id="genre">
+      <GenreNav path={genreProducerPath} />
+    </Section>
+    <Section title="活動開始年から探す" id="year">
+      <YearCards
+        items={repo.getProducerYears().map((year) => ({
+          year,
+          href: producerYearPath(year),
+          title: `${year}年に活動開始`,
+          count: `${repo.getProducersByActiveFrom(year).length}名`,
+          summary: exampleNames(year),
+        }))}
+      />
+    </Section>
   </>
 )
 

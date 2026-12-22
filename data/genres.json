@@ -1,0 +1,21 @@
+[
+  { "id": "rock", "name": "ロック" },
+  { "id": "pop", "name": "ポップ" },
+  { "id": "electro", "name": "エレクトロ" },
+  { "id": "ballad", "name": "バラード" },
+  { "id": "story", "name": "物語音楽" },
+  { "id": "dance", "name": "ダンス" },
+  { "id": "high-speed", "name": "高速曲" },
+  { "id": "comic", "name": "ネタ曲" },
+  { "id": "wafu", "name": "和風" },
+  { "id": "denpa", "name": "電波ソング" },
+  { "id": "jazz", "name": "ジャズ" },
+  { "id": "eurobeat", "name": "ユーロビート" },
+  { "id": "ethnic", "name": "民族調" },
+  { "id": "technopop", "name": "テクノポップ" },
+  { "id": "cover", "name": "カバー" },
+  { "id": "folk-song", "name": "民謡" },
+  { "id": "electropop", "name": "エレクトロポップ" },
+  { "id": "reggae", "name": "レゲエ" },
+  { "id": "rnb", "name": "R&B" }
+]

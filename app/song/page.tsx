@@ -1,6 +1,13 @@
 import { pageMetadata } from "@/lib/seo"
 import type { Metadata } from "next"
-import { Breadcrumbs, songYearPath, YearCards } from "@/components/archive"
+import {
+  Breadcrumbs,
+  genrePath,
+  GenreNav,
+  Section,
+  songYearPath,
+  YearCards,
+} from "@/components/archive"
 import { repo } from "@/lib/data"
 
 export const metadata: Metadata = pageMetadata({
@@ -16,20 +23,25 @@ const Page = () => (
     <h1 className="page-title">楽曲データベース</h1>
     <p className="lead">
       収録楽曲 {repo.getSongs().length}{" "}
-      曲を投稿年ごとに掲載しています。年を選んでください。
+      曲を掲載しています。ジャンルか投稿年を選んでください。
     </p>
-    <YearCards
-      items={repo.getSongYears().map((year) => ({
-        year,
-        href: songYearPath(year),
-        title: repo.getEra(year)?.title ?? `${year}年の楽曲`,
-        count: `${repo.getSongsByYear(year).length}曲`,
-        summary: `${repo
-          .getEraHighlightSongs(year, 3)
-          .map((s) => `「${s.title}」`)
-          .join("")}など`,
-      }))}
-    />
+    <Section title="ジャンルから探す" id="genre">
+      <GenreNav path={genrePath} />
+    </Section>
+    <Section title="投稿年から探す" id="year">
+      <YearCards
+        items={repo.getSongYears().map((year) => ({
+          year,
+          href: songYearPath(year),
+          title: repo.getEra(year)?.title ?? `${year}年の楽曲`,
+          count: `${repo.getSongsByYear(year).length}曲`,
+          summary: `${repo
+            .getEraHighlightSongs(year, 3)
+            .map((s) => `「${s.title}」`)
+            .join("")}など`,
+        }))}
+      />
+    </Section>
   </>
 )
 

@@ -1,10 +1,11 @@
 import erasJson from "@/data/eras.json"
 import eventsJson from "@/data/events.json"
+import genresJson from "@/data/genres.json"
 import producersJson from "@/data/producers.json"
 import songsJson from "@/data/songs.json"
 import videosJson from "@/data/videos.json"
 import type { PlaylistTrack } from "./playlist"
-import type { Era, HistoryEvent, Producer, Song, Video } from "./types"
+import type { Era, Genre, HistoryEvent, Producer, Song, Video } from "./types"
 
 export type Dataset = {
   songs: Song[]
@@ -12,6 +13,7 @@ export type Dataset = {
   producers: Producer[]
   events: HistoryEvent[]
   eras: Era[]
+  genres: Genre[]
 }
 
 export const dataset: Dataset = {
@@ -20,6 +22,7 @@ export const dataset: Dataset = {
   producers: producersJson as Producer[],
   events: eventsJson as HistoryEvent[],
   eras: erasJson as Era[],
+  genres: genresJson as Genre[],
 }
 
 export const yearOf = (date: string): number => Number(date.slice(0, 4))
@@ -40,6 +43,12 @@ const tally = (values: string[]): { name: string; count: number }[] => {
     .map(([name, count]) => ({ name, count }))
     .sort((a, b) => b.count - a.count)
 }
+
+/** ジャンル別ページで1ページに載せる楽曲数 */
+export const GENRE_PAGE_SIZE = 60
+
+export const pageCount = (total: number, size: number): number =>
+  Math.max(1, Math.ceil(total / size))
 
 /** 楽曲で使われた音声ライブラリとジャンルの集計（多い順） */
 export const songStats = (songs: Song[]) => ({
@@ -246,6 +255,36 @@ export const createRepository = (data: Dataset) => {
       return { prev: songs[i - 1], next: songs[i + 1] }
     },
 
+    /** ジャンル（掲載曲数の多い順） */
+    getGenres: () =>
+      data.genres
+        .map((genre) => ({
+          genre,
+          count: data.songs.filter((s) => s.genres.includes(genre.name)).length,
+        }))
+        .sort((a, b) => b.count - a.count)
+        .map((x) => x.genre),
+    getGenre: (id: string) => data.genres.find((g) => g.id === id),
+    getGenreByName: (name: string) => data.genres.find((g) => g.name === name),
+    /** そのジャンルの楽曲（投稿日順） */
+    getSongsByGenre: (name: string) =>
+      byDate(data.songs.filter((s) => s.genres.includes(name))),
+    /**
+     * そのジャンルの楽曲を掲載しているか、作風・ジャンルに挙げられているボカロP
+     * （そのジャンルの掲載曲数の多い順）
+     */
+    getProducersByGenre: (name: string) => {
+      const counts = new Map(
+        tally(repo.getSongsByGenre(name).flatMap((s) => s.producerIds)).map(
+          (x) => [x.name, x.count]
+        )
+      )
+      return repo
+        .getProducers()
+        .filter((p) => counts.has(p.id) || p.genres?.includes(name))
+        .sort((a, b) => (counts.get(b.id) ?? 0) - (counts.get(a.id) ?? 0))
+    },
+
     getEvents: () => byDate(data.events),
     getEventsByYear: (year: number) =>
       byDate(data.events.filter((e) => yearOf(e.date) === year)),
@@ -280,7 +319,7 @@ export const validateDataset = (data: Dataset): string[] => {
           `${kind}: id "${id}" は英小文字・数字・ハイフンのみ使用できます`
         )
       // /song/year/[year]/・/producer/year/[year]/ と URL が衝突するため
-      if (kind !== "event" && id === "year")
+      if ((kind === "song" || kind === "producer") && id === "year")
         errors.push(`${kind}: id "year" は年代別ページの URL で使用しています`)
     })
   }
@@ -296,7 +335,19 @@ export const validateDataset = (data: Dataset): string[] => {
     "event",
     data.events.map((e) => e.id)
   )
+  unique(
+    "genre",
+    data.genres.map((g) => g.id)
+  )
   data.songs.forEach((s) => songIds.add(s.id))
+
+  const genreNames = new Set(data.genres.map((g) => g.name))
+  if (genreNames.size !== data.genres.length)
+    errors.push("genre: name が重複しています")
+  data.genres.forEach((g) => {
+    if (!data.songs.some((s) => s.genres.includes(g.name)))
+      errors.push(`genre ${g.id}: 該当する楽曲がありません`)
+  })
 
   data.songs.forEach((s) => {
     if (!dateRe.test(s.date))
@@ -318,6 +369,10 @@ export const validateDataset = (data: Dataset): string[] => {
     if (s.genres.length === 0) errors.push(`song ${s.id}: genres が空`)
     if (new Set(s.genres).size !== s.genres.length)
       errors.push(`song ${s.id}: genres が重複`)
+    s.genres.forEach((g) => {
+      if (!genreNames.has(g))
+        errors.push(`song ${s.id}: genres.json に未定義のジャンル "${g}"`)
+    })
     if (
       s.descriptionSource !== undefined &&
       !s.descriptionSource.startsWith("https://")

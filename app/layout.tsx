@@ -79,6 +79,9 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
                   <Link href="/producer/">ボカロP図鑑</Link>
                 </li>
                 <li>
+                  <Link href="/genre/">ジャンル別一覧</Link>
+                </li>
+                <li>
                   <Link href="/history/">歴史年表</Link>
                 </li>
                 <li>

@@ -22,6 +22,9 @@ export const songPath = (id: string) => `/song/${id}/`
 export const producerPath = (id: string) => `/producer/${id}/`
 export const songYearPath = (year: number) => `/song/year/${year}/`
 export const producerYearPath = (year: number) => `/producer/year/${year}/`
+export const genrePath = (id: string, page = 1) =>
+  page > 1 ? `/genre/${id}/page/${page}/` : `/genre/${id}/`
+export const genreProducerPath = (id: string) => `/genre/${id}/producer/`
 export const eraPath = (year: number) => `/era/${year}/`
 export const specialPath = (slug: string) => `/special/${slug}/`
 
@@ -92,6 +95,43 @@ export const Tags: FC<{ items: string[]; label: string }> = ({
       </li>
     ))}
   </ul>
+)
+
+/** ジャンル名。ジャンル別ページがあればリンクにする */
+export const GenreName: FC<{ name: string; className?: string }> = ({
+  name,
+  className,
+}) => {
+  const genre = repo.getGenreByName(name)
+  return genre ? (
+    <Link className={className} href={genrePath(genre.id)}>
+      {name}
+    </Link>
+  ) : (
+    <>{name}</>
+  )
+}
+
+/** ジャンル別ページへ移動するナビゲーション */
+export const GenreNav: FC<{
+  path: (id: string) => string
+  current?: string
+}> = ({ path, current }) => (
+  <nav aria-label="ジャンル" className="genre-nav">
+    <ul>
+      {repo.getGenres().map((g) => (
+        <li key={g.id}>
+          <Link
+            className="chip"
+            href={path(g.id)}
+            aria-current={g.id === current ? "page" : undefined}
+          >
+            {g.name}
+          </Link>
+        </li>
+      ))}
+    </ul>
+  </nav>
 )
 
 /** 下ネタ・性的な表現を含む楽曲の注意表示 */

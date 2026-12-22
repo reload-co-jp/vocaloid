@@ -7,12 +7,13 @@ import Link from "next/link"
 import { notFound } from "next/navigation"
 import {
   Breadcrumbs,
-  Jacket,
   eraPath,
+  ExplicitBadge,
+  GenreName,
+  Jacket,
   ProducerNames,
   producerPath,
   Section,
-  ExplicitBadge,
   SongGrid,
   songPath,
   songYearPath,
@@ -137,7 +138,13 @@ const Page = async ({ params }: Props) => {
             <dd>{song.voicebanks.join("・")}</dd>
             <dt>ジャンル</dt>
             <dd>
-              <Tags items={song.genres} label="ジャンル" />
+              <ul className="tags" aria-label="ジャンル">
+                {song.genres.map((g) => (
+                  <li key={g}>
+                    <GenreName name={g} className="chip" />
+                  </li>
+                ))}
+              </ul>
             </dd>
             {song.explicit && (
               <>
