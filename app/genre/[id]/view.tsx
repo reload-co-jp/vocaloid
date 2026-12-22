@@ -11,6 +11,7 @@ import {
   songPath,
 } from "@/components/archive"
 import { JsonLd } from "@/components/json-ld"
+import { RandomPlaylist } from "@/components/random-playlist"
 import { GENRE_PAGE_SIZE, pageCount, repo } from "@/lib/data"
 import { absoluteUrl, itemListJsonLd, pageMetadata } from "@/lib/seo"
 
@@ -30,6 +31,8 @@ const load = (id: string, page: number) => {
   return {
     genre,
     songs,
+    // 候補の曲のデータを HTML に含めるため、表示する1ページ目だけに渡す
+    tracks: page === 1 ? repo.getPlaylistTracks(all) : [],
     total: all.length,
     pages: pageCount(all.length, GENRE_PAGE_SIZE),
     title: titleOf(genre.name, page),
@@ -44,7 +47,10 @@ export const genreSongsMetadata = (id: string, page: number): Metadata => {
 
 /** ジャンルごとの楽曲一覧（1ページ目と page/[n] で共用） */
 export const GenreSongs = ({ id, page }: { id: string; page: number }) => {
-  const { genre, songs, total, pages, title, description } = load(id, page)
+  const { genre, songs, tracks, total, pages, title, description } = load(
+    id,
+    page
+  )
   const first = (page - 1) * GENRE_PAGE_SIZE + 1
   return (
     <>
@@ -76,6 +82,32 @@ export const GenreSongs = ({ id, page }: { id: string; page: number }) => {
           {genre.name}のボカロPを見る
         </Link>
       </header>
+      {page === 1 && (
+        <Section en="ABOUT" title={`${genre.name}とは`} id="about">
+          <p className="genre-about__text">{genre.description}</p>
+          {genre.descriptionSource && (
+            <a
+              className="producer-source"
+              href={genre.descriptionSource}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              出典
+            </a>
+          )}
+          {genre.vocaloid && (
+            <>
+              <h3 className="genre-about__heading">ボカロとの関係</h3>
+              <p className="genre-about__text">{genre.vocaloid}</p>
+            </>
+          )}
+        </Section>
+      )}
+      {tracks.length > 1 && (
+        <Section en="PLAYLIST" title="ランダムプレイリスト" id="playlist">
+          <RandomPlaylist label={genre.name} tracks={tracks} />
+        </Section>
+      )}
       <Section en="SONGS" title="楽曲一覧" id="songs">
         <SongGrid songs={songs} />
       </Section>
