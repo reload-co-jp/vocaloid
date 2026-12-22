@@ -1522,7 +1522,8 @@ h2 small {
   letter-spacing: 0;
   margin-left: 0.5rem;
 }
-.lead + .era-nav {
+.lead + .era-nav,
+.lead + .grid {
   margin-top: 1.25rem;
 }
 .producer-style {

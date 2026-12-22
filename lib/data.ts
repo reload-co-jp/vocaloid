@@ -30,6 +30,9 @@ export const compareDate = (a: string, b: string): number =>
 const byDate = <T extends { date: string }>(items: T[]): T[] =>
   [...items].sort((a, b) => compareDate(a.date, b.date))
 
+const uniqueYears = (years: number[]): number[] =>
+  [...new Set(years)].sort((a, b) => a - b)
+
 export const createRepository = (data: Dataset) => {
   const songMap = new Map(data.songs.map((s) => [s.id, s]))
   const producerMap = new Map(data.producers.map((p) => [p.id, p]))
@@ -42,6 +45,8 @@ export const createRepository = (data: Dataset) => {
     getFeaturedSongs: () => byDate(data.songs.filter((s) => s.featured)),
     getSongsByYear: (year: number) =>
       byDate(data.songs.filter((s) => yearOf(s.date) === year)),
+    /** 楽曲を掲載している年（昇順） */
+    getSongYears: () => uniqueYears(data.songs.map((s) => yearOf(s.date))),
     /**
      * その年の代表曲（トップのヒーロー用）。おすすめ・年表の出来事・他の楽曲からの関連付けの
      * 多さで有名度を見積もり、explicit を除いて大きいサムネイルを持つ曲を優先する
@@ -126,6 +131,12 @@ export const createRepository = (data: Dataset) => {
       ),
     getProducer: (id: string) => producerMap.get(id),
     getProducersByIds: (ids: string[]) => pick(producerMap, ids),
+    /** ボカロPの活動開始年（昇順） */
+    getProducerYears: () =>
+      uniqueYears(data.producers.map((p) => p.activeFrom)),
+    /** その年に活動を始めたボカロP */
+    getProducersByActiveFrom: (year: number) =>
+      repo.getProducers().filter((p) => p.activeFrom === year),
     /** その年に楽曲を発表したボカロP */
     getProducersByYear: (year: number) => {
       const ids = new Set(
@@ -143,9 +154,7 @@ export const createRepository = (data: Dataset) => {
           .map(([name, count]) => ({ name, count }))
           .sort((a, b) => b.count - a.count)
       }
-      const years = [...new Set(songs.map((s) => yearOf(s.date)))].sort(
-        (a, b) => a - b
-      )
+      const years = uniqueYears(songs.map((s) => yearOf(s.date)))
       return {
         songCount: songs.length,
         years,
@@ -175,8 +184,8 @@ export const createRepository = (data: Dataset) => {
       const p = producerMap.get(id)
       if (!p) return []
       return repo
-        .getProducers()
-        .filter((o) => o.id !== id && o.activeFrom === p.activeFrom)
+        .getProducersByActiveFrom(p.activeFrom)
+        .filter((o) => o.id !== id)
     },
     /** 明示的な関連 + 相手側から参照されている関連（双方向化） */
     getRelatedProducers: (id: string) => {
@@ -264,6 +273,9 @@ export const validateDataset = (data: Dataset): string[] => {
         errors.push(
           `${kind}: id "${id}" は英小文字・数字・ハイフンのみ使用できます`
         )
+      // /song/year/[year]/・/producer/year/[year]/ と URL が衝突するため
+      if (kind !== "event" && id === "year")
+        errors.push(`${kind}: id "year" は年代別ページの URL で使用しています`)
     })
   }
   unique(

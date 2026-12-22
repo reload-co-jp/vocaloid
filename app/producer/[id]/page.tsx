@@ -10,6 +10,7 @@ import {
   eraPath,
   ProducerGrid,
   producerPath,
+  producerYearPath,
   Section,
   SongGrid,
   songPath,
@@ -114,7 +115,7 @@ const Page = async ({ params }: Props) => {
         <dl className="info producer-layout__info">
           <dt>活動開始</dt>
           <dd>
-            <Link href={`/producer/#y${producer.activeFrom}`}>
+            <Link href={producerYearPath(producer.activeFrom)}>
               {producer.activeFrom}年ごろ
             </Link>
           </dd>
@@ -333,7 +334,7 @@ const Page = async ({ params }: Props) => {
           more={
             contemporaries.length > CONTEMPORARIES_LIMIT
               ? {
-                  href: `/producer/#y${producer.activeFrom}`,
+                  href: producerYearPath(producer.activeFrom),
                   label: `すべて見る（${contemporaries.length}名）`,
                 }
               : undefined

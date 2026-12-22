@@ -20,6 +20,8 @@ import type { HistoryEvent, Producer, Song, Video } from "@/lib/types"
 
 export const songPath = (id: string) => `/song/${id}/`
 export const producerPath = (id: string) => `/producer/${id}/`
+export const songYearPath = (year: number) => `/song/year/${year}/`
+export const producerYearPath = (year: number) => `/producer/year/${year}/`
 export const eraPath = (year: number) => `/era/${year}/`
 export const specialPath = (slug: string) => `/special/${slug}/`
 
@@ -323,21 +325,73 @@ export const SongVideo: FC<{ id: string }> = ({ id }) => {
   )
 }
 
-export const EraNav: FC<{ current?: number }> = ({ current }) => (
-  <nav aria-label="年代" className="era-nav">
+/** 年ごとのページへ移動するナビゲーション */
+export const YearNav: FC<{
+  label: string
+  years: number[]
+  path: (year: number) => string
+  current?: number
+}> = ({ label, years, path, current }) => (
+  <nav aria-label={label} className="era-nav">
     <ul>
-      {repo.getEras().map((era) => (
-        <li key={era.year}>
+      {years.map((year) => (
+        <li key={year}>
           <Link
-            href={eraPath(era.year)}
-            aria-current={era.year === current ? "page" : undefined}
+            href={path(year)}
+            aria-current={year === current ? "page" : undefined}
           >
-            {era.year}
+            {year}
           </Link>
         </li>
       ))}
     </ul>
   </nav>
+)
+
+/** 前後の年のページへのリンク */
+export const YearPager: FC<{
+  years: number[]
+  path: (year: number) => string
+  current: number
+}> = ({ years, path, current }) => {
+  const index = years.indexOf(current)
+  const prev = years[index - 1]
+  const next = years[index + 1]
+  return (
+    <nav aria-label="前後の年代" className="pager">
+      {prev ? <Link href={path(prev)}>← {prev}年</Link> : <span />}
+      {next ? <Link href={path(next)}>{next}年 →</Link> : <span />}
+    </nav>
+  )
+}
+
+/** 一覧のトップに並べる、年ごとのページへの入口カード */
+export const YearCards: FC<{
+  items: {
+    year: number
+    href: string
+    title: string
+    count: string
+    /** 掲載内容の例（曲名・ボカロP名など） */
+    summary: string
+  }[]
+}> = ({ items }) => (
+  <ul className="grid grid--cards">
+    {items.map((item) => (
+      <li key={item.year} id={`y${item.year}`}>
+        <article className="card">
+          <Link href={item.href} className="card__link">
+            <span className="card__meta">
+              <span className="release__label">{item.year}</span>
+              <span className="card__count">{item.count}</span>
+            </span>
+            <span className="card__title">{item.title}</span>
+            <span className="card__sub">{item.summary}</span>
+          </Link>
+        </article>
+      </li>
+    ))}
+  </ul>
 )
 
 /** サムネイル付きの動画カード（YouTube 公式動画のみ） */

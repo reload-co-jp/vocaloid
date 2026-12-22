@@ -130,6 +130,27 @@ describe("repository", () => {
   })
 })
 
+describe("year pages", () => {
+  it("puts every song and producer on exactly one year page", () => {
+    const songs = repo.getSongYears().flatMap((y) => repo.getSongsByYear(y))
+    expect(songs).toEqual(repo.getSongs())
+    const producers = repo
+      .getProducerYears()
+      .flatMap((y) => repo.getProducersByActiveFrom(y))
+    expect(producers).toEqual(repo.getProducers())
+  })
+
+  it("reserves the id used by the year page URLs", () => {
+    const errors = validateDataset({
+      ...dataset,
+      songs: [...dataset.songs, { ...dataset.songs[0], id: "year" }],
+    })
+    expect(errors).toContain(
+      'song: id "year" は年代別ページの URL で使用しています'
+    )
+  })
+})
+
 describe("formatDate", () => {
   it("formats partial dates", () => {
     expect(formatDate("2007-08-31")).toBe("2007年8月31日")

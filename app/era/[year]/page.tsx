@@ -1,11 +1,9 @@
 import { absoluteUrl, itemListJsonLd, pageMetadata } from "@/lib/seo"
 import { JsonLd } from "@/components/json-ld"
 import type { Metadata } from "next"
-import Link from "next/link"
 import { notFound } from "next/navigation"
 import {
   Breadcrumbs,
-  EraNav,
   eraPath,
   ProducerGrid,
   Section,
@@ -13,6 +11,8 @@ import {
   songPath,
   Tags,
   Timeline,
+  YearNav,
+  YearPager,
 } from "@/components/archive"
 import { RandomPlaylist } from "@/components/random-playlist"
 import { repo } from "@/lib/data"
@@ -42,11 +42,7 @@ const Page = async ({ params }: Props) => {
   const year = Number((await params).year)
   const era = repo.getEra(year)
   if (!era) notFound()
-  const eras = repo.getEras()
-  const index = eras.findIndex((e) => e.year === year)
-  const prev = eras[index - 1]
-  const next = eras[index + 1]
-
+  const years = repo.getEras().map((e) => e.year)
   const songs = repo.getSongsByYear(year)
   return (
     <>
@@ -66,7 +62,7 @@ const Page = async ({ params }: Props) => {
       <Breadcrumbs
         items={[{ label: "ERA", href: "/history/" }, { label: `${year}年` }]}
       />
-      <EraNav current={year} />
+      <YearNav label="年代" years={years} path={eraPath} current={year} />
       <header className="page-header">
         <p className="page-header__eyebrow">ERA {year}</p>
         <h1 className="page-title">
@@ -92,18 +88,7 @@ const Page = async ({ params }: Props) => {
         <ProducerGrid producers={repo.getProducersByYear(year)} />
       </Section>
 
-      <nav aria-label="前後の年代" className="pager">
-        {prev ? (
-          <Link href={eraPath(prev.year)}>← {prev.year}年</Link>
-        ) : (
-          <span />
-        )}
-        {next ? (
-          <Link href={eraPath(next.year)}>{next.year}年 →</Link>
-        ) : (
-          <span />
-        )}
-      </nav>
+      <YearPager years={years} path={eraPath} current={year} />
     </>
   )
 }
