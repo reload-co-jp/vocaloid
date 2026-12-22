@@ -73,7 +73,10 @@ const Page = async ({ params }: Props) => {
       </header>
 
       <Section en="PLAYLIST" title="ランダムプレイリスト" id="playlist">
-        <RandomPlaylist year={year} tracks={repo.getPlaylistTracks(year)} />
+        <RandomPlaylist
+          label={`${year}年`}
+          tracks={repo.getPlaylistTracks(repo.getSongsByYear(year))}
+        />
       </Section>
 
       <Section en="SONGS" title="代表楽曲" id="songs">

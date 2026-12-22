@@ -44,7 +44,7 @@ describe("playlistEmbedUrl", () => {
 describe("getPlaylistTracks", () => {
   it("returns non-explicit songs of the year that have a YouTube video", () => {
     for (const era of repo.getEras()) {
-      const tracks = repo.getPlaylistTracks(era.year)
+      const tracks = repo.getPlaylistTracks(repo.getSongsByYear(era.year))
       expect(tracks.length).toBeGreaterThan(0)
       for (const t of tracks) {
         const song = repo.getSong(t.songId)

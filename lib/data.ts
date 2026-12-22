@@ -123,10 +123,9 @@ export const createRepository = (data: Dataset) => {
       )
     },
 
-    /** その年のランダムプレイリストの候補（YouTube の公式動画がある曲。explicit は除く） */
-    getPlaylistTracks: (year: number): PlaylistTrack[] =>
-      repo
-        .getSongsByYear(year)
+    /** songs のうちランダムプレイリストの候補になる曲（YouTube の公式動画がある曲。explicit は除く） */
+    getPlaylistTracks: (songs: Song[]): PlaylistTrack[] =>
+      songs
         .filter((s) => !s.explicit)
         .flatMap((s) => {
           const video = data.videos.find(
