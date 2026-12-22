@@ -76,6 +76,27 @@ export const GenreSongs = ({ id, page }: { id: string; page: number }) => {
           {genre.name}のボカロPを見る
         </Link>
       </header>
+      {page === 1 && (
+        <Section en="ABOUT" title={`${genre.name}とは`} id="about">
+          <p className="genre-about__text">{genre.description}</p>
+          {genre.descriptionSource && (
+            <a
+              className="producer-source"
+              href={genre.descriptionSource}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              出典
+            </a>
+          )}
+          {genre.vocaloid && (
+            <>
+              <h3 className="genre-about__heading">ボカロとの関係</h3>
+              <p className="genre-about__text">{genre.vocaloid}</p>
+            </>
+          )}
+        </Section>
+      )}
       <Section en="SONGS" title="楽曲一覧" id="songs">
         <SongGrid songs={songs} />
       </Section>

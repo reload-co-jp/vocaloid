@@ -191,11 +191,32 @@ describe("genre pages", () => {
     const errors = validateDataset({
       ...dataset,
       songs: [{ ...s, genres: [...s.genres, "未定義"] }, ...rest],
-      genres: [...dataset.genres, { id: "unused", name: "未使用" }],
+      genres: [
+        ...dataset.genres,
+        { id: "unused", name: "未使用", description: "説明" },
+      ],
     })
     expect(errors).toEqual([
       "genre unused: 該当する楽曲がありません",
       `song ${s.id}: genres.json に未定義のジャンル "未定義"`,
+    ])
+  })
+})
+
+describe("genre descriptions", () => {
+  it("requires a description but not a relation to vocaloid", () => {
+    const [a, b, ...rest] = dataset.genres
+    const errors = validateDataset({
+      ...dataset,
+      genres: [
+        { ...a, description: "", descriptionSource: "http://example.com" },
+        { ...b, vocaloid: undefined },
+        ...rest,
+      ],
+    })
+    expect(errors).toEqual([
+      `genre ${a.id}: description（ジャンルの説明）がありません`,
+      `genre ${a.id}: descriptionSource が https:// で始まらない`,
     ])
   })
 })

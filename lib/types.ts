@@ -6,6 +6,12 @@ export type Genre = {
   id: string
   /** songs.json / producers.json の genres に書く名前 */
   name: string
+  /** ジャンル自体の説明 */
+  description: string
+  /** description を百科事典などで調べて書いたときの出典 URL */
+  descriptionSource?: string
+  /** ボカロとの関係。特筆することがなければ省略する */
+  vocaloid?: string
 }
 
 export type Song = {

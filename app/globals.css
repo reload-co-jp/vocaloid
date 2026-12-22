@@ -964,6 +964,14 @@ h2 small {
   flex-wrap: wrap;
   gap: 0.5rem 1.25rem;
 }
+.genre-about__heading {
+  font-size: 1.05rem;
+  margin: 1.5rem 0 0.4rem;
+}
+.genre-about__text {
+  line-height: 1.9;
+  max-width: 48rem;
+}
 .pager__pages {
   display: flex;
   flex-wrap: wrap;

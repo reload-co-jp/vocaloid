@@ -347,6 +347,15 @@ export const validateDataset = (data: Dataset): string[] => {
   data.genres.forEach((g) => {
     if (!data.songs.some((s) => s.genres.includes(g.name)))
       errors.push(`genre ${g.id}: 該当する楽曲がありません`)
+    if (!g.description?.trim())
+      errors.push(`genre ${g.id}: description（ジャンルの説明）がありません`)
+    if (g.vocaloid !== undefined && !g.vocaloid.trim())
+      errors.push(`genre ${g.id}: vocaloid が空`)
+    if (
+      g.descriptionSource !== undefined &&
+      !g.descriptionSource.startsWith("https://")
+    )
+      errors.push(`genre ${g.id}: descriptionSource が https:// で始まらない`)
   })
 
   data.songs.forEach((s) => {
