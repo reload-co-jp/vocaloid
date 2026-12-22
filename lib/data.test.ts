@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs"
 import { describe, expect, it } from "vitest"
 import { createRepository, dataset, repo, validateDataset } from "./data"
 import { formatDate } from "./format"
@@ -294,6 +295,39 @@ describe("producer genres", () => {
       producers: [p, ...dataset.producers.slice(1)],
     })
     expect(errors).toContain(`producer ${p.id}: genres の出典 URL がありません`)
+  })
+})
+
+describe("games", () => {
+  it("finds the games a song appears in", () => {
+    const track = dataset.games[0].groups
+      .flatMap((g) => g.songs)
+      .find((t) => t.songId)
+    expect(repo.getGamesBySong(track!.songId!).map((g) => g.id)).toContain(
+      dataset.games[0].id
+    )
+    expect(repo.getGamesBySong("unknown")).toEqual([])
+  })
+
+  it("links to an existing special article that lists the songs", () => {
+    dataset.games.forEach((g) => {
+      const source = readFileSync(
+        `content/specials/${g.specialSlug}.mdx`,
+        "utf8"
+      )
+      expect(source).toContain(`<GameSongs id="${g.id}" />`)
+    })
+  })
+
+  it("rejects unknown songs and a non-https source", () => {
+    const g = {
+      ...dataset.games[0],
+      source: "http://example.com",
+      groups: [{ label: "2020年", songs: [{ title: "a", songId: "unknown" }] }],
+    }
+    const errors = validateDataset({ ...dataset, games: [g] })
+    expect(errors).toContain(`game ${g.id}: source が https:// で始まらない`)
+    expect(errors).toContain(`game ${g.id}: 未知の song "unknown"`)
   })
 })
 

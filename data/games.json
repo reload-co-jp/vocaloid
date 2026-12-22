@@ -1,0 +1,5099 @@
+[
+  {
+    "id": "project-sekai",
+    "name": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク",
+    "shortName": "プロジェクトセカイ",
+    "releasedAt": "2020-09-30",
+    "platforms": ["iOS", "Android"],
+    "developer": "Colorful Palette・セガ・クリプトン・フューチャー・メディア",
+    "specialSlug": "project-sekai-songs",
+    "asOf": "2026-12-22",
+    "source": "https://github.com/Sekai-World/sekai-master-db-diff",
+    "sourceLabel": "ゲーム内楽曲データ（Sekai-World による非公式の集計）",
+    "groups": [
+      {
+        "label": "サービス開始時（2020年9月30日）",
+        "songs": [
+          {
+            "title": "Tell Your World",
+            "credit": "livetune",
+            "songId": "tell-your-world"
+          },
+          {
+            "title": "ロキ",
+            "credit": "みきとP",
+            "songId": "roki"
+          },
+          {
+            "title": "テオ",
+            "credit": "Omoi",
+            "songId": "teo"
+          },
+          {
+            "title": "ヒバナ -Reloaded-",
+            "credit": "DECO*27",
+            "songId": "hibana"
+          },
+          {
+            "title": "ハッピーシンセサイザ",
+            "credit": "EasyPop",
+            "songId": "happy-synthesizer"
+          },
+          {
+            "title": "Nostalogic",
+            "credit": "yuukiss",
+            "songId": "nostalogic"
+          },
+          {
+            "title": "シャルル",
+            "credit": "バルーン",
+            "songId": "charles"
+          },
+          {
+            "title": "劣等上等",
+            "credit": "Giga",
+            "songId": "rettou-joutou"
+          },
+          {
+            "title": "ドクター＝ファンクビート",
+            "credit": "nyanyannya（大天才P）",
+            "songId": "doctor-funk-beat"
+          },
+          {
+            "title": "ブリキノダンス",
+            "credit": "日向電工",
+            "songId": "buriki-no-dance"
+          },
+          {
+            "title": "スイートマジック",
+            "credit": "Junky",
+            "songId": "sweet-magic"
+          },
+          {
+            "title": "ネクストネスト",
+            "credit": "さつき が てんこもり feat. 初音ミク",
+            "songId": "next-nest"
+          },
+          {
+            "title": "メルト",
+            "credit": "ryo  (supercell)",
+            "songId": "melt"
+          },
+          {
+            "title": "初音ミクの消失",
+            "credit": "cosMo@暴走P",
+            "songId": "shoushitsu"
+          },
+          {
+            "title": "Blessing",
+            "credit": "halyosy feat. VOCALOIDS",
+            "songId": "blessing"
+          },
+          {
+            "title": "セカイはまだ始まってすらいない",
+            "credit": "ピノキオピー",
+            "songId": "sekai-wa-mada",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "Ready Steady",
+            "credit": "Giga",
+            "songId": "ready-steady",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "アイドル新鋭隊",
+            "credit": "Mitchie M",
+            "songId": "idol-shineitai",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "悔やむと書いてミライ",
+            "credit": "まふまふ",
+            "songId": "kuyamu-to-kaite-mirai",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "needLe",
+            "credit": "DECO*27",
+            "songId": "needle-deco",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "ハロ／ハワユ",
+            "credit": "ナノウ",
+            "songId": "hello-how-are-you"
+          },
+          {
+            "title": "自傷無色",
+            "credit": "ササノマリイ",
+            "songId": "jishou-mushoku"
+          },
+          {
+            "title": "フラジール",
+            "credit": "ぬゆり",
+            "songId": "fragile-nuyuri"
+          },
+          {
+            "title": "ツギハギスタッカート",
+            "credit": "とあ",
+            "songId": "tsugihagi-staccato"
+          },
+          {
+            "title": "セカイ",
+            "credit": "DECO*27 & 堀江晶太(kemu)",
+            "songId": "sekai-deco",
+            "original": true
+          },
+          {
+            "title": "ワーワーワールド",
+            "credit": "Giga＆Mitchie M",
+            "songId": "wah-wah-world",
+            "original": true
+          },
+          {
+            "title": "ぼうけんのしょがきえました！",
+            "credit": "ワンダフル☆オポチュニティ！",
+            "songId": "bouken-no-sho-ga-kiemashita"
+          },
+          {
+            "title": "alive",
+            "credit": "市瀬るぽ",
+            "songId": "alive-ichinose-rupo"
+          }
+        ]
+      },
+      {
+        "label": "2020年10月〜12月",
+        "songs": [
+          {
+            "title": "アスノヨゾラ哨戒班",
+            "credit": "Orangestar",
+            "songId": "asu-no-yozora-shoukaihan"
+          },
+          {
+            "title": "ニア",
+            "credit": "夏代孝明",
+            "songId": "near-natsushiro"
+          },
+          {
+            "title": "Just Be Friends",
+            "credit": "Dixie Flatline",
+            "songId": "just-be-friends"
+          },
+          {
+            "title": "脱法ロック",
+            "credit": "Neru",
+            "songId": "dappou-rock"
+          },
+          {
+            "title": "命に嫌われている",
+            "credit": "カンザキイオリ",
+            "songId": "inochi-ni-kirawarete-iru"
+          },
+          {
+            "title": "ワールドイズマイン",
+            "credit": "ryo  (supercell)",
+            "songId": "world-is-mine"
+          },
+          {
+            "title": "ダンスロボットダンス",
+            "credit": "ナユタン星人",
+            "songId": "dance-robot-dance"
+          },
+          {
+            "title": "Hand in Hand",
+            "credit": "livetune",
+            "songId": "hand-in-hand"
+          },
+          {
+            "title": "夜咄ディセイブ",
+            "credit": "じん",
+            "songId": "yobanashi-deceive"
+          },
+          {
+            "title": "Gimme×Gimme",
+            "credit": "八王子P × Giga",
+            "songId": "gimme-gimme"
+          },
+          {
+            "title": "ビバハピ",
+            "credit": "Mitchie M",
+            "songId": "viva-happy"
+          },
+          {
+            "title": "ジャンキーナイトタウンオーケストラ",
+            "credit": "すりぃ",
+            "songId": "junky-night-town-orchestra"
+          },
+          {
+            "title": "ミラクルペイント",
+            "credit": "OSTER project feat. 初音ミク",
+            "songId": "miracle-paint"
+          },
+          {
+            "title": "on the rocks",
+            "credit": "OSTER project",
+            "songId": "on-the-rocks"
+          },
+          {
+            "title": "携帯恋話",
+            "credit": "まふまふ",
+            "songId": "keitai-renwa",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "39みゅーじっく！",
+            "credit": "みきとP",
+            "songId": "39-music"
+          },
+          {
+            "title": "青く駆けろ！",
+            "credit": "まらしぃ",
+            "songId": "aoku-kakero"
+          },
+          {
+            "title": "ステラ",
+            "credit": "じん",
+            "songId": "stella-jin",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "Leia - Remind",
+            "credit": "ゆよゆっぺ",
+            "songId": "leia"
+          },
+          {
+            "title": "ジャックポットサッドガール",
+            "credit": "syudou",
+            "songId": "jackpot-sad-girl",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "メルティランドナイトメア",
+            "credit": "はるまきごはん",
+            "songId": "meltyland-nightmare"
+          },
+          {
+            "title": "乙女解剖",
+            "credit": "DECO*27",
+            "songId": "otome-kaibou"
+          },
+          {
+            "title": "potatoになっていく",
+            "credit": "Neru",
+            "songId": "potato-ni-natte-iku",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "ローリンガール",
+            "credit": "wowaka",
+            "songId": "rolling-girl"
+          },
+          {
+            "title": "モア！ジャンプ！モア！",
+            "credit": "ナユタン星人",
+            "songId": "more-jump-more",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "裏表ラバーズ",
+            "credit": "wowaka",
+            "songId": "ura-omote-lovers"
+          },
+          {
+            "title": "アンノウン・マザーグース",
+            "credit": "wowaka",
+            "songId": "unknown-mother-goose"
+          },
+          {
+            "title": "愛されなくても君がいる",
+            "credit": "ピノキオピー",
+            "songId": "aisarenakutemo"
+          },
+          {
+            "title": "ウミユリ海底譚",
+            "credit": "n-buna",
+            "songId": "umiyuri-kaiteitan"
+          },
+          {
+            "title": "Forward",
+            "credit": "R Sound Design",
+            "songId": "forward-rsd",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "独りんぼエンヴィー",
+            "credit": "koyori（電ポルP）",
+            "songId": "hitorinbo-envy"
+          },
+          {
+            "title": "ニジイロストーリーズ",
+            "credit": "OSTER project",
+            "songId": "nijiiro-stories",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "ODDS＆ENDS",
+            "credit": "ryo  (supercell)"
+          },
+          {
+            "title": "ドラマツルギー",
+            "credit": "Eve",
+            "songId": "dramaturgy"
+          },
+          {
+            "title": "グリーンライツ・セレナーデ",
+            "credit": "Omoi feat. 初音ミク",
+            "songId": "green-lights-serenade"
+          },
+          {
+            "title": "恋愛裁判",
+            "credit": "40mP",
+            "songId": "renai-saiban"
+          },
+          {
+            "title": "＊ハロー、プラネット。",
+            "credit": "sasakure.UK",
+            "songId": "hello-planet"
+          }
+        ]
+      },
+      {
+        "label": "2021年",
+        "songs": [
+          {
+            "title": "千本桜",
+            "credit": "黒うさP",
+            "songId": "senbonzakura"
+          },
+          {
+            "title": "ECHO",
+            "credit": "Crusher P",
+            "songId": "echo-crusher"
+          },
+          {
+            "title": "チュルリラ・チュルリラ・ダッダッダ！",
+            "credit": "和田たけあき(くらげP)",
+            "songId": "chururira"
+          },
+          {
+            "title": "ブレス・ユア・ブレス",
+            "credit": "和田たけあき",
+            "songId": "breath-your-breath"
+          },
+          {
+            "title": "とても痛い痛がりたい",
+            "credit": "EZFG",
+            "songId": "totemo-itai"
+          },
+          {
+            "title": "霽れを待つ",
+            "credit": "Orangestar",
+            "songId": "hare-wo-matsu",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "ワールズエンド・ダンスホール",
+            "credit": "wowaka",
+            "songId": "worlds-end-dancehall"
+          },
+          {
+            "title": "ヒビカセ",
+            "credit": "GigaReol",
+            "songId": "hibikase"
+          },
+          {
+            "title": "Color of Drops",
+            "credit": "40mP",
+            "songId": "color-of-drops",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "RAD DOGS",
+            "credit": "八王子P",
+            "songId": "rad-dogs",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "ミルククラウン・オン・ソーネチカ",
+            "credit": "ユジー",
+            "songId": "milk-crown-on-sonnetica"
+          },
+          {
+            "title": "タイムマシン",
+            "credit": "1640mP（164×40mP）",
+            "songId": "time-machine"
+          },
+          {
+            "title": "drop pop candy",
+            "credit": "GigaReol",
+            "songId": "drop-pop-candy"
+          },
+          {
+            "title": "ポジティブ☆ダンスタイム",
+            "credit": "キノシタ",
+            "songId": "positive-dance-time"
+          },
+          {
+            "title": "Brand New Day",
+            "credit": "いるかアイス",
+            "songId": "brand-new-day-iruka"
+          },
+          {
+            "title": "限りなく灰色へ",
+            "credit": "すりぃ",
+            "songId": "kagirinaku-haiiro-e",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "ワンスアポンアドリーム",
+            "credit": "YASUHIRO(康寛)",
+            "songId": "once-upon-a-dream",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "ボッカデラベリタ",
+            "credit": "柊キライ",
+            "songId": "bocca-della-verita"
+          },
+          {
+            "title": "みくみくにしてあげる♪【してやんよ】",
+            "credit": "ika",
+            "songId": "miku-miku"
+          },
+          {
+            "title": "威風堂々",
+            "credit": "梅とら",
+            "songId": "ifuudoudou"
+          },
+          {
+            "title": "from Y to Y",
+            "credit": "ジミーサムP",
+            "songId": "from-y-to-y"
+          },
+          {
+            "title": "初音ミクの激唱",
+            "credit": "cosMo@暴走P",
+            "songId": "hatsune-miku-no-gekishou"
+          },
+          {
+            "title": "天使のクローバー",
+            "credit": "DIVELA",
+            "songId": "tenshi-no-clover",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "お気に召すまま",
+            "credit": "Eve",
+            "songId": "oki-ni-mesu-mama"
+          },
+          {
+            "title": "どりーみんチュチュ",
+            "credit": "emon(Tes.)",
+            "songId": "dreamin-chuchu"
+          },
+          {
+            "title": "アイディスマイル",
+            "credit": "とあ",
+            "songId": "i-dismile",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "「１」",
+            "credit": "164",
+            "songId": "ichi-164",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "花を唄う",
+            "credit": "シノ",
+            "songId": "hana-wo-utau"
+          },
+          {
+            "title": "夜に駆ける",
+            "credit": "Ayase"
+          },
+          {
+            "title": "幽霊東京",
+            "credit": "Ayase",
+            "songId": "yuurei-tokyo"
+          },
+          {
+            "title": "シネマ",
+            "credit": "Ayase",
+            "songId": "cinema-ayase",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "KING",
+            "credit": "Kanaria",
+            "songId": "king-kanaria"
+          },
+          {
+            "title": "アイノマテリアル",
+            "credit": "Junky",
+            "songId": "aino-material",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "いかないで",
+            "credit": "想太",
+            "songId": "ikanaide"
+          },
+          {
+            "title": "ロミオとシンデレラ",
+            "credit": "doriko",
+            "songId": "romeo-cinderella"
+          },
+          {
+            "title": "泡沫未来",
+            "credit": "加賀（ネギシャワーＰ）",
+            "songId": "utakata-mirai"
+          },
+          {
+            "title": "トンデモワンダーズ",
+            "credit": "sasakure.UK",
+            "songId": "tondemo-wonderz",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "カナデトモスソラ",
+            "credit": "ササノマリイ",
+            "songId": "kanade-tomosu-sora",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "トラフィック・ジャム",
+            "credit": "煮ル果実",
+            "songId": "traffic-jam"
+          },
+          {
+            "title": "フロムトーキョー",
+            "credit": "夏代孝明",
+            "songId": "from-tokyo",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "Beat Eater",
+            "credit": "ポリスピカデリー",
+            "songId": "beat-eater",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "六兆年と一夜物語",
+            "credit": "kemu",
+            "songId": "rokuchounen"
+          },
+          {
+            "title": "地球最後の告白を",
+            "credit": "kemu",
+            "songId": "chikyuu-saigo-no-kokuhaku"
+          },
+          {
+            "title": "ビターチョコデコレーション",
+            "credit": "syudou",
+            "songId": "bitter-choco-decoration"
+          },
+          {
+            "title": "そうだった！！",
+            "credit": "タケノコ少年",
+            "songId": "soudatta"
+          },
+          {
+            "title": "カゲロウデイズ",
+            "credit": "じん",
+            "songId": "kagerou-days"
+          },
+          {
+            "title": "アイスドロップ",
+            "credit": "Aqu3ra",
+            "songId": "ice-drop",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "Glory Steady Go!",
+            "credit": "キノシタ",
+            "songId": "glory-steady-go",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "チルドレンレコード",
+            "credit": "じん",
+            "songId": "children-record"
+          },
+          {
+            "title": "magic number",
+            "credit": "伊東 健人",
+            "original": true
+          },
+          {
+            "title": "流星のパルス",
+            "credit": "*Luna",
+            "songId": "ryuusei-no-pulse",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "カトラリー",
+            "credit": "有機酸",
+            "songId": "cutlery"
+          },
+          {
+            "title": "再生",
+            "credit": "ピコン",
+            "songId": "saisei-picon",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "群青讃歌",
+            "credit": "Eve",
+            "songId": "gunjou-sanka",
+            "original": true
+          },
+          {
+            "title": "炉心融解",
+            "credit": "iroha（sasaki）",
+            "songId": "roshin-yuukai"
+          },
+          {
+            "title": "ロストワンの号哭",
+            "credit": "Neru",
+            "songId": "lost-one-no-goukoku"
+          },
+          {
+            "title": "マシンガンポエムドール",
+            "credit": "cosMo@暴走P",
+            "songId": "machine-gun-poem-doll",
+            "original": true
+          },
+          {
+            "title": "ベノム",
+            "credit": "かいりきベア",
+            "songId": "venom"
+          },
+          {
+            "title": "拝啓ドッペルゲンガー",
+            "credit": "kemu",
+            "songId": "haikei-doppelganger"
+          },
+          {
+            "title": "テレキャスタービーボーイ",
+            "credit": "すりぃ",
+            "songId": "telecaster-b-boy"
+          },
+          {
+            "title": "トキヲ・ファンカ",
+            "credit": "takamatt",
+            "songId": "tokio-funka"
+          },
+          {
+            "title": "悪魔の踊り方",
+            "credit": "キタニタツヤ",
+            "songId": "akuma-no-odorikata"
+          },
+          {
+            "title": "だれかの心臓になれたなら",
+            "credit": "ユリイ・カノン",
+            "songId": "dareka-no-shinzou"
+          },
+          {
+            "title": "マシュマリー",
+            "credit": "MIMI",
+            "songId": "marshmallowy"
+          },
+          {
+            "title": "右肩の蝶",
+            "credit": "のりぴー",
+            "songId": "migikata-no-chou"
+          },
+          {
+            "title": "ray",
+            "credit": "作詞作曲：藤原 基央"
+          },
+          {
+            "title": "Hello,world!",
+            "credit": "作詞作曲：藤原 基央"
+          },
+          {
+            "title": "しっくおぶはうす！",
+            "credit": "オゾン",
+            "songId": "sick-of-house"
+          },
+          {
+            "title": "ショウタイム・ルーラー",
+            "credit": "カラスヤサボウ",
+            "songId": "showtime-ruler",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "Happy Halloween",
+            "credit": "Junky",
+            "songId": "happy-halloween"
+          },
+          {
+            "title": "ロウワー",
+            "credit": "ぬゆり",
+            "songId": "lower",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "初音天地開闢神話",
+            "credit": "cosMo@暴走P",
+            "songId": "hatsune-tenchi-kaibyaku-shinwa"
+          },
+          {
+            "title": "オルターエゴ",
+            "credit": "Misumi",
+            "songId": "alter-ego-misumi"
+          },
+          {
+            "title": "STAGE OF SEKAI",
+            "credit": "針原翼（はりーP）",
+            "songId": "stage-of-sekai",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "からくりピエロ",
+            "credit": "40mP",
+            "songId": "karakuri-pierrot"
+          },
+          {
+            "title": "ワールドワイドワンダー",
+            "credit": "TOKOTOKO(西沢さんP)",
+            "songId": "worldwide-wonder",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "悪ノ娘",
+            "credit": "mothy",
+            "songId": "aku-no-musume"
+          },
+          {
+            "title": "悪ノ召使",
+            "credit": "mothy",
+            "songId": "aku-no-meshitsukai"
+          },
+          {
+            "title": "去り人達のワルツ",
+            "credit": "mothy",
+            "songId": "sarihitotachi-no-waltz",
+            "original": true
+          },
+          {
+            "title": "ラストスコア",
+            "credit": "せきこみごはん",
+            "songId": "last-score"
+          },
+          {
+            "title": "フィクサー",
+            "credit": "ぬゆり",
+            "songId": "fixer"
+          },
+          {
+            "title": "ミライ",
+            "credit": "有機酸",
+            "songId": "mirai-yuukisan",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "ゴーストルール",
+            "credit": "DECO*27",
+            "songId": "ghost-rule"
+          },
+          {
+            "title": "ヴィラン",
+            "credit": "てにをは",
+            "songId": "villain-teniwoha"
+          }
+        ]
+      },
+      {
+        "label": "2022年",
+        "songs": [
+          {
+            "title": "サンドリヨン 10th Anniversary",
+            "credit": "Dios/シグナルP",
+            "songId": "cendrillon"
+          },
+          {
+            "title": "少女レイ",
+            "credit": "みきとP",
+            "songId": "shoujo-rei"
+          },
+          {
+            "title": "ガランド",
+            "credit": "ピコン",
+            "songId": "garand"
+          },
+          {
+            "title": "エンドマークに希望と涙を添えて",
+            "credit": "cosMo@暴走P"
+          },
+          {
+            "title": "the EmpErroR",
+            "credit": "sasakure.UK"
+          },
+          {
+            "title": "Don't Fight The Music",
+            "credit": "黒魔"
+          },
+          {
+            "title": "にっこり^^調査隊のテーマ",
+            "credit": "ワンダフル☆オポチュニティ！",
+            "songId": "niccori-chousatai",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "トリコロージュ",
+            "credit": "煮ル果実",
+            "songId": "tricolage",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "心拍数♯0822",
+            "credit": "蝶々P",
+            "songId": "shinpakusuu"
+          },
+          {
+            "title": "うっせぇわ",
+            "credit": "Ado×syudou"
+          },
+          {
+            "title": "踊",
+            "credit": "Ado×Giga、TeddyLoid & DECO*27"
+          },
+          {
+            "title": "君色マリンスノウ",
+            "credit": "カルロス袴田(サイゼP)",
+            "songId": "kimiiro-marine-snow"
+          },
+          {
+            "title": "愛して愛して愛して",
+            "credit": "きくお",
+            "songId": "aishite-aishite-aishite"
+          },
+          {
+            "title": "Flyer!",
+            "credit": "Chinozo",
+            "songId": "flyer-chinozo",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "Peaky Peaky",
+            "credit": "みきとP",
+            "songId": "peaky-peaky",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "ジウダス",
+            "credit": "すこやか大聖堂",
+            "songId": "judas-sukoyaka"
+          },
+          {
+            "title": "ナンセンス文学",
+            "credit": "Eve",
+            "songId": "nonsense-bungaku"
+          },
+          {
+            "title": "心予報",
+            "credit": "Eve"
+          },
+          {
+            "title": "僕らまだアンダーグラウンド",
+            "credit": "Eve"
+          },
+          {
+            "title": "Miku",
+            "credit": "Anamanaguchi",
+            "songId": "miku-anamanaguchi"
+          },
+          {
+            "title": "メタモリボン",
+            "credit": "emon(Tes.)",
+            "songId": "metamo-ribbon",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "いーあるふぁんくらぶ",
+            "credit": "みきとP",
+            "songId": "ii-aru-fanclub"
+          },
+          {
+            "title": "雨とペトラ",
+            "credit": "バルーン",
+            "songId": "ame-to-petra"
+          },
+          {
+            "title": "ノマド",
+            "credit": "バルーン",
+            "songId": "nomad-balloon",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "マトリョシカ",
+            "credit": "ハチ",
+            "songId": "matryoshka"
+          },
+          {
+            "title": "ドーナツホール 2024",
+            "credit": "ハチ",
+            "songId": "donut-hole"
+          },
+          {
+            "title": "砂の惑星",
+            "credit": "ハチ",
+            "songId": "suna-no-wakusei"
+          },
+          {
+            "title": "ルカルカ★ナイトフィーバー",
+            "credit": "SAM（samfree）",
+            "songId": "luka-luka"
+          },
+          {
+            "title": "ピアノ×フォルテ×スキャンダル",
+            "credit": "OSTER project",
+            "songId": "piano-forte-scandal"
+          },
+          {
+            "title": "千年の独奏歌",
+            "credit": "yanagi",
+            "songId": "sennen-no-dokusoka"
+          },
+          {
+            "title": "88☆彡",
+            "credit": "まらしぃ × 堀江晶太(kemu)",
+            "songId": "eighty-eight-stars",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "ONESELF",
+            "credit": "Twinfield",
+            "songId": "oneself-twinfield"
+          },
+          {
+            "title": "PaⅢ.SENSATION",
+            "credit": "雄之助",
+            "songId": "pa3-sensation"
+          },
+          {
+            "title": "ダーリンダンス",
+            "credit": "かいりきベア",
+            "songId": "darling-dance"
+          },
+          {
+            "title": "オーダーメイド",
+            "credit": "傘村トータ",
+            "songId": "order-made",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "アイデンティティ",
+            "credit": "Kanaria",
+            "songId": "identity-kanaria",
+            "original": true
+          },
+          {
+            "title": "青色絵具",
+            "credit": "くじら",
+            "songId": "aoiro-enogu",
+            "original": true
+          },
+          {
+            "title": "コスモスパイス",
+            "credit": "ピノキオピー",
+            "songId": "cosmo-spice",
+            "original": true
+          },
+          {
+            "title": "徳川カップヌードル禁止令",
+            "credit": "Mitchie M",
+            "songId": "tokugawa-cup-noodle-kinshirei",
+            "original": true
+          },
+          {
+            "title": "サラマンダー",
+            "credit": "DECO*27",
+            "songId": "salamander-deco",
+            "original": true
+          },
+          {
+            "title": "イフ",
+            "credit": "ユリイ・カノン（月詠み）",
+            "songId": "if-yurii",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "ブラック★ロックシューター",
+            "credit": "ryo  (supercell)",
+            "songId": "black-rock-shooter"
+          },
+          {
+            "title": "妄想感傷代償連盟",
+            "credit": "DECO*27",
+            "songId": "mousou-kanshou-daishou-renmei"
+          },
+          {
+            "title": "リモコン",
+            "credit": "ワンダフル☆オポチュニティ！",
+            "songId": "remocon"
+          },
+          {
+            "title": "月光",
+            "credit": "キタニタツヤ×はるまきごはん",
+            "songId": "gekkou-harumaki",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "アサガオの散る頃に",
+            "credit": "ぷす(fromツユ)",
+            "songId": "asagao-no-chiru-koro-ni"
+          },
+          {
+            "title": "神のまにまに",
+            "credit": "れるりり",
+            "songId": "kami-no-manimani"
+          },
+          {
+            "title": "Awake Now",
+            "credit": "雄之助",
+            "songId": "awake-now",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "阿吽のビーツ",
+            "credit": "羽生まゐご",
+            "songId": "aun-no-beats"
+          },
+          {
+            "title": "バグ",
+            "credit": "かいりきベア",
+            "songId": "bug-kairiki",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "グッバイ宣言",
+            "credit": "Chinozo",
+            "songId": "goodbye-sengen"
+          },
+          {
+            "title": "ヴァンパイア",
+            "credit": "DECO*27",
+            "songId": "vampire-deco"
+          },
+          {
+            "title": "未完成讃歌",
+            "credit": "しゃいと",
+            "songId": "mikansei-sanka"
+          },
+          {
+            "title": "星空のメロディー",
+            "credit": "ぽりふぉ",
+            "songId": "hoshizora-no-melody",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "脳漿炸裂ガール",
+            "credit": "れるりり",
+            "songId": "nousho-sakuretsu"
+          },
+          {
+            "title": "ぼくらの16bit戦争",
+            "credit": "sasakure.UK",
+            "songId": "bokura-no-16bit-sensou"
+          },
+          {
+            "title": "メリュー",
+            "credit": "n-buna",
+            "songId": "meru"
+          },
+          {
+            "title": "エイリアンエイリアン",
+            "credit": "ナユタン星人",
+            "songId": "alien-alien"
+          },
+          {
+            "title": "街",
+            "credit": "jon-YAKITORY",
+            "songId": "machi-jon",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "てらてら",
+            "credit": "和田たけあき",
+            "songId": "teratera-wada",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "フロイライン＝ビブリォチカ",
+            "credit": "nyanyannya（大天才P）",
+            "songId": "fraulein-bibliotheca"
+          },
+          {
+            "title": "踊れオーケストラ",
+            "credit": "YASUHIRO(康寛)",
+            "songId": "odore-orchestra"
+          },
+          {
+            "title": "パラソルサイダー",
+            "credit": "ナナホシ管弦楽団",
+            "songId": "parasol-cider",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "ロストエンファウンド",
+            "credit": "sasakure.UK",
+            "songId": "lost-en-found"
+          },
+          {
+            "title": "YY",
+            "credit": "23.exe",
+            "songId": "yy-23exe"
+          },
+          {
+            "title": "それでもいいんだよ",
+            "credit": "Ponchi♪",
+            "songId": "soredemo-iindayo"
+          },
+          {
+            "title": "君の夜をくれ",
+            "credit": "古川本舗",
+            "songId": "kimi-no-yoru-wo-kure",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "フューチャー・イヴ",
+            "credit": "sasakure.UK",
+            "songId": "future-eve"
+          },
+          {
+            "title": "Voices",
+            "credit": "ゆよゆっぺ　",
+            "songId": "voices-yuyoyuppe",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "ジェヘナ",
+            "credit": "wotaku",
+            "songId": "jehenna"
+          },
+          {
+            "title": "Calc.",
+            "credit": "ジミーサムP",
+            "songId": "calc"
+          },
+          {
+            "title": "虚ろを扇ぐ",
+            "credit": "獅子志司",
+            "songId": "utsuro-wo-augu",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "Journey",
+            "credit": "DECO*27",
+            "songId": "journey-deco",
+            "original": true
+          },
+          {
+            "title": "天ノ弱",
+            "credit": "164",
+            "songId": "amanojaku"
+          },
+          {
+            "title": "アンハッピーリフレイン",
+            "credit": "wowaka",
+            "songId": "unhappy-refrain"
+          },
+          {
+            "title": "フォニイ",
+            "credit": "ツミキ",
+            "songId": "phony"
+          },
+          {
+            "title": "ダブルラリアット",
+            "credit": "アゴアニキ",
+            "songId": "double-lariat"
+          },
+          {
+            "title": "インビジブル",
+            "credit": "kemu",
+            "songId": "invisible"
+          },
+          {
+            "title": "エゴロック",
+            "credit": "すりぃ",
+            "songId": "egorock"
+          },
+          {
+            "title": "Bad ∞ End ∞ Night",
+            "credit": "ひとしずく×やま△",
+            "songId": "bad-end-night"
+          },
+          {
+            "title": "トリノコシティ",
+            "credit": "40mP",
+            "songId": "torinoko-city"
+          },
+          {
+            "title": "こちら、幸福安心委員会です。",
+            "credit": "うたたP",
+            "songId": "kofuku-anshin-iinkai"
+          },
+          {
+            "title": "DAYBREAK FRONTLINE",
+            "credit": "Orangestar",
+            "songId": "daybreak-frontline"
+          },
+          {
+            "title": "ÅMARA(大未来電脳)",
+            "credit": "sasakure.UK",
+            "songId": "amara-daimirai-dennou",
+            "original": true
+          },
+          {
+            "title": "DREAM PLACE",
+            "credit": "EasyPop",
+            "songId": "dream-place",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "どんな結末がお望みだい？",
+            "credit": "ツユ",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "泥中に咲く",
+            "credit": "針原翼（はりーP）",
+            "songId": "deichuu-ni-saku"
+          },
+          {
+            "title": "いちにのさんで",
+            "credit": "nogumi",
+            "songId": "ichi-ni-no-san-de"
+          },
+          {
+            "title": "帝国少女",
+            "credit": "R Sound Design",
+            "songId": "teikoku-shoujo"
+          },
+          {
+            "title": "Change me",
+            "credit": "shu-t",
+            "songId": "change-me"
+          },
+          {
+            "title": "ラブカ？",
+            "credit": "柊キライ",
+            "songId": "rabuka"
+          },
+          {
+            "title": "the WALL",
+            "credit": "buzzG",
+            "songId": "the-wall",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "Iなんです",
+            "credit": "れるりり",
+            "songId": "i-nandesu",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "パラジクロロベンゼン",
+            "credit": "ガルナ（オワタP）",
+            "songId": "paradichlorobenzene"
+          },
+          {
+            "title": "星屑ユートピア",
+            "credit": "otetsu",
+            "songId": "hoshikuzu-utopia"
+          },
+          {
+            "title": "フレー",
+            "credit": "HoneyWorks",
+            "songId": "hurray-honeyworks",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "あったかいと",
+            "credit": "halyosy",
+            "songId": "attakaito"
+          },
+          {
+            "title": "フロート・プランナー",
+            "credit": "Heavenz",
+            "songId": "float-planner",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "ノンブレス・オブリージュ",
+            "credit": "ピノキオピー",
+            "songId": "non-breath-oblige"
+          },
+          {
+            "title": "ロンリーユニバース",
+            "credit": "Aqu3ra",
+            "songId": "lonely-universe"
+          },
+          {
+            "title": "陽だまりのセツナ",
+            "credit": "赤乃わい",
+            "songId": "hidamari-no-setsuna"
+          },
+          {
+            "title": "仮死化",
+            "credit": "遼遼",
+            "songId": "kashika",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "What's up? Pop!",
+            "credit": "Capchii",
+            "songId": "whats-up-pop"
+          },
+          {
+            "title": "腐れ外道とチョコレゐト",
+            "credit": "ピノキオピー",
+            "songId": "kusare-gedou"
+          },
+          {
+            "title": "夜もすがら君想ふ",
+            "credit": "TOKOTOKO(西沢さんP)",
+            "songId": "yomosugara-kimi-omou"
+          },
+          {
+            "title": "ネトゲ廃人シュプレヒコール",
+            "credit": "さつき が てんこもり",
+            "songId": "netoge-haijin"
+          },
+          {
+            "title": "カンタレラ",
+            "credit": "黒うさＰ (WhiteFlame)",
+            "songId": "cantarella"
+          }
+        ]
+      },
+      {
+        "label": "2023年",
+        "songs": [
+          {
+            "title": "FREELY TOMORROW",
+            "credit": "Mitchie M",
+            "songId": "freely-tomorrow"
+          },
+          {
+            "title": "気まぐれメルシィ",
+            "credit": "八王子P",
+            "songId": "kimagure-mercy"
+          },
+          {
+            "title": "それがあなたの幸せとしても",
+            "credit": "Heavenz",
+            "songId": "sore-ga-anata-no-shiawase-toshitemo"
+          },
+          {
+            "title": "リンちゃんなう！",
+            "credit": "ガルナ（オワタP）",
+            "songId": "rin-chan-now"
+          },
+          {
+            "title": "フェレス",
+            "credit": "栗山夕璃（蜂屋ななし）",
+            "songId": "pheles"
+          },
+          {
+            "title": "夜明けと蛍",
+            "credit": "n-buna",
+            "songId": "yoake-to-hotaru"
+          },
+          {
+            "title": "星空オーケストラ",
+            "credit": "水野あつ",
+            "songId": "hoshizora-orchestra",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "Flyway",
+            "credit": "halyosy",
+            "songId": "flyway",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "p.h.",
+            "credit": "SEVENTHLINKS",
+            "songId": "ph-seventhlinks"
+          },
+          {
+            "title": "Goodbye",
+            "credit": "CircusP",
+            "songId": "goodbye-circus-p"
+          },
+          {
+            "title": "SnowMix♪",
+            "credit": "まらしぃ",
+            "songId": "snowmix"
+          },
+          {
+            "title": "星界ちゃんと可不ちゃんのおつかい合騒曲",
+            "credit": "南ノ南",
+            "songId": "sekai-kafu-otsukai"
+          },
+          {
+            "title": "天使の翼。",
+            "credit": "A4。",
+            "songId": "tenshi-no-tsubasa-a4"
+          },
+          {
+            "title": "Copycat",
+            "credit": "CircusP",
+            "songId": "copycat-circus-p"
+          },
+          {
+            "title": "レイニースノードロップ",
+            "credit": "Re:nG",
+            "songId": "rainy-snowdrop"
+          },
+          {
+            "title": "アイロニ",
+            "credit": "すこっぷ",
+            "songId": "ironic"
+          },
+          {
+            "title": "1925",
+            "credit": "T-POCKET",
+            "songId": "1925"
+          },
+          {
+            "title": "私は、私達は",
+            "credit": "Guiano",
+            "songId": "watashi-wa-watashitachi-wa",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "ひつじがいっぴき",
+            "credit": "Peg",
+            "songId": "hitsuji-ga-ippiki",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "Hello, Worker",
+            "credit": "KEI",
+            "songId": "hello-worker"
+          },
+          {
+            "title": "Where shall we go?",
+            "credit": "めろくる",
+            "songId": "where-shall-we-go"
+          },
+          {
+            "title": "ココロ",
+            "credit": "トラボルタ",
+            "songId": "kokoro"
+          },
+          {
+            "title": "ストロボラスト",
+            "credit": "椎名もた",
+            "songId": "strobe-last"
+          },
+          {
+            "title": "パレットには君がいっぱい",
+            "credit": "椎名もた",
+            "songId": "palette-niwa-kimi"
+          },
+          {
+            "title": "Q",
+            "credit": "椎名もた",
+            "songId": "q-shiina-mota"
+          },
+          {
+            "title": "ヤミナベ!!!!",
+            "credit": "cosMo@暴走P",
+            "songId": "yaminabe"
+          },
+          {
+            "title": "Booo!",
+            "credit": "TOKOTOKO(西沢さんP)",
+            "songId": "booo"
+          },
+          {
+            "title": "39",
+            "credit": "sasakure.UK×DECO*27",
+            "songId": "thank-you-39"
+          },
+          {
+            "title": "Mr. Showtime",
+            "credit": "ひとしずく×やま△",
+            "songId": "mr-showtime",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "エゴイスト",
+            "credit": "大沼パセリ",
+            "songId": "egoist-oonuma"
+          },
+          {
+            "title": "エピローグに君はいない",
+            "credit": "佐藤原材料",
+            "songId": "epilogue-ni-kimi-wa-inai"
+          },
+          {
+            "title": "Highlight",
+            "credit": "KIRA",
+            "songId": "highlight-kira"
+          },
+          {
+            "title": "アトラクトライト",
+            "credit": "*Luna",
+            "songId": "attract-light"
+          },
+          {
+            "title": "ザムザ",
+            "credit": "てにをは",
+            "songId": "zamza",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "トラッシュ・アンド・トラッシュ！",
+            "credit": "和田たけあき(くらげP)",
+            "songId": "trash-and-trash"
+          },
+          {
+            "title": "Vampire's ∞ pathoS",
+            "credit": "ひとしずく×やま△",
+            "songId": "vampires-pathos"
+          },
+          {
+            "title": "Be The MUSIC!",
+            "credit": "キノシタ",
+            "songId": "be-the-music",
+            "original": true
+          },
+          {
+            "title": "METEOR",
+            "credit": "DIVELA",
+            "songId": "meteor-divela"
+          },
+          {
+            "title": "インタビュア",
+            "credit": "クワガタP",
+            "songId": "interviewer"
+          },
+          {
+            "title": "私の恋はヘルファイア",
+            "credit": "SLAVE.V-V-R",
+            "songId": "watashi-no-koi-wa-hellfire"
+          },
+          {
+            "title": "スノーマン",
+            "credit": "halyosy",
+            "songId": "snowman-halyosy"
+          },
+          {
+            "title": "深海少女",
+            "credit": "ゆうゆ",
+            "songId": "shinkai-shoujo"
+          },
+          {
+            "title": "魔法みたいなミュージック！",
+            "credit": "OSTER project",
+            "songId": "mahou-mitai-na-music"
+          },
+          {
+            "title": "相生",
+            "credit": "やいり",
+            "songId": "aioi-yairi",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "名も無き革命",
+            "credit": "シアン・キノ",
+            "songId": "na-mo-naki-kakumei"
+          },
+          {
+            "title": "おこちゃま戦争",
+            "credit": "ギガ",
+            "songId": "okochama-sensou"
+          },
+          {
+            "title": "絶え間なく藍色",
+            "credit": "獅子志司",
+            "songId": "taemanaku-aiiro"
+          },
+          {
+            "title": "命ばっかり",
+            "credit": "ぬゆり",
+            "songId": "inochi-bakkari"
+          },
+          {
+            "title": "ももいろの鍵",
+            "credit": "いよわ",
+            "songId": "momoiro-no-kagi",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "キティ",
+            "credit": "ツミキ",
+            "songId": "kitty-tsumiki",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "快晴",
+            "credit": "Orangestar",
+            "songId": "kaisei-orangestar"
+          },
+          {
+            "title": "悪食娘コンチータ",
+            "credit": "mothy",
+            "songId": "conchita"
+          },
+          {
+            "title": "眠らせ姫からの贈り物",
+            "credit": "mothy",
+            "songId": "nemurase-hime-kara-no-okurimono"
+          },
+          {
+            "title": "円尾坂の仕立屋",
+            "credit": "mothy",
+            "songId": "enbizaka"
+          },
+          {
+            "title": "悪徳のジャッジメント",
+            "credit": "mothy",
+            "songId": "akutoku-no-judgment"
+          },
+          {
+            "title": "Sharing The World",
+            "credit": "BIGHEAD",
+            "songId": "sharing-the-world"
+          },
+          {
+            "title": "セツナトリップ",
+            "credit": "Last Note.",
+            "songId": "setsuna-trip"
+          },
+          {
+            "title": "シャンティ",
+            "credit": "wotaku",
+            "songId": "shanti"
+          },
+          {
+            "title": "エターナルアリア",
+            "credit": "Adeliae",
+            "songId": "eternal-aria"
+          },
+          {
+            "title": "Blue Star",
+            "credit": "八王子P",
+            "songId": "blue-star-8-ouji"
+          },
+          {
+            "title": "箱庭のコラル",
+            "credit": "koyori",
+            "songId": "hakoniwa-no-coral",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "人生",
+            "credit": "gcmstyle（アンメルツP）",
+            "songId": "jinsei-gcmstyle"
+          },
+          {
+            "title": "Wonder Style",
+            "credit": "colate",
+            "songId": "wonder-style"
+          },
+          {
+            "title": "下剋上",
+            "credit": "Misumi",
+            "songId": "gekokujou-misumi",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "嗚呼、素晴らしきニャン生",
+            "credit": "Nem",
+            "songId": "aa-subarashiki-nyansei"
+          },
+          {
+            "title": "スターダストメドレー",
+            "credit": "きさら",
+            "songId": "stardust-medley"
+          },
+          {
+            "title": "チームメイト",
+            "credit": "HoneyWorks",
+            "songId": "teammate-honeyworks",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "glow",
+            "credit": "keeno",
+            "songId": "glow"
+          },
+          {
+            "title": "とても素敵な六月でした",
+            "credit": "Eight",
+            "songId": "totemo-suteki-na-rokugatsu"
+          },
+          {
+            "title": "UNDERWATER",
+            "credit": "Hylen",
+            "songId": "underwater-hylen"
+          },
+          {
+            "title": "きゅうくらりん",
+            "credit": "いよわ",
+            "songId": "kyuukurarin"
+          },
+          {
+            "title": "Afterglow",
+            "credit": "ジミーサムP",
+            "songId": "afterglow-jimmy"
+          },
+          {
+            "title": "太陽系デスコ",
+            "credit": "ナユタン星人",
+            "songId": "taiyoukei-desco"
+          },
+          {
+            "title": "心拍ペアリング",
+            "credit": "雪乃イト",
+            "songId": "shinpaku-pairing"
+          },
+          {
+            "title": "演劇",
+            "credit": "ナノウ",
+            "songId": "engeki-nanou",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "星を繋ぐ",
+            "credit": "40mP × 一二三 (12340mP)",
+            "songId": "hoshi-wo-tsunagu",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "脳内革命ガール",
+            "credit": "MARETU",
+            "songId": "nounai-kakumei-girl"
+          },
+          {
+            "title": "Decade",
+            "credit": "Dixie Flatline",
+            "songId": "decade-dixie"
+          },
+          {
+            "title": "我らステインバスターズ！",
+            "credit": "真島ゆろ",
+            "songId": "warera-stain-busters",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "新人類",
+            "credit": "まらしぃ×じん×堀江晶太(kemu)",
+            "songId": "shinjinrui"
+          },
+          {
+            "title": "ずんだパーリナイ",
+            "credit": "なみぐる",
+            "songId": "zunda-party-night"
+          },
+          {
+            "title": "Disco No.39",
+            "credit": "Rulmry.",
+            "songId": "disco-no-39"
+          },
+          {
+            "title": "サマータイムレコード",
+            "credit": "じん",
+            "songId": "summertime-record"
+          },
+          {
+            "title": "リアライズ",
+            "credit": "柊マグネタイト",
+            "songId": "realize-hiiragi",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "キラピピ★キラピカ",
+            "credit": "nyanyannya（大天才P）",
+            "songId": "kirapipi-kirapika",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "ボトルケーキ",
+            "credit": "ライブP",
+            "songId": "bottle-cake",
+            "original": true
+          },
+          {
+            "title": "心做し",
+            "credit": "蝶々P",
+            "songId": "kokoronashi"
+          },
+          {
+            "title": "ブループラネット",
+            "credit": "DECO*27",
+            "songId": "blue-planet-deco"
+          },
+          {
+            "title": "HERO",
+            "credit": "Ayase",
+            "songId": "hero-ayase"
+          },
+          {
+            "title": "CIRCUS PANIC!!!",
+            "credit": "サツキ",
+            "songId": "circus-panic"
+          },
+          {
+            "title": "白い雪のプリンセスは",
+            "credit": "のぼる↑",
+            "songId": "shiroi-yuki-no-princess"
+          },
+          {
+            "title": "Un-Lock",
+            "credit": "無力P",
+            "songId": "un-lock-muryoku-p",
+            "original": true
+          },
+          {
+            "title": "ラッキー☆オーブ",
+            "credit": "emon(Tes.)",
+            "songId": "lucky-orb"
+          },
+          {
+            "title": "NEO",
+            "credit": "じん",
+            "songId": "neo-jin",
+            "original": true
+          },
+          {
+            "title": "初音ミクの激唱",
+            "credit": "cosMo@暴走P",
+            "songId": "hatsune-miku-no-gekishou"
+          },
+          {
+            "title": "アイムマイン",
+            "credit": "halyosy",
+            "songId": "im-mine",
+            "original": true
+          },
+          {
+            "title": "天樂",
+            "credit": "ゆうゆ",
+            "songId": "tengaku"
+          },
+          {
+            "title": "まにまに",
+            "credit": "r-906",
+            "songId": "manimani"
+          },
+          {
+            "title": "メランコリック",
+            "credit": "Junky",
+            "songId": "melancholic"
+          },
+          {
+            "title": "豚になってyeah yeah",
+            "credit": "Neru",
+            "songId": "buta-ni-natte-yeah"
+          },
+          {
+            "title": "恋は戦争",
+            "credit": "ryo",
+            "songId": "koi-wa-sensou"
+          },
+          {
+            "title": "デビルじゃないもん",
+            "credit": "DECO*27 x ピノキオピー",
+            "songId": "devil-janaimon"
+          },
+          {
+            "title": "すきなことだけでいいです",
+            "credit": "ピノキオピー",
+            "songId": "sukina-koto-dake-de-iidesu"
+          },
+          {
+            "title": "番凩",
+            "credit": "hinayukki@仕事してP",
+            "songId": "bangarashi"
+          },
+          {
+            "title": "神っぽいな",
+            "credit": "ピノキオピー",
+            "songId": "kami-ppoi-na"
+          },
+          {
+            "title": "Dear",
+            "credit": "19's Sound Factory",
+            "songId": "dear"
+          },
+          {
+            "title": "CR詠ZY",
+            "credit": "梅とら",
+            "songId": "crazy-umetora",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "Cool Me Down",
+            "credit": "Mwk",
+            "songId": "cool-me-down"
+          },
+          {
+            "title": "悪役にキスシーンを",
+            "credit": "40mP",
+            "songId": "akuyaku-ni-kiss-scene-wo"
+          },
+          {
+            "title": "我儘姫",
+            "credit": "ふじを",
+            "songId": "wagamama-hime"
+          },
+          {
+            "title": "purpose",
+            "credit": "doriko",
+            "songId": "purpose-doriko",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "はぐ",
+            "credit": "MIMI",
+            "songId": "hug-mimi",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "トワイライトライト",
+            "credit": "とあ",
+            "songId": "twilight-light",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "春嵐",
+            "credit": "john",
+            "songId": "shunran"
+          },
+          {
+            "title": "ARQETYPE",
+            "credit": "Sohbana",
+            "songId": "arqetype",
+            "original": true
+          },
+          {
+            "title": "On&On",
+            "credit": "めろくる",
+            "songId": "on-and-on-merokuru"
+          },
+          {
+            "title": "キュートなカノジョ",
+            "credit": "syudou",
+            "songId": "cute-na-kanojo"
+          },
+          {
+            "title": "フィラメントフィーバー",
+            "credit": "栗山夕璃",
+            "songId": "filament-fever",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "さよならプリンセス",
+            "credit": "Kai",
+            "songId": "sayonara-princess"
+          },
+          {
+            "title": "Beyond the way",
+            "credit": "Giga",
+            "songId": "beyond-the-way",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "ショウタイム×オーディエンス",
+            "credit": "瀬名航",
+            "songId": "showtime-audience",
+            "original": true
+          },
+          {
+            "title": "難聴系男子が倒せない",
+            "credit": "ラマーズＰ",
+            "songId": "nanchoukei-danshi"
+          },
+          {
+            "title": "オーバーコード",
+            "credit": "いえぬ",
+            "songId": "overcode-ienu"
+          },
+          {
+            "title": "スロウダウナー",
+            "credit": "ろくろ",
+            "songId": "slow-downer"
+          },
+          {
+            "title": "初めての恋が終わる時",
+            "credit": "ryo",
+            "songId": "hajimete-no-koi"
+          },
+          {
+            "title": "25時の情熱",
+            "credit": "カンザキイオリ",
+            "songId": "nijuugoji-no-jounetsu",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "金木犀",
+            "credit": "くじら",
+            "songId": "kinmokusei-kujira"
+          },
+          {
+            "title": "一千光年",
+            "credit": "いよわ",
+            "songId": "issen-kounen"
+          }
+        ]
+      },
+      {
+        "label": "2024年",
+        "songs": [
+          {
+            "title": "強風オールバック",
+            "credit": "ゆこぴ",
+            "songId": "kyoufuu-all-back"
+          },
+          {
+            "title": "ヒアソビ",
+            "credit": "かめりあ",
+            "songId": "hiasobi"
+          },
+          {
+            "title": "エンヴィーベイビー",
+            "credit": "Kanaria",
+            "songId": "envy-baby"
+          },
+          {
+            "title": "『んっあっあっ。』",
+            "credit": "SLAVE.V-V-R",
+            "songId": "n-a-a"
+          },
+          {
+            "title": "くうになる",
+            "credit": "MIMI",
+            "songId": "kuu-ni-naru"
+          },
+          {
+            "title": "ハイドアンド・シーク",
+            "credit": "19's Sound Factory",
+            "songId": "hide-and-seek-iku"
+          },
+          {
+            "title": "folern",
+            "credit": "ぬゆり"
+          },
+          {
+            "title": "MOTTO!!!",
+            "credit": "Junky",
+            "songId": "motto-junky",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "Sage",
+            "credit": "かめりあ"
+          },
+          {
+            "title": "心泥夢(syndrome)",
+            "credit": "宮守文学",
+            "songId": "syndrome-miyamori"
+          },
+          {
+            "title": "サイバーパンクデッドボーイ",
+            "credit": "マイキP",
+            "songId": "cyberpunk-dead-boy",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "MarbleBlue.",
+            "credit": "MisoilePunch♪"
+          },
+          {
+            "title": "マーシャル・マキシマイザー",
+            "credit": "柊マグネタイト",
+            "songId": "marshall-maximizer"
+          },
+          {
+            "title": "え？あぁ、そう。",
+            "credit": "蝶々P",
+            "songId": "e-aa-sou"
+          },
+          {
+            "title": "リレイアウター",
+            "credit": "稲葉曇",
+            "songId": "relayouter"
+          },
+          {
+            "title": "おどロボ",
+            "credit": "海茶",
+            "songId": "odorobo"
+          },
+          {
+            "title": "世界を照らすテトラッド",
+            "credit": "OSTER project",
+            "songId": "sekai-wo-terasu-tetrad",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "ハッピーチートデー",
+            "credit": "れるりり",
+            "songId": "happy-cheat-day"
+          },
+          {
+            "title": "十六歳の心臓",
+            "credit": "TakoyakiKZY",
+            "songId": "juurokusai-no-shinzou"
+          },
+          {
+            "title": "limbo",
+            "credit": "椎乃味醂",
+            "songId": "limbo-shiino-mirin",
+            "original": true
+          },
+          {
+            "title": "レグルス",
+            "credit": "ゆうゆ",
+            "songId": "regulus-yuuyu",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "古書屋敷殺人事件",
+            "credit": "てにをは",
+            "songId": "kosho-yashiki"
+          },
+          {
+            "title": "JUMPIN’ OVER !",
+            "credit": "r-906",
+            "songId": "jumpin-over",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "ラグトレイン",
+            "credit": "稲葉曇",
+            "songId": "lagtrain"
+          },
+          {
+            "title": "インテグラル",
+            "credit": "*Luna",
+            "songId": "integral-luna",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "ド屑",
+            "credit": "なきそ",
+            "songId": "dokuzu"
+          },
+          {
+            "title": "明鏡止水",
+            "credit": "旅路",
+            "songId": "meikyoushisui-tabiji"
+          },
+          {
+            "title": "ハジメテノオト",
+            "credit": "malo",
+            "songId": "hajimete-no-oto"
+          },
+          {
+            "title": "flos",
+            "credit": "R Sound Design",
+            "songId": "flos"
+          },
+          {
+            "title": "アコトバ",
+            "credit": "原口沙輔",
+            "songId": "acotoba"
+          },
+          {
+            "title": "幽光、1/fのゆらめき",
+            "credit": "卯花ロク",
+            "songId": "yuukou-ichi-f",
+            "original": true
+          },
+          {
+            "title": "嬢王",
+            "credit": "八王子P",
+            "songId": "jouou-8-ouji",
+            "original": true
+          },
+          {
+            "title": "1000年生きてる",
+            "credit": "いよわ",
+            "songId": "sennen-ikiteru"
+          },
+          {
+            "title": "幾望の月",
+            "credit": "なきゃむりゃ",
+            "songId": "kibou-no-tsuki"
+          },
+          {
+            "title": "blender",
+            "credit": "こめだわら×R Sound Design",
+            "songId": "blender-komedawara",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "えれくとりっく・えんじぇぅ",
+            "credit": "ヤスオ",
+            "songId": "electric-angel"
+          },
+          {
+            "title": "レッドランドマーカー",
+            "credit": "Twinfield",
+            "songId": "redland-marker"
+          },
+          {
+            "title": "あいのうた",
+            "credit": "大漠波新",
+            "songId": "ai-no-uta-daibakuhasin"
+          },
+          {
+            "title": "ガーネットの涙",
+            "credit": "香椎モイミ",
+            "songId": "garnet-no-namida"
+          },
+          {
+            "title": "だんだん早くなる",
+            "credit": "40mP",
+            "songId": "dandan-hayaku-naru"
+          },
+          {
+            "title": "私は雨",
+            "credit": "稲葉曇",
+            "songId": "watashi-wa-ame",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "酔いどれ知らず",
+            "credit": "Kanaria",
+            "songId": "yoidore-shirazu"
+          },
+          {
+            "title": "おぎゃりないざー",
+            "credit": "Ponchi♪",
+            "songId": "ogyarinaizer"
+          },
+          {
+            "title": "シルバーコレクター",
+            "credit": "Shu",
+            "songId": "silver-collector"
+          },
+          {
+            "title": "すれすれ",
+            "credit": "すこっぷ",
+            "songId": "suresure",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "烈火",
+            "credit": "niki",
+            "songId": "rekka-niki",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "超最終鬼畜妹フランドール・Ｓ",
+            "credit": "ビートまりお×まろん"
+          },
+          {
+            "title": "Bad Apple!! feat.SEKAI",
+            "credit": "ビートまりお×まろん×まらしぃ"
+          },
+          {
+            "title": "Help me, ERINNNNNN!!",
+            "credit": "ビートまりお×まろん"
+          },
+          {
+            "title": "おちゃめ機能",
+            "credit": "ゴジマジＰ",
+            "songId": "ochame-kinou"
+          },
+          {
+            "title": "ときめきジェットコースター",
+            "credit": "picco",
+            "songId": "tokimeki-jet-coaster",
+            "original": true
+          },
+          {
+            "title": "東京テディベア",
+            "credit": "Neru",
+            "songId": "tokyo-teddy-bear"
+          },
+          {
+            "title": "熱異常",
+            "credit": "いよわ",
+            "songId": "netsu-ijou"
+          },
+          {
+            "title": "I know 愛脳.",
+            "credit": "吉田夜世",
+            "songId": "i-know-ainou"
+          },
+          {
+            "title": "だめにんげんだ!",
+            "credit": "薄塩指数",
+            "songId": "dame-ningen-da"
+          },
+          {
+            "title": "オペラ！スペースオペラ！",
+            "credit": "ナユタン星人",
+            "songId": "opera-space-opera",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "抜錨",
+            "credit": "ナナホシ管弦楽団",
+            "songId": "batsubyou"
+          },
+          {
+            "title": "きょうもハレバレ",
+            "credit": "ふわりP",
+            "songId": "kyou-mo-harebare"
+          },
+          {
+            "title": "Supernova",
+            "credit": "雄之助×春野",
+            "songId": "supernova-yunosuke",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "エンパープル",
+            "credit": "はるまきごはん",
+            "songId": "emperple",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "合成するミライ",
+            "credit": "阿修",
+            "songId": "gousei-suru-mirai"
+          },
+          {
+            "title": "LEADER",
+            "credit": "香椎モイミ",
+            "songId": "leader-kashii",
+            "original": true
+          },
+          {
+            "title": "ポッピンキャンディ☆フィーバー！",
+            "credit": "キノシタ",
+            "songId": "poppin-candy-fever"
+          },
+          {
+            "title": "ULTRA C",
+            "credit": "Giga & TeddyLoid",
+            "songId": "ultra-c-giga",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "ダイジョブですか？",
+            "credit": "cosMo@暴走P",
+            "songId": "daijobu-desuka"
+          },
+          {
+            "title": "成敗いたAAAAAす！",
+            "credit": "ワンダフル☆オポチュニティ！",
+            "songId": "seibai-itaaaaasu",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "林檎売りの泡沫少女",
+            "credit": "yukkedoluce",
+            "songId": "ringo-uri"
+          },
+          {
+            "title": "メリーゴーラウンド",
+            "credit": "加賀（ネギシャワーＰ）",
+            "songId": "merry-go-round-negi"
+          },
+          {
+            "title": "マインドブランド",
+            "credit": "MARETU",
+            "songId": "mind-brand"
+          },
+          {
+            "title": "イガク",
+            "credit": "原口沙輔",
+            "songId": "igaku"
+          },
+          {
+            "title": "あちこちデートさん",
+            "credit": "駄菓子O型",
+            "songId": "achikochi-date-san"
+          },
+          {
+            "title": "キラー",
+            "credit": "夏代孝明",
+            "songId": "killer-natsushiro",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "WAVE",
+            "credit": "niki",
+            "songId": "wave"
+          },
+          {
+            "title": "彗星ノ銀河",
+            "credit": "マツシタレオ",
+            "songId": "suisei-no-ginga"
+          },
+          {
+            "title": "夏夜ノ唄",
+            "credit": "平田義久",
+            "songId": "natsuyoru-no-uta",
+            "original": true
+          },
+          {
+            "title": "QUEEN",
+            "credit": "Kanaria",
+            "songId": "queen-kanaria"
+          },
+          {
+            "title": "アンテナ39",
+            "credit": "柊マグネタイト",
+            "songId": "antenna-39"
+          },
+          {
+            "title": "ちがう!!!",
+            "credit": "カルロス袴田(サイゼP)",
+            "songId": "chigau"
+          },
+          {
+            "title": "スーパーヒーロー",
+            "credit": "Guiano",
+            "songId": "super-hero-guiano"
+          },
+          {
+            "title": "カルチャ",
+            "credit": "ツミキ",
+            "songId": "culture-tsumiki"
+          },
+          {
+            "title": "レイヤーノート",
+            "credit": "吉田ヨシユキ",
+            "songId": "layer-note"
+          },
+          {
+            "title": "それでも僕らは歌うことをやめない",
+            "credit": "葵木ゴウ",
+            "songId": "soredemo-bokura-wa-utau",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "Unpoison",
+            "credit": "袖野あらわ",
+            "songId": "unpoison",
+            "original": true
+          },
+          {
+            "title": "熱風",
+            "credit": "kemu",
+            "songId": "neppuu",
+            "original": true
+          },
+          {
+            "title": "モザイクロール (Reloaded)",
+            "credit": "DECO*27",
+            "songId": "mosaic-roll"
+          },
+          {
+            "title": "メズマライザー",
+            "credit": "サツキ",
+            "songId": "mesmerizer"
+          },
+          {
+            "title": "如月アテンション",
+            "credit": "じん",
+            "songId": "kisaragi-attention"
+          },
+          {
+            "title": "メインキャラクター",
+            "credit": "*Luna",
+            "songId": "main-character-luna"
+          },
+          {
+            "title": "コールボーイ",
+            "credit": "syudou",
+            "songId": "call-boy"
+          },
+          {
+            "title": "きみとぼくのレゾナンス",
+            "credit": "斜め上P",
+            "songId": "kimi-to-boku-no-resonance"
+          },
+          {
+            "title": "転生林檎",
+            "credit": "ピノキオピー",
+            "songId": "tensei-ringo"
+          },
+          {
+            "title": "Blackjack",
+            "credit": "ゆちゃP",
+            "songId": "blackjack"
+          },
+          {
+            "title": "Shadow Shadow",
+            "credit": "Azari",
+            "songId": "shadow-shadow"
+          },
+          {
+            "title": "生命性シンドロウム",
+            "credit": "かめりあ",
+            "songId": "seimeisei-syndrome",
+            "original": true
+          },
+          {
+            "title": "化けの花",
+            "credit": "なきそ",
+            "songId": "bake-no-hana",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "キャットフード",
+            "credit": "doriko",
+            "songId": "cat-food"
+          },
+          {
+            "title": "メモリア",
+            "credit": "Aira",
+            "songId": "memoria-aira"
+          },
+          {
+            "title": "脳天",
+            "credit": "ムラタシユウ",
+            "songId": "nouten-muratashiyuu"
+          },
+          {
+            "title": "フューエル",
+            "credit": "鬱P",
+            "songId": "fuel-utsu-p",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "その音が鳴るなら",
+            "credit": "石風呂",
+            "songId": "sono-oto-ga-naru-nara",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "妄想アスパルテーム",
+            "credit": "picco",
+            "songId": "mousou-aspartame"
+          },
+          {
+            "title": "キャットラビング",
+            "credit": "香椎モイミ",
+            "songId": "cat-loving"
+          },
+          {
+            "title": "ぼくのかみさま",
+            "credit": "羽生まゐご",
+            "songId": "boku-no-kamisama-habu",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "パリィ",
+            "credit": "宮守文学",
+            "songId": "parry-miyamori"
+          },
+          {
+            "title": "みかぼし",
+            "credit": "3106。",
+            "songId": "mikaboshi"
+          },
+          {
+            "title": "余花にみとれて",
+            "credit": "keeno",
+            "songId": "yoka-ni-mitorete",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "シークレット・シーカー",
+            "credit": "ヤマギシコージ",
+            "songId": "secret-seeker"
+          },
+          {
+            "title": "はしる! とおく! とどく!",
+            "credit": "薄塩指数",
+            "songId": "hashiru-tooku-todoku",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "花溺れ",
+            "credit": "shikisai",
+            "songId": "hana-obore"
+          },
+          {
+            "title": "はじまりの未来",
+            "credit": "40mP × sasakure.UK",
+            "songId": "hajimari-no-mirai",
+            "original": true
+          },
+          {
+            "title": "混沌ブギ",
+            "credit": "jon-YAKITORY",
+            "songId": "konton-boogie"
+          },
+          {
+            "title": "アンヘル",
+            "credit": "かいりきベア",
+            "songId": "angel-kairiki"
+          },
+          {
+            "title": "プロトディスコ",
+            "credit": "ぬゆり",
+            "songId": "proto-disco"
+          }
+        ]
+      },
+      {
+        "label": "2025年",
+        "songs": [
+          {
+            "title": "CH4NGE",
+            "credit": "Giga",
+            "songId": "ch4nge"
+          },
+          {
+            "title": "snooze",
+            "credit": "wotaku",
+            "songId": "snooze-wotaku"
+          },
+          {
+            "title": "ワールド・ランプシェード [reunion]",
+            "credit": "buzzG"
+          },
+          {
+            "title": "のだ",
+            "credit": "大漠波新",
+            "songId": "noda"
+          },
+          {
+            "title": "サイハテ",
+            "credit": "小林オニキス",
+            "songId": "saihate"
+          },
+          {
+            "title": "Henceforth",
+            "credit": "Orangestar",
+            "songId": "henceforth"
+          },
+          {
+            "title": "厨病激発ボーイ",
+            "credit": "れるりり",
+            "songId": "chuubyou-gekihatsu-boy"
+          },
+          {
+            "title": "ヘイヴン",
+            "credit": "煮ル果実",
+            "songId": "haven-niru",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "夏に透明",
+            "credit": "Twinfield",
+            "songId": "natsu-ni-toumei"
+          },
+          {
+            "title": "パンダヒーロー",
+            "credit": "ハチ",
+            "songId": "panda-hero"
+          },
+          {
+            "title": "結ンデ開イテ羅刹ト骸",
+            "credit": "ハチ",
+            "songId": "musunde-hiraite"
+          },
+          {
+            "title": "ファイアダンス",
+            "credit": "DECO*27",
+            "songId": "fire-dance-deco",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "そこに在る、光。",
+            "credit": "DECO*27",
+            "songId": "soko-ni-aru-hikari",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "Worlders",
+            "credit": "じん",
+            "songId": "worlders",
+            "original": true
+          },
+          {
+            "title": "FUN!!",
+            "credit": "DECO*27",
+            "songId": "fun-deco",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "終焉逃避行",
+            "credit": "柊マグネタイト",
+            "songId": "shuuen-touhikou"
+          },
+          {
+            "title": "スマイル*シンフォニー",
+            "credit": "DECO*27",
+            "songId": "smile-symphony",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "SToRY",
+            "credit": "DECO*27",
+            "songId": "story-deco",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "クリスタルスノウ",
+            "credit": "Aqu3ra",
+            "songId": "crystal-snow"
+          },
+          {
+            "title": "ハローセカイ",
+            "credit": "DECO*27",
+            "songId": "hello-sekai",
+            "original": true
+          },
+          {
+            "title": "アンチユー",
+            "credit": "Chinozo",
+            "songId": "anti-you",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "ルルブ",
+            "credit": "藤原ハガネ",
+            "songId": "rulebu"
+          },
+          {
+            "title": "フュージョン",
+            "credit": "DECO*27",
+            "songId": "fusion-deco",
+            "original": true
+          },
+          {
+            "title": "ルーマー",
+            "credit": "ポリスピカデリー",
+            "songId": "rumor-police"
+          },
+          {
+            "title": "Fire◎Flower (Rerec)",
+            "credit": "halyosy",
+            "songId": "fire-flower"
+          },
+          {
+            "title": "三日月ステップ",
+            "credit": "r-906",
+            "songId": "mikazuki-step"
+          },
+          {
+            "title": "オーバーライド",
+            "credit": "吉田夜世",
+            "songId": "override"
+          },
+          {
+            "title": "Packaged",
+            "credit": "kz",
+            "songId": "packaged"
+          },
+          {
+            "title": "ライアーダンサー",
+            "credit": "マサラダ",
+            "songId": "liar-dancer"
+          },
+          {
+            "title": "プラネットヒーロー",
+            "credit": "打打だいず＋いるかアイス",
+            "songId": "planet-hero"
+          },
+          {
+            "title": "透明エレジー",
+            "credit": "n-buna",
+            "songId": "toumei-elegy"
+          },
+          {
+            "title": "D/N/A",
+            "credit": "Azari",
+            "songId": "dna-azari",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "ドレミファロンド",
+            "credit": "40mP",
+            "songId": "doremifa-rondo"
+          },
+          {
+            "title": "Sympathy",
+            "credit": "Eve",
+            "songId": "sympathy-eve",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "Call!!",
+            "credit": "沫尾",
+            "songId": "call-awao"
+          },
+          {
+            "title": "吉原ラメント 再来盤",
+            "credit": "亜沙",
+            "songId": "yoshiwara-lament-sairaiban"
+          },
+          {
+            "title": "マンハッタン",
+            "credit": "wotaku",
+            "songId": "manhattan-wotaku"
+          },
+          {
+            "title": "クイーンオブハート",
+            "credit": "奏音69 (Royal Scandal)",
+            "songId": "queen-of-heart"
+          },
+          {
+            "title": "バレリーコ",
+            "credit": "みきとP",
+            "songId": "balletico"
+          },
+          {
+            "title": "花に風",
+            "credit": "バルーン",
+            "songId": "hana-ni-kaze"
+          },
+          {
+            "title": "スーサイドパレヱド",
+            "credit": "ユリイ・カノン",
+            "songId": "suicide-parade"
+          },
+          {
+            "title": "星宙メランコリア",
+            "credit": "yuichi NAGAO",
+            "songId": "hoshizora-melancholia"
+          },
+          {
+            "title": "回る空うさぎ",
+            "credit": "Orangestar",
+            "songId": "mawaru-sora-usagi"
+          },
+          {
+            "title": "オールセーブチャレンジ",
+            "credit": "香椎モイミ",
+            "songId": "all-save-challenge",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "チルノのパーフェクトさんすう学園",
+            "credit": "ビートまりお×まろん"
+          },
+          {
+            "title": "とうほう☆ワンダーランド",
+            "credit": "ビートまりお×まろん"
+          },
+          {
+            "title": "超ナイト・オブ・ナイツ",
+            "credit": "ビートまりお×まろん"
+          },
+          {
+            "title": "虚無さん",
+            "credit": "¿?shimon",
+            "songId": "kyomu-san",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "紗痲",
+            "credit": "煮ル果実",
+            "songId": "shama"
+          },
+          {
+            "title": "失敗作少女",
+            "credit": "かいりきベア",
+            "songId": "shippaisaku-shoujo"
+          },
+          {
+            "title": "フィッシュアンドTips",
+            "credit": "ど～ぱみん",
+            "songId": "fish-and-tips"
+          },
+          {
+            "title": "Connecting",
+            "credit": "halyosy",
+            "songId": "connecting-halyosy"
+          },
+          {
+            "title": "エンヴィキャットウォーク",
+            "credit": "トーマ",
+            "songId": "envy-catwalk"
+          },
+          {
+            "title": "イレヴンス",
+            "credit": "ポリスピカデリー",
+            "songId": "elevens-police",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "光線歌",
+            "credit": "Guiano",
+            "songId": "kousenka",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "テトリス",
+            "credit": "柊マグネタイト",
+            "songId": "tetoris"
+          },
+          {
+            "title": "このふざけた素晴らしき世界は、僕の為にある",
+            "credit": "n.k",
+            "songId": "kono-fuzaketa-subarashiki-sekai"
+          },
+          {
+            "title": "モニタリング",
+            "credit": "DECO*27",
+            "songId": "monitoring-deco"
+          },
+          {
+            "title": "庭師のおはなしによると",
+            "credit": "いのうつはSA",
+            "songId": "niwashi-no-ohanashi-ni-yoruto"
+          },
+          {
+            "title": "Twilight Melody",
+            "credit": "CircusP",
+            "songId": "twilight-melody",
+            "original": true
+          },
+          {
+            "title": "M@GICAL☆CURE! LOVE ♥ SHOT!",
+            "credit": "SAWTOWNE",
+            "songId": "magical-cure-love-shot"
+          },
+          {
+            "title": "Hello Builder",
+            "credit": "鬱P",
+            "songId": "hello-builder"
+          },
+          {
+            "title": "imaginary love story",
+            "credit": "Synthion",
+            "songId": "imaginary-love-story"
+          },
+          {
+            "title": "Intergalactic Bound",
+            "credit": "雄之助 & CircusP feat. Hatsune Miku",
+            "songId": "intergalactic-bound"
+          },
+          {
+            "title": "笑えたらえーやん！",
+            "credit": "inno",
+            "songId": "waraetara-ee-yan"
+          },
+          {
+            "title": "アイリッド",
+            "credit": "ぬゆり",
+            "songId": "eyelid-nuyuri",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "透明なパレット",
+            "credit": "Aqu3ra",
+            "songId": "toumei-na-palette",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "エクスプロウル",
+            "credit": "晴いちばん",
+            "songId": "exprowl"
+          },
+          {
+            "title": "ありのままのストーリーを",
+            "credit": "のぼる↑",
+            "songId": "arinomama-no-story-wo",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "生きる",
+            "credit": "水野あつ",
+            "songId": "ikiru-mizuno-atsu"
+          },
+          {
+            "title": "花弁、それにまつわる音声",
+            "credit": "あばらや",
+            "songId": "kaben-onsei"
+          },
+          {
+            "title": "マリオネットダンサー",
+            "credit": "ひらぎ",
+            "songId": "marionette-dancer-hiragi"
+          },
+          {
+            "title": "Life Will Change",
+            "credit": "目黒将司 REMIX by ぬゆり"
+          },
+          {
+            "title": "アクセラレイト",
+            "credit": "吉田夜世",
+            "songId": "accelerate-yoshida",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "Surges",
+            "credit": "Orangestar",
+            "songId": "surges"
+          },
+          {
+            "title": "リリィララ",
+            "credit": "ざんぎ",
+            "songId": "lily-lala"
+          },
+          {
+            "title": "SAN値直葬",
+            "credit": "STEAKA",
+            "songId": "sanchi-chokusou"
+          },
+          {
+            "title": "飾って",
+            "credit": "大沼パセリ",
+            "songId": "kazatte",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "ラストラス",
+            "credit": "*Luna",
+            "songId": "lustrous-luna"
+          },
+          {
+            "title": "サヨナラ天国また来て地獄",
+            "credit": "john",
+            "songId": "sayonara-tengoku-mata-kite-jigoku",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "8.32",
+            "credit": "*Luna",
+            "songId": "eight-thirty-two"
+          },
+          {
+            "title": "あの夏が飽和する。",
+            "credit": "カンザキイオリ",
+            "songId": "ano-natsu-ga-houwa-suru"
+          },
+          {
+            "title": "深海シティアンダーグラウンド",
+            "credit": "田中B",
+            "songId": "shinkai-city-underground"
+          },
+          {
+            "title": "ブラッドドール",
+            "credit": "フユウ",
+            "songId": "blood-doll-fuyuu"
+          },
+          {
+            "title": "偽物人間40号",
+            "credit": "¿?shimon",
+            "songId": "nisemono-ningen-40"
+          },
+          {
+            "title": "ペンタトニック",
+            "credit": "syudou × バルーン",
+            "songId": "pentatonic-syudou",
+            "original": true
+          },
+          {
+            "title": "プロセカULTIMATE楽曲メドレー",
+            "credit": "Aira、Capchii、cosMo＠暴走P、gcmstyle（アンメルツP）、Ponchi♪"
+          },
+          {
+            "title": "おどりゃんせ",
+            "credit": "ユリイ・カノン",
+            "songId": "odoryanse"
+          },
+          {
+            "title": "少女A",
+            "credit": "椎名もた",
+            "songId": "shoujo-a"
+          },
+          {
+            "title": "東京サマーセッション",
+            "credit": "HoneyWorks",
+            "songId": "tokyo-summer-session"
+          },
+          {
+            "title": "ヴィーナス",
+            "credit": "ナナホシ管弦楽団",
+            "songId": "venus-nanahoshi"
+          },
+          {
+            "title": "ハウトゥー世界征服",
+            "credit": "Neru",
+            "songId": "how-to-sekai-seifuku"
+          },
+          {
+            "title": "げんてん",
+            "credit": "大漠波新",
+            "songId": "genten-daibakuhasin"
+          },
+          {
+            "title": "MASTER高難易度楽曲メドレー",
+            "credit": "kemu、cosMo@暴走P、sasakure.UK、ピノキオピー"
+          },
+          {
+            "title": "人マニア",
+            "credit": "原口沙輔",
+            "songId": "hito-mania"
+          },
+          {
+            "title": "㋰責任集合体",
+            "credit": "マサラダ",
+            "songId": "mu-sekinin-shuugoutai"
+          },
+          {
+            "title": "ロストアンブレラ",
+            "credit": "稲葉曇",
+            "songId": "lost-umbrella"
+          },
+          {
+            "title": "ホワイトハッピー",
+            "credit": "MARETU",
+            "songId": "white-happy"
+          },
+          {
+            "title": "ネクラチューンサーカス",
+            "credit": "かいりきベア",
+            "songId": "nekura-tune-circus",
+            "original": true
+          },
+          {
+            "title": "周年記念高難易度書き下ろし楽曲メドレー",
+            "credit": "かいりきベア、かめりあ、cosMo@暴走P、sasakure.UK、八王子P",
+            "original": true
+          },
+          {
+            "title": "カレシのジュード",
+            "credit": "syudou",
+            "songId": "kareshi-no-jude"
+          },
+          {
+            "title": "パメラ",
+            "credit": "バルーン",
+            "songId": "pamela"
+          },
+          {
+            "title": "スター",
+            "credit": "大漠波新",
+            "songId": "star-daibakuhasin",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "あなたの空が泣くのなら",
+            "credit": "ユジー",
+            "songId": "anata-no-sora-ga-naku-no-nara",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "アベリア",
+            "credit": "Aliey:S",
+            "songId": "abelia-aliey"
+          },
+          {
+            "title": "ルマ",
+            "credit": "かいりきベア",
+            "songId": "ruma"
+          },
+          {
+            "title": "ロケットサイダー",
+            "credit": "ナユタン星人",
+            "songId": "rocket-cider"
+          },
+          {
+            "title": "その絵の名前は",
+            "credit": "蝶々P",
+            "songId": "sono-e-no-namae-wa",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "金時計",
+            "credit": "TakoyakiKZY",
+            "songId": "kindokei"
+          },
+          {
+            "title": "征け",
+            "credit": "せきこみごはん",
+            "songId": "yuke-sekikomi",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "ファイター",
+            "credit": "jon-YAKITORY",
+            "songId": "fighter-jon",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "IMAWANOKIWA",
+            "credit": "いよわ",
+            "songId": "imawanokiwa"
+          },
+          {
+            "title": "怪獣になりたい",
+            "credit": "Sakuzyo",
+            "original": true
+          },
+          {
+            "title": "0.0000034",
+            "credit": "むさぬりゆ",
+            "songId": "zero-point-34"
+          },
+          {
+            "title": "花結び",
+            "credit": "栗山夕璃",
+            "songId": "hanamusubi-kuriyama",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "電光刹歌",
+            "credit": "かめりあ",
+            "songId": "denkou-setsuka"
+          },
+          {
+            "title": "ウィーアーピコピコハンマーズ!!!!",
+            "credit": "cosMo@暴走P",
+            "songId": "we-are-pico-pico-hammers"
+          },
+          {
+            "title": "ジェットブラック",
+            "credit": "雄之助",
+            "songId": "jet-black-yunosuke"
+          },
+          {
+            "title": "トレジャーガーデン",
+            "credit": "Ponchi♪",
+            "songId": "treasure-garden"
+          },
+          {
+            "title": "最愛人生ランナー",
+            "credit": "かいりきベア",
+            "songId": "saiai-jinsei-runner"
+          },
+          {
+            "title": "い〜やい〜やい〜や",
+            "credit": "Neru & z’5",
+            "songId": "iya-iya-iya"
+          },
+          {
+            "title": "ドリーム・キス",
+            "credit": "吐息.",
+            "songId": "dream-kiss"
+          },
+          {
+            "title": "Polar Star",
+            "credit": "烏屋茶房",
+            "songId": "polar-star-karasuya",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "ぼかろころしあむ",
+            "credit": "DIVELA",
+            "songId": "vocaloid-colosseum"
+          },
+          {
+            "title": "ヤンキーボーイ・ヤンキーガール",
+            "credit": "トーマ",
+            "songId": "yankee-boy-yankee-girl"
+          }
+        ]
+      },
+      {
+        "label": "2026年",
+        "songs": [
+          {
+            "title": "魔法少女とチョコレゐト",
+            "credit": "ピノキオピー",
+            "songId": "mahou-shoujo-to-chocolate"
+          },
+          {
+            "title": "上弦の月",
+            "credit": "黒うさP",
+            "songId": "jougen-no-tsuki"
+          },
+          {
+            "title": "惑星ループ",
+            "credit": "ナユタン星人",
+            "songId": "wakusei-loop"
+          },
+          {
+            "title": "黒塗り世界宛て書簡",
+            "credit": "フロクロ",
+            "songId": "kuronuri-sekai-ate-shokan"
+          },
+          {
+            "title": "君が飛び降りるのならば",
+            "credit": "Omoi",
+            "songId": "kimi-ga-tobioriru-nara"
+          },
+          {
+            "title": "鎖の少女-Re Alive-",
+            "credit": "のぼる↑",
+            "songId": "kusari-no-shoujo"
+          },
+          {
+            "title": "Internet Junk Junkie",
+            "credit": "Capchii",
+            "songId": "internet-junk-junkie"
+          },
+          {
+            "title": "幸福刑",
+            "credit": "LonePi",
+            "songId": "koufukukei",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "透過する温度",
+            "credit": "Prod by ササノマリイ",
+            "songId": "touka-suru-ondo",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "好き！雪！本気マジック",
+            "credit": "Mitchie M",
+            "songId": "suki-yuki-maji-magic"
+          },
+          {
+            "title": "Snow Fairy Story",
+            "credit": "40mP",
+            "songId": "snow-fairy-story"
+          },
+          {
+            "title": "雪がとける前に",
+            "credit": "doriko",
+            "songId": "yuki-ga-tokeru-mae-ni"
+          },
+          {
+            "title": "スターナイトスノウ",
+            "credit": "n-buna×Orangestar",
+            "songId": "star-night-snow"
+          },
+          {
+            "title": "四角い地球を丸くする",
+            "credit": "TOKOTOKO(西沢さんP)",
+            "songId": "shikakui-chikyuu-wo-maruku-suru"
+          },
+          {
+            "title": "アイ",
+            "credit": "DECO*27",
+            "songId": "ai-snow-miku"
+          },
+          {
+            "title": "ぽかぽかの星",
+            "credit": "はるまきごはん",
+            "songId": "pokapoka-no-hoshi"
+          },
+          {
+            "title": "Fondant Step",
+            "credit": "Heavenz",
+            "songId": "fondant-step"
+          },
+          {
+            "title": "SHIAWASE FOR YOU!",
+            "credit": "いよわ",
+            "songId": "shiawase-for-you"
+          },
+          {
+            "title": "アリア",
+            "credit": "なちぴ",
+            "songId": "aria-nachipi"
+          },
+          {
+            "title": "幕を下ろそう、パレードへ",
+            "credit": "海茶、多良レイト",
+            "songId": "maku-wo-orosou-parade-e"
+          },
+          {
+            "title": "Ribbon",
+            "credit": "sabio",
+            "songId": "ribbon-sabio"
+          },
+          {
+            "title": "ハオ",
+            "credit": "DECO*27",
+            "songId": "hao-deco"
+          },
+          {
+            "title": "このまんまでいこう",
+            "credit": "KEI",
+            "songId": "konomanma-de-ikou",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "とびだせ！わんだぴょい",
+            "credit": "なみぐる",
+            "songId": "tobidase-wandapyoi",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "さいたま2000",
+            "credit": "LindaAI-CUE(BNSI)"
+          },
+          {
+            "title": "初音ミクの消失−劇場版−",
+            "credit": "cosMo@暴走P",
+            "songId": "shoushitsu"
+          },
+          {
+            "title": "幽玄ノ乱",
+            "credit": "世阿弥"
+          },
+          {
+            "title": "erase or zero",
+            "credit": "HzEdge（クリスタルP）",
+            "songId": "erase-or-zero"
+          },
+          {
+            "title": "About me",
+            "credit": "蝶々P",
+            "songId": "about-me"
+          },
+          {
+            "title": "ラムネ",
+            "credit": "Aqu3ra",
+            "songId": "ramune-aqu3ra"
+          },
+          {
+            "title": "Catch the Wave",
+            "credit": "livetune",
+            "songId": "catch-the-wave"
+          },
+          {
+            "title": "カラフルファンデーション",
+            "credit": "みきとP",
+            "songId": "colorful-foundation",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "バイオレンストリガー",
+            "credit": "八王子P",
+            "songId": "violence-trigger"
+          },
+          {
+            "title": "ラヴィ",
+            "credit": "すりぃ",
+            "songId": "lavie"
+          },
+          {
+            "title": "アルカリレットウセイ",
+            "credit": "かいりきベア",
+            "songId": "alkali-rettousei"
+          },
+          {
+            "title": "天藍のアイスヘヴン",
+            "credit": "いるかアイス",
+            "songId": "tenran-no-ice-heaven"
+          },
+          {
+            "title": "告白",
+            "credit": "内緒のピアス",
+            "songId": "kokuhaku-naisho-no-pierce",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "傀儡のうつつ",
+            "credit": "獅子志司",
+            "songId": "kugutsu-no-utsutsu",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "ダイダイダイダイダイキライ",
+            "credit": "雨良 Amala",
+            "songId": "daidaidaidaidaikirai"
+          },
+          {
+            "title": "ワンダーラスト",
+            "credit": "sasakure.UK",
+            "songId": "wanderlast"
+          },
+          {
+            "title": "あいしていたのに",
+            "credit": "MARETU",
+            "songId": "aishite-ita-noni"
+          },
+          {
+            "title": "フロイライン＝オジョウサマ",
+            "credit": "nyanyannya（大天才P）",
+            "songId": "fraulein-ojousama"
+          },
+          {
+            "title": "Nyanyanyanyanyanyanya!",
+            "credit": "daniwellP",
+            "songId": "nyanyanya"
+          },
+          {
+            "title": "T氏の話を信じるな",
+            "credit": "ピノキオピー",
+            "songId": "t-shi-no-hanashi-wo-shinjiruna"
+          },
+          {
+            "title": "ヘッジホッグ",
+            "credit": "Noz.",
+            "songId": "hedgehog-noz"
+          },
+          {
+            "title": "CRASH THE PARTY",
+            "credit": "KIRA",
+            "songId": "crash-the-party",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "Who?",
+            "credit": "Azari",
+            "songId": "who-azari"
+          },
+          {
+            "title": "導火愛",
+            "credit": "Tonbi",
+            "songId": "douka-ai"
+          },
+          {
+            "title": "世界の歩き方",
+            "credit": "ユリイ・カノン",
+            "songId": "sekai-no-arukikata",
+            "original": true
+          },
+          {
+            "title": "魔法少女幸福論",
+            "credit": "トーマ",
+            "songId": "mahou-shoujo-koufukuron"
+          },
+          {
+            "title": "星に一番近い場所",
+            "credit": "TOKOTOKO(西沢さんP)",
+            "songId": "hoshi-ni-ichiban-chikai-basho",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "羽歌",
+            "credit": "遼遼",
+            "songId": "haneuta",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "卑怯戦隊うろたんだー",
+            "credit": "シンP",
+            "songId": "urotander"
+          },
+          {
+            "title": "あなたしか見えないの",
+            "credit": "r-906",
+            "songId": "anata-shika-mienaino"
+          },
+          {
+            "title": "比較症候群",
+            "credit": "葵木ゴウ",
+            "songId": "hikaku-shoukougun"
+          },
+          {
+            "title": "ストラタでまちあわせ",
+            "credit": "メキメキ地蔵",
+            "songId": "strata-de-machiawase"
+          },
+          {
+            "title": "ドリーマーズビート",
+            "credit": "40mP",
+            "songId": "dreamers-beat",
+            "original": true
+          },
+          {
+            "title": "プロポーズ",
+            "credit": "内緒のピアス",
+            "songId": "propose-naisho-no-pierce"
+          },
+          {
+            "title": "ラズベリー＊モンスター",
+            "credit": "HoneyWorks",
+            "songId": "raspberry-monster"
+          },
+          {
+            "title": "いますぐ輪廻",
+            "credit": "なきそ",
+            "songId": "imasugu-rinne"
+          },
+          {
+            "title": "初音狂奏曲第01番「彗惺」",
+            "credit": "よみぃ",
+            "songId": "hatsune-kyousoukyoku-01"
+          },
+          {
+            "title": "永遠甚だしい",
+            "credit": "獅子志司",
+            "songId": "eien-hanahadashii"
+          },
+          {
+            "title": "ひかりのあつめかた",
+            "credit": "まかろり",
+            "songId": "hikari-no-atsumekata"
+          },
+          {
+            "title": "旅に帰る",
+            "credit": "カンザキイオリ",
+            "songId": "tabi-ni-kaeru",
+            "original": true
+          },
+          {
+            "title": "オールイン・ワン",
+            "credit": "和田たけあき",
+            "songId": "all-in-one-wada",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "SAIRAI",
+            "credit": "Shinichi Kobayashi"
+          },
+          {
+            "title": "CHAOS",
+            "credit": "Æsir"
+          },
+          {
+            "title": "Saika",
+            "credit": "RABPIT"
+          },
+          {
+            "title": "99 Glooms",
+            "credit": "Sta"
+          },
+          {
+            "title": "ANiMA",
+            "credit": "xi"
+          },
+          {
+            "title": "Masquerade",
+            "credit": "M2U"
+          },
+          {
+            "title": "Gimme more!",
+            "credit": "めろくる",
+            "songId": "gimme-more",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "天才ロック",
+            "credit": "カラスヤサボウ",
+            "songId": "tensai-rock"
+          },
+          {
+            "title": "アイ・メイカー！",
+            "credit": "マキシウキョウ",
+            "songId": "ai-maker"
+          },
+          {
+            "title": "光",
+            "credit": "水野あつ",
+            "songId": "hikari-mizuno",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "ハナタバ",
+            "credit": "MIMI",
+            "songId": "hanataba"
+          },
+          {
+            "title": "ラプス",
+            "credit": "kr-KuuRa",
+            "songId": "lapse-kuura"
+          },
+          {
+            "title": "アストロノーツ",
+            "credit": "椎名もた",
+            "songId": "astronaut"
+          },
+          {
+            "title": "シティライツ",
+            "credit": "椎名もた",
+            "songId": "city-lights"
+          },
+          {
+            "title": "ピッコーン！！",
+            "credit": "椎名もた",
+            "songId": "piccone"
+          },
+          {
+            "title": "レム",
+            "credit": "バルーン",
+            "songId": "rem-balloon",
+            "original": true
+          },
+          {
+            "title": "天秤、指先で触れて",
+            "credit": "卯花ロク",
+            "songId": "tenbin-yubisaki-de-furete",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "デロスサントス",
+            "credit": "山本",
+            "songId": "de-los-santos"
+          },
+          {
+            "title": "一億年恋してる",
+            "credit": "いのうつはSA",
+            "songId": "ichioku-nen-koishiteru"
+          },
+          {
+            "title": "アディショナルメモリー",
+            "credit": "じん",
+            "songId": "additional-memory"
+          },
+          {
+            "title": "オツキミリサイタル",
+            "credit": "じん",
+            "songId": "otsukimi-recital"
+          },
+          {
+            "title": "ロスタイムメモリー",
+            "credit": "じん",
+            "songId": "lost-time-memory"
+          },
+          {
+            "title": "空想フォレスト",
+            "credit": "じん",
+            "songId": "souzou-forest"
+          },
+          {
+            "title": "アヤノの幸福理論",
+            "credit": "じん",
+            "songId": "ayano-no-koufuku-riron"
+          },
+          {
+            "title": "スターダストレイン",
+            "credit": "STEAKA",
+            "songId": "stardust-rain-steaka",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "君に贈る未来",
+            "credit": "木瀬のん",
+            "songId": "kimi-ni-okuru-mirai"
+          },
+          {
+            "title": "アンチサイノウ",
+            "credit": "syudou",
+            "songId": "anti-sainou",
+            "original": true
+          },
+          {
+            "title": "空に免じて",
+            "credit": "傘村トータ",
+            "songId": "sora-ni-menjite"
+          },
+          {
+            "title": "shake it!",
+            "credit": "emon(Tes.)",
+            "songId": "shake-it"
+          },
+          {
+            "title": "正解",
+            "credit": "雨良 Amala",
+            "songId": "seikai-amala",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "ヘレディティ",
+            "credit": "サツキ",
+            "songId": "heredity-satsuki",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "敗走",
+            "credit": "傘村トータ",
+            "songId": "haisou-tota"
+          },
+          {
+            "title": "こわれちゃった！！",
+            "credit": "タケノコ少年",
+            "songId": "kowarechatta"
+          },
+          {
+            "title": "きのせい",
+            "credit": "imie",
+            "songId": "kinosei-imie"
+          },
+          {
+            "title": "エメラルド",
+            "credit": "キタニタツヤ",
+            "songId": "emerald-kitani",
+            "original": true
+          },
+          {
+            "title": "オブソミート",
+            "credit": "サツキ",
+            "songId": "obsomeat"
+          },
+          {
+            "title": "アブノーマリティ･ダンシンガール",
+            "credit": "ぐちり",
+            "songId": "abnormality-dancin-girl"
+          },
+          {
+            "title": "ラビットホール",
+            "credit": "DECO*27",
+            "songId": "rabbit-hole"
+          },
+          {
+            "title": "LEMON MELON COOKIE",
+            "credit": "TAK",
+            "songId": "lemon-melon-cookie"
+          },
+          {
+            "title": "ドゥーマー",
+            "credit": "東京真中",
+            "songId": "doomer-tokyo-manaka"
+          },
+          {
+            "title": "デーモンロード",
+            "credit": "Kanaria",
+            "songId": "demon-lord"
+          },
+          {
+            "title": "推定ラブソング",
+            "credit": "あ子",
+            "songId": "suitei-love-song"
+          },
+          {
+            "title": "アルティメットセンパイ",
+            "credit": "ピノキオピー",
+            "songId": "ultimate-senpai"
+          },
+          {
+            "title": "ダーリン",
+            "credit": "MARETU",
+            "songId": "darling-maretu"
+          },
+          {
+            "title": "ハイドレンジア",
+            "credit": "LonePi",
+            "songId": "hydrangea-lonepi"
+          },
+          {
+            "title": "at",
+            "credit": "黒魔",
+            "original": true
+          },
+          {
+            "title": "星、ときどき光",
+            "credit": "あばらや",
+            "songId": "hoshi-tokidoki-hikari",
+            "original": true,
+            "unit": "Leo/need"
+          },
+          {
+            "title": "Palette",
+            "credit": "ゆよゆっぺ・meola",
+            "songId": "palette-yuyoyuppe"
+          },
+          {
+            "title": "バカ通信",
+            "credit": "isonosuke",
+            "songId": "baka-tsuushin"
+          },
+          {
+            "title": "ディスコティックブルー",
+            "credit": "Rulmry.",
+            "songId": "discotic-blue"
+          },
+          {
+            "title": "ULTIM@TE☆BE∀M!!",
+            "credit": "xi",
+            "songId": "ultimate-beam",
+            "original": true
+          },
+          {
+            "title": "プレデター",
+            "credit": "遼遼",
+            "songId": "predator-ryouryou"
+          },
+          {
+            "title": "プシ",
+            "credit": "r-906",
+            "songId": "psi-r-906"
+          },
+          {
+            "title": "星を探して♭♭",
+            "credit": "原口沙輔",
+            "songId": "hoshi-wo-sagashite",
+            "original": true,
+            "unit": "25時、ナイトコードで。"
+          },
+          {
+            "title": "ノーモアフィクション",
+            "credit": "晴いちばん",
+            "songId": "no-more-fiction",
+            "original": true,
+            "unit": "MORE MORE JUMP！"
+          },
+          {
+            "title": "スロウライト",
+            "credit": "パンタレイ",
+            "songId": "slow-light-pantarei"
+          },
+          {
+            "title": "レグルス（REMIX）",
+            "credit": "ゆうゆ REMIX by かねこちはる",
+            "original": true
+          },
+          {
+            "title": "ジグソーパズル",
+            "credit": "まふまふ",
+            "songId": "jigsaw-puzzle"
+          },
+          {
+            "title": "再会",
+            "credit": "はるまきごはん",
+            "songId": "saikai-harumaki"
+          },
+          {
+            "title": "ラプラスショコラ",
+            "credit": "Kai",
+            "songId": "laplace-chocolat"
+          },
+          {
+            "title": "PERFECT GREEN。",
+            "credit": "A4。",
+            "songId": "perfect-green",
+            "original": true,
+            "unit": "Vivid BAD SQUAD"
+          },
+          {
+            "title": "ダンサーインザバニー",
+            "credit": "宮守文学",
+            "songId": "dancer-in-the-bunny",
+            "original": true,
+            "unit": "ワンダーランズ×ショウタイム"
+          },
+          {
+            "title": "ミューテーション",
+            "credit": "もくろ",
+            "songId": "mutation-mokuro"
+          },
+          {
+            "title": "キラー（REMIX）",
+            "credit": "夏代孝明 REMIX by cosMo@暴走P",
+            "original": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "project-diva-mega39s",
+    "name": "初音ミク Project DIVA MEGA39’s",
+    "shortName": "Project DIVA MEGA39’s",
+    "releasedAt": "2020-02-13",
+    "platforms": ["Nintendo Switch", "Steam（MEGA39’s+）"],
+    "developer": "セガ",
+    "specialSlug": "project-diva-mega39s-songs",
+    "asOf": "2026-12-22",
+    "source": "https://miku.sega.jp/mega39s/song/",
+    "sourceLabel": "公式サイトの楽曲リスト",
+    "groups": [
+      {
+        "label": "本編・新規収録曲",
+        "songs": [
+          {
+            "title": "エイリアンエイリアン",
+            "credit": "ナユタン星人",
+            "songId": "alien-alien"
+          },
+          {
+            "title": "大江戸ジュリアナイト",
+            "credit": "Mitchie M",
+            "songId": "ooedo-julia-night"
+          },
+          {
+            "title": "Catch the Wave",
+            "credit": "kz(livetune)",
+            "songId": "catch-the-wave"
+          },
+          {
+            "title": "39みゅーじっく！",
+            "credit": "みきとP",
+            "songId": "39-music"
+          },
+          {
+            "title": "ジグソーパズル",
+            "credit": "まふまふ",
+            "songId": "jigsaw-puzzle"
+          },
+          {
+            "title": "ジターバグ",
+            "credit": "蜂屋ななし",
+            "songId": "jitterbug-hachiya"
+          },
+          {
+            "title": "テオ",
+            "credit": "Omoi",
+            "songId": "teo"
+          },
+          {
+            "title": "どりーみんチュチュ",
+            "credit": "emon(Tes.)",
+            "songId": "dreamin-chuchu"
+          },
+          {
+            "title": "ヒバナ",
+            "credit": "DECO*27",
+            "songId": "hibana"
+          },
+          {
+            "title": "ロキ",
+            "credit": "みきとP",
+            "songId": "roki"
+          }
+        ]
+      },
+      {
+        "label": "本編・シリーズからの収録曲",
+        "songs": [
+          {
+            "title": "愛言葉",
+            "credit": "DECO*27",
+            "songId": "aikotoba"
+          },
+          {
+            "title": "アカツキアライヴァル",
+            "credit": "Last Note．",
+            "songId": "akatsuki-arrival"
+          },
+          {
+            "title": "ACUTE",
+            "credit": "黒うさ",
+            "songId": "acute"
+          },
+          {
+            "title": "アゲアゲアゲイン",
+            "credit": "Mitchie M",
+            "songId": "ageage-again"
+          },
+          {
+            "title": "アマツキツネ",
+            "credit": "まらしぃ",
+            "songId": "amatsukitsune"
+          },
+          {
+            "title": "ありふれたせかいせいふく",
+            "credit": "ピノキオピー",
+            "songId": "arifureta-sekai-seifuku"
+          },
+          {
+            "title": "アンハッピーリフレイン",
+            "credit": "wowaka",
+            "songId": "unhappy-refrain"
+          },
+          {
+            "title": "1925",
+            "credit": "冨田悠斗(とみー/T-POCKET)",
+            "songId": "1925"
+          },
+          {
+            "title": "erase or zero",
+            "credit": "クリスタルP",
+            "songId": "erase-or-zero"
+          },
+          {
+            "title": "インタビュア",
+            "credit": "クワガタP",
+            "songId": "interviewer"
+          },
+          {
+            "title": "Weekender Girl",
+            "credit": "八王子P",
+            "songId": "weekender-girl"
+          },
+          {
+            "title": "裏表ラバーズ",
+            "credit": "wowaka",
+            "songId": "ura-omote-lovers"
+          },
+          {
+            "title": "LOL -lots of laugh-",
+            "credit": "KeN",
+            "songId": "lol-lots-of-laugh"
+          },
+          {
+            "title": "えれくとりっく・えんじぇぅ",
+            "credit": "ヤスオ",
+            "songId": "electric-angel"
+          },
+          {
+            "title": "エンヴィキャットウォーク",
+            "credit": "トーマ",
+            "songId": "envy-catwalk"
+          },
+          {
+            "title": "ODDS&ENDS",
+            "credit": "ryo"
+          },
+          {
+            "title": "on the rocks",
+            "credit": "OSTER project",
+            "songId": "on-the-rocks"
+          },
+          {
+            "title": "骸骨楽団とリリア",
+            "credit": "トーマ",
+            "songId": "gaikotsu-gakudan"
+          },
+          {
+            "title": "からくりピエロ",
+            "credit": "40mP",
+            "songId": "karakuri-pierrot"
+          },
+          {
+            "title": "カラフル×メロディ",
+            "credit": "doriko",
+            "songId": "colorful-melody"
+          },
+          {
+            "title": "カンタレラ",
+            "credit": "黒うさ",
+            "songId": "cantarella"
+          },
+          {
+            "title": "君の体温",
+            "credit": "クワガタP",
+            "songId": "kimi-no-taion"
+          },
+          {
+            "title": "キャットフード",
+            "credit": "doriko",
+            "songId": "cat-food"
+          },
+          {
+            "title": "Glory 3usi9",
+            "credit": "ナノウ"
+          },
+          {
+            "title": "ゴーストルール",
+            "credit": "DECO*27",
+            "songId": "ghost-rule"
+          },
+          {
+            "title": "こちら、幸福安心委員会です。",
+            "credit": "うたたP",
+            "songId": "kofuku-anshin-iinkai"
+          },
+          {
+            "title": "サイハテ",
+            "credit": "小林オニキス",
+            "songId": "saihate"
+          },
+          {
+            "title": "soundless voice",
+            "credit": "ひとしずくP",
+            "songId": "soundless-voice"
+          },
+          {
+            "title": "桜ノ雨",
+            "credit": "halyosy",
+            "songId": "sakura-no-ame"
+          },
+          {
+            "title": "Sadistic.Music∞Factory",
+            "credit": "cosMo＠暴走P",
+            "songId": "sadistic-music-factory"
+          },
+          {
+            "title": "39",
+            "credit": "sasakure.UK",
+            "songId": "thank-you-39"
+          },
+          {
+            "title": "サンドリヨン",
+            "credit": "Dios/シグナルP",
+            "songId": "cendrillon"
+          },
+          {
+            "title": "shake it！",
+            "credit": "emon(Tes.)",
+            "songId": "shake-it"
+          },
+          {
+            "title": "ジェミニ",
+            "credit": "Dixie Flatline",
+            "songId": "gemini-dixie"
+          },
+          {
+            "title": "Just Be Friends",
+            "credit": "Dixie Flatline",
+            "songId": "just-be-friends"
+          },
+          {
+            "title": "白い雪のプリンセスは",
+            "credit": "のぼる↑",
+            "songId": "shiroi-yuki-no-princess"
+          },
+          {
+            "title": "深海少女",
+            "credit": "ゆうゆ",
+            "songId": "shinkai-shoujo"
+          },
+          {
+            "title": "スイートマジック",
+            "credit": "Junky",
+            "songId": "sweet-magic"
+          },
+          {
+            "title": "Sweet Devil",
+            "credit": "八王子P",
+            "songId": "sweet-devil"
+          },
+          {
+            "title": "スキキライ",
+            "credit": "Gom",
+            "songId": "suki-kirai"
+          },
+          {
+            "title": "砂の惑星 feat.初音ミク",
+            "credit": "ハチ",
+            "songId": "suna-no-wakusei"
+          },
+          {
+            "title": "スノーマン",
+            "credit": "halyosy",
+            "songId": "snowman-halyosy"
+          },
+          {
+            "title": "SPiCa -39's Giving Day Edition-",
+            "credit": "とく",
+            "songId": "spica"
+          },
+          {
+            "title": "千本桜 -F edition-",
+            "credit": "黒うさ",
+            "songId": "senbonzakura"
+          },
+          {
+            "title": "DYE",
+            "credit": "AVTechNO!"
+          },
+          {
+            "title": "タイムマシン",
+            "credit": "40mP",
+            "songId": "time-machine"
+          },
+          {
+            "title": "番凩",
+            "credit": "hinayukki@仕事してP",
+            "songId": "bangarashi"
+          },
+          {
+            "title": "DECORATOR",
+            "credit": "kz",
+            "songId": "decorator-livetune"
+          },
+          {
+            "title": "Tell Your World",
+            "credit": "kz",
+            "songId": "tell-your-world"
+          },
+          {
+            "title": "テレカクシ思春期",
+            "credit": "HoneyWorks",
+            "songId": "terekakushi-shishunki"
+          },
+          {
+            "title": "天樂",
+            "credit": "ゆうゆ",
+            "songId": "tengaku"
+          },
+          {
+            "title": "東京テディベア",
+            "credit": "Neru",
+            "songId": "tokyo-teddy-bear"
+          },
+          {
+            "title": "トリコロール・エア・ライン",
+            "credit": "あつぞうくん"
+          },
+          {
+            "title": "トリノコシティ",
+            "credit": "40mP",
+            "songId": "torinoko-city"
+          },
+          {
+            "title": "なりすましゲンガー",
+            "credit": "KulfiQ",
+            "songId": "narisumashi-genger"
+          },
+          {
+            "title": "二次元ドリームフィーバー",
+            "credit": "Polyphonic Branch",
+            "songId": "nijigen-dream-fever"
+          },
+          {
+            "title": "ネトゲ廃人シュプレヒコール",
+            "credit": "さつき が てんこもり",
+            "songId": "netoge-haijin"
+          },
+          {
+            "title": "Nostalogic(MEIKO-SAN mix)",
+            "credit": "yuukiss",
+            "songId": "nostalogic"
+          },
+          {
+            "title": "ハジメテノオト",
+            "credit": "malo",
+            "songId": "hajimete-no-oto"
+          },
+          {
+            "title": "はじめまして地球人さん",
+            "credit": "ピノキオピー",
+            "songId": "hajimemashite-chikyuujin-san"
+          },
+          {
+            "title": "初音ミクの激唱",
+            "credit": "Storyteller",
+            "songId": "hatsune-miku-no-gekishou"
+          },
+          {
+            "title": "初音ミクの消失",
+            "credit": "cosMo＠暴走P",
+            "songId": "shoushitsu"
+          },
+          {
+            "title": "Palette",
+            "credit": "ゆよゆっぺ/meola",
+            "songId": "palette-yuyoyuppe"
+          },
+          {
+            "title": "*ハロー、プラネット。(I.M.PLSE-EDIT)",
+            "credit": "sasakure.UK",
+            "songId": "hello-planet"
+          },
+          {
+            "title": "Hello, Worker",
+            "credit": "KEI",
+            "songId": "hello-worker"
+          },
+          {
+            "title": "Hand in Hand",
+            "credit": "kz",
+            "songId": "hand-in-hand"
+          },
+          {
+            "title": "ピアノ×フォルテ×スキャンダル",
+            "credit": "OSTER project",
+            "songId": "piano-forte-scandal"
+          },
+          {
+            "title": "ヒビカセ",
+            "credit": "ギガ",
+            "songId": "hibikase"
+          },
+          {
+            "title": "秘密警察",
+            "credit": "ぶりる",
+            "songId": "himitsu-keisatsu"
+          },
+          {
+            "title": "Fire◎Flower",
+            "credit": "halyosy",
+            "songId": "fire-flower"
+          },
+          {
+            "title": "ブラックゴールド",
+            "credit": "otetsu",
+            "songId": "black-gold-otetsu"
+          },
+          {
+            "title": "Blackjack",
+            "credit": "ゆちゃＰ",
+            "songId": "blackjack"
+          },
+          {
+            "title": "ブラック★ロックシューター",
+            "credit": "ryo",
+            "songId": "black-rock-shooter"
+          },
+          {
+            "title": "FREELY TOMORROW",
+            "credit": "Mitchie M",
+            "songId": "freely-tomorrow"
+          },
+          {
+            "title": "from Y to Y",
+            "credit": "ジミーサムP",
+            "songId": "from-y-to-y"
+          },
+          {
+            "title": "ぽっぴっぽー",
+            "credit": "ラマーズP",
+            "songId": "poppippo"
+          },
+          {
+            "title": "magnet",
+            "credit": "minato",
+            "songId": "magnet"
+          },
+          {
+            "title": "みくみくにしてあげる♪【してやんよ】",
+            "credit": "ika_mo",
+            "songId": "miku-miku"
+          },
+          {
+            "title": "ミラクルペイント",
+            "credit": "OSTER project",
+            "songId": "miracle-paint"
+          },
+          {
+            "title": "メテオ",
+            "credit": "じょん",
+            "songId": "meteor-jon"
+          },
+          {
+            "title": "メランコリック",
+            "credit": "Junky",
+            "songId": "melancholic"
+          },
+          {
+            "title": "メルト",
+            "credit": "ryo",
+            "songId": "melt"
+          },
+          {
+            "title": "モノクロ∞ブルースカイ",
+            "credit": "のぼる↑",
+            "songId": "monochrome-blue-sky"
+          },
+          {
+            "title": "指切り",
+            "credit": "すこっぷ",
+            "songId": "yubikiri"
+          },
+          {
+            "title": "リモコン",
+            "credit": "じーざす（ワンダフル☆オポチュニティ！）",
+            "songId": "remocon"
+          },
+          {
+            "title": "ルカルカ★ナイトフィーバー",
+            "credit": "samfree",
+            "songId": "luka-luka"
+          },
+          {
+            "title": "ローリンガール",
+            "credit": "wowaka",
+            "songId": "rolling-girl"
+          },
+          {
+            "title": "1/6 -out of the gravity-",
+            "credit": "ぼーかりおどP(noa)",
+            "songId": "one-sixth"
+          },
+          {
+            "title": "ロミオとシンデレラ",
+            "credit": "doriko",
+            "songId": "romeo-cinderella"
+          },
+          {
+            "title": "ワールズエンド・ダンスホール -Live Dance Edition-",
+            "credit": "wowaka",
+            "songId": "worlds-end-dancehall"
+          },
+          {
+            "title": "ワールドイズマイン",
+            "credit": "ryo",
+            "songId": "world-is-mine"
+          }
+        ]
+      },
+      {
+        "label": "DLC テーマソングパック",
+        "songs": [
+          {
+            "title": "The secret garden",
+            "credit": "神前 暁"
+          },
+          {
+            "title": "こっち向いて Baby",
+            "credit": "ryo",
+            "songId": "kocchi-muite-baby"
+          },
+          {
+            "title": "ゆめゆめ",
+            "credit": "DECO*27",
+            "songId": "yumeyume-deco"
+          },
+          {
+            "title": "積乱雲グラフィティ",
+            "credit": "ryo",
+            "songId": "sekiranun-graffiti"
+          }
+        ]
+      },
+      {
+        "label": "DLC SEGAパック",
+        "songs": [
+          {
+            "title": "多重未来のカルテット -Quartet Theme-",
+            "credit": "Funky K.H"
+          },
+          {
+            "title": "LIKE THE WIND",
+            "credit": "HIRO"
+          },
+          {
+            "title": "AFTER BURNER",
+            "credit": "HIRO"
+          }
+        ]
+      },
+      {
+        "label": "DLC 1st",
+        "songs": [
+          {
+            "title": "結んで開いて羅刹と骸",
+            "credit": "ハチ",
+            "songId": "musunde-hiraite"
+          },
+          {
+            "title": "エレクトロサチュレイタ",
+            "credit": "tilt-six",
+            "songId": "electro-saturator"
+          },
+          {
+            "title": "炉心融解",
+            "credit": "iroha(sasaki)",
+            "songId": "roshin-yuukai"
+          },
+          {
+            "title": "ダブルラリアット",
+            "credit": "アゴアニキ",
+            "songId": "double-lariat"
+          },
+          {
+            "title": "ハイハハイニ",
+            "credit": "テンネン",
+            "songId": "haihahaini"
+          },
+          {
+            "title": "壊セ壊セ",
+            "credit": "E.L.V.N",
+            "songId": "kowase-kowase"
+          }
+        ]
+      },
+      {
+        "label": "DLC 2nd",
+        "songs": [
+          {
+            "title": "初めての恋が終わる時",
+            "credit": "ryo",
+            "songId": "hajimete-no-koi"
+          },
+          {
+            "title": "妄想スケッチ",
+            "credit": "40mP",
+            "songId": "mousou-sketch"
+          },
+          {
+            "title": "デンパラダイム",
+            "credit": "lumo",
+            "songId": "denparadigm"
+          },
+          {
+            "title": "孤独の果て -extend edition-",
+            "credit": "光収容",
+            "songId": "kodoku-no-hate"
+          },
+          {
+            "title": "右肩の蝶",
+            "credit": "のりぴー",
+            "songId": "migikata-no-chou"
+          },
+          {
+            "title": "No Logic",
+            "credit": "ジミーサムP",
+            "songId": "no-logic"
+          }
+        ]
+      },
+      {
+        "label": "DLC 3rd",
+        "songs": [
+          {
+            "title": "え？あぁ、そう。",
+            "credit": "papiyon",
+            "songId": "e-aa-sou"
+          },
+          {
+            "title": "Packaged",
+            "credit": "kz",
+            "songId": "packaged"
+          },
+          {
+            "title": "巨大少女",
+            "credit": "40mP",
+            "songId": "kyodai-shoujo"
+          },
+          {
+            "title": "サマーアイドル",
+            "credit": "OSTER project",
+            "songId": "summer-idol"
+          },
+          {
+            "title": "千年の独奏歌 (DIVA edit)",
+            "credit": "yanagi",
+            "songId": "sennen-no-dokusoka"
+          },
+          {
+            "title": "忘却心中",
+            "credit": "OPA",
+            "songId": "boukyaku-shinjuu"
+          }
+        ]
+      },
+      {
+        "label": "DLC 4th",
+        "songs": [
+          {
+            "title": "WORLD'S END UMBRELLA",
+            "credit": "ハチ",
+            "songId": "worlds-end-umbrella"
+          },
+          {
+            "title": "恋スルＶＯＣ＠ＬＯＩＤ",
+            "credit": "OSTER project",
+            "songId": "koisuru-vocaloid"
+          },
+          {
+            "title": "神曲",
+            "credit": "おにゅうP",
+            "songId": "kamikyoku"
+          },
+          {
+            "title": "Yellow",
+            "credit": "kz",
+            "songId": "yellow-livetune"
+          },
+          {
+            "title": "ネガポジ＊コンティニューズ",
+            "credit": "sasakure.UK"
+          },
+          {
+            "title": "SING＆SMILE",
+            "credit": "Re:nG",
+            "songId": "sing-and-smile"
+          }
+        ]
+      },
+      {
+        "label": "DLC 5th",
+        "songs": [
+          {
+            "title": "歌に形はないけれど",
+            "credit": "doriko",
+            "songId": "uta-ni-katachi"
+          },
+          {
+            "title": "Dear",
+            "credit": "19-iku",
+            "songId": "dear"
+          },
+          {
+            "title": "どういうことなの！？",
+            "credit": "くちばしP",
+            "songId": "dou-iu-koto-nano"
+          },
+          {
+            "title": "クローバー・クラブ",
+            "credit": "ゆうゆ",
+            "songId": "clover-club"
+          },
+          {
+            "title": "リンちゃんなう！",
+            "credit": "オワタP",
+            "songId": "rin-chan-now"
+          },
+          {
+            "title": "深海シティアンダーグラウンド",
+            "credit": "田中B",
+            "songId": "shinkai-city-underground"
+          }
+        ]
+      },
+      {
+        "label": "DLC 6th",
+        "songs": [
+          {
+            "title": "二息歩行",
+            "credit": "DECO*27",
+            "songId": "nisoku-hokou"
+          },
+          {
+            "title": "PIANO*GIRL",
+            "credit": "OSTER project"
+          },
+          {
+            "title": "システマティック・ラヴ",
+            "credit": "かめりあ",
+            "songId": "systematic-love"
+          },
+          {
+            "title": "Knife",
+            "credit": "れるりり",
+            "songId": "knife-rerulili"
+          },
+          {
+            "title": "ココロ",
+            "credit": "トラボルタ",
+            "songId": "kokoro"
+          },
+          {
+            "title": "夢喰い白黒バク",
+            "credit": "Nem",
+            "songId": "yumekui-baku"
+          }
+        ]
+      },
+      {
+        "label": "DLC 7th",
+        "songs": [
+          {
+            "title": "ブレス・ユア・ブレス",
+            "credit": "和田たけあき",
+            "songId": "breath-your-breath"
+          },
+          {
+            "title": "恋は戦争",
+            "credit": "ryo",
+            "songId": "koi-wa-sensou"
+          },
+          {
+            "title": "あなたの歌姫",
+            "credit": "azuma",
+            "songId": "anata-no-utahime"
+          },
+          {
+            "title": "Starduster",
+            "credit": "ジミーサムP",
+            "songId": "starduster"
+          },
+          {
+            "title": "StargazeR",
+            "credit": "骨盤P",
+            "songId": "stargazer"
+          },
+          {
+            "title": "リンリンシグナル -Append Mix-",
+            "credit": "Dios/シグナルP",
+            "songId": "rinrin-signal"
+          },
+          {
+            "title": "Rosary Pale",
+            "credit": "新城P",
+            "songId": "rosary-pale"
+          }
+        ]
+      },
+      {
+        "label": "DLC 8th",
+        "songs": [
+          {
+            "title": "ストロボナイツ",
+            "credit": "kz",
+            "songId": "strobe-nights"
+          },
+          {
+            "title": "VOiCE -DIVA MIX-",
+            "credit": "ラヴリーP",
+            "songId": "voice"
+          },
+          {
+            "title": "恋色病棟",
+            "credit": "OSTER project",
+            "songId": "koiiro-byoutou"
+          },
+          {
+            "title": "ねこみみスイッチ",
+            "credit": "daniwell",
+            "songId": "nekomimi-switch"
+          },
+          {
+            "title": "パラジクロロベンゼン",
+            "credit": "オワタP",
+            "songId": "paradichlorobenzene"
+          },
+          {
+            "title": "カラフル×セクシィ",
+            "credit": "doriko"
+          }
+        ]
+      },
+      {
+        "label": "DLC 9th",
+        "songs": [
+          {
+            "title": "劣等上等",
+            "credit": "Giga",
+            "songId": "rettou-joutou"
+          },
+          {
+            "title": "パズル",
+            "credit": "クワガタP",
+            "songId": "puzzle"
+          },
+          {
+            "title": "キップル・インダストリー",
+            "credit": "millstones",
+            "songId": "kipple-industry"
+          },
+          {
+            "title": "Star Story",
+            "credit": "kz"
+          },
+          {
+            "title": "夢の続き",
+            "credit": "Dixie Flatline",
+            "songId": "yume-no-tsuzuki-dixie"
+          },
+          {
+            "title": "MEGANE",
+            "credit": "Ultra-Noob",
+            "songId": "megane-ultra-noob"
+          },
+          {
+            "title": "Change me",
+            "credit": "shu-t",
+            "songId": "change-me"
+          }
+        ]
+      },
+      {
+        "label": "DLC 10th",
+        "songs": [
+          {
+            "title": "ドラマツルギー",
+            "credit": "Eve",
+            "songId": "dramaturgy"
+          },
+          {
+            "title": "Nyanyanyanyanyanyanya!",
+            "credit": "daniwell",
+            "songId": "nyanyanya"
+          },
+          {
+            "title": "マージナル",
+            "credit": "OSTER project",
+            "songId": "marginal-oster"
+          },
+          {
+            "title": "ファインダー(DSLR remix - re:edit)",
+            "credit": "kz",
+            "songId": "finder"
+          },
+          {
+            "title": "サウンド",
+            "credit": "baker",
+            "songId": "sound"
+          },
+          {
+            "title": "巴里映画少女",
+            "credit": "apfel note",
+            "songId": "paris-eiga-shoujo"
+          },
+          {
+            "title": "星屑ユートピア",
+            "credit": "otetsu",
+            "songId": "hoshikuzu-utopia"
+          }
+        ]
+      },
+      {
+        "label": "DLC 11th",
+        "songs": [
+          {
+            "title": "グリーンライツ・セレナーデ",
+            "credit": "Sakurai, Kimura",
+            "songId": "green-lights-serenade"
+          },
+          {
+            "title": "Last Night, Good Night",
+            "credit": "kz",
+            "songId": "last-night-good-night"
+          },
+          {
+            "title": "フキゲンワルツ",
+            "credit": "OSTER project",
+            "songId": "fukigen-waltz"
+          },
+          {
+            "title": "Promise",
+            "credit": "samfree",
+            "songId": "promise-samfree"
+          },
+          {
+            "title": "アドレサンス",
+            "credit": "Dios/シグナルP",
+            "songId": "adolescence-signal"
+          },
+          {
+            "title": "Leia",
+            "credit": "ゆよゆっぺ",
+            "songId": "leia"
+          },
+          {
+            "title": "Stay with me",
+            "credit": "shu-t",
+            "songId": "stay-with-me-shu-t"
+          }
+        ]
+      }
+    ]
+  }
+]

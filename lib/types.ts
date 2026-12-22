@@ -103,6 +103,38 @@ export type Era = {
   producerTrend?: string
 }
 
+/** ゲームの収録曲。当サイトに掲載していない曲（ボカロ以外の曲を含む）は songId を省略する */
+export type GameTrack = {
+  /** ゲーム内での表記 */
+  title: string
+  /** ゲーム内での作曲者・アーティストの表記 */
+  credit?: string
+  songId?: string
+  /** そのゲームのための書き下ろし楽曲 */
+  original?: boolean
+  /** 書き下ろし楽曲を担当するゲーム内のユニット */
+  unit?: string
+}
+
+/** ボカロ曲を収録しているゲーム */
+export type Game = {
+  id: string
+  name: string
+  shortName: string
+  releasedAt: PartialDate
+  platforms: string[]
+  developer: string
+  /** 収録曲の一覧を載せた特集記事（content/specials/ のファイル名） */
+  specialSlug: string
+  /** 収録曲を調べた日 */
+  asOf: PartialDate
+  /** 収録曲の出典 URL */
+  source: string
+  sourceLabel: string
+  /** 追加された年や追加コンテンツごとの収録曲 */
+  groups: { label: string; songs: GameTrack[] }[]
+}
+
 /** 派生動画のカテゴリ（ニコニコ動画のタグで集計） */
 export type DerivativeKind =
   "utattemita" | "ensoushitemita" | "odottemita" | "mmd" | "answer"
