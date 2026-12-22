@@ -32,9 +32,16 @@ type State = {
 }
 
 type PipContextValue = {
-  register: (src: string, title: string, href: string, el: HTMLElement) => void
+  register: (
+    src: string,
+    title: string,
+    href: string,
+    el: HTMLElement,
+    autoplay: boolean
+  ) => void
   unregister: (el: HTMLElement) => void
   setInView: (el: HTMLElement, inView: boolean) => void
+  isActive: (src: string) => boolean
 }
 
 const PipContext = createContext<PipContextValue | null>(null)
@@ -71,7 +78,7 @@ export const PipProvider: FC<{ children: ReactNode }> = ({ children }) => {
   const stateRef = useRef(state)
 
   const register = useCallback<PipContextValue["register"]>(
-    (src, title, href, el) => {
+    (src, title, href, el, autoplay) => {
       setState((s) => {
         // 小窓で再生中の同じ動画があれば、新しい表示位置に引き継ぐ
         const orphan = s.players.find(
@@ -87,6 +94,8 @@ export const PipProvider: FC<{ children: ReactNode }> = ({ children }) => {
         }
         return prune({
           ...s,
+          // 自動再生の動画は iframe の操作を待たずに再生中とみなす
+          ...(autoplay && { activeId: player.id, dismissed: false }),
           players: orphan
             ? s.players.map((p) => (p === orphan ? player : p))
             : [...s.players, player],
@@ -97,14 +106,18 @@ export const PipProvider: FC<{ children: ReactNode }> = ({ children }) => {
   )
 
   const unregister = useCallback((el: HTMLElement) => {
-    setState((s) =>
-      prune({
+    setState((s) => {
+      const target = s.players.find((p) => p.placeholder === el)
+      // 小窓を閉じた動画は、ページを離れたら見えないまま再生が続かないように破棄する
+      const discard = s.dismissed && target?.id === s.activeId
+      return prune({
         ...s,
+        ...(discard && { activeId: null, dismissed: false }),
         players: s.players.map((p) =>
-          p.placeholder === el ? { ...p, placeholder: null } : p
+          p === target ? { ...p, placeholder: null } : p
         ),
       })
-    )
+    })
   }, [])
 
   const setInView = useCallback((el: HTMLElement, inView: boolean) => {
@@ -118,6 +131,11 @@ export const PipProvider: FC<{ children: ReactNode }> = ({ children }) => {
         players: s.players.map((p) => (p === target ? { ...p, inView } : p)),
       }
     })
+  }, [])
+
+  const isActive = useCallback((src: string) => {
+    const { players, activeId } = stateRef.current
+    return players.some((p) => p.id === activeId && p.src === src)
   }, [])
 
   // クロスオリジンの iframe では再生状態を取得できないため、
@@ -199,8 +217,8 @@ export const PipProvider: FC<{ children: ReactNode }> = ({ children }) => {
   }
 
   const value = useMemo(
-    () => ({ register, unregister, setInView }),
-    [register, unregister, setInView]
+    () => ({ register, unregister, setInView, isActive }),
+    [register, unregister, setInView, isActive]
   )
 
   return (
@@ -258,15 +276,23 @@ export const PipProvider: FC<{ children: ReactNode }> = ({ children }) => {
   )
 }
 
+/** src の動画が再生中（小窓表示を含む）かどうかを調べる関数を返す */
+export const useIsPipActive = (): ((src: string) => boolean) => {
+  const ctx = useContext(PipContext)
+  return ctx?.isActive ?? (() => false)
+}
+
 type Props = {
   src: string
   title: string
+  /** 表示と同時に再生が始まる動画か。true なら操作を待たずに小窓表示の対象にする */
+  autoplay?: boolean
 }
 
 /**
  * 埋め込み動画の表示位置。iframe 本体は PipProvider が描画してこの位置に重ねる。
  */
-export const PipVideoFrame: FC<Props> = ({ src, title }) => {
+export const PipVideoFrame: FC<Props> = ({ src, title, autoplay = false }) => {
   const ctx = useContext(PipContext)
   const pathname = usePathname()
   const placeholderRef = useRef<HTMLDivElement>(null)
@@ -274,7 +300,7 @@ export const PipVideoFrame: FC<Props> = ({ src, title }) => {
   useEffect(() => {
     const el = placeholderRef.current
     if (!ctx || !el) return
-    ctx.register(src, title, pathname, el)
+    ctx.register(src, title, pathname, el, autoplay)
     const observer = new IntersectionObserver(
       ([entry]) => ctx.setInView(el, entry.isIntersecting),
       { threshold: 0.25 }
@@ -284,7 +310,7 @@ export const PipVideoFrame: FC<Props> = ({ src, title }) => {
       observer.disconnect()
       ctx.unregister(el)
     }
-  }, [ctx, src, title, pathname])
+  }, [ctx, src, title, pathname, autoplay])
 
   return <div ref={placeholderRef} className="video__frame" />
 }
