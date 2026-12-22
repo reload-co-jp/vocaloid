@@ -270,7 +270,7 @@ const Page = async ({ params }: Props) => {
       <InArticleAd />
 
       {tracks.length > 1 && (
-        <Section en="PLAYLIST" title="全曲シャッフル再生" id="playlist">
+        <Section en="PLAYLIST" title="全曲を続けて再生" id="playlist">
           <RandomPlaylist label={producer.name} tracks={tracks} playAll />
         </Section>
       )}

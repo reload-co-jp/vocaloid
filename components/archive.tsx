@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { Children, FC, Fragment, ReactNode } from "react"
+import { AddToPlaylistButton } from "@/components/add-to-playlist-button"
 import { JsonLd } from "@/components/json-ld"
 import { PipVideoFrame } from "@/components/pip-video-frame"
 import { ThumbnailImage } from "@/components/thumbnail-image"
@@ -191,6 +192,7 @@ export const SongThumbnail: FC<{ song: Song }> = ({ song }) => {
 
 export const SongCard: FC<{ song: Song }> = ({ song }) => {
   const producers = repo.getProducersByIds(song.producerIds)
+  const track = repo.getPlaylistTrack(song)
   return (
     <article className="release">
       <Link href={songPath(song.id)} className="release__link">
@@ -205,6 +207,7 @@ export const SongCard: FC<{ song: Song }> = ({ song }) => {
           {producers.map((p) => p.name).join("・")}
         </span>
       </Link>
+      {track && <AddToPlaylistButton track={track} />}
     </article>
   )
 }
