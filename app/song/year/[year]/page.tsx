@@ -5,11 +5,13 @@ import Link from "next/link"
 import {
   Breadcrumbs,
   eraPath,
+  Section,
   SongGrid,
   songPath,
   songYearPath,
   YearNav,
   YearPager,
+  YearTrend,
 } from "@/components/archive"
 import { repo } from "@/lib/data"
 
@@ -43,6 +45,7 @@ const Page = async ({ params }: Props) => {
   const year = Number((await params).year)
   const years = repo.getSongYears()
   const songs = repo.getSongsByYear(year)
+  const era = repo.getEra(year)
   return (
     <>
       <JsonLd
@@ -77,7 +80,15 @@ const Page = async ({ params }: Props) => {
           {year}年の出来事・流行を見る
         </Link>
       </header>
-      <SongGrid songs={songs} />
+      <YearTrend
+        text={era?.songTrend}
+        tags={era?.trends}
+        songs={songs}
+        note={`当サイトに掲載している${year}年の楽曲${songs.length}曲の集計（多い順）。`}
+      />
+      <Section en="SONGS" title="楽曲一覧" id="songs">
+        <SongGrid songs={songs} />
+      </Section>
       <YearPager years={years} path={songYearPath} current={year} />
     </>
   )

@@ -33,6 +33,20 @@ const byDate = <T extends { date: string }>(items: T[]): T[] =>
 const uniqueYears = (years: number[]): number[] =>
   [...new Set(years)].sort((a, b) => a - b)
 
+const tally = (values: string[]): { name: string; count: number }[] => {
+  const counts = new Map<string, number>()
+  values.forEach((v) => counts.set(v, (counts.get(v) ?? 0) + 1))
+  return [...counts]
+    .map(([name, count]) => ({ name, count }))
+    .sort((a, b) => b.count - a.count)
+}
+
+/** 楽曲で使われた音声ライブラリとジャンルの集計（多い順） */
+export const songStats = (songs: Song[]) => ({
+  voicebanks: tally(songs.flatMap((s) => s.voicebanks)),
+  genres: tally(songs.flatMap((s) => s.genres)),
+})
+
 export const createRepository = (data: Dataset) => {
   const songMap = new Map(data.songs.map((s) => [s.id, s]))
   const producerMap = new Map(data.producers.map((p) => [p.id, p]))
@@ -147,21 +161,13 @@ export const createRepository = (data: Dataset) => {
     /** 掲載楽曲から集計したボカロPの活動データ */
     getProducerStats: (id: string) => {
       const songs = repo.getSongsByProducer(id)
-      const tally = (values: string[]) => {
-        const counts = new Map<string, number>()
-        values.forEach((v) => counts.set(v, (counts.get(v) ?? 0) + 1))
-        return [...counts]
-          .map(([name, count]) => ({ name, count }))
-          .sort((a, b) => b.count - a.count)
-      }
       const years = uniqueYears(songs.map((s) => yearOf(s.date)))
       return {
         songCount: songs.length,
         years,
         firstSong: songs[0],
         latestSong: songs[songs.length - 1],
-        voicebanks: tally(songs.flatMap((s) => s.voicebanks)),
-        genres: tally(songs.flatMap((s) => s.genres)),
+        ...songStats(songs),
       }
     },
     /** 楽曲で共作（連名）したボカロPと共作曲数 */
@@ -327,6 +333,16 @@ export const validateDataset = (data: Dataset): string[] => {
         errors.push(`song ${s.id}: 引用元の動画 "${src.id}" は別の楽曲の動画`)
       if (!s.quote.text.trim()) errors.push(`song ${s.id}: 引用文が空`)
     }
+  })
+
+  const eraOf = (year: number) => data.eras.find((e) => e.year === year)
+  uniqueYears(data.songs.map((s) => yearOf(s.date))).forEach((year) => {
+    if (!eraOf(year)?.songTrend?.trim())
+      errors.push(`era ${year}: songTrend（楽曲の傾向）がありません`)
+  })
+  uniqueYears(data.producers.map((p) => p.activeFrom)).forEach((year) => {
+    if (!eraOf(year)?.producerTrend?.trim())
+      errors.push(`era ${year}: producerTrend（ボカロPの傾向）がありません`)
   })
 
   const videoIds = new Set<string>()

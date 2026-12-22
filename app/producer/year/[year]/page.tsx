@@ -6,8 +6,10 @@ import {
   ProducerGrid,
   producerPath,
   producerYearPath,
+  Section,
   YearNav,
   YearPager,
+  YearTrend,
 } from "@/components/archive"
 import { repo } from "@/lib/data"
 
@@ -42,6 +44,10 @@ const Page = async ({ params }: Props) => {
   const year = Number((await params).year)
   const years = repo.getProducerYears()
   const producers = repo.getProducersByActiveFrom(year)
+  const ids = new Set(producers.map((p) => p.id))
+  const songs = repo
+    .getSongs()
+    .filter((s) => s.producerIds.some((id) => ids.has(id)))
   return (
     <>
       <JsonLd
@@ -76,7 +82,14 @@ const Page = async ({ params }: Props) => {
           {year}年に活動を始めた {producers.length} 名を紹介しています。
         </p>
       </header>
-      <ProducerGrid producers={producers} />
+      <YearTrend
+        text={repo.getEra(year)?.producerTrend}
+        songs={songs}
+        note={`この${producers.length}名の掲載楽曲${songs.length}曲（${year}年以降の全期間）の集計（多い順）。`}
+      />
+      <Section en="PRODUCERS" title="ボカロP一覧" id="producers">
+        <ProducerGrid producers={producers} />
+      </Section>
       <YearPager years={years} path={producerYearPath} current={year} />
     </>
   )

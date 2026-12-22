@@ -1,9 +1,9 @@
 import Link from "next/link"
-import { Children, FC, ReactNode } from "react"
+import { Children, FC, Fragment, ReactNode } from "react"
 import { JsonLd } from "@/components/json-ld"
 import { PipVideoFrame } from "@/components/pip-video-frame"
 import { ThumbnailImage } from "@/components/thumbnail-image"
-import { repo } from "@/lib/data"
+import { repo, songStats } from "@/lib/data"
 import { breadcrumbJsonLd } from "@/lib/seo"
 import { jacketBackground } from "@/lib/colors"
 import {
@@ -347,6 +347,48 @@ export const YearNav: FC<{
     </ul>
   </nav>
 )
+
+const TREND_ITEMS_LIMIT = 6
+
+/** 年ごとのページに載せる傾向・特徴の解説と、掲載曲の集計 */
+export const YearTrend: FC<{
+  text?: string
+  /** 集計の対象になる楽曲 */
+  songs: Song[]
+  /** 集計の対象の説明 */
+  note: string
+  /** 流行・ジャンルのタグ */
+  tags?: string[]
+}> = ({ text, songs, note, tags }) => {
+  const stats = songStats(songs)
+  return (
+    <Section en="TREND" title="傾向と特徴" id="trend">
+      {text && <p className="year-trend__text">{text}</p>}
+      {tags && <Tags items={tags} label="この年の流行・ジャンル" />}
+      <dl className="info year-trend__info">
+        {[
+          { label: "ジャンル", items: stats.genres },
+          { label: "音声ライブラリ", items: stats.voicebanks },
+        ].map(({ label, items }) => (
+          <Fragment key={label}>
+            <dt>{label}</dt>
+            <dd>
+              <ul className="producer-counts">
+                {items.slice(0, TREND_ITEMS_LIMIT).map((item) => (
+                  <li key={item.name}>
+                    {item.name}
+                    <small>{item.count}曲</small>
+                  </li>
+                ))}
+              </ul>
+            </dd>
+          </Fragment>
+        ))}
+      </dl>
+      <p className="muted year-trend__note">{note}</p>
+    </Section>
+  )
+}
 
 /** 前後の年のページへのリンク */
 export const YearPager: FC<{

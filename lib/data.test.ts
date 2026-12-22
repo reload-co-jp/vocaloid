@@ -151,6 +151,23 @@ describe("year pages", () => {
   })
 })
 
+describe("year trends", () => {
+  it("requires a trend text for every year page", () => {
+    const [era, ...rest] = dataset.eras
+    const errors = validateDataset({
+      ...dataset,
+      eras: [
+        { ...era, songTrend: undefined, producerTrend: undefined },
+        ...rest,
+      ],
+    })
+    expect(errors).toEqual([
+      `era ${era.year}: songTrend（楽曲の傾向）がありません`,
+      `era ${era.year}: producerTrend（ボカロPの傾向）がありません`,
+    ])
+  })
+})
+
 describe("formatDate", () => {
   it("formats partial dates", () => {
     expect(formatDate("2007-08-31")).toBe("2007年8月31日")

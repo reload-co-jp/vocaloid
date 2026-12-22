@@ -139,6 +139,8 @@ node scripts/fetch-derivatives.mjs --resume # 中断後、未集計の楽曲だ�
 
 出来事は `songIds` / `producerIds` で楽曲・ボカロPと紐付けます。新しい年代を追加する場合は `eras.json` に年を追加すると、ERA ページ・年表・一覧に反映されます（その年の楽曲・出来事も追加してください）。
 
+`eras.json` の `songTrend` は `/song/year/[year]/` に、`producerTrend` は `/producer/year/[year]/` に「傾向と特徴」として表示されます。その年に楽曲・活動を始めたボカロPがいる場合は必須です（テストで検出）。ジャンルと音声ライブラリの曲数は掲載データから自動で集計されるため、文章には具体的な曲数を書かないでください。
+
 ### 特集記事（`content/specials/*.mdx`）
 
 ファイル名がそのまま URL（`/special/[ファイル名]/`）になります。メタデータは `export const metadata` で記述します。
