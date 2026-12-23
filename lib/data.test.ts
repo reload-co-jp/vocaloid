@@ -331,6 +331,54 @@ describe("games", () => {
   })
 })
 
+describe("concerts", () => {
+  it("finds the concerts a song was performed at in date order", () => {
+    const ids = repo.getConcertsBySong("hand-in-hand").map((c) => c.id)
+    expect(ids[0]).toBe("magical-mirai-2015")
+    expect(ids).toEqual([...ids].sort())
+    expect(new Set(ids).size).toBe(ids.length)
+    expect(repo.getConcertsBySong("unknown")).toEqual([])
+  })
+
+  it("counts a song once per concert even if setlists are split", () => {
+    const top = repo.getMostPerformedSongs(1)
+    top.forEach(({ song, count }) =>
+      expect(count).toBe(repo.getConcertsBySong(song.id).length)
+    )
+    expect(top[0].song.id).toBe("hand-in-hand")
+  })
+
+  it("links to an existing special article that lists the setlists", () => {
+    dataset.concerts.forEach((c) => {
+      const source = readFileSync(
+        `content/specials/${c.specialSlug}.mdx`,
+        "utf8"
+      )
+      expect(source).toContain("<ConcertSetlists />")
+    })
+  })
+
+  it("rejects unknown songs, a non-https source and unlabeled splits", () => {
+    const c = {
+      ...dataset.concerts[0],
+      source: "http://example.com",
+      setlists: [
+        { songs: [{ title: "a", songId: "unknown" }] },
+        { label: "b", songs: [] },
+      ],
+    }
+    const errors = validateDataset({ ...dataset, concerts: [c] })
+    expect(errors).toEqual(
+      expect.arrayContaining([
+        `concert ${c.id}: 出典が https:// で始まらない "http://example.com"`,
+        `concert ${c.id}: 未知の song "unknown"`,
+        `concert ${c.id}: 分割したセットリストに label がない`,
+        `concert ${c.id}: セットリストに曲がありません`,
+      ])
+    )
+  })
+})
+
 describe("song description", () => {
   it("rejects a non-https description source and duplicate genres", () => {
     const s = {

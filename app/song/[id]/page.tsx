@@ -64,6 +64,7 @@ const Page = async ({ params }: Props) => {
     : undefined
   const events = repo.getEventsBySong(song.id)
   const games = repo.getGamesBySong(song.id)
+  const concerts = repo.getConcertsBySong(song.id)
   const covers = getCovers(song.id)
   const track = repo.getPlaylistTrack(song)
 
@@ -180,6 +181,22 @@ const Page = async ({ params }: Props) => {
                       <li key={g.id}>
                         <Link href={specialPath(g.specialSlug)}>
                           {g.shortName}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </dd>
+              </>
+            )}
+            {concerts.length > 0 && (
+              <>
+                <dt>マジカルミライ</dt>
+                <dd>
+                  <ul className="info__games">
+                    {concerts.map((c) => (
+                      <li key={c.id}>
+                        <Link href={`${specialPath(c.specialSlug)}#${c.id}`}>
+                          {c.shortName}
                         </Link>
                       </li>
                     ))}

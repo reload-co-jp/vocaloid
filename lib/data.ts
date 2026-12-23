@@ -1,3 +1,4 @@
+import concertsJson from "@/data/concerts.json"
 import erasJson from "@/data/eras.json"
 import eventsJson from "@/data/events.json"
 import gamesJson from "@/data/games.json"
@@ -7,6 +8,7 @@ import songsJson from "@/data/songs.json"
 import videosJson from "@/data/videos.json"
 import type { PlaylistTrack } from "./playlist"
 import type {
+  Concert,
   Era,
   Game,
   Genre,
@@ -24,6 +26,7 @@ export type Dataset = {
   eras: Era[]
   genres: Genre[]
   games: Game[]
+  concerts: Concert[]
 }
 
 export const dataset: Dataset = {
@@ -34,6 +37,7 @@ export const dataset: Dataset = {
   eras: erasJson as Era[],
   genres: genresJson as Genre[],
   games: gamesJson as Game[],
+  concerts: concertsJson as Concert[],
 }
 
 export const yearOf = (date: string): number => Number(date.slice(0, 4))
@@ -66,6 +70,15 @@ export const songStats = (songs: Song[]) => ({
   voicebanks: tally(songs.flatMap((s) => s.voicebanks)),
   genres: tally(songs.flatMap((s) => s.genres)),
 })
+
+/** そのライブで披露された楽曲の ID（日替わり曲を含む・重複なし） */
+const concertSongIds = (concert: Concert): Set<string> =>
+  new Set(concert.setlists.flatMap((l) => l.songs.map((t) => t.songId)))
+
+const sortConcerts = (concerts: Concert[]): Concert[] =>
+  [...concerts].sort((a, b) =>
+    compareDate(a.venues[0].startAt, b.venues[0].startAt)
+  )
 
 export const createRepository = (data: Dataset) => {
   const songMap = new Map(data.songs.map((s) => [s.id, s]))
@@ -313,6 +326,28 @@ export const createRepository = (data: Dataset) => {
         )
         .sort((a, b) => compareDate(a.releasedAt, b.releasedAt)),
 
+    /** ライブの一覧（開催日順） */
+    getConcerts: () => sortConcerts(data.concerts),
+    getConcert: (id: string) => data.concerts.find((c) => c.id === id),
+    /** その楽曲が披露されたライブ（開催日順） */
+    getConcertsBySong: (songId: string) =>
+      sortConcerts(data.concerts.filter((c) => concertSongIds(c).has(songId))),
+    /** 披露された開催回の多い順に、minCount 回以上の楽曲を返す */
+    getMostPerformedSongs: (minCount: number) => {
+      const counts = new Map<string, number>()
+      data.concerts.forEach((c) =>
+        concertSongIds(c).forEach((id) =>
+          counts.set(id, (counts.get(id) ?? 0) + 1)
+        )
+      )
+      return data.songs
+        .map((song) => ({ song, count: counts.get(song.id) ?? 0 }))
+        .filter((x) => x.count >= minCount)
+        .sort(
+          (a, b) => b.count - a.count || compareDate(a.song.date, b.song.date)
+        )
+    },
+
     getEras: () => [...data.eras].sort((a, b) => a.year - b.year),
     getEra: (year: number) => data.eras.find((e) => e.year === year),
   }
@@ -362,6 +397,10 @@ export const validateDataset = (data: Dataset): string[] => {
   unique(
     "game",
     data.games.map((g) => g.id)
+  )
+  unique(
+    "concert",
+    data.concerts.map((c) => c.id)
   )
   data.songs.forEach((s) => songIds.add(s.id))
 
@@ -511,6 +550,33 @@ export const validateDataset = (data: Dataset): string[] => {
         if (t.songId !== undefined && !songIds.has(t.songId))
           errors.push(`game ${g.id}: 未知の song "${t.songId}"`)
       })
+    })
+  })
+
+  data.concerts.forEach((c) => {
+    if (c.venues.length === 0) errors.push(`concert ${c.id}: 会場がありません`)
+    c.venues
+      .flatMap((v) => [v.startAt, ...(v.endAt ? [v.endAt] : [])])
+      .forEach((d) => {
+        if (!dateRe.test(d))
+          errors.push(`concert ${c.id}: 日付形式が不正 "${d}"`)
+      })
+    ;[c.source, ...(c.officialUrl ? [c.officialUrl] : [])].forEach((url) => {
+      if (!url.startsWith("https://"))
+        errors.push(`concert ${c.id}: 出典が https:// で始まらない "${url}"`)
+    })
+    if (c.setlists.length > 1 && c.setlists.some((l) => !l.label))
+      errors.push(`concert ${c.id}: 分割したセットリストに label がない`)
+    c.setlists.forEach((l) => {
+      if (l.songs.length === 0)
+        errors.push(`concert ${c.id}: セットリストに曲がありません`)
+    })
+    ;[
+      ...concertSongIds(c),
+      ...(c.themeSongId ? [c.themeSongId] : []),
+      ...(c.contestSongId ? [c.contestSongId] : []),
+    ].forEach((s) => {
+      if (!songIds.has(s)) errors.push(`concert ${c.id}: 未知の song "${s}"`)
     })
   })
 

@@ -3253,5 +3253,152 @@
     "profile": "ずんだもんの「おどロボ」の作者。",
     "activeFrom": 2023,
     "relatedProducerIds": []
+  },
+  {
+    "id": "bump-of-chicken",
+    "name": "BUMP OF CHICKEN",
+    "profile": "4人組のロックバンド。初音ミクと共演した「ray」を2014年に発表した。",
+    "activeFrom": 2014,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "keisei",
+    "name": "keisei",
+    "profile": "「Singularity」で「マジカルミライ 2017」楽曲コンテストのグランプリを受賞。「ステートマシン」「Hifumi」なども手がける。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ryuryu",
+    "name": "ryuryu",
+    "profile": "「Birthday」「Light A Candle」「Aurora」などの作者。りゅーりゅー名義でも知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "shinra",
+    "name": "森羅",
+    "profile": "「ある計画は今も密かに」で「マジカルミライ 2019」楽曲コンテストのグランプリを受賞。「洋燈」「ペンギンポップパラダイス」なども手がける。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "aotokei",
+    "name": "アオトケイ",
+    "profile": "「ラムネイドブルーの憧憬」「夏崩レ片想ヒ」「ジャノメエリカの鼓独」などの作者。",
+    "activeFrom": 2013,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "gobs",
+    "name": "ごーぶす",
+    "profile": "「まるいうなばら」で「マジカルミライ 2020」楽曲コンテストのグランプリを受賞。「Life Is」なども手がける。",
+    "activeFrom": 2016,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yamikuro",
+    "name": "やみくろ",
+    "profile": "「完全性コンプレックス」「エバーフローライト」「トロイ」など、巡音ルカの楽曲を多く手がける。",
+    "activeFrom": 2011,
+    "relatedProducerIds": ["yuugou-p"]
+  },
+  {
+    "id": "yuugou-p",
+    "name": "融合P",
+    "profile": "「クラブナイトメア」「電波CANDY」などの作者。「完全性コンプレックス」では編曲とピアノを担当した。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "whoo",
+    "name": "whoo",
+    "profile": "「Parades」「ice」「虹」などの作者。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "mino-u",
+    "name": "MINO-U",
+    "profile": "「星空クロノグラフ」「Falling...」など、MEIKOの楽曲を多く手がける。",
+    "activeFrom": 2015,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "blues",
+    "name": "blues",
+    "profile": "「First Note」で「マジカルミライ 2021」楽曲コンテストのグランプリを受賞。「思考アンロック」「メラブシ」なども手がける。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "shoten-taro",
+    "name": "書店太郎",
+    "profile": "「Someday'z Coming」「唱慟イグジスタンス」など、巡音ルカが歌う激しいロックを多く手がける。",
+    "activeFrom": 2016,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "daraku",
+    "name": "daraku",
+    "profile": "「GEDO」「tougenkyo」「多情イノセンス」などの作者。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "minus-p",
+    "name": "マイナスP",
+    "profile": "じーざすPとのユニット「ワンダフル☆オポチュニティ！」のメンバー。「インフルエンサー・イズ・デッド」「性悪オンナ・オンライン」「REALITY」などの作者。",
+    "activeFrom": 2010,
+    "relatedProducerIds": ["jesus-p"]
+  },
+  {
+    "id": "ashcolor",
+    "name": "ashcolor",
+    "profile": "「lost and found」「live on」「Re:Re:」などの作者。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yuurei-ichimonji",
+    "name": "幽霊一文字",
+    "profile": "「MAGA MAGA」「デッドボールロマンス」「奈落ニ指向性」など、巡音ルカの楽曲を多く手がける。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "nekotachi-kotatsu",
+    "name": "猫舘こたつ",
+    "profile": "「黙ってロックをやれって言ってんの！」「夢を見ている。」「ユウレイセン」などの作者。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "hynome",
+    "name": "⌘ハイノミ",
+    "profile": "「サロメ」「アンダーマーチ」「リア」などの作者。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "teary-planet",
+    "name": "Teary Planet",
+    "profile": "作詞・作曲・ギターのNanao、ドラムのYouli、ピアノのChioによるバンド。「HELLO, NEW WORLD!」「コペルニクス的転回」などの作者。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "usagi3",
+    "name": "Usagi3",
+    "profile": "「死にたくない。」「素敵な世界」「冬華」など、鏡音レンの楽曲を多く手がける。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "hirasawa-eiji",
+    "name": "平沢栄司",
+    "profile": "ゲーム音楽などを手がける作曲家。初音ミクの発売に先立って公開された製品デモソング「星のカケラ」の作者。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
   }
 ]

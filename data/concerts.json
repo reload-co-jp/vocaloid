@@ -1,0 +1,2691 @@
+[
+  {
+    "id": "magical-mirai-2013",
+    "name": "初音ミク「マジカルミライ 2013」",
+    "shortName": "2013",
+    "venues": [
+      {
+        "name": "横浜",
+        "place": "横浜アリーナ",
+        "startAt": "2013-08-30"
+      }
+    ],
+    "source": "https://vocadb.net/L/114",
+    "specialSlug": "magical-mirai-songs",
+    "setlists": [
+      {
+        "songs": [
+          {
+            "title": "Sweet Devil",
+            "songId": "sweet-devil"
+          },
+          {
+            "title": "二次元ドリームフィーバー",
+            "songId": "nijigen-dream-fever"
+          },
+          {
+            "title": "キャットフード",
+            "songId": "cat-food"
+          },
+          {
+            "title": "からくりピエロ",
+            "songId": "karakuri-pierrot"
+          },
+          {
+            "title": "ありふれたせかいせいふく",
+            "songId": "arifureta-sekai-seifuku"
+          },
+          {
+            "title": "どうぶつ占い",
+            "songId": "doubutsu-uranai"
+          },
+          {
+            "title": "深海少女",
+            "songId": "shinkai-shoujo"
+          },
+          {
+            "title": "Hello, Worker",
+            "songId": "hello-worker"
+          },
+          {
+            "title": "erase or zero",
+            "songId": "erase-or-zero"
+          },
+          {
+            "title": "ピアノ×フォルテ×スキャンダル",
+            "songId": "piano-forte-scandal"
+          },
+          {
+            "title": "スキキライ",
+            "songId": "suki-kirai"
+          },
+          {
+            "title": "shake it!",
+            "songId": "shake-it"
+          },
+          {
+            "title": "Weekender Girl",
+            "songId": "weekender-girl"
+          },
+          {
+            "title": "FREELY TOMORROW",
+            "songId": "freely-tomorrow"
+          },
+          {
+            "title": "Last Night, Good Night (Re:Dialed)",
+            "songId": "last-night-good-night"
+          },
+          {
+            "title": "Leia",
+            "songId": "leia"
+          },
+          {
+            "title": "東京テディベア",
+            "songId": "tokyo-teddy-bear"
+          },
+          {
+            "title": "アンハッピーリフレイン",
+            "songId": "unhappy-refrain"
+          },
+          {
+            "title": "glow",
+            "songId": "glow"
+          },
+          {
+            "title": "Tell Your World",
+            "songId": "tell-your-world"
+          },
+          {
+            "title": "39",
+            "songId": "thank-you-39"
+          },
+          {
+            "title": "ODDS&ENDS",
+            "songId": "odds-and-ends"
+          },
+          {
+            "title": "1/6 -out of the gravity-",
+            "songId": "one-sixth",
+            "encore": true
+          },
+          {
+            "title": "ゆめゆめ",
+            "songId": "yumeyume-deco",
+            "encore": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "magical-mirai-2014",
+    "name": "初音ミク「マジカルミライ 2014」",
+    "shortName": "2014",
+    "venues": [
+      {
+        "name": "大阪",
+        "place": "インテックス大阪",
+        "startAt": "2014-08-30"
+      },
+      {
+        "name": "東京",
+        "place": "東京体育館",
+        "startAt": "2014-09-20"
+      }
+    ],
+    "themeSongId": "next-nest",
+    "source": "https://vocadb.net/L/214",
+    "specialSlug": "magical-mirai-songs",
+    "setlists": [
+      {
+        "songs": [
+          {
+            "title": "カゲロウデイズ",
+            "songId": "kagerou-days"
+          },
+          {
+            "title": "二次元ドリームフィーバー",
+            "songId": "nijigen-dream-fever"
+          },
+          {
+            "title": "心臓デモクラシー",
+            "songId": "shinzou-democracy"
+          },
+          {
+            "title": "ありふれたせかいせいふく",
+            "songId": "arifureta-sekai-seifuku"
+          },
+          {
+            "title": "スキキライ",
+            "songId": "suki-kirai"
+          },
+          {
+            "title": "からくりピエロ",
+            "songId": "karakuri-pierrot"
+          },
+          {
+            "title": "Weekender Girl",
+            "songId": "weekender-girl"
+          },
+          {
+            "title": "FREELY TOMORROW",
+            "songId": "freely-tomorrow"
+          },
+          {
+            "title": "深海少女",
+            "songId": "shinkai-shoujo"
+          },
+          {
+            "title": "ピアノ×フォルテ×スキャンダル",
+            "songId": "piano-forte-scandal"
+          },
+          {
+            "title": "erase or zero",
+            "songId": "erase-or-zero"
+          },
+          {
+            "title": "glow",
+            "songId": "glow"
+          },
+          {
+            "title": "Hello, Worker",
+            "songId": "hello-worker"
+          },
+          {
+            "title": "アカツキアライヴァル",
+            "songId": "akatsuki-arrival"
+          },
+          {
+            "title": "ワンダーランドと羊の歌",
+            "songId": "wonderland-to-hitsuji-no-uta"
+          },
+          {
+            "title": "Tell Your World",
+            "songId": "tell-your-world"
+          },
+          {
+            "title": "東京テディベア",
+            "songId": "tokyo-teddy-bear"
+          },
+          {
+            "title": "Last Night, Good Night (Re:Dialed)",
+            "songId": "last-night-good-night"
+          },
+          {
+            "title": "キャットフード",
+            "songId": "cat-food"
+          },
+          {
+            "title": "EARTH DAY",
+            "songId": "earth-day"
+          },
+          {
+            "title": "ゆめゆめ",
+            "songId": "yumeyume-deco"
+          },
+          {
+            "title": "ODDS&ENDS",
+            "songId": "odds-and-ends"
+          },
+          {
+            "title": "Sweet Devil",
+            "songId": "sweet-devil",
+            "encore": true
+          },
+          {
+            "title": "shake it!",
+            "songId": "shake-it",
+            "encore": true
+          },
+          {
+            "title": "39",
+            "songId": "thank-you-39",
+            "encore": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "magical-mirai-2015",
+    "name": "初音ミク「マジカルミライ 2015」",
+    "shortName": "2015",
+    "venues": [
+      {
+        "name": "東京",
+        "place": "日本武道館",
+        "startAt": "2015-09-04",
+        "endAt": "2015-09-05"
+      }
+    ],
+    "themeSongId": "hand-in-hand",
+    "source": "https://vocadb.net/L/3985",
+    "officialUrl": "https://www.jvcmusic.co.jp/magicalmirai2015/",
+    "specialSlug": "magical-mirai-songs",
+    "setlists": [
+      {
+        "songs": [
+          {
+            "title": "Tell Your World",
+            "songId": "tell-your-world"
+          },
+          {
+            "title": "ラズベリー＊モンスター",
+            "songId": "raspberry-monster"
+          },
+          {
+            "title": "はじめまして地球人さん",
+            "songId": "hajimemashite-chikyuujin-san"
+          },
+          {
+            "title": "独りんぼエンヴィー",
+            "songId": "hitorinbo-envy"
+          },
+          {
+            "title": "恋愛裁判",
+            "songId": "renai-saiban"
+          },
+          {
+            "title": "聖槍爆裂ボーイ",
+            "songId": "seisou-bakuretsu-boy"
+          },
+          {
+            "title": "ロストワンの号哭",
+            "songId": "lost-one-no-goukoku"
+          },
+          {
+            "title": "リモコン",
+            "songId": "remocon"
+          },
+          {
+            "title": "Nostalogic",
+            "songId": "nostalogic"
+          },
+          {
+            "title": "スノーマン",
+            "songId": "snowman-halyosy"
+          },
+          {
+            "title": "エンヴィキャットウォーク",
+            "songId": "envy-catwalk"
+          },
+          {
+            "title": "深海少女",
+            "songId": "shinkai-shoujo"
+          },
+          {
+            "title": "Sweet Devil",
+            "songId": "sweet-devil"
+          },
+          {
+            "title": "二次元ドリームフィーバー",
+            "songId": "nijigen-dream-fever"
+          },
+          {
+            "title": "キャットフード",
+            "songId": "cat-food"
+          },
+          {
+            "title": "アンハッピーリフレイン",
+            "songId": "unhappy-refrain"
+          },
+          {
+            "title": "ロミオとシンデレラ",
+            "songId": "romeo-cinderella"
+          },
+          {
+            "title": "glow",
+            "songId": "glow"
+          },
+          {
+            "title": "愛Dee",
+            "songId": "ai-dee"
+          },
+          {
+            "title": "Just Be Friends",
+            "songId": "just-be-friends"
+          },
+          {
+            "title": "shake it!",
+            "songId": "shake-it"
+          },
+          {
+            "title": "Packaged",
+            "songId": "packaged"
+          },
+          {
+            "title": "ワールドイズマイン",
+            "songId": "world-is-mine"
+          },
+          {
+            "title": "ODDS&ENDS",
+            "songId": "odds-and-ends"
+          },
+          {
+            "title": "Hand in Hand",
+            "songId": "hand-in-hand",
+            "encore": true
+          },
+          {
+            "title": "39",
+            "songId": "thank-you-39",
+            "encore": true
+          },
+          {
+            "title": "ハジメテノオト",
+            "songId": "hajimete-no-oto",
+            "encore": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "magical-mirai-2016",
+    "name": "初音ミク「マジカルミライ 2016」",
+    "shortName": "2016",
+    "venues": [
+      {
+        "name": "東京",
+        "place": "幕張メッセ",
+        "startAt": "2016-09-10",
+        "endAt": "2016-09-11"
+      }
+    ],
+    "themeSongId": "39-music",
+    "source": "https://vocadb.net/L/6652",
+    "officialUrl": "https://www.jvcmusic.co.jp/magicalmirai2016/",
+    "specialSlug": "magical-mirai-songs",
+    "setlists": [
+      {
+        "songs": [
+          {
+            "title": "39みゅーじっく！",
+            "songId": "39-music"
+          },
+          {
+            "title": "ゴーストルール",
+            "songId": "ghost-rule"
+          },
+          {
+            "title": "ヒビカセ",
+            "songId": "hibikase"
+          },
+          {
+            "title": "Strangers",
+            "songId": "strangers-heavenz"
+          },
+          {
+            "title": "すろぉもぉしょん",
+            "songId": "slow-motion"
+          },
+          {
+            "title": "独りんぼエンヴィー",
+            "songId": "hitorinbo-envy"
+          },
+          {
+            "title": "タイムマシン",
+            "songId": "time-machine"
+          },
+          {
+            "title": "Hello, Worker",
+            "songId": "hello-worker"
+          },
+          {
+            "title": "どりーみんチュチュ",
+            "songId": "dreamin-chuchu"
+          },
+          {
+            "title": "愛Dee",
+            "songId": "ai-dee"
+          },
+          {
+            "title": "ドクター＝ファンクビート",
+            "songId": "doctor-funk-beat"
+          },
+          {
+            "title": "Nostalogic",
+            "songId": "nostalogic"
+          },
+          {
+            "title": "どうぶつ占い",
+            "songId": "doubutsu-uranai"
+          },
+          {
+            "title": "Calc.",
+            "songId": "calc"
+          },
+          {
+            "title": "ウミユリ海底譚",
+            "songId": "umiyuri-kaiteitan"
+          },
+          {
+            "title": "テレカクシ思春期",
+            "songId": "terekakushi-shishunki"
+          },
+          {
+            "title": "スイートマジック",
+            "songId": "sweet-magic"
+          },
+          {
+            "title": "リモコン",
+            "songId": "remocon"
+          },
+          {
+            "title": "Baby Maniacs -Eight Mix-",
+            "songId": "baby-maniacs"
+          },
+          {
+            "title": "ラズベリー＊モンスター",
+            "songId": "raspberry-monster"
+          },
+          {
+            "title": "39",
+            "songId": "thank-you-39"
+          },
+          {
+            "title": "shake it!",
+            "songId": "shake-it"
+          },
+          {
+            "title": "ray",
+            "songId": "ray-bump"
+          },
+          {
+            "title": "Satisfaction",
+            "songId": "satisfaction-livetune",
+            "encore": true
+          },
+          {
+            "title": "なりすましゲンガー",
+            "songId": "narisumashi-genger",
+            "encore": true
+          },
+          {
+            "title": "Hand in Hand",
+            "songId": "hand-in-hand",
+            "encore": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "magical-mirai-2017",
+    "name": "初音ミク「マジカルミライ 2017」",
+    "shortName": "2017",
+    "venues": [
+      {
+        "name": "東京",
+        "place": "幕張メッセ",
+        "startAt": "2017-09-01",
+        "endAt": "2017-09-03"
+      }
+    ],
+    "themeSongId": "suna-no-wakusei",
+    "contestSongId": "singularity-keisei",
+    "source": "https://vocadb.net/L/6915",
+    "officialUrl": "https://www.jvcmusic.co.jp/magicalmirai2017/",
+    "specialSlug": "magical-mirai-songs",
+    "setlists": [
+      {
+        "songs": [
+          {
+            "title": "みんなみくみくにしてあげる♪",
+            "songId": "miku-miku"
+          },
+          {
+            "title": "ストリーミングハート",
+            "songId": "streaming-heart"
+          },
+          {
+            "title": "エイリアンエイリアン",
+            "songId": "alien-alien"
+          },
+          {
+            "title": "Singularity",
+            "songId": "singularity-keisei"
+          },
+          {
+            "title": "ヒビカセ",
+            "songId": "hibikase"
+          },
+          {
+            "title": "ツギハギスタッカート",
+            "songId": "tsugihagi-staccato"
+          },
+          {
+            "title": "スイートマジック",
+            "songId": "sweet-magic"
+          },
+          {
+            "title": "脱法ロック",
+            "songId": "dappou-rock"
+          },
+          {
+            "title": "ドクター＝ファンクビート",
+            "songId": "doctor-funk-beat"
+          },
+          {
+            "title": "忘却心中",
+            "songId": "boukyaku-shinjuu"
+          },
+          {
+            "title": "どりーみんチュチュ",
+            "songId": "dreamin-chuchu"
+          },
+          {
+            "title": "Birthday",
+            "songId": "birthday-ryuryu"
+          },
+          {
+            "title": "サイハテ",
+            "songId": "saihate",
+            "note": "1日目"
+          },
+          {
+            "title": "えれくとりっく・えんじぇぅ",
+            "songId": "electric-angel",
+            "note": "2日目"
+          },
+          {
+            "title": "千本桜",
+            "songId": "senbonzakura",
+            "note": "3日目"
+          },
+          {
+            "title": "メランコリック",
+            "songId": "melancholic",
+            "note": "1日目"
+          },
+          {
+            "title": "Fire◎Flower",
+            "songId": "fire-flower",
+            "note": "2日目"
+          },
+          {
+            "title": "右肩の蝶",
+            "songId": "migikata-no-chou",
+            "note": "1日目・3日目"
+          },
+          {
+            "title": "ココロ",
+            "songId": "kokoro",
+            "note": "2日目"
+          },
+          {
+            "title": "孤独の果て",
+            "songId": "kodoku-no-hate",
+            "note": "3日目"
+          },
+          {
+            "title": "リモコン",
+            "songId": "remocon",
+            "note": "1日目"
+          },
+          {
+            "title": "いーあるふぁんくらぶ",
+            "songId": "ii-aru-fanclub",
+            "note": "2日目・3日目"
+          },
+          {
+            "title": "ダブルラリアット",
+            "songId": "double-lariat",
+            "note": "1日目・3日目"
+          },
+          {
+            "title": "ルカルカ★ナイトフィーバー",
+            "songId": "luka-luka",
+            "note": "2日目"
+          },
+          {
+            "title": "Nyanyanyanyanyanyanya!",
+            "songId": "nyanyanya",
+            "note": "バンドメンバー紹介"
+          },
+          {
+            "title": "気まぐれメルシィ",
+            "songId": "kimagure-mercy"
+          },
+          {
+            "title": "TODAY THE FUTURE",
+            "songId": "today-the-future"
+          },
+          {
+            "title": "なりすましゲンガー",
+            "songId": "narisumashi-genger"
+          },
+          {
+            "title": "shake it!",
+            "songId": "shake-it"
+          },
+          {
+            "title": "メルト",
+            "songId": "melt"
+          },
+          {
+            "title": "砂の惑星",
+            "songId": "suna-no-wakusei",
+            "encore": true
+          },
+          {
+            "title": "39みゅーじっく！",
+            "songId": "39-music",
+            "encore": true
+          },
+          {
+            "title": "Hand in Hand",
+            "songId": "hand-in-hand",
+            "encore": true
+          },
+          {
+            "title": "DECORATOR",
+            "songId": "decorator-livetune",
+            "encore": true
+          },
+          {
+            "title": "ハジメテノオト",
+            "songId": "hajimete-no-oto",
+            "encore": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "magical-mirai-2018",
+    "name": "初音ミク「マジカルミライ 2018」",
+    "shortName": "2018",
+    "venues": [
+      {
+        "name": "大阪",
+        "place": "インテックス大阪",
+        "startAt": "2018-08-25",
+        "endAt": "2018-08-26"
+      },
+      {
+        "name": "東京",
+        "place": "幕張メッセ",
+        "startAt": "2018-08-31",
+        "endAt": "2018-09-02"
+      }
+    ],
+    "themeSongId": "green-lights-serenade",
+    "contestSongId": "meteor-divela",
+    "source": "https://vocadb.net/L/7852",
+    "officialUrl": "https://www.jvcmusic.co.jp/magicalmirai2018/",
+    "specialSlug": "magical-mirai-songs",
+    "setlists": [
+      {
+        "songs": [
+          {
+            "title": "Hand in Hand",
+            "songId": "hand-in-hand"
+          },
+          {
+            "title": "ビバハピ",
+            "songId": "viva-happy"
+          },
+          {
+            "title": "METEOR",
+            "songId": "meteor-divela"
+          },
+          {
+            "title": "アンノウン・マザーグース",
+            "songId": "unknown-mother-goose"
+          },
+          {
+            "title": "ワールドイズマイン",
+            "songId": "world-is-mine"
+          },
+          {
+            "title": "Sweet Devil",
+            "songId": "sweet-devil",
+            "note": "大阪公演"
+          },
+          {
+            "title": "キャットフード",
+            "songId": "cat-food",
+            "note": "東京公演"
+          },
+          {
+            "title": "magnet",
+            "songId": "magnet",
+            "note": "大阪公演"
+          },
+          {
+            "title": "アカツキアライヴァル",
+            "songId": "akatsuki-arrival",
+            "note": "東京公演"
+          },
+          {
+            "title": "1/6 -out of the gravity-",
+            "songId": "one-sixth",
+            "note": "大阪公演"
+          },
+          {
+            "title": "愛言葉",
+            "songId": "aikotoba",
+            "note": "東京公演"
+          },
+          {
+            "title": "あったかいと",
+            "songId": "attakaito"
+          },
+          {
+            "title": "Nostalogic",
+            "songId": "nostalogic"
+          },
+          {
+            "title": "on the rocks",
+            "songId": "on-the-rocks"
+          },
+          {
+            "title": "No Logic",
+            "songId": "no-logic"
+          },
+          {
+            "title": "ドリームレス・ドリームス",
+            "songId": "dreamless-dreams"
+          },
+          {
+            "title": "劣等上等",
+            "songId": "rettou-joutou"
+          },
+          {
+            "title": "ロキ",
+            "songId": "roki"
+          },
+          {
+            "title": "ジェミニ",
+            "songId": "gemini-dixie"
+          },
+          {
+            "title": "8HIT",
+            "songId": "8hit"
+          },
+          {
+            "title": "リモコン",
+            "songId": "remocon",
+            "note": "大阪公演"
+          },
+          {
+            "title": "いーあるふぁんくらぶ",
+            "songId": "ii-aru-fanclub",
+            "note": "東京公演"
+          },
+          {
+            "title": "ボーカロイドたちがただ叫ぶだけ",
+            "songId": "tada-sakebu",
+            "note": "バンドメンバー紹介"
+          },
+          {
+            "title": "リバースユニバース",
+            "songId": "reverse-universe"
+          },
+          {
+            "title": "TODAY THE FUTURE",
+            "songId": "today-the-future"
+          },
+          {
+            "title": "shake it!",
+            "songId": "shake-it"
+          },
+          {
+            "title": "メルト",
+            "songId": "melt",
+            "note": "大阪公演"
+          },
+          {
+            "title": "ODDS&ENDS",
+            "songId": "odds-and-ends",
+            "note": "東京公演"
+          },
+          {
+            "title": "39",
+            "songId": "thank-you-39"
+          },
+          {
+            "title": "39みゅーじっく！",
+            "songId": "39-music",
+            "note": "大阪公演",
+            "encore": true
+          },
+          {
+            "title": "砂の惑星",
+            "songId": "suna-no-wakusei",
+            "note": "東京公演",
+            "encore": true
+          },
+          {
+            "title": "Tell Your World",
+            "songId": "tell-your-world",
+            "encore": true
+          },
+          {
+            "title": "グリーンライツ・セレナーデ",
+            "songId": "green-lights-serenade",
+            "encore": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "magical-mirai-2019",
+    "name": "初音ミク「マジカルミライ 2019」",
+    "shortName": "2019",
+    "venues": [
+      {
+        "name": "大阪",
+        "place": "インテックス大阪",
+        "startAt": "2019-08-10",
+        "endAt": "2019-08-11"
+      },
+      {
+        "name": "東京",
+        "place": "幕張メッセ",
+        "startAt": "2019-08-30",
+        "endAt": "2019-09-01"
+      }
+    ],
+    "themeSongId": "breath-your-breath",
+    "contestSongId": "aru-keikaku-wa-ima-mo-hisoka-ni",
+    "source": "https://vocadb.net/L/8102",
+    "officialUrl": "https://www.jvcmusic.co.jp/magicalmirai2019/",
+    "specialSlug": "magical-mirai-songs",
+    "setlists": [
+      {
+        "label": "大阪公演",
+        "songs": [
+          {
+            "title": "テオ",
+            "songId": "teo"
+          },
+          {
+            "title": "すきなことだけでいいです",
+            "songId": "sukina-koto-dake-de-iidesu"
+          },
+          {
+            "title": "愛の詩",
+            "songId": "ai-no-uta-lamaze"
+          },
+          {
+            "title": "快晴",
+            "songId": "kaisei-orangestar"
+          },
+          {
+            "title": "深海シティアンダーグラウンド",
+            "songId": "shinkai-city-underground"
+          },
+          {
+            "title": "メインキャラクター",
+            "songId": "main-character-luna"
+          },
+          {
+            "title": "劣等上等",
+            "songId": "rettou-joutou",
+            "note": "1日目"
+          },
+          {
+            "title": "ロキ",
+            "songId": "roki",
+            "note": "2日目"
+          },
+          {
+            "title": "からくりピエロ",
+            "songId": "karakuri-pierrot",
+            "note": "1日目"
+          },
+          {
+            "title": "砂の惑星",
+            "songId": "suna-no-wakusei",
+            "note": "2日目"
+          },
+          {
+            "title": "Satisfaction",
+            "songId": "satisfaction-livetune",
+            "note": "1日目"
+          },
+          {
+            "title": "どうぶつ占い",
+            "songId": "doubutsu-uranai",
+            "note": "2日目"
+          },
+          {
+            "title": "Baby Maniacs -Eight Mix-",
+            "songId": "baby-maniacs",
+            "note": "1日目"
+          },
+          {
+            "title": "ロミオとシンデレラ",
+            "songId": "romeo-cinderella",
+            "note": "2日目"
+          },
+          {
+            "title": "キレキャリオン",
+            "songId": "kire-carion"
+          },
+          {
+            "title": "ある計画は今も密かに",
+            "songId": "aru-keikaku-wa-ima-mo-hisoka-ni"
+          },
+          {
+            "title": "ラムネイドブルーの憧憬",
+            "songId": "lemonade-blue-no-doukei"
+          },
+          {
+            "title": "Never Die",
+            "songId": "never-die-yuyoyuppe"
+          },
+          {
+            "title": "星屑ユートピア",
+            "songId": "hoshikuzu-utopia",
+            "note": "1日目"
+          },
+          {
+            "title": "Just Be Friends",
+            "songId": "just-be-friends",
+            "note": "2日目"
+          },
+          {
+            "title": "ルカルカ★ナイトフィーバー",
+            "songId": "luka-luka",
+            "note": "1日目"
+          },
+          {
+            "title": "どりーみんチュチュ",
+            "songId": "dreamin-chuchu",
+            "note": "2日目"
+          },
+          {
+            "title": "それがあなたの幸せとしても",
+            "songId": "sore-ga-anata-no-shiawase-toshitemo"
+          },
+          {
+            "title": "Jump for Joy",
+            "songId": "jump-for-joy"
+          },
+          {
+            "title": "大江戸ジュリアナイト",
+            "songId": "ooedo-julia-night"
+          },
+          {
+            "title": "ぶれないアイで",
+            "songId": "burenai-ai-de"
+          },
+          {
+            "title": "ヒバナ",
+            "songId": "hibana"
+          },
+          {
+            "title": "グリーンライツ・セレナーデ",
+            "songId": "green-lights-serenade"
+          },
+          {
+            "title": "僕が夢を捨てて大人になるまで",
+            "songId": "boku-ga-yume-wo-sutete-otona-ni-naru-made"
+          },
+          {
+            "title": "アンハッピーリフレイン",
+            "songId": "unhappy-refrain",
+            "note": "1日目",
+            "encore": true
+          },
+          {
+            "title": "裏表ラバーズ",
+            "songId": "ura-omote-lovers",
+            "note": "2日目",
+            "encore": true
+          },
+          {
+            "title": "Hand in Hand",
+            "songId": "hand-in-hand",
+            "encore": true
+          },
+          {
+            "title": "ブレス・ユア・ブレス",
+            "songId": "breath-your-breath",
+            "encore": true
+          }
+        ]
+      },
+      {
+        "label": "東京公演",
+        "songs": [
+          {
+            "title": "テオ",
+            "songId": "teo"
+          },
+          {
+            "title": "すきなことだけでいいです",
+            "songId": "sukina-koto-dake-de-iidesu"
+          },
+          {
+            "title": "愛の詩",
+            "songId": "ai-no-uta-lamaze"
+          },
+          {
+            "title": "快晴",
+            "songId": "kaisei-orangestar"
+          },
+          {
+            "title": "深海シティアンダーグラウンド",
+            "songId": "shinkai-city-underground"
+          },
+          {
+            "title": "メインキャラクター",
+            "songId": "main-character-luna"
+          },
+          {
+            "title": "劣等上等",
+            "songId": "rettou-joutou",
+            "note": "1日目・3日目"
+          },
+          {
+            "title": "ロキ",
+            "songId": "roki",
+            "note": "2日目"
+          },
+          {
+            "title": "ロミオとシンデレラ",
+            "songId": "romeo-cinderella",
+            "note": "3日目"
+          },
+          {
+            "title": "からくりピエロ",
+            "songId": "karakuri-pierrot",
+            "note": "1日目・3日目"
+          },
+          {
+            "title": "砂の惑星",
+            "songId": "suna-no-wakusei",
+            "note": "2日目"
+          },
+          {
+            "title": "Catch the Wave",
+            "songId": "catch-the-wave",
+            "note": "1日目・3日目"
+          },
+          {
+            "title": "どうぶつ占い",
+            "songId": "doubutsu-uranai",
+            "note": "2日目"
+          },
+          {
+            "title": "Baby Maniacs -Eight Mix-",
+            "songId": "baby-maniacs",
+            "note": "1日目・2日目"
+          },
+          {
+            "title": "キレキャリオン",
+            "songId": "kire-carion"
+          },
+          {
+            "title": "ある計画は今も密かに",
+            "songId": "aru-keikaku-wa-ima-mo-hisoka-ni"
+          },
+          {
+            "title": "ラムネイドブルーの憧憬",
+            "songId": "lemonade-blue-no-doukei"
+          },
+          {
+            "title": "Never Die",
+            "songId": "never-die-yuyoyuppe"
+          },
+          {
+            "title": "星屑ユートピア",
+            "songId": "hoshikuzu-utopia",
+            "note": "1日目・2日目"
+          },
+          {
+            "title": "ルカルカ★ナイトフィーバー",
+            "songId": "luka-luka",
+            "note": "1日目・3日目"
+          },
+          {
+            "title": "Just Be Friends",
+            "songId": "just-be-friends",
+            "note": "2日目"
+          },
+          {
+            "title": "どりーみんチュチュ",
+            "songId": "dreamin-chuchu",
+            "note": "3日目"
+          },
+          {
+            "title": "それがあなたの幸せとしても",
+            "songId": "sore-ga-anata-no-shiawase-toshitemo"
+          },
+          {
+            "title": "Jump for Joy",
+            "songId": "jump-for-joy"
+          },
+          {
+            "title": "大江戸ジュリアナイト",
+            "songId": "ooedo-julia-night"
+          },
+          {
+            "title": "ぶれないアイで",
+            "songId": "burenai-ai-de"
+          },
+          {
+            "title": "ヒバナ",
+            "songId": "hibana"
+          },
+          {
+            "title": "グリーンライツ・セレナーデ",
+            "songId": "green-lights-serenade"
+          },
+          {
+            "title": "僕が夢を捨てて大人になるまで",
+            "songId": "boku-ga-yume-wo-sutete-otona-ni-naru-made"
+          },
+          {
+            "title": "アンノウン・マザーグース",
+            "songId": "unknown-mother-goose",
+            "note": "1日目",
+            "encore": true
+          },
+          {
+            "title": "ワールズエンド・ダンスホール",
+            "songId": "worlds-end-dancehall",
+            "note": "2日目",
+            "encore": true
+          },
+          {
+            "title": "ローリンガール",
+            "songId": "rolling-girl",
+            "note": "3日目",
+            "encore": true
+          },
+          {
+            "title": "Hand in Hand",
+            "songId": "hand-in-hand",
+            "encore": true
+          },
+          {
+            "title": "ブレス・ユア・ブレス",
+            "songId": "breath-your-breath",
+            "encore": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "magical-mirai-2020",
+    "name": "初音ミク「マジカルミライ 2020」",
+    "shortName": "2020",
+    "venues": [
+      {
+        "name": "大阪",
+        "place": "インテックス大阪",
+        "startAt": "2020-11-27",
+        "endAt": "2020-11-29"
+      },
+      {
+        "name": "東京",
+        "place": "幕張メッセ",
+        "startAt": "2020-12-18",
+        "endAt": "2020-12-20"
+      }
+    ],
+    "themeSongId": "aisarenakutemo",
+    "contestSongId": "marui-unabara",
+    "source": "https://vocadb.net/L/9131",
+    "officialUrl": "https://www.jvcmusic.co.jp/magicalmirai2020/",
+    "specialSlug": "magical-mirai-songs",
+    "setlists": [
+      {
+        "label": "大阪公演",
+        "songs": [
+          {
+            "title": "太陽系デスコ",
+            "songId": "taiyoukei-desco"
+          },
+          {
+            "title": "ハイパーリアリティショウ",
+            "songId": "hyper-reality-show"
+          },
+          {
+            "title": "YY",
+            "songId": "yy-23exe"
+          },
+          {
+            "title": "シャボン",
+            "songId": "shabon"
+          },
+          {
+            "title": "Gimme×Gimme",
+            "songId": "gimme-gimme"
+          },
+          {
+            "title": "みかぼし",
+            "songId": "mikaboshi"
+          },
+          {
+            "title": "まるいうなばら",
+            "songId": "marui-unabara"
+          },
+          {
+            "title": "Nostalogic",
+            "songId": "nostalogic",
+            "note": "1日目"
+          },
+          {
+            "title": "Change me",
+            "songId": "change-me",
+            "note": "2日目"
+          },
+          {
+            "title": "Amazing Dolce",
+            "songId": "amazing-dolce"
+          },
+          {
+            "title": "きみとぼくのレゾナンス",
+            "songId": "kimi-to-boku-no-resonance"
+          },
+          {
+            "title": "完全性コンプレックス",
+            "songId": "kanzensei-complex"
+          },
+          {
+            "title": "秘密警察",
+            "songId": "himitsu-keisatsu",
+            "note": "1日目"
+          },
+          {
+            "title": "アンノウン・マザーグース",
+            "songId": "unknown-mother-goose",
+            "note": "2日目"
+          },
+          {
+            "title": "初音ミクの激唱",
+            "songId": "hatsune-miku-no-gekishou"
+          },
+          {
+            "title": "キミペディア",
+            "songId": "kimipedia"
+          },
+          {
+            "title": "セカイ",
+            "songId": "sekai-deco"
+          },
+          {
+            "title": "39みゅーじっく！",
+            "songId": "39-music",
+            "note": "1日目"
+          },
+          {
+            "title": "Hand in Hand",
+            "songId": "hand-in-hand",
+            "note": "2日目"
+          },
+          {
+            "title": "命に嫌われている。",
+            "songId": "inochi-ni-kirawarete-iru"
+          },
+          {
+            "title": "愛されなくても君がいる",
+            "songId": "aisarenakutemo"
+          }
+        ]
+      },
+      {
+        "label": "東京公演",
+        "songs": [
+          {
+            "title": "太陽系デスコ",
+            "songId": "taiyoukei-desco"
+          },
+          {
+            "title": "ハイパーリアリティショウ",
+            "songId": "hyper-reality-show"
+          },
+          {
+            "title": "YY",
+            "songId": "yy-23exe"
+          },
+          {
+            "title": "シャボン",
+            "songId": "shabon"
+          },
+          {
+            "title": "Gimme×Gimme",
+            "songId": "gimme-gimme"
+          },
+          {
+            "title": "みかぼし",
+            "songId": "mikaboshi"
+          },
+          {
+            "title": "まるいうなばら",
+            "songId": "marui-unabara"
+          },
+          {
+            "title": "ラムネイドブルーの憧憬",
+            "songId": "lemonade-blue-no-doukei",
+            "note": "1日目"
+          },
+          {
+            "title": "ピアノ×フォルテ×スキャンダル",
+            "songId": "piano-forte-scandal",
+            "note": "2日目"
+          },
+          {
+            "title": "忘却心中",
+            "songId": "boukyaku-shinjuu",
+            "note": "3日目"
+          },
+          {
+            "title": "Amazing Dolce",
+            "songId": "amazing-dolce"
+          },
+          {
+            "title": "きみとぼくのレゾナンス",
+            "songId": "kimi-to-boku-no-resonance"
+          },
+          {
+            "title": "完全性コンプレックス",
+            "songId": "kanzensei-complex"
+          },
+          {
+            "title": "え？あぁ、そう。",
+            "songId": "e-aa-sou",
+            "note": "1日目"
+          },
+          {
+            "title": "アンノウン・マザーグース",
+            "songId": "unknown-mother-goose",
+            "note": "2日目"
+          },
+          {
+            "title": "アルビノ -revive-",
+            "songId": "albino-buzzg",
+            "note": "3日目"
+          },
+          {
+            "title": "初音ミクの激唱",
+            "songId": "hatsune-miku-no-gekishou"
+          },
+          {
+            "title": "キミペディア",
+            "songId": "kimipedia"
+          },
+          {
+            "title": "セカイ",
+            "songId": "sekai-deco"
+          },
+          {
+            "title": "グリーンライツ・セレナーデ",
+            "songId": "green-lights-serenade",
+            "note": "1日目"
+          },
+          {
+            "title": "ブレス・ユア・ブレス",
+            "songId": "breath-your-breath",
+            "note": "2日目"
+          },
+          {
+            "title": "Hand in Hand",
+            "songId": "hand-in-hand",
+            "note": "3日目"
+          },
+          {
+            "title": "ぽかぽかの星",
+            "songId": "pokapoka-no-hoshi"
+          },
+          {
+            "title": "愛されなくても君がいる",
+            "songId": "aisarenakutemo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "magical-mirai-2021",
+    "name": "初音ミク「マジカルミライ 2021」",
+    "shortName": "2021",
+    "venues": [
+      {
+        "name": "大阪",
+        "place": "インテックス大阪",
+        "startAt": "2021-10-22",
+        "endAt": "2021-10-24"
+      },
+      {
+        "name": "東京",
+        "place": "幕張メッセ",
+        "startAt": "2021-11-05",
+        "endAt": "2021-11-07"
+      }
+    ],
+    "themeSongId": "hatsune-tenchi-kaibyaku-shinwa",
+    "contestSongId": "first-note-blues",
+    "source": "https://vocadb.net/L/9909",
+    "officialUrl": "https://www.jvcmusic.co.jp/magicalmirai2021/",
+    "specialSlug": "magical-mirai-songs",
+    "setlists": [
+      {
+        "songs": [
+          {
+            "title": "ダーリンダンス",
+            "songId": "darling-dance"
+          },
+          {
+            "title": "脳内革命ガール",
+            "songId": "nounai-kakumei-girl"
+          },
+          {
+            "title": "テレキャスタービーボーイ",
+            "songId": "telecaster-b-boy"
+          },
+          {
+            "title": "テルミーアンサー",
+            "songId": "tell-me-answer"
+          },
+          {
+            "title": "Parades",
+            "songId": "parades-whoo"
+          },
+          {
+            "title": "恋色病棟",
+            "songId": "koiiro-byoutou"
+          },
+          {
+            "title": "千本桜",
+            "songId": "senbonzakura",
+            "note": "大阪1日目・大阪3日目・東京2日目"
+          },
+          {
+            "title": "ヒビカセ",
+            "songId": "hibikase",
+            "note": "大阪2日目・東京1日目・東京3日目"
+          },
+          {
+            "title": "星空クロノグラフ",
+            "songId": "hoshizora-chronograph"
+          },
+          {
+            "title": "ダブルラリアット",
+            "songId": "double-lariat"
+          },
+          {
+            "title": "First Note",
+            "songId": "first-note-blues"
+          },
+          {
+            "title": "みかぼし",
+            "songId": "mikaboshi",
+            "note": "大阪1日目・東京1日目"
+          },
+          {
+            "title": "ドクター＝ファンクビート",
+            "songId": "doctor-funk-beat",
+            "note": "大阪2日目・東京2日目"
+          },
+          {
+            "title": "Pane dhiria",
+            "songId": "pane-dhiria",
+            "note": "大阪3日目・東京3日目"
+          },
+          {
+            "title": "スノーマン",
+            "songId": "snowman-halyosy",
+            "note": "大阪1日目・大阪3日目・東京1日目"
+          },
+          {
+            "title": "千年の独奏歌",
+            "songId": "sennen-no-dokusoka",
+            "note": "大阪2日目・東京2日目"
+          },
+          {
+            "title": "あったかいと",
+            "songId": "attakaito",
+            "note": "大阪3日目・東京3日目"
+          },
+          {
+            "title": "サンドリヨン",
+            "songId": "cendrillon"
+          },
+          {
+            "title": "erase or zero",
+            "songId": "erase-or-zero",
+            "note": "大阪1日目・大阪3日目・東京2日目"
+          },
+          {
+            "title": "on the rocks",
+            "songId": "on-the-rocks",
+            "note": "大阪2日目・東京1日目・東京3日目"
+          },
+          {
+            "title": "レイニースノードロップ",
+            "songId": "rainy-snowdrop"
+          },
+          {
+            "title": "まるいうなばら",
+            "songId": "marui-unabara",
+            "note": "大阪1日目・大阪3日目・東京2日目"
+          },
+          {
+            "title": "ある計画は今も密かに",
+            "songId": "aru-keikaku-wa-ima-mo-hisoka-ni",
+            "note": "大阪2日目・東京1日目・東京3日目"
+          },
+          {
+            "title": "二息歩行",
+            "songId": "nisoku-hokou"
+          },
+          {
+            "title": "Singularity",
+            "songId": "singularity-keisei",
+            "note": "大阪1日目・大阪3日目・東京2日目"
+          },
+          {
+            "title": "METEOR",
+            "songId": "meteor-divela",
+            "note": "大阪2日目・東京1日目・東京3日目"
+          },
+          {
+            "title": "インタビュア",
+            "songId": "interviewer"
+          },
+          {
+            "title": "ロミオとシンデレラ",
+            "songId": "romeo-cinderella",
+            "note": "大阪1日目・大阪3日目・東京1日目・東京2日目"
+          },
+          {
+            "title": "ワールドイズマイン",
+            "songId": "world-is-mine",
+            "note": "大阪2日目・東京3日目"
+          },
+          {
+            "title": "リモコン",
+            "songId": "remocon"
+          },
+          {
+            "title": "Tell Your World",
+            "songId": "tell-your-world"
+          },
+          {
+            "title": "愛されなくても君がいる",
+            "songId": "aisarenakutemo",
+            "encore": true
+          },
+          {
+            "title": "Hand in Hand",
+            "songId": "hand-in-hand",
+            "encore": true
+          },
+          {
+            "title": "初音天地開闢神話",
+            "songId": "hatsune-tenchi-kaibyaku-shinwa",
+            "encore": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "magical-mirai-2022",
+    "name": "初音ミク「マジカルミライ」 10th Anniversary",
+    "shortName": "10th Anniversary",
+    "venues": [
+      {
+        "name": "大阪",
+        "place": "インテックス大阪",
+        "startAt": "2022-08-12",
+        "endAt": "2022-08-14"
+      },
+      {
+        "name": "東京",
+        "place": "幕張メッセ",
+        "startAt": "2022-09-02",
+        "endAt": "2022-09-04"
+      },
+      {
+        "name": "札幌",
+        "place": "札幌文化芸術劇場 hitaru",
+        "startAt": "2023-02-04",
+        "endAt": "2023-02-05"
+      }
+    ],
+    "themeSongId": "future-eve",
+    "contestSongId": "loading-memories",
+    "source": "https://vocadb.net/L/10556",
+    "officialUrl": "https://www.jvcmusic.co.jp/magicalmirai2022/",
+    "specialSlug": "magical-mirai-songs",
+    "setlists": [
+      {
+        "label": "大阪・東京公演",
+        "songs": [
+          {
+            "title": "ネクストネスト",
+            "songId": "next-nest"
+          },
+          {
+            "title": "ヴァンパイア",
+            "songId": "vampire-deco"
+          },
+          {
+            "title": "ブレス・ユア・ブレス",
+            "songId": "breath-your-breath"
+          },
+          {
+            "title": "おこちゃま戦争",
+            "songId": "okochama-sensou",
+            "note": "1日目・3日目"
+          },
+          {
+            "title": "すーぱーぬこになれんかった",
+            "songId": "super-nuko-ni-narenkatta",
+            "note": "2日目"
+          },
+          {
+            "title": "私の恋はヘルファイア",
+            "songId": "watashi-no-koi-wa-hellfire"
+          },
+          {
+            "title": "FLASH",
+            "songId": "flash-kashii-moimi"
+          },
+          {
+            "title": "#心がどっか寂しいんだ",
+            "songId": "kokoro-ga-dokka-samishiinda"
+          },
+          {
+            "title": "天才ロック",
+            "songId": "tensai-rock"
+          },
+          {
+            "title": "砂の惑星",
+            "songId": "suna-no-wakusei"
+          },
+          {
+            "title": "39みゅーじっく！",
+            "songId": "39-music"
+          },
+          {
+            "title": "初音天地開闢神話",
+            "songId": "hatsune-tenchi-kaibyaku-shinwa"
+          },
+          {
+            "title": "shake it!",
+            "songId": "shake-it",
+            "note": "1日目"
+          },
+          {
+            "title": "Amazing Dolce",
+            "songId": "amazing-dolce",
+            "note": "2日目"
+          },
+          {
+            "title": "どりーみんチュチュ",
+            "songId": "dreamin-chuchu",
+            "note": "3日目"
+          },
+          {
+            "title": "Jump for Joy",
+            "songId": "jump-for-joy",
+            "note": "1日目"
+          },
+          {
+            "title": "大江戸ジュリアナイト",
+            "songId": "ooedo-julia-night",
+            "note": "2日目"
+          },
+          {
+            "title": "ドクター＝ファンクビート",
+            "songId": "doctor-funk-beat",
+            "note": "3日目"
+          },
+          {
+            "title": "on the rocks",
+            "songId": "on-the-rocks",
+            "note": "1日目"
+          },
+          {
+            "title": "愛Dee",
+            "songId": "ai-dee",
+            "note": "2日目"
+          },
+          {
+            "title": "なりすましゲンガー",
+            "songId": "narisumashi-genger",
+            "note": "3日目"
+          },
+          {
+            "title": "Someday'z Coming",
+            "songId": "somedayz-coming"
+          },
+          {
+            "title": "Loading Memories",
+            "songId": "loading-memories"
+          },
+          {
+            "title": "グリーンライツ・セレナーデ",
+            "songId": "green-lights-serenade"
+          },
+          {
+            "title": "39",
+            "songId": "thank-you-39",
+            "note": "1日目"
+          },
+          {
+            "title": "アンノウン・マザーグース",
+            "songId": "unknown-mother-goose",
+            "note": "2日目"
+          },
+          {
+            "title": "みんなみくみくにしてあげる♪",
+            "songId": "miku-miku",
+            "note": "3日目"
+          },
+          {
+            "title": "ODDS&ENDS",
+            "songId": "odds-and-ends",
+            "note": "1日目・3日目"
+          },
+          {
+            "title": "メルト",
+            "songId": "melt",
+            "note": "2日目"
+          },
+          {
+            "title": "ハジメテノオト",
+            "songId": "hajimete-no-oto",
+            "note": "1日目"
+          },
+          {
+            "title": "歌に形はないけれど",
+            "songId": "uta-ni-katachi",
+            "note": "2日目"
+          },
+          {
+            "title": "星のカケラ（piano ver.）",
+            "songId": "hoshi-no-kakera",
+            "note": "3日目"
+          },
+          {
+            "title": "愛されなくても君がいる",
+            "songId": "aisarenakutemo"
+          },
+          {
+            "title": "フューチャー・イヴ",
+            "songId": "future-eve"
+          },
+          {
+            "title": "Hand in Hand",
+            "songId": "hand-in-hand"
+          },
+          {
+            "title": "DECORATOR",
+            "songId": "decorator-livetune"
+          },
+          {
+            "title": "Blessing",
+            "songId": "blessing"
+          }
+        ]
+      },
+      {
+        "label": "札幌公演",
+        "songs": [
+          {
+            "title": "フューチャー・イヴ",
+            "songId": "future-eve"
+          },
+          {
+            "title": "39みゅーじっく！",
+            "songId": "39-music"
+          },
+          {
+            "title": "砂の惑星",
+            "songId": "suna-no-wakusei"
+          },
+          {
+            "title": "ヴァンパイア",
+            "songId": "vampire-deco"
+          },
+          {
+            "title": "天才ロック",
+            "songId": "tensai-rock"
+          },
+          {
+            "title": "私の恋はヘルファイア",
+            "songId": "watashi-no-koi-wa-hellfire"
+          },
+          {
+            "title": "#心がどっか寂しいんだ",
+            "songId": "kokoro-ga-dokka-samishiinda"
+          },
+          {
+            "title": "FLASH",
+            "songId": "flash-kashii-moimi"
+          },
+          {
+            "title": "Someday'z Coming",
+            "songId": "somedayz-coming"
+          },
+          {
+            "title": "初音天地開闢神話",
+            "songId": "hatsune-tenchi-kaibyaku-shinwa"
+          },
+          {
+            "title": "Loading Memories",
+            "songId": "loading-memories"
+          },
+          {
+            "title": "ブレス・ユア・ブレス",
+            "songId": "breath-your-breath"
+          },
+          {
+            "title": "どりーみんチュチュ",
+            "songId": "dreamin-chuchu",
+            "note": "1日目（リクエスト曲）"
+          },
+          {
+            "title": "shake it!",
+            "songId": "shake-it",
+            "note": "2日目第1公演（リクエスト曲）"
+          },
+          {
+            "title": "Jump for Joy",
+            "songId": "jump-for-joy",
+            "note": "2日目第2公演（リクエスト曲）"
+          },
+          {
+            "title": "ネクストネスト",
+            "songId": "next-nest"
+          },
+          {
+            "title": "グリーンライツ・セレナーデ",
+            "songId": "green-lights-serenade"
+          },
+          {
+            "title": "愛されなくても君がいる",
+            "songId": "aisarenakutemo"
+          },
+          {
+            "title": "SnowMix♪",
+            "songId": "snowmix"
+          },
+          {
+            "title": "Hand in Hand",
+            "songId": "hand-in-hand",
+            "encore": true
+          },
+          {
+            "title": "DECORATOR",
+            "songId": "decorator-livetune",
+            "encore": true
+          },
+          {
+            "title": "Blessing",
+            "songId": "blessing",
+            "encore": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "magical-mirai-2023",
+    "name": "初音ミク「マジカルミライ 2023」",
+    "shortName": "2023",
+    "venues": [
+      {
+        "name": "大阪",
+        "place": "インテックス大阪",
+        "startAt": "2023-08-11",
+        "endAt": "2023-08-13"
+      },
+      {
+        "name": "東京",
+        "place": "幕張メッセ",
+        "startAt": "2023-09-01",
+        "endAt": "2023-09-03"
+      }
+    ],
+    "themeSongId": "hero-ayase",
+    "contestSongId": "king-hi-jack-yaku",
+    "source": "https://vocadb.net/L/13440",
+    "officialUrl": "https://www.jvcmusic.co.jp/magicalmirai2023/",
+    "specialSlug": "magical-mirai-songs",
+    "setlists": [
+      {
+        "songs": [
+          {
+            "title": "カルチャ",
+            "songId": "culture-tsumiki"
+          },
+          {
+            "title": "神っぽいな",
+            "songId": "kami-ppoi-na"
+          },
+          {
+            "title": "ローリンガール",
+            "songId": "rolling-girl",
+            "note": "1日目"
+          },
+          {
+            "title": "ゴーストルール",
+            "songId": "ghost-rule",
+            "note": "2日目"
+          },
+          {
+            "title": "初音ミクの消失",
+            "songId": "shoushitsu",
+            "note": "3日目"
+          },
+          {
+            "title": "GEDO",
+            "songId": "gedo-daraku"
+          },
+          {
+            "title": "ヘッジホッグ",
+            "songId": "hedgehog-noz"
+          },
+          {
+            "title": "スキキライ",
+            "songId": "suki-kirai",
+            "note": "1日目"
+          },
+          {
+            "title": "8HIT",
+            "songId": "8hit",
+            "note": "2日目"
+          },
+          {
+            "title": "いいねってYEAH!",
+            "songId": "iinette-yeah",
+            "note": "3日目"
+          },
+          {
+            "title": "レッドランドマーカー",
+            "songId": "redland-marker"
+          },
+          {
+            "title": "きみとぼくのレゾナンス",
+            "songId": "kimi-to-boku-no-resonance",
+            "note": "1日目"
+          },
+          {
+            "title": "ラムネイドブルーの憧憬",
+            "songId": "lemonade-blue-no-doukei",
+            "note": "2日目"
+          },
+          {
+            "title": "星空クロノグラフ",
+            "songId": "hoshizora-chronograph",
+            "note": "3日目"
+          },
+          {
+            "title": "king妃jack躍",
+            "songId": "king-hi-jack-yaku"
+          },
+          {
+            "title": "二次元ドリームフィーバー",
+            "songId": "nijigen-dream-fever",
+            "note": "1日目"
+          },
+          {
+            "title": "Weekender Girl",
+            "songId": "weekender-girl",
+            "note": "2日目"
+          },
+          {
+            "title": "ツギハギスタッカート",
+            "songId": "tsugihagi-staccato",
+            "note": "3日目"
+          },
+          {
+            "title": "抜錨",
+            "songId": "batsubyou"
+          },
+          {
+            "title": "Never Die",
+            "songId": "never-die-yuyoyuppe",
+            "note": "1日目"
+          },
+          {
+            "title": "Hello, Worker",
+            "songId": "hello-worker",
+            "note": "2日目"
+          },
+          {
+            "title": "星屑ユートピア",
+            "songId": "hoshikuzu-utopia",
+            "note": "3日目"
+          },
+          {
+            "title": "スノーマン",
+            "songId": "snowman-halyosy",
+            "note": "1日目"
+          },
+          {
+            "title": "レイニースノードロップ",
+            "songId": "rainy-snowdrop",
+            "note": "2日目"
+          },
+          {
+            "title": "あったかいと",
+            "songId": "attakaito",
+            "note": "3日目"
+          },
+          {
+            "title": "敗走",
+            "songId": "haisou-tota"
+          },
+          {
+            "title": "erase or zero",
+            "songId": "erase-or-zero"
+          },
+          {
+            "title": "drop pop candy",
+            "songId": "drop-pop-candy"
+          },
+          {
+            "title": "フェレス",
+            "songId": "pheles"
+          },
+          {
+            "title": "39みゅーじっく！",
+            "songId": "39-music",
+            "note": "1日目第1公演・2日目第2公演・3日目第1公演"
+          },
+          {
+            "title": "ネクストネスト",
+            "songId": "next-nest",
+            "note": "1日目第2公演・2日目第1公演・3日目第2公演"
+          },
+          {
+            "title": "初音天地開闢神話",
+            "songId": "hatsune-tenchi-kaibyaku-shinwa",
+            "note": "1日目第1公演・2日目第2公演・3日目第1公演"
+          },
+          {
+            "title": "ブレス・ユア・ブレス",
+            "songId": "breath-your-breath",
+            "note": "1日目第2公演・2日目第1公演・3日目第2公演"
+          },
+          {
+            "title": "愛されなくても君がいる",
+            "songId": "aisarenakutemo",
+            "note": "1日目第1公演・2日目第2公演・3日目第1公演"
+          },
+          {
+            "title": "グリーンライツ・セレナーデ",
+            "songId": "green-lights-serenade",
+            "note": "1日目第2公演・2日目第1公演・3日目第2公演"
+          },
+          {
+            "title": "Hand in Hand",
+            "songId": "hand-in-hand"
+          },
+          {
+            "title": "ブループラネット",
+            "songId": "blue-planet-deco"
+          },
+          {
+            "title": "Birthday Song for ミク",
+            "songId": "birthday-song-for-miku"
+          },
+          {
+            "title": "HERO",
+            "songId": "hero-ayase"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "magical-mirai-2024",
+    "name": "初音ミク「マジカルミライ 2024」",
+    "shortName": "2024",
+    "venues": [
+      {
+        "name": "福岡",
+        "place": "福岡サンパレス",
+        "startAt": "2024-08-17",
+        "endAt": "2024-08-18"
+      },
+      {
+        "name": "東京",
+        "place": "幕張メッセ",
+        "startAt": "2024-08-30",
+        "endAt": "2024-09-01"
+      },
+      {
+        "name": "大阪",
+        "place": "インテックス大阪",
+        "startAt": "2024-10-12",
+        "endAt": "2024-10-14"
+      }
+    ],
+    "themeSongId": "antenna-39",
+    "contestSongId": "superhero-merokuru",
+    "source": "https://vocadb.net/L/17933",
+    "officialUrl": "https://www.jvcmusic.co.jp/magicalmirai2024/",
+    "specialSlug": "magical-mirai-songs",
+    "setlists": [
+      {
+        "songs": [
+          {
+            "title": "ブリキノダンス",
+            "songId": "buriki-no-dance"
+          },
+          {
+            "title": "混沌ブギ",
+            "songId": "konton-boogie"
+          },
+          {
+            "title": "愛の詩",
+            "songId": "ai-no-uta-lamaze",
+            "note": "福岡1日目・東京1日目・東京3日目・大阪2日目"
+          },
+          {
+            "title": "すきなことだけでいいです",
+            "songId": "sukina-koto-dake-de-iidesu",
+            "note": "福岡2日目・東京2日目・大阪1日目"
+          },
+          {
+            "title": "HERO",
+            "songId": "hero-ayase",
+            "note": "福岡1日目・東京1日目・東京3日目・大阪2日目"
+          },
+          {
+            "title": "フューチャー・イヴ",
+            "songId": "future-eve",
+            "note": "福岡2日目・東京2日目・大阪1日目"
+          },
+          {
+            "title": "SUPERHERO",
+            "songId": "superhero-merokuru"
+          },
+          {
+            "title": "Call!!",
+            "songId": "call-awao"
+          },
+          {
+            "title": "TYQOON",
+            "songId": "tyqoon"
+          },
+          {
+            "title": "REALITY",
+            "songId": "reality-minus-p"
+          },
+          {
+            "title": "新人類",
+            "songId": "shinjinrui"
+          },
+          {
+            "title": "流星のパルス",
+            "songId": "ryuusei-no-pulse"
+          },
+          {
+            "title": "踊",
+            "songId": "odo-giga"
+          },
+          {
+            "title": "lost and found",
+            "songId": "lost-and-found-ashcolor"
+          },
+          {
+            "title": "letter song",
+            "songId": "letter-song"
+          },
+          {
+            "title": "陽だまりのセツナ",
+            "songId": "hidamari-no-setsuna"
+          },
+          {
+            "title": "アンハッピーリフレイン",
+            "songId": "unhappy-refrain",
+            "note": "福岡公演"
+          },
+          {
+            "title": "すろぉもぉしょん",
+            "songId": "slow-motion",
+            "note": "東京公演"
+          },
+          {
+            "title": "サイハテ",
+            "songId": "saihate",
+            "note": "大阪公演"
+          },
+          {
+            "title": "快晴",
+            "songId": "kaisei-orangestar",
+            "note": "福岡1日目・東京1日目・東京3日目・大阪2日目"
+          },
+          {
+            "title": "Calc.",
+            "songId": "calc",
+            "note": "福岡2日目・東京2日目・大阪1日目"
+          },
+          {
+            "title": "僕が夢を捨てて大人になるまで",
+            "songId": "boku-ga-yume-wo-sutete-otona-ni-naru-made",
+            "note": "福岡1日目・東京1日目・東京3日目・大阪2日目"
+          },
+          {
+            "title": "命に嫌われている。",
+            "songId": "inochi-ni-kirawarete-iru",
+            "note": "福岡2日目・東京2日目・大阪1日目"
+          },
+          {
+            "title": "Satisfaction",
+            "songId": "satisfaction-livetune",
+            "note": "福岡1日目・東京1日目・東京3日目・大阪2日目"
+          },
+          {
+            "title": "テオ",
+            "songId": "teo",
+            "note": "福岡2日目・東京2日目・大阪1日目"
+          },
+          {
+            "title": "グリーンライツ・セレナーデ",
+            "songId": "green-lights-serenade",
+            "note": "福岡1日目・東京1日目・東京3日目・大阪2日目"
+          },
+          {
+            "title": "ブレス・ユア・ブレス",
+            "songId": "breath-your-breath",
+            "note": "福岡2日目・東京2日目・大阪1日目"
+          },
+          {
+            "title": "ノヴァ",
+            "songId": "nova-luna"
+          },
+          {
+            "title": "初めての恋が終わる時",
+            "songId": "hajimete-no-koi"
+          },
+          {
+            "title": "アンテナ39",
+            "songId": "antenna-39"
+          },
+          {
+            "title": "ボルテッカー",
+            "songId": "voltekker"
+          },
+          {
+            "title": "Hand in Hand",
+            "songId": "hand-in-hand"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "magical-mirai-2025",
+    "name": "初音ミク「マジカルミライ 2025」",
+    "shortName": "2025",
+    "venues": [
+      {
+        "name": "仙台",
+        "place": "仙台サンプラザ",
+        "startAt": "2025-08-01",
+        "endAt": "2025-08-03"
+      },
+      {
+        "name": "大阪",
+        "place": "インテックス大阪",
+        "startAt": "2025-08-09",
+        "endAt": "2025-08-11"
+      },
+      {
+        "name": "東京",
+        "place": "幕張メッセ",
+        "startAt": "2025-08-29",
+        "endAt": "2025-08-31"
+      }
+    ],
+    "themeSongId": "lustrous-luna",
+    "contestSongId": "street-light-negi-shower",
+    "source": "https://vocadb.net/L/20912",
+    "officialUrl": "https://www.jvcmusic.co.jp/magicalmirai2025/",
+    "specialSlug": "magical-mirai-songs",
+    "setlists": [
+      {
+        "songs": [
+          {
+            "title": "ヒアソビ",
+            "songId": "hiasobi"
+          },
+          {
+            "title": "アンテナ39",
+            "songId": "antenna-39",
+            "note": "夜公演"
+          },
+          {
+            "title": "初音天地開闢神話",
+            "songId": "hatsune-tenchi-kaibyaku-shinwa",
+            "note": "昼公演"
+          },
+          {
+            "title": "こちら、幸福安心委員会です。",
+            "songId": "kofuku-anshin-iinkai"
+          },
+          {
+            "title": "MAGA MAGA",
+            "songId": "maga-maga"
+          },
+          {
+            "title": "星屑ユートピア",
+            "songId": "hoshikuzu-utopia",
+            "note": "夜公演"
+          },
+          {
+            "title": "抜錨",
+            "songId": "batsubyou",
+            "note": "昼公演"
+          },
+          {
+            "title": "ラヴィ",
+            "songId": "lavie"
+          },
+          {
+            "title": "少女A",
+            "songId": "shoujo-a"
+          },
+          {
+            "title": "キミペディア",
+            "songId": "kimipedia",
+            "note": "夜公演"
+          },
+          {
+            "title": "ジェミニ",
+            "songId": "gemini-dixie",
+            "note": "昼公演"
+          },
+          {
+            "title": "1/6 -out of the gravity-",
+            "songId": "one-sixth"
+          },
+          {
+            "title": "独りんぼエンヴィー",
+            "songId": "hitorinbo-envy",
+            "note": "仙台公演"
+          },
+          {
+            "title": "太陽系デスコ",
+            "songId": "taiyoukei-desco",
+            "note": "大阪公演"
+          },
+          {
+            "title": "はじめまして地球人さん",
+            "songId": "hajimemashite-chikyuujin-san",
+            "note": "東京公演"
+          },
+          {
+            "title": "ヴァニッシュ",
+            "songId": "vanish-guchiri"
+          },
+          {
+            "title": "みかぼし",
+            "songId": "mikaboshi",
+            "note": "夜公演"
+          },
+          {
+            "title": "ドクター＝ファンクビート",
+            "songId": "doctor-funk-beat",
+            "note": "昼公演"
+          },
+          {
+            "title": "げんてん",
+            "songId": "genten-daibakuhasin"
+          },
+          {
+            "title": "夜舞うシルエット",
+            "songId": "yomau-silhouette",
+            "note": "夜公演"
+          },
+          {
+            "title": "星空クロノグラフ",
+            "songId": "hoshizora-chronograph",
+            "note": "昼公演"
+          },
+          {
+            "title": "Flyway",
+            "songId": "flyway"
+          },
+          {
+            "title": "メテオ",
+            "songId": "meteor-jon"
+          },
+          {
+            "title": "Last Night, Good Night",
+            "songId": "last-night-good-night",
+            "note": "夜公演"
+          },
+          {
+            "title": "Starduster",
+            "songId": "starduster",
+            "note": "昼公演"
+          },
+          {
+            "title": "METEOR",
+            "songId": "meteor-divela"
+          },
+          {
+            "title": "StargazeR",
+            "songId": "stargazer"
+          },
+          {
+            "title": "黙ってロックをやれって言ってんの！",
+            "songId": "damatte-rock-wo-yare"
+          },
+          {
+            "title": "ブループラネット",
+            "songId": "blue-planet-deco"
+          },
+          {
+            "title": "Hand in Hand",
+            "songId": "hand-in-hand"
+          },
+          {
+            "title": "ストリートライト",
+            "songId": "street-light-negi-shower"
+          },
+          {
+            "title": "Blessing",
+            "songId": "blessing"
+          },
+          {
+            "title": "ラストラス",
+            "songId": "lustrous-luna"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "magical-mirai-2026",
+    "name": "初音ミク「マジカルミライ 2026」",
+    "shortName": "2026",
+    "venues": [
+      {
+        "name": "浜松",
+        "place": "アクトシティ浜松",
+        "startAt": "2026-07-24",
+        "endAt": "2026-07-26"
+      },
+      {
+        "name": "大阪",
+        "place": "インテックス大阪",
+        "startAt": "2026-08-14",
+        "endAt": "2026-08-16"
+      },
+      {
+        "name": "東京",
+        "place": "幕張メッセ",
+        "startAt": "2026-08-28",
+        "endAt": "2026-08-30"
+      }
+    ],
+    "themeSongId": "sora-ni-menjite",
+    "contestSongId": "kotaete-imie",
+    "source": "https://vocadb.net/L/27886",
+    "officialUrl": "https://www.jvcmusic.co.jp/magicalmirai/",
+    "specialSlug": "magical-mirai-songs",
+    "setlists": [
+      {
+        "songs": [
+          {
+            "title": "ドーピングダンス",
+            "songId": "doping-dance"
+          },
+          {
+            "title": "ジェヘナ",
+            "songId": "jehenna"
+          },
+          {
+            "title": "気まぐれメルシィ",
+            "songId": "kimagure-mercy",
+            "note": "昼公演"
+          },
+          {
+            "title": "アンハッピーリフレイン",
+            "songId": "unhappy-refrain",
+            "note": "夜公演"
+          },
+          {
+            "title": "バッドシャーク",
+            "songId": "bad-shark-niki"
+          },
+          {
+            "title": "青炎",
+            "songId": "aoi-honoo-sekikomi"
+          },
+          {
+            "title": "あったかいと",
+            "songId": "attakaito",
+            "note": "昼公演"
+          },
+          {
+            "title": "FLASH",
+            "songId": "flash-kashii-moimi",
+            "note": "夜公演"
+          },
+          {
+            "title": "サロメ",
+            "songId": "salome-hynome"
+          },
+          {
+            "title": "ヒビカセ",
+            "songId": "hibikase",
+            "note": "昼公演"
+          },
+          {
+            "title": "ヴァンパイア",
+            "songId": "vampire-deco",
+            "note": "夜公演"
+          },
+          {
+            "title": "ウミユリ海底譚",
+            "songId": "umiyuri-kaiteitan",
+            "note": "浜松公演"
+          },
+          {
+            "title": "カゲロウデイズ",
+            "songId": "kagerou-days",
+            "note": "大阪公演"
+          },
+          {
+            "title": "快晴",
+            "songId": "kaisei-orangestar",
+            "note": "東京公演"
+          },
+          {
+            "title": "HELLO, NEW WORLD!",
+            "songId": "hello-new-world-teary-planet"
+          },
+          {
+            "title": "vivid",
+            "songId": "vivid-yuyoyuppe-utsu-p",
+            "note": "昼公演"
+          },
+          {
+            "title": "陽だまりのセツナ",
+            "songId": "hidamari-no-setsuna",
+            "note": "夜公演"
+          },
+          {
+            "title": "死にたくない。",
+            "songId": "shinitakunai-usagi3"
+          },
+          {
+            "title": "Amazing Dolce",
+            "songId": "amazing-dolce"
+          },
+          {
+            "title": "泥中に咲く",
+            "songId": "deichuu-ni-saku"
+          },
+          {
+            "title": "積乱雲グラフィティ",
+            "songId": "sekiranun-graffiti"
+          },
+          {
+            "title": "エル・タンゴ・エゴイスタ",
+            "songId": "el-tango-egoista"
+          },
+          {
+            "title": "フェレス",
+            "songId": "pheles"
+          },
+          {
+            "title": "天樂 -双響-",
+            "songId": "tengaku"
+          },
+          {
+            "title": "39みゅーじっく！",
+            "songId": "39-music"
+          },
+          {
+            "title": "HERO",
+            "songId": "hero-ayase",
+            "note": "昼公演"
+          },
+          {
+            "title": "ブレス・ユア・ブレス",
+            "songId": "breath-your-breath",
+            "note": "夜公演"
+          },
+          {
+            "title": "ラストラス",
+            "songId": "lustrous-luna"
+          },
+          {
+            "title": "ハジメテノオト",
+            "songId": "hajimete-no-oto"
+          },
+          {
+            "title": "空に免じて",
+            "songId": "sora-ni-menjite"
+          },
+          {
+            "title": "Over Flow(er)",
+            "songId": "over-flower",
+            "encore": true
+          },
+          {
+            "title": "Hand in Hand",
+            "songId": "hand-in-hand",
+            "encore": true
+          },
+          {
+            "title": "こたえて",
+            "songId": "kotaete-imie",
+            "encore": true
+          }
+        ]
+      }
+    ]
+  }
+]

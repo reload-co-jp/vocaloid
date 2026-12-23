@@ -1363,6 +1363,22 @@ h2 small {
     columns: 1;
   }
 }
+.setlist__meta {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin: 0 0 0.75rem;
+  padding: 0 0.25rem;
+}
+.setlist__label {
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin: 0 0 0.25rem;
+  padding: 0 0.25rem;
+}
+.game-songs__list--ordered {
+  list-style: decimal;
+  padding-left: 2rem;
+}
 .mdx-grid {
   margin: 1.5rem 0;
   padding: 0;

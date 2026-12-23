@@ -17181,5 +17181,615 @@
     "genres": ["ロック", "ポップ"],
     "description": "DECO*27とkemuによる初音ミクの楽曲。DECO*27 と堀江晶太（kemu）による「プロジェクトセカイ」のテーマソングで、サービス開始時から収録されている。",
     "relatedSongIds": ["journey-deco", "wah-wah-world"]
+  },
+  {
+    "id": "odds-and-ends",
+    "title": "ODDS&ENDS",
+    "producerIds": ["ryo"],
+    "date": "2012-08-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "バラード"],
+    "description": "ryo（supercell）による初音ミクの楽曲。ピアノの静かな歌い出しから、バンドサウンドの大きなサビへ広がっていくロックナンバー。初期の「マジカルミライ」で本編の終盤を飾ってきた曲で、2013年のステージの映像が初音ミクの公式チャンネルで公開されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "earth-day",
+    "title": "EARTH DAY",
+    "producerIds": ["harihara-tsubasa"],
+    "date": "2012-06-07",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "針原翼（はりーP）による初音ミクの楽曲。初めてライブハウスのステージに立った日がアースデイだったことから生まれた、何かを始める日の気持ちを歌うバンドサウンドの曲。「マジカルミライ 2014」で歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "strangers-heavenz",
+    "title": "Strangers",
+    "producerIds": ["heavenz"],
+    "date": "2012-07-09",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "Heavenzによる初音ミクの楽曲。2ndアルバム『Humanoid Being』の収録曲で、「マジカルミライ 2016」で歌われた。イラストはときち、動画はke-sanβが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "baby-maniacs",
+    "title": "Baby Maniacs",
+    "producerIds": ["hachioji-p"],
+    "date": "2011-12-21",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "八王子Pによる初音ミクの楽曲。激しい電子音を前面に出したダンスナンバーで、作詞はq*Left、動画はわかむらPが手がけた。メジャーデビューアルバム『electric love』の収録曲。「マジカルミライ」では「-Eight Mix-」として歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "ray-bump",
+    "title": "ray",
+    "producerIds": ["bump-of-chicken", "livetune"],
+    "date": "2014-03-12",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "BUMP OF CHICKENと初音ミクが共演した楽曲。作詞・作曲は藤原基央で、初音ミクの調声をlivetune（kz）が担当した。「マジカルミライ 2016」で歌われた。",
+    "descriptionSource": "https://www.youtube.com/watch?v=yT_ylSCgY6Q",
+    "relatedSongIds": []
+  },
+  {
+    "id": "satisfaction-livetune",
+    "title": "Satisfaction",
+    "producerIds": ["livetune"],
+    "date": "2016-06-08",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "livetune（kz）による初音ミクの楽曲。CD『初音ミク -Project DIVA- X Complete Collection』に収録された。重低音を効かせたEDMで、「マジカルミライ」では2016年のアンコールに登場し、2019年と2024年にも歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "singularity-keisei",
+    "title": "Singularity",
+    "producerIds": ["keisei"],
+    "date": "2017-06-16",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "テクノポップ"],
+    "description": "keiseiによる初音ミクの楽曲。「マジカルミライ 2017」楽曲コンテストのグランプリ曲で、同年のステージで披露された。2021年にも再び歌われている。",
+    "descriptionSource": "https://magicalmirai.com/2017/contest/",
+    "relatedSongIds": []
+  },
+  {
+    "id": "birthday-ryuryu",
+    "title": "Birthday",
+    "producerIds": ["ryuryu"],
+    "date": "2016-06-21",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "ryuryuによる初音ミクの楽曲。生まれてきたことをいたわるように歌うバラードで、「マジカルミライ 2017」で歌われた。イラストは岬が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "today-the-future",
+    "title": "TODAY THE FUTURE",
+    "producerIds": ["harihara-tsubasa"],
+    "date": "2017-06-16",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "ロック"],
+    "description": "針原翼（はりーP）による初音ミクの楽曲。編曲はELSが担当した。初音ミク10周年を祝う「パパパ・パーティー in AEON」の公式テーマソングで、「マジカルミライ」では2017年と2018年に歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "8hit",
+    "title": "8HIT",
+    "producerIds": ["jesus-p"],
+    "date": "2011-09-19",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "じーざすPによる鏡音リン・レンの楽曲。チップチューン風の電子音とロックを組み合わせた、ワンダフル☆オポチュニティ！らしい一曲。イラストはもなこが手がけた。「マジカルミライ」では2018年と2023年に歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "ai-no-uta-lamaze",
+    "title": "愛の詩",
+    "producerIds": ["lamaze-p"],
+    "date": "2013-10-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["テクノポップ", "ポップ"],
+    "description": "ラマーズPによる初音ミクの楽曲。新しい音声ライブラリ「初音ミク V3」で歌わせた、愛情いっぱいのテクノポップ。「マジカルミライ」では2019年と2024年に歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "aru-keikaku-wa-ima-mo-hisoka-ni",
+    "title": "ある計画は今も密かに",
+    "producerIds": ["shinra"],
+    "date": "2019-06-09",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "森羅による初音ミクの楽曲。「マジカルミライ 2019」楽曲コンテストのグランプリ曲で、同年のステージで披露された。2021年にも再び歌われている。イラストは朝顔みのるが手がけた。",
+    "descriptionSource": "https://magicalmirai.com/2019/special.html",
+    "relatedSongIds": []
+  },
+  {
+    "id": "lemonade-blue-no-doukei",
+    "title": "ラムネイドブルーの憧憬",
+    "producerIds": ["aotokei"],
+    "date": "2017-10-07",
+    "voicebanks": ["MEIKO"],
+    "genres": ["ロック"],
+    "description": "アオトケイによるMEIKOの楽曲。疾走感のあるギターロックで、「マジカルミライ」では2019年、2020年、2023年とたびたび歌われているMEIKOの定番曲のひとつ。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "never-die-yuyoyuppe",
+    "title": "Never Die",
+    "producerIds": ["yuyoyuppe"],
+    "date": "2019-01-30",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["ロック"],
+    "description": "ゆよゆっぺによる巡音ルカの楽曲。巡音ルカ10周年のアルバム『巡音ルカ 10th Anniversary - Fabulous∞Melody -』への書き下ろしで、激しいバンドサウンドが特徴。「マジカルミライ」では2019年と2023年に歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "jump-for-joy",
+    "title": "Jump for Joy",
+    "producerIds": ["easypop"],
+    "date": "2019-06-14",
+    "voicebanks": ["巡音ルカ", "初音ミク"],
+    "genres": ["エレクトロポップ", "ダンス"],
+    "description": "EasyPopによる巡音ルカ・初音ミクの楽曲。「マジカルミライ 2019」の「巡音ルカ 10th Anniversary」テーマソングとして書かれた。イラストはおむたつ、動画はNateが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "burenai-ai-de",
+    "title": "ぶれないアイで",
+    "producerIds": ["mitchie-m"],
+    "date": "2014-08-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロポップ", "ダンス"],
+    "description": "Mitchie Mによる初音ミクの楽曲。目薬「デジアイ」とのコラボレーションによるARライブで使われた曲のフルバージョンで、「マジカルミライ 2019」で歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "boku-ga-yume-wo-sutete-otona-ni-naru-made",
+    "title": "僕が夢を捨てて大人になるまで",
+    "producerIds": ["kasamura-tota"],
+    "date": "2018-10-10",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "傘村トータによる初音ミクの楽曲。夢をあきらめて大人になろうとする人の心情をつづったバラード。「マジカルミライ」では2019年と2024年に歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hyper-reality-show",
+    "title": "ハイパーリアリティショウ",
+    "producerIds": ["utsu-p"],
+    "date": "2019-04-04",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "鬱Pによる初音ミクの楽曲で、VOCALOIDオリジナル曲としては50作目。「マジカルミライ」を初めて観て、初音ミクの存在を実感したことが制作のきっかけになった。その曲が「マジカルミライ 2020」のステージで歌われている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "shabon",
+    "title": "シャボン",
+    "producerIds": ["kuriyama-yuri"],
+    "date": "2019-05-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ジャズ", "ポップ"],
+    "description": "栗山夕璃（蜂屋ななし）による初音ミクの楽曲。ピアノとギターが弾むスウィング調の曲で、作者は投稿時に「いつかライブでシャボン玉を飛ばしながら歌ってほしい」とコメントしていた。翌年の「マジカルミライ 2020」で歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "marui-unabara",
+    "title": "まるいうなばら",
+    "producerIds": ["gobs"],
+    "date": "2020-05-28",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "ごーぶすによる初音ミクの楽曲。「マジカルミライ 2020」楽曲コンテストのグランプリ曲で、同年のステージで披露された。2021年にも再び歌われている。イラストはairy.i.rayが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "amazing-dolce",
+    "title": "Amazing Dolce",
+    "producerIds": ["hitoshizuku-p", "yama-sankaku"],
+    "date": "2021-01-22",
+    "voicebanks": ["MEIKO", "鏡音リン", "鏡音レン"],
+    "genres": ["ロック", "ジャズ"],
+    "description": "ひとしずく×やま△によるMEIKO・鏡音リン・鏡音レンの楽曲。2016年発売のゲーム『初音ミク -Project DIVA- X』への書き下ろしで、甘いお菓子を題材にしている。動画は「マジカルミライ 2020」で歌われたあとの2021年に公開された。イラストは鈴ノ助が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kanzensei-complex",
+    "title": "完全性コンプレックス",
+    "producerIds": ["yamikuro", "yuugou-p"],
+    "date": "2011-08-28",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["バラード"],
+    "description": "やみくろによる巡音ルカの楽曲で、編曲とピアノを融合Pが担当した。完全ではない不安定なものを「心」と呼びたい、という思いを歌うバラード。投稿から9年後の「マジカルミライ 2020」で歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kimipedia",
+    "title": "キミペディア",
+    "producerIds": ["junky"],
+    "date": "2017-12-27",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["ポップ"],
+    "description": "Junkyによる鏡音リン・レンの楽曲。鏡音リン・レン10周年のアルバム『LODESTAR』の収録曲で、10年で知ったたくさんの「キミ」を歌う。「マジカルミライ」では2020年と2025年に歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "albino-buzzg",
+    "title": "アルビノ",
+    "producerIds": ["buzzg"],
+    "date": "2010-01-24",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "buzzGによる初音ミクの楽曲。「本当の価値を探す歌」と紹介されたロックナンバー。初投稿から10年の節目となる2019年に、バンドの演奏で録り直した「アルビノ -revive-」が公開され、「マジカルミライ 2020」ではこの版が歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "tell-me-answer",
+    "title": "テルミーアンサー",
+    "producerIds": ["kinoshita"],
+    "date": "2020-08-23",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ポップ", "ロック"],
+    "description": "キノシタによる鏡音リンの楽曲。大人になると全ての答えがわかってしまうのなら、子供のままでいたい、という気持ちを明るく歌う。「マジカルミライ 2021」で歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "parades-whoo",
+    "title": "Parades",
+    "producerIds": ["whoo"],
+    "date": "2010-07-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "whooによる初音ミクの楽曲。「初音ミク・アペンド」の歌声を使った、浮遊感のあるギターロック。アルバム『ALL THINGS MUST PASS』の収録曲で、投稿から11年後の「マジカルミライ 2021」で歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hoshizora-chronograph",
+    "title": "星空クロノグラフ",
+    "producerIds": ["mino-u"],
+    "date": "2015-03-19",
+    "voicebanks": ["MEIKO"],
+    "genres": ["ジャズ", "R&B"],
+    "description": "MINO-Uの初めてのボカロオリジナル曲で、MEIKOが歌う。北極星を撮った星空の写真に憧れた少女が、夢の中で夜空を巡るという内容。「マジカルミライ」では2021年、2023年、2025年に歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "first-note-blues",
+    "title": "First Note",
+    "producerIds": ["blues"],
+    "date": "2021-10-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "bluesによる初音ミクの楽曲。「マジカルミライ 2021」楽曲コンテストのグランプリ曲で、同年のステージで披露された。イラストはルワイスが手がけた。",
+    "descriptionSource": "https://magicalmirai.com/2021/special.html",
+    "relatedSongIds": []
+  },
+  {
+    "id": "pane-dhiria",
+    "title": "Pane dhiria",
+    "producerIds": ["shinjou-p"],
+    "date": "2010-01-19",
+    "voicebanks": ["KAITO"],
+    "genres": ["民族調"],
+    "description": "新城PによるKAITOの楽曲。ケルト音楽を思わせる民族調の響きと、のびやかな歌声が特徴。『初音ミク Project DIVA Arcade』にも収録された。「マジカルミライ 2021」では日替わり曲として歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "super-nuko-ni-narenkatta",
+    "title": "すーぱーぬこになれんかった",
+    "producerIds": ["mafumafu"],
+    "date": "2019-04-05",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["電波ソング", "ポップ"],
+    "description": "まふまふによる鏡音レンの楽曲。「すーぱーぬこになりたい」に続く「ぬこ」シリーズの約3年ぶりの新作で、鏡音リンが合いの手を入れる。「マジカルミライ」10th Anniversary で歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "flash-kashii-moimi",
+    "title": "FLASH",
+    "producerIds": ["kashii-moimi"],
+    "date": "2021-02-16",
+    "voicebanks": ["KAITO"],
+    "genres": ["テクノポップ", "ポップ"],
+    "description": "香椎モイミによるKAITOの楽曲。KAITOの15周年を祝って作られ、これからも長く歌い続けてほしいという願いが込められている。「マジカルミライ」では10th Anniversary と2026年に歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kokoro-ga-dokka-samishiinda",
+    "title": "#心がどっか寂しいんだ",
+    "producerIds": ["kanzaki-iori"],
+    "date": "2020-07-25",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["ロック"],
+    "description": "カンザキイオリによる鏡音レンの楽曲。ハッシュタグを付けた題名のとおり、SNSの時代の寂しさを勢いよく歌うロック。「マジカルミライ」10th Anniversary では3会場すべてで歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "somedayz-coming",
+    "title": "Someday'z Coming",
+    "producerIds": ["shoten-taro"],
+    "date": "2019-10-23",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["ロック"],
+    "description": "書店太郎による巡音ルカの楽曲。日本語と英語の歌声を使い分けた、ポストハードコア調の激しいロック。「マジカルミライ」10th Anniversary では3会場すべてで歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "loading-memories",
+    "title": "Loading Memories",
+    "producerIds": ["sekikomi-gohan"],
+    "date": "2022-04-10",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "ロック"],
+    "description": "せきこみごはんによる初音ミクの楽曲。「マジカルミライ 10th Anniversary」楽曲コンテストのグランプリ曲で、3会場すべてのステージで披露された。イラストも作者自身が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hoshi-no-kakera",
+    "title": "星のカケラ",
+    "producerIds": ["hirasawa-eiji"],
+    "date": "2007-08-23",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード", "ポップ"],
+    "description": "平沢栄司による、初音ミクの発売に先立って公開されたデモソング。発売前の歌声を伝えた、初音ミクにとって出発点にあたる曲。2026年には「初音ミク V6」のデモソングとしても作られている。「マジカルミライ」10th Anniversary では、まらしぃによるピアノ版が日替わり曲として歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "gedo-daraku",
+    "title": "GEDO",
+    "producerIds": ["daraku"],
+    "date": "2022-10-07",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["ロック", "R&B"],
+    "description": "darakuによる鏡音レンの楽曲。ファンクの跳ねるリズムと、挑発的な歌い回しが特徴。「マジカルミライ 2023」で歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "iinette-yeah",
+    "title": "いいねってYEAH!",
+    "producerIds": ["jesus-p"],
+    "date": "2022-06-24",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["ポップ", "エレクトロ"],
+    "description": "じーざすPによる鏡音リン・レンの楽曲。2人の誕生日を祝うイベント「鏡音リン・レン Happy 14th Birthday Party『Two You☆★』」のテーマソング。「マジカルミライ 2023」で歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "king-hi-jack-yaku",
+    "title": "king妃jack躍",
+    "producerIds": ["miyamori-bungaku"],
+    "date": "2023-04-07",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "宮守文学による初音ミクの楽曲。「マジカルミライ 2023」楽曲コンテストのグランプリ曲で、同年のステージで披露された。イラストと動画は弐渡慎也が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "birthday-song-for-miku",
+    "title": "Birthday Song for ミク",
+    "producerIds": ["mitchie-m"],
+    "date": "2012-07-20",
+    "voicebanks": ["鏡音リン", "鏡音レン", "巡音ルカ", "KAITO", "MEIKO"],
+    "genres": ["エレクトロポップ", "ポップ"],
+    "description": "Mitchie Mの楽曲で、鏡音リン・レン、巡音ルカ、KAITO、MEIKOの5人が初音ミクの誕生日を祝って歌う。CD『初音ミク 5thバースデーベスト』のために作られた。「マジカルミライ 2023」で歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "superhero-merokuru",
+    "title": "SUPERHERO",
+    "producerIds": ["merokuru"],
+    "date": "2024-04-04",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["ダンス", "ポップ"],
+    "description": "めろくるによる鏡音レンの楽曲。「マジカルミライ 2024」楽曲コンテストのグランプリ曲で、同年のステージで披露された。イラストはひみつ、動画はPMIYが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "tyqoon",
+    "title": "TYQOON",
+    "producerIds": ["sohbana"],
+    "date": "2022-10-08",
+    "voicebanks": ["MEIKO"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "SohbanaによるMEIKOの楽曲。題名は「大物、実力者」を意味する英語 tycoon にちなみ、その語源は徳川将軍を指す「大君」だと紹介されている。ボカコレ2022秋の参加作品で、「マジカルミライ 2024」で歌われた。イラストはまかぎが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "reality-minus-p",
+    "title": "REALITY",
+    "producerIds": ["minus-p"],
+    "date": "2019-04-19",
+    "voicebanks": ["MEIKO", "KAITO"],
+    "genres": ["ロック"],
+    "description": "ワンダフル☆オポチュニティ！のマイナスPによるMEIKO・KAITOの楽曲。ソロ企画「MINUSOLO」の1曲目として公開された硬派なロックで、「マジカルミライ 2024」で歌われた。イラストは海凪コウが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "odo-giga",
+    "title": "踊",
+    "producerIds": ["giga", "teddyloid"],
+    "date": "2021-12-11",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["ダンス", "エレクトロ"],
+    "description": "Adoが2021年に発表した「踊」を、作曲者のギガとTeddyLoidが鏡音リン・レンの歌声で公開した版。作詞はDECO*27。「マジカルミライ 2024」では、この鏡音リン・レン版が歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "lost-and-found-ashcolor",
+    "title": "lost and found",
+    "producerIds": ["ashcolor"],
+    "date": "2013-10-25",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["バラード", "ロック"],
+    "description": "ashcolorによる巡音ルカの楽曲。「落し物は」という短い紹介文とともに投稿された、静かに始まるロックバラード。投稿から11年後の「マジカルミライ 2024」で歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "nova-luna",
+    "title": "ノヴァ",
+    "producerIds": ["luna"],
+    "date": "2021-11-17",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "*Lunaによる初音ミクの楽曲。「初音ミク GALAXY LIVE 2021」のテーマソングとして書かれ、「マジカルミライ 2024」でも歌われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "maga-maga",
+    "title": "MAGA MAGA",
+    "producerIds": ["yuurei-ichimonji"],
+    "date": "2024-01-29",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["ロック"],
+    "description": "幽霊一文字による巡音ルカの楽曲。巡音ルカ15周年に先駆けて書き下ろされた、ファンクを取り入れたロック。「マジカルミライ 2025」で歌われた。イラストはhikoが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "vanish-guchiri",
+    "title": "ヴァニッシュ",
+    "producerIds": ["guchiri"],
+    "date": "2022-04-22",
+    "voicebanks": ["KAITO"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "ぐちりによるKAITOの楽曲。電子音を重ねたデジタルロックで、消えてしまう愛を題材にしている。「マジカルミライ 2025」で歌われた。イラストは暇、動画は藍瀬まなみが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "yomau-silhouette",
+    "title": "夜舞うシルエット",
+    "producerIds": ["miyamori-bungaku"],
+    "date": "2023-11-02",
+    "voicebanks": ["MEIKO"],
+    "genres": ["テクノポップ", "R&B"],
+    "description": "宮守文学によるMEIKOの楽曲。MEIKOの19周年に先駆けて書き下ろされた。「マジカルミライ 2025」では夜公演で歌われた。動画は弐渡慎也が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "damatte-rock-wo-yare",
+    "title": "黙ってロックをやれって言ってんの！",
+    "producerIds": ["nekotachi-kotatsu"],
+    "date": "2024-06-09",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "猫舘こたつによる初音ミクの楽曲。かき鳴らすギターと大勢の合唱で押し切る、まっすぐなロック。8月にはニコニコ動画版も投稿された。「マジカルミライ 2025」では、初音ミクが鏡音リン、巡音ルカ、MEIKOとともに歌った。",
+    "descriptionSource": "https://www.jvcmusic.co.jp/magicalmirai2025/",
+    "relatedSongIds": []
+  },
+  {
+    "id": "street-light-negi-shower",
+    "title": "ストリートライト",
+    "producerIds": ["negi-shower-p"],
+    "date": "2025-05-12",
+    "voicebanks": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "KAITO",
+      "MEIKO"
+    ],
+    "genres": ["エレクトロポップ"],
+    "description": "加賀（ネギシャワーP）による、初音ミクたち6人が歌うエレクトロポップ。「マジカルミライ 2025」楽曲コンテストのグランプリ曲で、同年のステージで披露された。イラストはからながれが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "doping-dance",
+    "title": "ドーピングダンス",
+    "producerIds": ["steaka"],
+    "date": "2022-07-31",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "STEAKAによる初音ミクの楽曲。作者名を伏せて投稿するイベント「無色透名祭」の参加曲で、目まぐるしく展開するエレクトロ。「マジカルミライ 2026」では1曲目に歌われた。イラストは初白まみむが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "bad-shark-niki",
+    "title": "バッドシャーク",
+    "producerIds": ["niki"],
+    "date": "2023-02-28",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ロック"],
+    "description": "nikiによる鏡音リンの楽曲。第15回「プロセカNEXT」の応募曲で、電子音とギターを重ねた攻撃的なロック。「マジカルミライ 2026」で歌われた。イラストはがーこが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "aoi-honoo-sekikomi",
+    "title": "青炎",
+    "producerIds": ["sekikomi-gohan"],
+    "date": "2026-02-09",
+    "voicebanks": ["KAITO"],
+    "genres": ["ロック"],
+    "description": "せきこみごはんによるKAITOの楽曲。KAITOの20周年に先駆けて書き下ろされ、同年の「マジカルミライ 2026」で歌われた。イラストはねむけのかたまりが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "salome-hynome",
+    "title": "サロメ",
+    "producerIds": ["hynome"],
+    "date": "2025-02-22",
+    "voicebanks": ["MEIKO"],
+    "genres": ["ロック"],
+    "description": "⌘ハイノミによるMEIKOの楽曲。戯曲などで知られる「サロメ」を題名に持つ、生演奏のギターとベースを生かした一曲。第3回「プロセカULTIMATE」の応募曲で、「マジカルミライ 2026」で歌われた。イラストは朔。が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hello-new-world-teary-planet",
+    "title": "HELLO, NEW WORLD!",
+    "producerIds": ["teary-planet"],
+    "date": "2025-01-30",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["ロック", "ポップ"],
+    "description": "バンド Teary Planet による巡音ルカの楽曲。巡音ルカの誕生日である1月30日に投稿された、晴れやかなバンドサウンドの曲。「マジカルミライ 2026」で歌われた。イラストはアグアスが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "vivid-yuyoyuppe-utsu-p",
+    "title": "vivid",
+    "producerIds": ["yuyoyuppe", "utsu-p"],
+    "date": "2020-12-11",
+    "voicebanks": ["巡音ルカ", "初音ミク"],
+    "genres": ["ロック"],
+    "description": "ゆよゆっぺと鬱Pの共作による巡音ルカ・初音ミクの楽曲。作詞は鬱P、作曲と編曲は2人で手がけた。ともに激しいロックで知られる2人らしい重い音が特徴。「マジカルミライ 2026」では昼公演で歌われた。イラストはnierikaが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "shinitakunai-usagi3",
+    "title": "死にたくない。",
+    "producerIds": ["usagi3"],
+    "date": "2022-04-14",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["ロック"],
+    "description": "Usagi3による鏡音レンの楽曲。「あの頃の僕へ。」という紹介文とともに投稿された。「マジカルミライ 2026」で歌われた。イラストは1106、ギターはアイラが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "over-flower",
+    "title": "Over Flow(er)",
+    "producerIds": ["noz"],
+    "date": "2025-04-04",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "Noz.による初音ミクの楽曲。「初音ミク JAPAN LIVE TOUR 2025 ～BLOOMING～」のテーマソングで、「マジカルミライ 2026」ではアンコールの1曲目に歌われた。動画はコバヤシケイが手がけた。",
+    "descriptionSource": "https://www.jvcmusic.co.jp/magicalmirai/",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kotaete-imie",
+    "title": "こたえて",
+    "producerIds": ["imie"],
+    "date": "2026-07-17",
+    "voicebanks": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "MEIKO",
+      "KAITO"
+    ],
+    "genres": ["ポップ"],
+    "description": "imieによる楽曲で、初音ミクのメインボーカルに、鏡音リン・レン、巡音ルカ、MEIKO、KAITOのコーラスが加わる。「マジカルミライ 2026」楽曲コンテストのグランプリ曲で、同年のステージの最後を飾った。イラストも作者自身が手がけた。",
+    "relatedSongIds": []
   }
 ]
