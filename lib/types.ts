@@ -173,6 +173,34 @@ export type Concert = {
   setlists: { label?: string; songs: SetlistTrack[] }[]
 }
 
+/** CD の収録曲。当サイトに掲載していない曲は songId を省略する */
+export type AlbumTrack = {
+  /** CD での曲名（別バージョンの表記を含む） */
+  title: string
+  /** 作者の表記（コンピレーションで、掲載していない曲だけに書く） */
+  credit?: string
+  songId?: string
+}
+
+/** compilation: 複数のボカロPの曲を集めたCD / artist: ボカロP自身の作品 */
+export type AlbumKind = "compilation" | "artist"
+
+/** ボカロ曲を収録した市販の CD */
+export type Album = {
+  id: string
+  title: string
+  artist: string
+  kind: AlbumKind
+  releasedAt: PartialDate
+  label?: string
+  /** 収録曲の出典 URL */
+  source: string
+  /** 収録曲の一覧を載せた特集記事（content/specials/ のファイル名） */
+  specialSlug: string
+  /** 収録順。特典の DVD は含めない */
+  tracks: AlbumTrack[]
+}
+
 /** 派生動画のカテゴリ（ニコニコ動画のタグで集計） */
 export type DerivativeKind =
   "utattemita" | "ensoushitemita" | "odottemita" | "mmd" | "answer"

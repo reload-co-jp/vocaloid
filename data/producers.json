@@ -3533,5 +3533,75 @@
     "profile": "ガーナ系アメリカ人のシンガーソングライター。jon-YAKITORYと「All Mine」を共作した。",
     "activeFrom": 2026,
     "relatedProducerIds": []
+  },
+  {
+    "id": "ahmin-p",
+    "name": "あー民P",
+    "profile": "「ggrks-ググれカス-」の作者。巡音ルカと神威がくぽの掛け合いなど、ノリのよい楽曲で知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "meiyo-kaichou-p",
+    "name": "名誉会長P",
+    "profile": "「俺のロードローラーだッ！」の作者。2007年から初音ミクや鏡音リン・レンの楽曲を発表してきた。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kazu-k",
+    "name": "KAZU-k",
+    "profile": "「リア充爆発しろ！」の作者。トランス調の電子音楽で初音ミクの楽曲を発表した。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "xi-on",
+    "name": "彩音 〜xi-on〜",
+    "profile": "「サラリーマンのうた」の作者。2008年から初音ミクの楽曲を発表している。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "shiki",
+    "name": "SHIKI",
+    "profile": "「ＳＥＴＳＵＮＡ」の作者。2008年から初音ミクの楽曲を発表し、同曲は『初音ミク -Project DIVA-』に収録された。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "dateken",
+    "name": "DATEKEN",
+    "profile": "「紡唄 -つむぎうた-」の作者。鏡音リン・レンを中心に、電子音楽から中華風の曲まで幅広く発表している。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "machigerita",
+    "name": "マチゲリータ",
+    "profile": "「暗い森のサーカス」の作者。不気味で退廃的な物語を歌う楽曲で知られる。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "mikuru396",
+    "name": "mikuru396",
+    "profile": "「melody...」の作者。2007年から、トランス調の楽曲を発表している。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "powerchord-p",
+    "name": "パワーコードP",
+    "profile": "「ナイフ」の作者。巡音ルカなどを起用したロックで知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "gongoss",
+    "name": "GonGoss",
+    "profile": "「White Letter」の作者。初音ミクの発売直後から楽曲を発表している。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
   }
 ]

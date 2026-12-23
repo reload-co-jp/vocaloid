@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "items": [
     {
       "songId": "ievan-polkka",
@@ -25333,6 +25333,891 @@
       "author": "コゲ犬",
       "publishedAt": "2017-10-31",
       "views": 21614
+    },
+    {
+      "songId": "hatsune-miku-no-bunretsu-hakai",
+      "platform": "niconico",
+      "videoId": "sm11016709",
+      "title": "【鋼兵】初音ミクの分裂→破壊を激熱で歌ってみせた【人の限界点】",
+      "author": "鋼兵",
+      "publishedAt": "2010-06-10",
+      "views": 313319
+    },
+    {
+      "songId": "hatsune-miku-no-bunretsu-hakai",
+      "platform": "niconico",
+      "videoId": "sm18349877",
+      "title": "【大盛り合唱】初音ミクの分裂→破壊【Vocaloid +】",
+      "author": "n@na（大盛り合唱）",
+      "publishedAt": "2012-07-15",
+      "views": 156822
+    },
+    {
+      "songId": "hatsune-miku-no-bunretsu-hakai",
+      "platform": "niconico",
+      "videoId": "sm10945116",
+      "title": "『初音ミクの分裂→破壊』歌ってみた＊燐＊",
+      "author": "-燐-",
+      "publishedAt": "2010-06-04",
+      "views": 27810
+    },
+    {
+      "songId": "ggrks",
+      "platform": "niconico",
+      "videoId": "sm6192919",
+      "title": "【clewota-ｸﾘｦﾀ-】『ggrks-ググれカス-』歌ってしまった／(^O^)＼",
+      "author": "ヲタみん",
+      "publishedAt": "2009-02-18",
+      "views": 900618
+    },
+    {
+      "songId": "ggrks",
+      "platform": "niconico",
+      "videoId": "sm17277057",
+      "title": "【ぽこた・花たん】ggrks-ググれカス-【歌ってみた】",
+      "author": "ぽこた(∩＾ω＾∩)",
+      "publishedAt": "2012-03-17",
+      "views": 550350
+    },
+    {
+      "songId": "ggrks",
+      "platform": "niconico",
+      "videoId": "sm11270847",
+      "title": "【オリジナルＰＶ】ggrks-ググれカス-【歌ってみた】",
+      "author": "くぃあ",
+      "publishedAt": "2010-07-04",
+      "views": 209915
+    },
+    {
+      "songId": "infinity-cosmo",
+      "platform": "niconico",
+      "videoId": "sm3227404",
+      "title": "【∞】歌ってみた★【無謀だった】",
+      "author": "うさぎ",
+      "publishedAt": "2008-05-07",
+      "views": 15237
+    },
+    {
+      "songId": "ore-no-road-roller-da",
+      "platform": "niconico",
+      "videoId": "sm1936317",
+      "title": "【ミク】 俺のロードローラーだッ！ 【リンレン】",
+      "author": "ボク",
+      "publishedAt": "2008-01-03",
+      "views": 46682
+    },
+    {
+      "songId": "souaisei-riron",
+      "platform": "niconico",
+      "videoId": "sm7135854",
+      "title": "相愛性理論を歌ってみた　by向日葵",
+      "author": "himawari",
+      "publishedAt": "2009-05-24",
+      "views": 191536
+    },
+    {
+      "songId": "souaisei-riron",
+      "platform": "niconico",
+      "videoId": "sm6799570",
+      "title": "【 相愛性理論 】を原曲キーで歌ってみたら【蓮】",
+      "author": "【蓮】",
+      "publishedAt": "2009-04-20",
+      "views": 101880
+    },
+    {
+      "songId": "souaisei-riron",
+      "platform": "niconico",
+      "videoId": "sm6770126",
+      "title": "ミクオリ『相愛性理論』歌ってみた：薬人",
+      "author": "薬人",
+      "publishedAt": "2009-04-17",
+      "views": 22930
+    },
+    {
+      "songId": "setsuna-plus",
+      "platform": "niconico",
+      "videoId": "sm21329273",
+      "title": "刹那プラス 歌いました【鹿乃】",
+      "author": "鹿乃",
+      "publishedAt": "2013-07-11",
+      "views": 481543
+    },
+    {
+      "songId": "setsuna-plus",
+      "platform": "niconico",
+      "videoId": "sm19945450",
+      "title": "☪『刹那プラス』を歌って㋯㋟。by天月",
+      "author": "天月-あまつき-",
+      "publishedAt": "2013-01-29",
+      "views": 435426
+    },
+    {
+      "songId": "setsuna-plus",
+      "platform": "niconico",
+      "videoId": "sm17823957",
+      "title": "刹那プラス　歌ってみた【なゆごろう】",
+      "author": "なゆぎょじょう",
+      "publishedAt": "2012-05-14",
+      "views": 329464
+    },
+    {
+      "songId": "shiro-no-kisetsu",
+      "platform": "niconico",
+      "videoId": "sm9558039",
+      "title": "【冬アルバム】『白の季節』歌ってみた【里都】",
+      "author": "里都",
+      "publishedAt": "2010-02-01",
+      "views": 34447
+    },
+    {
+      "songId": "shiro-no-kisetsu",
+      "platform": "niconico",
+      "videoId": "sm1812543",
+      "title": "ルームメイトがいない間に歌ってみた【白の季節】",
+      "author": "くりむぞん",
+      "publishedAt": "2007-12-19",
+      "views": 11839
+    },
+    {
+      "songId": "tenohira-wowaka",
+      "platform": "niconico",
+      "videoId": "sm20278523",
+      "title": "【ウォルピス社】テノヒラを歌ってみました【提供】",
+      "author": "ウォルピスカーター",
+      "publishedAt": "2013-03-08",
+      "views": 64140
+    },
+    {
+      "songId": "saigo-no-revolver",
+      "platform": "niconico",
+      "videoId": "sm10032599",
+      "title": "「最後のリボルバー」鳥肌ついでに歌ってみた【ＧUMI】",
+      "author": "あきんこ",
+      "publishedAt": "2010-03-15",
+      "views": 13968
+    },
+    {
+      "songId": "futariboshi",
+      "platform": "niconico",
+      "videoId": "sm19668873",
+      "title": "【そらる】フタリボシ-Arrange Ver.- 歌ってみた【ろん】",
+      "author": "そらる",
+      "publishedAt": "2012-12-25",
+      "views": 1070876
+    },
+    {
+      "songId": "futariboshi",
+      "platform": "niconico",
+      "videoId": "sm40377313",
+      "title": "【初投稿】 フタリボシ歌ってみた【りえたく】",
+      "author": "Riei",
+      "publishedAt": "2022-04-26",
+      "views": 349089,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/40377313/40377313.53493421.M"
+    },
+    {
+      "songId": "futariboshi",
+      "platform": "niconico",
+      "videoId": "sm14707993",
+      "title": "【少年Ｔ】 フタリボシ-Acoustic Arrange-",
+      "author": "少年Ｔ",
+      "publishedAt": "2011-06-11",
+      "views": 277041
+    },
+    {
+      "songId": "hatsune-miku-no-tomadoi",
+      "platform": "niconico",
+      "videoId": "sm19694121",
+      "title": "「初音ミクの戸惑」 歌ってみた 【cosMo＠暴走P】",
+      "author": "cosMo＠暴走P",
+      "publishedAt": "2012-12-28",
+      "views": 30147
+    },
+    {
+      "songId": "hatsune-miku-no-tomadoi",
+      "platform": "niconico",
+      "videoId": "sm10138445",
+      "title": "にっとメガネ『初音ミクの戸惑』を歌った",
+      "author": "にっとメガネ",
+      "publishedAt": "2010-03-24",
+      "views": 28350
+    },
+    {
+      "songId": "hatsune-miku-no-tomadoi",
+      "platform": "niconico",
+      "videoId": "sm10126417",
+      "title": "「初音ミクの戸惑（LONG VERSION）」を歌ってみたかっただけなのに",
+      "author": "kosuke",
+      "publishedAt": "2010-03-23",
+      "views": 24161
+    },
+    {
+      "songId": "hyakkisai",
+      "platform": "niconico",
+      "videoId": "sm36883383",
+      "title": "【爽快に】百鬼祭 歌ってみた ver.Sou",
+      "author": "Sou",
+      "publishedAt": "2020-05-18",
+      "views": 331277,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/36883383/36883383.3681334.M"
+    },
+    {
+      "songId": "hyakkisai",
+      "platform": "niconico",
+      "videoId": "sm36927637",
+      "title": "【しゃけみー】百鬼祭【歌ってみた。】",
+      "author": "しゃけみー",
+      "publishedAt": "2020-05-26",
+      "views": 49092,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/36927637/36927637.11162153.M"
+    },
+    {
+      "songId": "hyakkisai",
+      "platform": "niconico",
+      "videoId": "sm36854120",
+      "title": "百鬼祭@歌ってみた aoru",
+      "author": "aoru",
+      "publishedAt": "2020-05-13",
+      "views": 37052,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/36854120/36854120.64908185.M"
+    },
+    {
+      "songId": "riajuu-bakuhatsu-shiro",
+      "platform": "niconico",
+      "videoId": "sm8629143",
+      "title": "リア充、爆発、窓辺にて 歌ってみた(リア充爆発しろ！)",
+      "author": "腹話術",
+      "publishedAt": "2009-10-27",
+      "views": 451394
+    },
+    {
+      "songId": "riajuu-bakuhatsu-shiro",
+      "platform": "niconico",
+      "videoId": "sm8620370",
+      "title": "年齢＝彼女いない歴の俺が「リア充爆発しろ！」を歌いました（コゲ犬）",
+      "author": "コゲ犬",
+      "publishedAt": "2009-10-26",
+      "views": 286911
+    },
+    {
+      "songId": "riajuu-bakuhatsu-shiro",
+      "platform": "niconico",
+      "videoId": "sm8633550",
+      "title": "「リア充爆発しろ！」を二人で歌ってみた＊なないろ",
+      "publishedAt": "2009-10-27",
+      "views": 114220
+    },
+    {
+      "songId": "iede-shounen-to-maigo-shoujo",
+      "platform": "niconico",
+      "videoId": "sm13640316",
+      "title": "ジェム【家出少年と迷子少女 歌ってみた】☪*゜",
+      "author": "GEM",
+      "publishedAt": "2011-02-19",
+      "views": 61398
+    },
+    {
+      "songId": "salaryman-no-uta",
+      "platform": "niconico",
+      "videoId": "sm4024237",
+      "title": "【いさじ+朧月】「サラリーマンのうた」を歌ってみた",
+      "author": "朧月",
+      "publishedAt": "2008-07-20",
+      "views": 316762
+    },
+    {
+      "songId": "salaryman-no-uta",
+      "platform": "niconico",
+      "videoId": "sm2269404",
+      "title": "社会人ニコ厨■サラリーマンのうた歌って、くりだすぞー！■ねーちん",
+      "author": "ラーメン",
+      "publishedAt": "2008-02-09",
+      "views": 24491
+    },
+    {
+      "songId": "salaryman-no-uta",
+      "platform": "niconico",
+      "videoId": "sm2267428",
+      "title": "サラリーマンのうたを歌ってみた　ト",
+      "author": "ふくろう",
+      "publishedAt": "2008-02-09",
+      "views": 13132
+    },
+    {
+      "songId": "real-ni-buttobasu",
+      "platform": "niconico",
+      "videoId": "sm39521806",
+      "title": "♧「リアルにぶっとばす」歌ってみたぬき。",
+      "author": "うらたぬき",
+      "publishedAt": "2021-10-23",
+      "views": 85330,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/39521806/39521806.70664067.M"
+    },
+    {
+      "songId": "real-ni-buttobasu",
+      "platform": "niconico",
+      "videoId": "sm42955275",
+      "title": "リアルにぶっとばす / Covered by あらき",
+      "author": "あらき",
+      "publishedAt": "2023-10-29",
+      "views": 47138,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/42955275/42955275.99600765.M"
+    },
+    {
+      "songId": "monochro-act",
+      "platform": "niconico",
+      "videoId": "nm4457507",
+      "title": "『モノクロアクト』を歌ってみましたby歌和サクラ",
+      "author": "歌和サクラ",
+      "publishedAt": "2008-08-30",
+      "views": 469475
+    },
+    {
+      "songId": "monochro-act",
+      "platform": "niconico",
+      "videoId": "sm6695846",
+      "title": "✿モノクロアクト　歌ってみた。",
+      "author": "花たん",
+      "publishedAt": "2009-04-09",
+      "views": 314967
+    },
+    {
+      "songId": "monochro-act",
+      "platform": "niconico",
+      "videoId": "sm9767322",
+      "title": "－モノクロアクト－うたってみた【ピコ】",
+      "author": "ピコ",
+      "publishedAt": "2010-02-19",
+      "views": 283705
+    },
+    {
+      "songId": "yumechizu",
+      "platform": "niconico",
+      "videoId": "sm21234457",
+      "title": "【オリジナルPV】☪｢夢地図｣ -arrange ver.- を歌って㋯㋟。 by天月",
+      "author": "天月-あまつき-",
+      "publishedAt": "2013-06-30",
+      "views": 281618
+    },
+    {
+      "songId": "yumechizu",
+      "platform": "niconico",
+      "videoId": "sm14624667",
+      "title": "【GUMIオリジナル】夢地図を歌ってみたΦ串Φ",
+      "author": "Φ串Φ",
+      "publishedAt": "2011-06-02",
+      "views": 146939
+    },
+    {
+      "songId": "yumechizu",
+      "platform": "niconico",
+      "videoId": "sm14415656",
+      "title": "夢地図歌ってみた　月葉",
+      "author": "tukinowaguma",
+      "publishedAt": "2011-05-10",
+      "views": 89028
+    },
+    {
+      "songId": "sukoshi-tanoshiku-naru-jihou",
+      "platform": "niconico",
+      "videoId": "sm12387086",
+      "title": "「少し楽しくなる時報」を歌ってみた＊ななひら",
+      "author": "ななひら",
+      "publishedAt": "2010-10-10",
+      "views": 106831
+    },
+    {
+      "songId": "sukoshi-tanoshiku-naru-jihou",
+      "platform": "niconico",
+      "videoId": "sm8783119",
+      "title": "少し楽しくなる時報を歌ってみた（再）",
+      "author": "闇の人",
+      "publishedAt": "2009-11-12",
+      "views": 13489
+    },
+    {
+      "songId": "uz",
+      "platform": "niconico",
+      "videoId": "sm36958263",
+      "title": "▶︎Uz　歌ってみた /めありー",
+      "author": "めありー",
+      "publishedAt": "2020-05-31",
+      "views": 163290,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/36958263/36958263.77327016.M"
+    },
+    {
+      "songId": "uz",
+      "platform": "niconico",
+      "videoId": "sm37251666",
+      "title": "Uz　歌ってみた / しほ",
+      "author": "しほ",
+      "publishedAt": "2020-07-26",
+      "views": 40608,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/37251666/37251666.21291562.M"
+    },
+    {
+      "songId": "yomizakura",
+      "platform": "niconico",
+      "videoId": "sm6765392",
+      "title": "【佳仙ver. 】黄泉桜【歌ってみました】",
+      "author": "佳仙",
+      "publishedAt": "2009-04-16",
+      "views": 87183
+    },
+    {
+      "songId": "yomizakura",
+      "platform": "niconico",
+      "videoId": "sm6894429",
+      "title": "【斉唱】 黄泉桜 【8人の女神達】",
+      "author": "buchi_",
+      "publishedAt": "2009-04-29",
+      "views": 20877
+    },
+    {
+      "songId": "yomizakura",
+      "platform": "niconico",
+      "videoId": "sm11118345",
+      "title": "「黄泉桜」　オリジナル動画で歌ってみた【Rill】＠コトリル過去作",
+      "author": "コトリル",
+      "publishedAt": "2010-06-19",
+      "views": 17894
+    },
+    {
+      "songId": "kuuchuu-aquarium",
+      "platform": "niconico",
+      "videoId": "sm11259413",
+      "title": "『空中アクアリウム』を歌ってみた★実谷なな",
+      "author": "実谷なな",
+      "publishedAt": "2010-07-03",
+      "views": 279968
+    },
+    {
+      "songId": "kuuchuu-aquarium",
+      "platform": "niconico",
+      "videoId": "sm12445388",
+      "title": "【ヲタみん】空中アクアリウム Band Edition【40mP】",
+      "author": "色白",
+      "publishedAt": "2010-10-16",
+      "views": 162194
+    },
+    {
+      "songId": "kuuchuu-aquarium",
+      "platform": "niconico",
+      "videoId": "sm14293795",
+      "title": "【帰国子女が】「空中アクアリウム」を洋楽っぽく歌ってみた。【ナノ】",
+      "author": "ナノ（NANO)",
+      "publishedAt": "2011-04-29",
+      "views": 130780
+    },
+    {
+      "songId": "tsumugiuta",
+      "platform": "niconico",
+      "videoId": "sm6112479",
+      "title": "【パンダ氏】「紡唄 -つむぎうた-」を中国語で歌ってみたアル【PV付】",
+      "author": "kkryu",
+      "publishedAt": "2009-02-11",
+      "views": 250725
+    },
+    {
+      "songId": "tsumugiuta",
+      "platform": "niconico",
+      "videoId": "sm9654153",
+      "title": "紡唄 -つむぎうた- 歌ってみた。ver.えあろげる",
+      "author": "ショス",
+      "publishedAt": "2010-02-09",
+      "views": 202829
+    },
+    {
+      "songId": "tsumugiuta",
+      "platform": "niconico",
+      "videoId": "sm6831111",
+      "title": "【鏡音リン・レン】 紡唄 -つむぎうた- 自由に 歌ってみた 【che:櫻井】",
+      "author": "che:櫻井",
+      "publishedAt": "2009-04-23",
+      "views": 149984
+    },
+    {
+      "songId": "kurai-mori-no-circus",
+      "platform": "niconico",
+      "videoId": "sm3715866",
+      "title": "３次元フンドシが「暗い森のサーカス」を歌ってみました。",
+      "author": "フンドシンバ",
+      "publishedAt": "2008-06-21",
+      "views": 40970
+    },
+    {
+      "songId": "kurai-mori-no-circus",
+      "platform": "niconico",
+      "videoId": "sm3610567",
+      "title": "【初音ミク・鏡音リン・レン】「暗い森のサーカス」PVで喋ってみた",
+      "author": "よっし～",
+      "publishedAt": "2008-06-09",
+      "views": 26107
+    },
+    {
+      "songId": "kurai-mori-no-circus",
+      "platform": "niconico",
+      "videoId": "sm2566431",
+      "title": "【狂気】暗い森のサーカス歌ってみたver死人【増し増し】",
+      "author": "死人",
+      "publishedAt": "2008-03-08",
+      "views": 22564
+    },
+    {
+      "songId": "fushigi-no-kohanasaichi",
+      "platform": "niconico",
+      "videoId": "sm19862552",
+      "title": "歌ってみたコラボ 『不思議のコハナサイチ』 オリジナルPV",
+      "author": "＿＿＿",
+      "publishedAt": "2013-01-19",
+      "views": 20021
+    },
+    {
+      "songId": "hitogoroshi-no-bakemono",
+      "platform": "niconico",
+      "videoId": "sm32072673",
+      "title": "ひとごろしのバケモノ 歌ってみた ver.neon feat.ゆき夜",
+      "author": "neon",
+      "publishedAt": "2017-10-09",
+      "views": 14353
+    },
+    {
+      "songId": "hitogoroshi-no-bakemono",
+      "platform": "niconico",
+      "videoId": "sm32033103",
+      "title": "ひとごろしのバケモノ -月の民が歌ってみた- つきみぐー",
+      "author": "つきみぐー、[PJ:OVER]",
+      "publishedAt": "2017-10-02",
+      "views": 13859
+    },
+    {
+      "songId": "suki-suki-suki",
+      "platform": "niconico",
+      "videoId": "sm9781006",
+      "title": "初音ミク【好き好き好き好き好き好き好き好き好き】歌ってみた．ｎｏｎ",
+      "author": "ｎｏｎ",
+      "publishedAt": "2010-02-20",
+      "views": 71912
+    },
+    {
+      "songId": "electric-love",
+      "platform": "niconico",
+      "videoId": "sm9144674",
+      "title": "エレクトリック・ラブ歌ってみた【まど＠実写リロ】",
+      "author": "まど＠実写リロ",
+      "publishedAt": "2009-12-20",
+      "views": 46531
+    },
+    {
+      "songId": "electric-love",
+      "platform": "niconico",
+      "videoId": "sm9163323",
+      "title": "【Wendy】　エレクトリック・ラブ　【歌ってみた】",
+      "author": "Wendy",
+      "publishedAt": "2009-12-22",
+      "views": 11797
+    },
+    {
+      "songId": "melody-mikuru",
+      "platform": "niconico",
+      "videoId": "sm1721583",
+      "title": "melody...歌ってみた（あめこ×なゆた）",
+      "author": "nayuta",
+      "publishedAt": "2007-12-12",
+      "views": 105252
+    },
+    {
+      "songId": "melody-mikuru",
+      "platform": "niconico",
+      "videoId": "sm1763812",
+      "title": "melody...歌ってみた（あめこ×なゆた）【調整版】",
+      "author": "fdsa",
+      "publishedAt": "2007-12-13",
+      "views": 29435
+    },
+    {
+      "songId": "tsunde-renka",
+      "platform": "niconico",
+      "videoId": "sm7993548",
+      "title": "【96猫】　ツンデ恋歌　【歌ってみた】",
+      "publishedAt": "2009-08-21",
+      "views": 118232
+    },
+    {
+      "songId": "tsunde-renka",
+      "platform": "niconico",
+      "videoId": "sm10340319",
+      "title": "ツンデ恋歌を歌ってみた - Supica",
+      "publishedAt": "2010-04-10",
+      "views": 10544
+    },
+    {
+      "songId": "knife",
+      "platform": "niconico",
+      "videoId": "sm11978155",
+      "title": "ぼくですが「ナイフ」歌ってみた。",
+      "author": "エンエンラ",
+      "publishedAt": "2010-09-03",
+      "views": 14160
+    },
+    {
+      "songId": "mylist-damee",
+      "platform": "niconico",
+      "videoId": "sm23379361",
+      "title": "マイリスダメー！　歌った",
+      "author": "Lon",
+      "publishedAt": "2014-04-21",
+      "views": 217558
+    },
+    {
+      "songId": "mylist-damee",
+      "platform": "niconico",
+      "videoId": "sm10562045",
+      "title": "マイリスダメー！　ver96猫",
+      "author": "96猫",
+      "publishedAt": "2010-05-01",
+      "views": 170596
+    },
+    {
+      "songId": "mylist-damee",
+      "platform": "niconico",
+      "videoId": "sm10476722",
+      "title": "【鋼兵】マイリスダメー！を激熱で巻き舌してみた【巻き舌地獄】",
+      "author": "鋼兵",
+      "publishedAt": "2010-04-23",
+      "views": 139457
+    },
+    {
+      "songId": "shinsekai-annaijo",
+      "platform": "niconico",
+      "videoId": "sm35701201",
+      "title": "【歌ってみた】シンセカイ案内所【がおー】",
+      "author": "がおー",
+      "publishedAt": "2019-09-19",
+      "views": 42320,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/35701201/35701201.79613020.M"
+    },
+    {
+      "songId": "yomei-2-30",
+      "platform": "niconico",
+      "videoId": "sm41457372",
+      "title": "余命2:30 　歌ってみた 【いゔどっと】",
+      "author": "いゔどっと",
+      "publishedAt": "2022-12-03",
+      "views": 28140,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/41457372/41457372.78679225.M"
+    },
+    {
+      "songId": "yomei-2-30",
+      "platform": "niconico",
+      "videoId": "sm41578639",
+      "title": "♧「余命2:30」歌ってみたぬき。",
+      "author": "うらたぬき",
+      "publishedAt": "2022-12-30",
+      "views": 24648,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/41578639/41578639.56005324.M"
+    },
+    {
+      "songId": "yomei-2-30",
+      "platform": "niconico",
+      "videoId": "sm43267519",
+      "title": "【NORISTRY】余命2:30 / ピノキオピー【歌ってみた】",
+      "author": "NORISTRY（のりすとりー）",
+      "publishedAt": "2024-01-13",
+      "views": 17508,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43267519/43267519.6092146.M"
+    },
+    {
+      "songId": "boku-wa-hatsune-miku-to-kiss-wo-shita",
+      "platform": "niconico",
+      "videoId": "sm22068760",
+      "title": "僕は初音ミクとキスをした 歌ってみた 【まじ娘】",
+      "author": "まじ娘",
+      "publishedAt": "2013-10-18",
+      "views": 160045
+    },
+    {
+      "songId": "boku-wa-hatsune-miku-to-kiss-wo-shita",
+      "platform": "niconico",
+      "videoId": "sm20975839",
+      "title": "【新社会人が】僕は初音ミクとキスをした【歌ってみた】",
+      "author": "18禁プラ",
+      "publishedAt": "2013-05-28",
+      "views": 79755
+    },
+    {
+      "songId": "boku-wa-hatsune-miku-to-kiss-wo-shita",
+      "platform": "niconico",
+      "videoId": "sm22487674",
+      "title": "僕は初音ミクとキスをした 歌ってみた【なゆごろう】",
+      "author": "なゆぎょじょう",
+      "publishedAt": "2013-12-20",
+      "views": 71062
+    },
+    {
+      "songId": "kimi-no-te-boku-no-te",
+      "platform": "niconico",
+      "videoId": "sm12337174",
+      "title": "【シャノ】「君の手、僕の手」を歌ってみたよ",
+      "author": "シャノ",
+      "publishedAt": "2010-10-06",
+      "views": 101654
+    },
+    {
+      "songId": "kimi-no-te-boku-no-te",
+      "platform": "niconico",
+      "videoId": "sm13117505",
+      "title": "「君の手、僕の手」歌ってみた。【イナカモノ】",
+      "author": "イナカモノ",
+      "publishedAt": "2010-12-25",
+      "views": 51492
+    },
+    {
+      "songId": "kimi-no-te-boku-no-te",
+      "platform": "niconico",
+      "videoId": "sm12502557",
+      "title": "【精一杯】君の手、僕の手＠しゅーず【歌ってみた】",
+      "author": "しゅーず",
+      "publishedAt": "2010-10-21",
+      "views": 41647
+    },
+    {
+      "songId": "setagaya-night-safari",
+      "platform": "niconico",
+      "videoId": "sm19610383",
+      "title": "世田谷ナイトサファリ 歌ってみた 【まじ娘】",
+      "author": "まじ娘",
+      "publishedAt": "2012-12-18",
+      "views": 356061
+    },
+    {
+      "songId": "setagaya-night-safari",
+      "platform": "niconico",
+      "videoId": "sm21768215",
+      "title": "『世田谷ナイトサファリ』を 歌ってみた【ぱなまん】",
+      "author": "ぱなまん",
+      "publishedAt": "2013-09-06",
+      "views": 344788
+    },
+    {
+      "songId": "setagaya-night-safari",
+      "platform": "niconico",
+      "videoId": "sm21887738",
+      "title": "世田谷ナイトサファリ　を歌ってみた【EVO+】",
+      "author": "EVO+",
+      "publishedAt": "2013-09-22",
+      "views": 178472
+    },
+    {
+      "songId": "haruichi",
+      "platform": "niconico",
+      "videoId": "sm10313070",
+      "title": "ハルイチ。　歌ってみた【なゆごろう】",
+      "author": "なゆぎょじょう",
+      "publishedAt": "2010-04-07",
+      "views": 135464
+    },
+    {
+      "songId": "haruichi",
+      "platform": "niconico",
+      "videoId": "sm8252303",
+      "title": "【歌ってみた】ハルイチ。【kunkun】",
+      "author": "kunkun",
+      "publishedAt": "2009-09-17",
+      "views": 13190
+    },
+    {
+      "songId": "hikoukai-nisshi",
+      "platform": "niconico",
+      "videoId": "sm30997582",
+      "title": "【伊東歌詞太郎】非公開日誌【歌ってみた】",
+      "author": "伊東歌詞太郎",
+      "publishedAt": "2017-04-09",
+      "views": 556372
+    },
+    {
+      "songId": "hikoukai-nisshi",
+      "platform": "niconico",
+      "videoId": "sm19962823",
+      "title": "【バル】「非公開日誌」を歌ってみた。",
+      "author": "バル子",
+      "publishedAt": "2013-01-31",
+      "views": 141779
+    },
+    {
+      "songId": "hikoukai-nisshi",
+      "platform": "niconico",
+      "videoId": "sm21639745",
+      "title": "「非公開日誌」歌ってみた　Ver.しゃむおん",
+      "author": "しゃむおん",
+      "publishedAt": "2013-08-20",
+      "views": 87877
+    },
+    {
+      "songId": "secret-himitsu",
+      "platform": "niconico",
+      "videoId": "sm37474086",
+      "title": "［桐乃狂が］シークレットひみつ　歌ってみたんだがな　＃桐野みーる",
+      "author": "桐野 みーる",
+      "publishedAt": "2020-09-05",
+      "views": 10830,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/37474086/37474086.12090936.M"
+    },
+    {
+      "songId": "white-letter",
+      "platform": "niconico",
+      "videoId": "sm2355752",
+      "title": "【初音ミク】White Letterを歌ってみた（Song：ケダマ）【コラボPV】",
+      "author": "kedama",
+      "publishedAt": "2008-02-17",
+      "views": 18637
+    },
+    {
+      "songId": "white-letter",
+      "platform": "niconico",
+      "videoId": "sm1475989",
+      "title": "White Letter を歌ってみた★【修正版】 Milia",
+      "author": "Milia",
+      "publishedAt": "2007-11-08",
+      "views": 13006
+    },
+    {
+      "songId": "stepper",
+      "platform": "niconico",
+      "videoId": "sm32076235",
+      "title": "Steppër ✽ A Journëy with You",
+      "author": "Mes",
+      "publishedAt": "2017-10-10",
+      "views": 3313625
+    },
+    {
+      "songId": "stepper",
+      "platform": "niconico",
+      "videoId": "sm32100269",
+      "title": "【ニコニコラボ】Steppër  【Ver.litmus6】",
+      "author": "ゆとり",
+      "publishedAt": "2017-10-15",
+      "views": 345740
+    },
+    {
+      "songId": "stepper",
+      "platform": "niconico",
+      "videoId": "sm34443430",
+      "title": "Steppër~アソブヒト★Edition~",
+      "author": "鳴海",
+      "publishedAt": "2019-01-08",
+      "views": 212919,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/34443430/34443430.43015.M"
+    },
+    {
+      "songId": "song-404",
+      "platform": "niconico",
+      "videoId": "sm37970116",
+      "title": "【立体音響】４０４ ／ ころん",
+      "author": "ろーど",
+      "publishedAt": "2020-12-16",
+      "views": 21138,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/37970116/37970116.34599525.M"
     }
   ]
 }
