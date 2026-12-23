@@ -135,6 +135,44 @@ export type Game = {
   groups: { label: string; songs: GameTrack[] }[]
 }
 
+/** ライブで披露された曲 */
+export type SetlistTrack = {
+  /** 披露されたときの曲名（別バージョンの表記を含む） */
+  title: string
+  songId: string
+  /** 一部の公演だけで歌われた場合の公演日など */
+  note?: string
+  encore?: boolean
+}
+
+export type ConcertVenue = {
+  /** 会場のある都市などの呼び名 */
+  name: string
+  place: string
+  startAt: PartialDate
+  endAt?: PartialDate
+}
+
+/** ライブ（「マジカルミライ」の各年の公演）とセットリスト */
+export type Concert = {
+  id: string
+  name: string
+  /** 楽曲ページなどに並べる短い名前（年など） */
+  shortName: string
+  venues: ConcertVenue[]
+  themeSongId?: string
+  /** 楽曲コンテストのグランプリ曲 */
+  contestSongId?: string
+  /** セットリストの出典 URL */
+  source: string
+  /** 曲目を掲載している公式サイト（Blu-ray / DVD の特設サイト） */
+  officialUrl?: string
+  /** セットリストを載せた特集記事（content/specials/ のファイル名） */
+  specialSlug: string
+  /** 公演地でセットリストが大きく違うときだけ label を付けて分ける */
+  setlists: { label?: string; songs: SetlistTrack[] }[]
+}
+
 /** 派生動画のカテゴリ（ニコニコ動画のタグで集計） */
 export type DerivativeKind =
   "utattemita" | "ensoushitemita" | "odottemita" | "mmd" | "answer"

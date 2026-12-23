@@ -2488,7 +2488,7 @@
     "id": "anamanaguchi",
     "name": "Anamanaguchi",
     "profile": "チップチューンを取り入れたロックで知られるアメリカのバンド。初音ミクの「Miku」の作者。",
-    "activeFrom": 2017,
+    "activeFrom": 2016,
     "relatedProducerIds": []
   },
   {
@@ -3252,6 +3252,286 @@
     "name": "多良レイト",
     "profile": "ずんだもんの「おどロボ」の作者。",
     "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "bump-of-chicken",
+    "name": "BUMP OF CHICKEN",
+    "profile": "4人組のロックバンド。初音ミクと共演した「ray」を2014年に発表した。",
+    "activeFrom": 2014,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "keisei",
+    "name": "keisei",
+    "profile": "「Singularity」で「マジカルミライ 2017」楽曲コンテストのグランプリを受賞。「ステートマシン」「Hifumi」なども手がける。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ryuryu",
+    "name": "ryuryu",
+    "profile": "「Birthday」「Light A Candle」「Aurora」などの作者。りゅーりゅー名義でも知られる。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "shinra",
+    "name": "森羅",
+    "profile": "「ある計画は今も密かに」で「マジカルミライ 2019」楽曲コンテストのグランプリを受賞。「洋燈」「ペンギンポップパラダイス」なども手がける。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "aotokei",
+    "name": "アオトケイ",
+    "profile": "「ラムネイドブルーの憧憬」「夏崩レ片想ヒ」「ジャノメエリカの鼓独」などの作者。",
+    "activeFrom": 2013,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "gobs",
+    "name": "ごーぶす",
+    "profile": "「まるいうなばら」で「マジカルミライ 2020」楽曲コンテストのグランプリを受賞。「Life Is」なども手がける。",
+    "activeFrom": 2016,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yamikuro",
+    "name": "やみくろ",
+    "profile": "「完全性コンプレックス」「エバーフローライト」「トロイ」など、巡音ルカの楽曲を多く手がける。",
+    "activeFrom": 2011,
+    "relatedProducerIds": ["yuugou-p"]
+  },
+  {
+    "id": "yuugou-p",
+    "name": "融合P",
+    "profile": "「クラブナイトメア」「電波CANDY」などの作者。「完全性コンプレックス」では編曲とピアノを担当した。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "whoo",
+    "name": "whoo",
+    "profile": "「Parades」「ice」「虹」などの作者。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "mino-u",
+    "name": "MINO-U",
+    "profile": "「星空クロノグラフ」「Falling...」など、MEIKOの楽曲を多く手がける。",
+    "activeFrom": 2015,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "blues",
+    "name": "blues",
+    "profile": "「First Note」で「マジカルミライ 2021」楽曲コンテストのグランプリを受賞。「思考アンロック」「メラブシ」なども手がける。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "shoten-taro",
+    "name": "書店太郎",
+    "profile": "「Someday'z Coming」「唱慟イグジスタンス」など、巡音ルカが歌う激しいロックを多く手がける。",
+    "activeFrom": 2016,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "daraku",
+    "name": "daraku",
+    "profile": "「GEDO」「tougenkyo」「多情イノセンス」などの作者。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "minus-p",
+    "name": "マイナスP",
+    "profile": "じーざすPとのユニット「ワンダフル☆オポチュニティ！」のメンバー。「インフルエンサー・イズ・デッド」「性悪オンナ・オンライン」「REALITY」などの作者。",
+    "activeFrom": 2010,
+    "relatedProducerIds": ["jesus-p"]
+  },
+  {
+    "id": "ashcolor",
+    "name": "ashcolor",
+    "profile": "「lost and found」「live on」「Re:Re:」などの作者。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "yuurei-ichimonji",
+    "name": "幽霊一文字",
+    "profile": "「MAGA MAGA」「デッドボールロマンス」「奈落ニ指向性」など、巡音ルカの楽曲を多く手がける。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "nekotachi-kotatsu",
+    "name": "猫舘こたつ",
+    "profile": "「黙ってロックをやれって言ってんの！」「夢を見ている。」「ユウレイセン」などの作者。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "hynome",
+    "name": "⌘ハイノミ",
+    "profile": "「サロメ」「アンダーマーチ」「リア」などの作者。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "teary-planet",
+    "name": "Teary Planet",
+    "profile": "作詞・作曲・ギターのNanao、ドラムのYouli、ピアノのChioによるバンド。「HELLO, NEW WORLD!」「コペルニクス的転回」などの作者。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "usagi3",
+    "name": "Usagi3",
+    "profile": "「死にたくない。」「素敵な世界」「冬華」など、鏡音レンの楽曲を多く手がける。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "hirasawa-eiji",
+    "name": "平沢栄司",
+    "profile": "ゲーム音楽などを手がける作曲家。初音ミクの発売に先立って公開された製品デモソング「星のカケラ」の作者。",
+    "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "sound-horizon",
+    "name": "Sound Horizon",
+    "profile": "Revoが主宰する音楽プロジェクト。物語を軸にした楽曲で知られ、「光と闇の童話」で初音ミクを起用した。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "komuro-tetsuya",
+    "name": "小室哲哉",
+    "profile": "TM NETWORKやglobeのメンバーとして知られる音楽プロデューサー。初音ミクを迎えた「LOVE IS ALL MUSIC」を発表した。",
+    "activeFrom": 2012,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "tomita-isao",
+    "name": "冨田勲",
+    "profile": "シンセサイザー音楽の先駆者として知られる作曲家。初音ミクをソリストに迎えた『イーハトーヴ交響曲』を発表した。2016年に死去。",
+    "activeFrom": 2012,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "pharrell-williams",
+    "name": "ファレル・ウィリアムス",
+    "profile": "アメリカのアーティスト・音楽プロデューサー。livetuneの「Last Night, Good Night」をリミックスした。",
+    "activeFrom": 2014,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "slushii",
+    "name": "Slushii",
+    "profile": "アメリカの音楽プロデューサー・DJ。初音ミクを迎えた「Through The Night」を発表した。",
+    "activeFrom": 2018,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kobayashi-sachiko",
+    "name": "小林幸子",
+    "profile": "演歌歌手。ニコニコ動画でボカロ曲のカバーを数多く発表し、「ポケットにファンタジー」のセルフカバーで初音ミクと共演した。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ashnikko",
+    "name": "Ashnikko",
+    "profile": "アメリカ出身のシンガー・ラッパー。初音ミクを迎えた「Daisy 2.0」を発表した。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ado",
+    "name": "Ado",
+    "profile": "歌い手として活動を始め、「うっせぇわ」でメジャーデビューした歌手。「桜日和とタイムマシン」で初音ミクとデュエットした。",
+    "activeFrom": 2022,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "maisondes",
+    "name": "MAISONdes",
+    "profile": "六畳半のアパートを舞台に、曲ごとに異なる歌い手と作り手が参加する音楽プロジェクト。「化けの皮」で重音テトを起用した。",
+    "activeFrom": 2025,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "porter-robinson",
+    "name": "ポーター・ロビンソン",
+    "profile": "アメリカの音楽プロデューサー・シンガー。「Cheerleader」の初音ミク版をリミックス盤に収録した。",
+    "activeFrom": 2026,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "jamie-paige",
+    "name": "ジェイミー・ペイジ",
+    "profile": "アメリカの音楽プロデューサー。「エビチャーハン!」「トリアタマ」など、歌声合成ソフトを使った楽曲を手がける。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "grimes",
+    "name": "Grimes",
+    "profile": "カナダ出身のアーティスト。さたぱんPとの共作「Miku-Maxxing」で初音ミクと共演した。",
+    "activeFrom": 2026,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "satapanp",
+    "name": "さたぱんP",
+    "profile": "「ヤババイナ」「シンギュラリラリ」「ばごーーーん!!!!!」などの作者。GrimesやOdetariとの共作も手がける。",
+    "activeFrom": 2022,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "slayr",
+    "name": "slayr",
+    "profile": "海外のアーティスト。XAMIYA、piccoと「Light」を制作した。",
+    "activeFrom": 2026,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "xamiya",
+    "name": "XAMIYA",
+    "profile": "海外のアーティスト。slayr、piccoと「Light」を制作した。",
+    "activeFrom": 2026,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "odetari",
+    "name": "Odetari",
+    "profile": "アメリカのラッパー・音楽プロデューサー。さたぱんPと「Party Monster」を共作した。",
+    "activeFrom": 2026,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "george-clanton",
+    "name": "George Clanton",
+    "profile": "アメリカのミュージシャン。piccoと「All Across The World」を共作した。",
+    "activeFrom": 2026,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "frost-children",
+    "name": "Frost Children",
+    "profile": "アメリカの音楽デュオ。jon-YAKITORYと「Choosy」を共作した。",
+    "activeFrom": 2026,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "moliy",
+    "name": "MOLIY",
+    "profile": "ガーナ系アメリカ人のシンガーソングライター。jon-YAKITORYと「All Mine」を共作した。",
+    "activeFrom": 2026,
     "relatedProducerIds": []
   }
 ]
