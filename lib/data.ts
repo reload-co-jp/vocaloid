@@ -1,3 +1,4 @@
+import albumsJson from "@/data/albums.json"
 import concertsJson from "@/data/concerts.json"
 import erasJson from "@/data/eras.json"
 import eventsJson from "@/data/events.json"
@@ -8,6 +9,8 @@ import songsJson from "@/data/songs.json"
 import videosJson from "@/data/videos.json"
 import type { PlaylistTrack } from "./playlist"
 import type {
+  Album,
+  AlbumKind,
   Concert,
   Era,
   Game,
@@ -27,6 +30,7 @@ export type Dataset = {
   genres: Genre[]
   games: Game[]
   concerts: Concert[]
+  albums: Album[]
 }
 
 export const dataset: Dataset = {
@@ -38,6 +42,7 @@ export const dataset: Dataset = {
   genres: genresJson as Genre[],
   games: gamesJson as Game[],
   concerts: concertsJson as Concert[],
+  albums: albumsJson as Album[],
 }
 
 export const yearOf = (date: string): number => Number(date.slice(0, 4))
@@ -79,6 +84,13 @@ const sortConcerts = (concerts: Concert[]): Concert[] =>
   [...concerts].sort((a, b) =>
     compareDate(a.venues[0].startAt, b.venues[0].startAt)
   )
+
+/** その CD に収録された掲載楽曲の ID（重複なし） */
+const albumSongIds = (album: Album): Set<string> =>
+  new Set(album.tracks.flatMap((t) => (t.songId ? [t.songId] : [])))
+
+const sortAlbums = (albums: Album[]): Album[] =>
+  [...albums].sort((a, b) => compareDate(a.releasedAt, b.releasedAt))
 
 export const createRepository = (data: Dataset) => {
   const songMap = new Map(data.songs.map((s) => [s.id, s]))
@@ -348,6 +360,28 @@ export const createRepository = (data: Dataset) => {
         )
     },
 
+    /** CD の一覧（発売日順） */
+    getAlbums: (kind?: AlbumKind) =>
+      sortAlbums(data.albums.filter((a) => !kind || a.kind === kind)),
+    /** その楽曲を収録した CD（発売日順） */
+    getAlbumsBySong: (songId: string) =>
+      sortAlbums(data.albums.filter((a) => albumSongIds(a).has(songId))),
+    /** 収録した CD の多い順に、minCount 枚以上の楽曲を返す */
+    getMostReleasedSongs: (minCount: number) => {
+      const counts = new Map<string, number>()
+      data.albums.forEach((a) =>
+        albumSongIds(a).forEach((id) =>
+          counts.set(id, (counts.get(id) ?? 0) + 1)
+        )
+      )
+      return data.songs
+        .map((song) => ({ song, count: counts.get(song.id) ?? 0 }))
+        .filter((x) => x.count >= minCount)
+        .sort(
+          (a, b) => b.count - a.count || compareDate(a.song.date, b.song.date)
+        )
+    },
+
     getEras: () => [...data.eras].sort((a, b) => a.year - b.year),
     getEra: (year: number) => data.eras.find((e) => e.year === year),
   }
@@ -401,6 +435,10 @@ export const validateDataset = (data: Dataset): string[] => {
   unique(
     "concert",
     data.concerts.map((c) => c.id)
+  )
+  unique(
+    "album",
+    data.albums.map((a) => a.id)
   )
   data.songs.forEach((s) => songIds.add(s.id))
 
@@ -577,6 +615,20 @@ export const validateDataset = (data: Dataset): string[] => {
       ...(c.contestSongId ? [c.contestSongId] : []),
     ].forEach((s) => {
       if (!songIds.has(s)) errors.push(`concert ${c.id}: 未知の song "${s}"`)
+    })
+  })
+
+  data.albums.forEach((a) => {
+    if (!dateRe.test(a.releasedAt))
+      errors.push(`album ${a.id}: 日付形式が不正 "${a.releasedAt}"`)
+    if (!a.source.startsWith("https://"))
+      errors.push(`album ${a.id}: 出典が https:// で始まらない "${a.source}"`)
+    if (albumSongIds(a).size === 0)
+      errors.push(`album ${a.id}: 掲載している楽曲がありません`)
+    a.tracks.forEach((t) => {
+      if (!t.title.trim()) errors.push(`album ${a.id}: 曲名が空の曲があります`)
+      if (t.songId !== undefined && !songIds.has(t.songId))
+        errors.push(`album ${a.id}: 未知の song "${t.songId}"`)
     })
   })
 

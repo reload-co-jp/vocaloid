@@ -18004,5 +18004,772 @@
       "all-across-the-world",
       "choosy-beyond-borders"
     ]
+  },
+  {
+    "id": "turkish-march-owata",
+    "title": "トルコ行進曲 - オワタ＼(^o^)／",
+    "producerIds": ["owata-p"],
+    "date": "2008-04-12",
+    "voicebanks": ["初音ミク"],
+    "genres": ["カバー", "ネタ曲"],
+    "description": "オワタP（ガルナ）による初音ミクの楽曲。モーツァルトのトルコ行進曲に歌詞をつけたアレンジで、もとは大学の作曲サークルの課題として作られた。「オワタP」という呼び名はこの曲から生まれている。CD『Vocalostar』にはリミックス版が収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hatsune-miku-no-bunretsu-hakai",
+    "title": "初音ミクの分裂→破壊",
+    "producerIds": ["cosmo"],
+    "date": "2010-06-02",
+    "voicebanks": ["初音ミク"],
+    "genres": ["高速曲", "ロック"],
+    "description": "cosMo@暴走Pによる初音ミクの楽曲。「初音ミク・アペンド」の6つの歌声をすべて使った組曲で、副題は「仮想歌手の6つの表情のための組曲」。作詞はGAiA。アルバム『初音ミクの消失』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "ggrks",
+    "title": "ggrks-ググれカス-",
+    "producerIds": ["ahmin-p"],
+    "date": "2009-02-08",
+    "voicebanks": ["巡音ルカ", "神威がくぽ"],
+    "genres": ["ポップ", "ダンス"],
+    "description": "あー民Pによる巡音ルカ・神威がくぽの楽曲。ツンデレなルカと空気の読めないがくぽの掛け合いで、題名はネットスラングの「ググれカス」から。CD『Vocalonexus』に収録された。2020年にはにじさんじの2人によるカバーがTwitterのトレンドに入った。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "infinity-cosmo",
+    "title": "∞",
+    "producerIds": ["cosmo"],
+    "date": "2008-05-05",
+    "voicebanks": ["初音ミク"],
+    "genres": ["高速曲", "物語音楽"],
+    "description": "cosMo@暴走Pによる初音ミクの楽曲。「０」に続いて2008年に投稿された高速曲で、アルバム『初音ミクの消失』にも収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "ore-no-road-roller-da",
+    "title": "俺のロードローラーだッ！",
+    "producerIds": ["meiyo-kaichou-p"],
+    "date": "2008-01-02",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["ネタ曲", "ロック"],
+    "description": "名誉会長Pによる鏡音リン・レンの楽曲。リン・レンの発売直後に、2人の象徴となったロードローラーを題材にしたラップ調の曲で、merakiaによるアニメーション動画とともに広まった。CD『Vocaloanthems』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "odore-vr-dance",
+    "title": "おどれ！VRダンス！",
+    "producerIds": ["wada-takeaki"],
+    "date": "2017-12-15",
+    "voicebanks": ["音街ウナ"],
+    "genres": ["ロック", "ポップ"],
+    "description": "和田たけあき（くらげP）による音街ウナの楽曲。虚構と現実の境目を問いかける曲で、カラスヤサボウ、ぬゆり、はるまきごはんなど、ボカロP仲間が声で参加している。メジャーアルバム『わたしの未成年観測』の収録曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "souaisei-riron",
+    "title": "相愛性理論",
+    "producerIds": ["deco27"],
+    "date": "2009-04-14",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "DECO*27による初音ミクの楽曲。桜の季節を背景に恋を歌うポップロックで、2010年に発売された1stアルバム『相愛性理論』の表題曲になった。絵とコンテはさじ、動画はﾏｸｰが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "setsuna-plus",
+    "title": "刹那プラス",
+    "producerIds": ["mikito-p"],
+    "date": "2012-05-14",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "みきとPによる初音ミクの楽曲。ささやくような歌声と疾走するギターで、刹那的な恋を描く。1stアルバム『僕は初音ミクとキスをした』の収録曲。動画は△○□×が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "killer-lady",
+    "title": "KiLLER LADY",
+    "producerIds": ["hachioji-p"],
+    "date": "2011-06-10",
+    "voicebanks": ["GUMI"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "八王子PによるGUMIの楽曲。強気な女性を演じるGUMIの歌声が映えるエレクトロハウスで、作詞はq*Left。メジャーデビューアルバム『electric love』に収録され、ベスト盤『Eight』には「-Eight Mix-」が入った。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "shiro-no-kisetsu",
+    "title": "白の季節",
+    "producerIds": ["yuuyu"],
+    "date": "2007-11-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "ゆうゆによる初音ミクの楽曲。「桜の季節」に続く季節の歌の2作目で、冬を舞台にしたバラード。CD『初音ミクベスト ～memories～』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "sky-of-beginning",
+    "title": "Sky of Beginning",
+    "producerIds": ["jin"],
+    "date": "2012-08-19",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "じんによる初音ミクの楽曲。憧れを目指す気持ちを歌うロックで、ryo（supercell）とのスプリットシングル『ODDS&ENDS／Sky of Beginning』として発売された。石風呂やもっふーPなどがコーラスで参加している。「カゲロウプロジェクト」には含まれない曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "tenohira-wowaka",
+    "title": "テノヒラ",
+    "producerIds": ["wowaka"],
+    "date": "2009-05-24",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "バラード"],
+    "description": "wowakaによる初音ミクの楽曲。別れをつづる初期の代表作のひとつで、「グレーゾーンにて。」と同じ月に投稿された。アルバム『アンハッピーリフレイン』に新しいバージョンで収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "carry-me-off",
+    "title": "Carry Me Off",
+    "producerIds": ["hachioji-p"],
+    "date": "2014-08-21",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "八王子Pによる初音ミクの楽曲。作者が「言葉の裏の裏の裏は裏みたいな曲」と紹介したエレクトロポップで、動画はわかむらPが手がけた。ベスト盤『Eight -THE BEST OF 八王子P-』にも収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "gray-zone-nite",
+    "title": "グレーゾーンにて。",
+    "producerIds": ["wowaka"],
+    "date": "2009-05-11",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "wowakaによる初音ミクの楽曲。2009年5月に投稿されたデビュー作で、のちの作品につながる言葉の詰め込みと硬質なギターがすでに表れている。アルバム『アンハッピーリフレイン』に新しいバージョンで収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "saigo-no-revolver",
+    "title": "最後のリボルバー",
+    "producerIds": ["mothy"],
+    "date": "2010-03-08",
+    "voicebanks": ["GUMI"],
+    "genres": ["物語音楽", "ポップ"],
+    "description": "mothy（悪ノP）によるGUMIの楽曲。かりそめの生活の終わりを、クリスマスの贈り物を軸に描く悲劇の物語。CD『GUMism from Megpoid』に収録された。イラストと動画は壱加が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "futariboshi",
+    "title": "フタリボシ",
+    "producerIds": ["40mp"],
+    "date": "2010-07-07",
+    "voicebanks": ["初音ミク", "GUMI"],
+    "genres": ["ポップ"],
+    "description": "40mPによる初音ミク・GUMIの楽曲。七夕の日に投稿された、寄り添う2つの星にたとえたデュエット。コンピレーションCD『Supernova 3』に収録され、アルバム『小さな自分と大きな世界』にはアコースティック版が入った。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hitojichi-koukan",
+    "title": "人質交換",
+    "producerIds": ["deco27"],
+    "date": "2019-07-05",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "DECO*27による初音ミクの楽曲。編曲はemon(Tes.)が担当した。壊れていく恋を人質の交換になぞらえた曲で、パペットを使った映像はOTOIROが制作した。アルバム『アンドロイドガール』の収録曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hatsune-miku-no-tomadoi",
+    "title": "初音ミクの戸惑",
+    "producerIds": ["cosmo"],
+    "date": "2010-03-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["高速曲", "ロック"],
+    "description": "cosMo@暴走Pによる初音ミクの楽曲。「その歌は誰のものなのか」と、ボーカロイドが歌うことの意味を問いかける。作詞はGAiA。アルバム『初音ミクの消失』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "boku-no-sainou",
+    "title": "僕のサイノウ",
+    "producerIds": ["wowaka"],
+    "date": "2009-07-13",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "wowakaによる初音ミクの楽曲。自分の才能をめぐる焦りを、切れ味のあるギターに乗せて吐き出す。アルバム『アンハッピーリフレイン』に新しいバージョンで収録され、とくによるリミックスも入った。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hyakkisai",
+    "title": "百鬼祭",
+    "producerIds": ["kanaria"],
+    "date": "2020-05-10",
+    "voicebanks": ["初音ミク"],
+    "genres": ["和風", "エレクトロ"],
+    "description": "Kanariaによる初音ミクの楽曲。百鬼夜行を題材にした、和の響きと四つ打ちを組み合わせた初期の作品。イラストは白咲まぐる。ベストアルバム『Kanaria.code』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "riajuu-bakuhatsu-shiro",
+    "title": "リア充爆発しろ！",
+    "producerIds": ["kazu-k"],
+    "date": "2009-10-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ネタ曲", "エレクトロ"],
+    "description": "KAZU-kによる初音ミクの楽曲。私生活が充実した人への叫びを、高揚感のあるJトランス風のサウンドに乗せた。歌詞は桃華なゆた（灯下はこ）がピアプロに投稿した作品。CD『Vocalogenesis』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "iede-shounen-to-maigo-shoujo",
+    "title": "家出少年と迷子少女",
+    "producerIds": ["cosmo"],
+    "date": "2011-02-13",
+    "voicebanks": ["GUMI"],
+    "genres": ["高速曲", "物語音楽"],
+    "description": "cosMo@暴走PによるGUMIの楽曲。「街」を舞台にした連作「星ノ少女ト幻奏楽土」の一曲で、作者が初めて動画制作にも挑戦した。CD『GUMism from Megpoid』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "salaryman-no-uta",
+    "title": "サラリーマンのうた",
+    "producerIds": ["xi-on"],
+    "date": "2008-02-04",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "彩音 〜xi-on〜による初音ミクの楽曲。働く人の日々のぼやきを、ほのぼのとした曲調で歌う2作目の投稿曲。CD『初音ミクベスト ～impacts～』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "real-ni-buttobasu",
+    "title": "リアルにぶっとばす",
+    "producerIds": ["pinocchio-p"],
+    "date": "2021-03-05",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "ピノキオピーによる初音ミクの楽曲。スマートフォンゲーム『#コンパス』に登場する「ゲームバズーカガール」のテーマソングとして書かれた。アルバム『ラヴ』の収録曲。映像監督は野良いぬが務めた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "monochro-act",
+    "title": "モノクロアクト",
+    "producerIds": ["doriko"],
+    "date": "2008-08-04",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "dorikoによる初音ミクの楽曲。「バラードが続き過ぎたので」という作者が、趣向を変えて投稿したピアノとギターのロック。ベスト盤『花束〜the best of doriko feat.初音ミク〜』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "yumechizu",
+    "title": "夢地図",
+    "producerIds": ["40mp"],
+    "date": "2011-04-30",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック", "ポップ"],
+    "description": "40mPによるGUMIの楽曲。イラストも作者自身が描いた、夢を追う人の背中を押すポップロック。コンピレーションCD『Supernova 5』に続いて、アルバム『小さな自分と大きな世界』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "bakemono-uchuu",
+    "title": "化物宇宙",
+    "producerIds": ["pinocchio-p"],
+    "date": "2011-12-05",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "ピノキオピーによる初音ミクの楽曲。宇宙をテーマにしたコンピレーションアルバム『universe』への書き下ろしで、メジャー1stアルバム『オブスキュア クエスチョンズ』にも収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "setsuna-shiki",
+    "title": "ＳＥＴＳＵＮＡ",
+    "producerIds": ["shiki"],
+    "date": "2008-08-04",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "SHIKIによる初音ミクの楽曲。作者の2作目で、かっこいい曲を目指して作られた疾走感のあるテクノ。ゲーム『初音ミク -Project DIVA-』に収録され、CD『Vocaloanthems』にも入った。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "sukoshi-tanoshiku-naru-jihou",
+    "title": "少し楽しくなる時報",
+    "producerIds": ["19-iku"],
+    "date": "2008-01-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ネタ曲", "ポップ"],
+    "description": "19's Sound Factory（19 -iku-）による初音ミクの楽曲。ニコニコ動画で毎日流れていた時報のメロディーを、明るい歌にアレンジした。CD『初音ミクベスト ～impacts～』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "uz",
+    "title": "Uz",
+    "producerIds": ["orangestar"],
+    "date": "2020-05-23",
+    "voicebanks": ["IA"],
+    "genres": ["ロック"],
+    "description": "OrangestarによるIAの楽曲。眠れない夜の迷いを、跳ねるピアノに乗せて歌う。2017年に発売された2ndアルバム『SEASIDE SOLILOQUIES』の収録曲で、動画は3年後の2020年に公開された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "yomizakura",
+    "title": "黄泉桜",
+    "producerIds": ["hinayukki"],
+    "date": "2009-03-07",
+    "voicebanks": ["MEIKO"],
+    "genres": ["和風"],
+    "description": "hinayukkiによるMEIKOの楽曲。黄泉へ誘う桜を描いた、鎮魂歌のような和風の曲。CD『Vocalonexus』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kuuchuu-aquarium",
+    "title": "空中アクアリウム",
+    "producerIds": ["40mp"],
+    "date": "2010-06-28",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "40mPによる初音ミクの楽曲。空を泳ぐ夢を見る魚を歌った爽やかなロックで、イラストも作者が描いた。アルバム『小さな自分と大きな世界』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "tsumugiuta",
+    "title": "紡唄 -つむぎうた-",
+    "producerIds": ["dateken"],
+    "date": "2009-02-05",
+    "voicebanks": ["鏡音リン", "鏡音レン"],
+    "genres": ["民族調"],
+    "description": "DATEKENによる鏡音リン・レンの楽曲。二胡の響く中華風の曲で、2人が同じメロディーを重ねて歌う。イラストはホルダー。CD『Vocalogenesis』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kurai-mori-no-circus",
+    "title": "暗い森のサーカス",
+    "producerIds": ["machigerita"],
+    "date": "2008-02-25",
+    "voicebanks": ["初音ミク", "鏡音リン", "鏡音レン"],
+    "genres": ["物語音楽"],
+    "description": "マチゲリータによる初音ミク・鏡音リン・鏡音レンの楽曲。森の奥のサーカスの見世物をめぐる物語を、不気味なワルツに乗せて歌う。初期のボカロを代表するホラー曲のひとつで、CD『Vocalonexus』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "fushigi-no-kohanasaichi",
+    "title": "不思議のコハナサイチ",
+    "producerIds": ["pinocchio-p"],
+    "date": "2012-05-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "ピノキオピーによる初音ミクの楽曲。題名に言葉遊びを込めた、チップチューン風の一曲。3D映像はすす泥棒が手がけた。メジャー1stアルバム『オブスキュア クエスチョンズ』の発売に先がけて公開された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "killer-spider",
+    "title": "キラースパイダー",
+    "producerIds": ["pinocchio-p"],
+    "date": "2022-10-14",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロポップ", "ダンス"],
+    "description": "ピノキオピーによる初音ミクの楽曲。相手を壊してしまう愛を蜘蛛に重ねた、不穏なダンスポップ。映像とイラストも作者自身が手がけた。アルバム『META』の収録曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hitogoroshi-no-bakemono",
+    "title": "ひとごろしのバケモノ",
+    "producerIds": ["wada-takeaki"],
+    "date": "2017-10-01",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "和田たけあき（くらげP）による初音ミクの楽曲。「危険なバケモノの都市伝説」と紹介された物語仕立てのロックで、イラストは寺田てら。10周年記念盤『Re:Start』と、メジャーアルバム『わたしの未成年観測』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "suki-suki-suki",
+    "title": "好き好き好き好き好き好き好き好き好き",
+    "producerIds": ["pinocchio-p"],
+    "date": "2010-02-19",
+    "voicebanks": ["初音ミク"],
+    "genres": ["電波ソング", "エレクトロ"],
+    "description": "ピノキオピーによる初音ミクの楽曲。題名どおり「好き」を連呼する電波ソングで、サビにはベートーヴェンの曲のアレンジが使われている。リマスター版がアルバム『オブスキュア クエスチョンズ』に入った。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "electric-love",
+    "title": "エレクトリック・ラブ",
+    "producerIds": ["hachioji-p"],
+    "date": "2009-12-15",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロポップ"],
+    "description": "八王子Pによる初音ミクの楽曲。2009年12月に「はじめまして」と投稿されたデビュー作で、きらきらした電子音のポップス。2012年のメジャーデビューアルバム『electric love』にも収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "prayer-will-live",
+    "title": "Prayer Will Live",
+    "producerIds": ["yuukiss"],
+    "date": "2011-03-10",
+    "voicebanks": ["GUMI"],
+    "genres": ["ユーロビート", "ダンス"],
+    "description": "yuukissによるGUMIの楽曲。往年のPWLサウンドを意識した、四つ打ちの卒業ソング。ギターソロはmaya、イラストはあんこ。発売直前のCD『GUMism from Megpoid』の収録曲として公開された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "line-art",
+    "title": "ラインアート",
+    "producerIds": ["wowaka"],
+    "date": "2009-06-07",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "wowakaによる初音ミクの楽曲。ざらついたギターの音の壁が特徴のオルタナティブロックで、2009年6月に投稿された。アルバム『アンハッピーリフレイン』に新しいバージョンで収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "melody-mikuru",
+    "title": "melody...",
+    "producerIds": ["mikuru396"],
+    "date": "2007-10-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "mikuru396による初音ミクの楽曲。発売から2か月後の2007年10月に投稿された、透明感のあるトランスの初期作品。3D映像を付けたバージョンも公開されている。CD『初音ミクベスト ～memories～』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "houkou-onchi",
+    "title": "方向音痴",
+    "producerIds": ["agoaniki"],
+    "date": "2008-06-28",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "アゴアニキによる初音ミクの楽曲。作者が「切ない方向音痴の歌」と紹介したポップロックで、間奏のギターは迷っている感じを出すため妹に弾いてもらったという。CD『初音ミクベスト ～impacts～』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "winter-alice",
+    "title": "Winter Alice",
+    "producerIds": ["doriko"],
+    "date": "2009-01-23",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "dorikoによる初音ミクの楽曲。『不思議の国のアリス』の要素を織り込んだ冬のバラードで、ギターはキル、イラストはnezukiが担当した。ベスト盤『花束〜the best of doriko feat.初音ミク〜』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "sayonara-polaris",
+    "title": "さよならポラリス",
+    "producerIds": ["nem"],
+    "date": "2010-06-26",
+    "voicebanks": ["GUMI"],
+    "genres": ["ポップ"],
+    "description": "NemによるGUMIの楽曲。作詞を灯下はこ、バイオリンをウサコ、ギターをKPが担当した。GUMIがシリーズに加わったコンピレーションCD『Vocalonexus』の収録曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "tsunde-renka",
+    "title": "ツンデ恋歌",
+    "producerIds": ["rerere-p"],
+    "date": "2008-04-20",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["ポップ", "ネタ曲"],
+    "description": "れれれPによる鏡音レンの楽曲。素直になれないツンデレの恋心を歌う「恋歌」シリーズの一作で、作詞はダラリが担当した。CD『Vocalonexus』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "zero-cosmo",
+    "title": "０",
+    "producerIds": ["cosmo"],
+    "date": "2008-02-16",
+    "voicebanks": ["初音ミク"],
+    "genres": ["高速曲", "物語音楽"],
+    "description": "cosMo@暴走Pによる初音ミクの楽曲。「０という始まりの歌」として、2008年2月に投稿された高速曲。アルバム『初音ミクの消失』には新しいバージョンで収録されている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "ai-think-so",
+    "title": "愛 think so,",
+    "producerIds": ["deco27"],
+    "date": "2009-10-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "DECO*27による初音ミクの楽曲。英語の「I think so」と「愛」をかけた題名のポップロックで、動画はりょーのが手がけた。1stアルバム『相愛性理論』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "knife",
+    "title": "ナイフ",
+    "producerIds": ["powerchord-p"],
+    "date": "2010-02-21",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["ロック"],
+    "description": "パワーコードPによる巡音ルカの楽曲。作者自身が歌詞を書いた、クールな歌声のロック。ベースは←Pが弾いている。CD『Vocalonexus』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "mylist-damee",
+    "title": "マイリスダメー！",
+    "producerIds": ["live-p"],
+    "date": "2010-04-19",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ロック"],
+    "description": "ライブPによる鏡音リンの楽曲。ファズの効いたギターが暴れるロックンロールで、鏡音リンとギターサウンドのコンピレーション企画『HOWRING』に参加した曲。CD『Vocalonexus』にも収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "shinsekai-annaijo",
+    "title": "シンセカイ案内所",
+    "producerIds": ["deco27"],
+    "date": "2019-09-13",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "エレクトロ"],
+    "description": "DECO*27による初音ミクの楽曲。編曲はRockwellが担当した。落ち着いたシンセの音に切ない歌を重ね、映像は実写とアニメーションを組み合わせている。アルバム『アンドロイドガール』の収録曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "floating-shelter",
+    "title": "Floating Shelter",
+    "producerIds": ["pinocchio-p"],
+    "date": "2011-05-03",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "ピノキオピーによる初音ミクの楽曲。部屋にこもる人の浮遊感をピアノとバンドの音で描いた。CD『VOCALO APPEND』に続いて、リマスター版がメジャー1stアルバム『オブスキュア クエスチョンズ』に入った。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "yomei-2-30",
+    "title": "余命2:30",
+    "producerIds": ["pinocchio-p"],
+    "date": "2022-08-05",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "ピノキオピーによる初音ミクの楽曲。題名の「余命」を歌の長さに重ね、「涙で消費しないでね」という言葉を添えて投稿された静かな曲。アルバム『META』の収録曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "koi-no-koi",
+    "title": "恋の恋による恋のための恋",
+    "producerIds": ["pinocchio-p"],
+    "date": "2019-07-01",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "R&B"],
+    "description": "ピノキオピーによる初音ミクの楽曲。「幼稚でも腐っても恋」という言葉とともに投稿された、揺れるリズムのラブソング。映像とイラストも作者が手がけた。アルバム『ラヴ』の収録曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "boku-wa-hatsune-miku-to-kiss-wo-shita",
+    "title": "僕は初音ミクとキスをした",
+    "producerIds": ["mikito-p"],
+    "date": "2013-05-17",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "みきとPによる初音ミクの楽曲。2013年に発売された1stアルバムの表題曲で、発売後にヨリの漫画と大鳥の映像によるミュージックビデオが公開された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "eight-hundred",
+    "title": "eight hundred",
+    "producerIds": ["pinocchio-p"],
+    "date": "2009-04-13",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "バラード"],
+    "description": "ピノキオピーによる初音ミクの楽曲。作者が「欝曲ですが私は元気です」と紹介した、活動初期の物悲しい一曲。リマスター版がメジャー1stアルバム『オブスキュア クエスチョンズ』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "little-scarlet-bad-girl",
+    "title": "Little Scarlet Bad Girl",
+    "producerIds": ["hachioji-p"],
+    "date": "2015-07-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "八王子Pによる初音ミクの楽曲。オオカミに恋をした赤ずきんを主人公にしたエレクトロハウスで、作詞はq*Left、動画はわかむらP。アルバム『Desktop Cinderella』とベスト盤『Eight』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kimi-no-te-boku-no-te",
+    "title": "君の手、僕の手",
+    "producerIds": ["40mp"],
+    "date": "2010-10-02",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "40mPによる初音ミクの楽曲。「二人は手をつないだ。」という一文を添えて投稿された、ピアノの優しいバラード。アルバム『小さな自分と大きな世界』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "amagami-de-onegai",
+    "title": "甘噛みでおねがい",
+    "producerIds": ["pinocchio-p"],
+    "date": "2023-05-12",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "ピノキオピーによる初音ミクの楽曲。言葉で人を傷つけてしまうもどかしさを、「噛む」ことにたとえた。イラストは寺田てら、ギターとベースはヤヅキ。アルバム『META』の収録曲で、発売直前に公開された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "light-song",
+    "title": "Light Song",
+    "producerIds": ["livetune"],
+    "date": "2008-04-20",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロポップ", "ダンス"],
+    "description": "livetune（kz）による初音ミクの楽曲。「4つ打つリズムが大好き」という作者らしい、控えめで切ないエレクトロポップ。メジャーデビューアルバム『Re:package』に収録され、『Re:Dial』にも入った。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "for-my-soul",
+    "title": "For my soul",
+    "producerIds": ["junky"],
+    "date": "2010-10-25",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック"],
+    "description": "JunkyによるGUMIの楽曲。力強いバンドサウンドの曲で、ギターソロはダルビッシュPが弾いている。CD『GUMism from Megpoid』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "setagaya-night-safari",
+    "title": "世田谷ナイトサファリ",
+    "producerIds": ["mikito-p"],
+    "date": "2012-12-06",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "みきとPによる初音ミクの楽曲。「お前らをずっとみてるぞ。」という一文とともに投稿された、夜の世田谷を舞台にしたロック。1stアルバム『僕は初音ミクとキスをした』の収録曲。イラストはヨリが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "bonjin-parade",
+    "title": "ぼんじんパレード",
+    "producerIds": ["wada-takeaki"],
+    "date": "2018-01-20",
+    "voicebanks": ["音街ウナ"],
+    "genres": ["ロック"],
+    "description": "和田たけあき（くらげP）による音街ウナの楽曲。「さよなら才能、さよなら個性。」という言葉を掲げたロック。メジャーアルバム『わたしの未成年観測』の初回版に付く漫画の1話を、そのまま映像に使っている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "haruichi",
+    "title": "ハルイチ。",
+    "producerIds": ["deco27"],
+    "date": "2009-04-09",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "DECO*27による初音ミクの楽曲。春の恋を歌うきらきらしたポップロックで、題名は動画のイラストを描いたハルイチと同じ。1stアルバム『相愛性理論』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hikoukai-nisshi",
+    "title": "非公開日誌",
+    "producerIds": ["mikito-p"],
+    "date": "2013-01-17",
+    "voicebanks": ["GUMI"],
+    "genres": ["ロック"],
+    "description": "みきとPによるGUMIの楽曲。海賊の航海と、誰にも見せない日誌を重ねた疾走感のあるロック。1stアルバム『僕は初音ミクとキスをした』の先行曲として公開された。イラストと動画はたまが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "watashi-no-miseinen-kansoku",
+    "title": "わたしの未成年観測",
+    "producerIds": ["wada-takeaki"],
+    "date": "2018-03-10",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ロック"],
+    "description": "和田たけあき（くらげP）による鏡音リンの楽曲。未成年を描いてきた一連の曲のエンディングテーマで、メジャーアルバムの表題曲。映像にはチェリ子、道満晴明、中山敦支など複数の作家の漫画が登場する。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "initial-song",
+    "title": "Initial Song",
+    "producerIds": ["40mp"],
+    "date": "2017-07-15",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード", "ポップ"],
+    "description": "40mPによる初音ミクの楽曲。誕生10周年を祝って作られ、「私の声はあの日のまま」という一文とともに公開された。記念盤『HATSUNE MIKU 10th Anniversary Album「Re:Start」』の収録曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "secret-himitsu",
+    "title": "シークレットひみつ",
+    "producerIds": ["pinocchio-p"],
+    "date": "2020-08-14",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロポップ"],
+    "description": "ピノキオピーによる初音ミクの楽曲。隠し持った秘密をめぐる速いテンポのエレクトロポップで、「アルティメットセンパイ」などと同時に配信された。アルバム『ラヴ』の収録曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "ring-no-shitenshi",
+    "title": "リングの熾天使",
+    "producerIds": ["mitchie-m"],
+    "date": "2019-08-27",
+    "voicebanks": ["初音ミク", "鏡音リン"],
+    "genres": ["エレクトロポップ", "ネタ曲"],
+    "description": "Mitchie Mによる初音ミク・鏡音リンの楽曲。2人が巡音ルカとMEIKOに挑む女子プロレスのタッグマッチを歌にした。実況はKAITO、レフェリーは鏡音レンという配役で、プロレスのネタが多く盛り込まれている。アルバム『バーチャル・ポップスター』の収録曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "white-letter",
+    "title": "White Letter",
+    "producerIds": ["gongoss"],
+    "date": "2007-09-09",
+    "voicebanks": ["初音ミク"],
+    "genres": ["テクノポップ", "エレクトロポップ"],
+    "description": "GonGossによる初音ミクの楽曲。発売から9日後に投稿された、最初期のオリジナル曲のひとつ。「空から手紙が降って来た」をお題に作られ、曲名は投稿後に寄せられたコメントの案から決まった。CD『初音ミクベスト ～memories～』に収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "stepper",
+    "title": "Steppër",
+    "producerIds": ["halyosy"],
+    "date": "2017-08-31",
+    "voicebanks": [
+      "初音ミク",
+      "鏡音リン",
+      "鏡音レン",
+      "巡音ルカ",
+      "KAITO",
+      "MEIKO"
+    ],
+    "genres": ["ポップ"],
+    "description": "halyosyによる初音ミクたち6人の楽曲。初音ミクの10年の歩みに感謝を込めて、「進め！」と呼びかける。胡弓やピアノの生演奏も加わった。記念盤『Re:Start』の収録曲で、発売10周年の当日に映像が公開された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "song-404",
+    "title": "404",
+    "producerIds": ["pinocchio-p"],
+    "date": "2020-12-13",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "ピノキオピーによる初音ミクの楽曲。すとぷりのころんに提供した曲のセルフカバーで、作者自身が映像とイラストも手がけた。アルバム『ラヴ』の収録曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "beautiful-nightmare",
+    "title": "Beautiful Nightmare",
+    "producerIds": ["hachioji-p"],
+    "date": "2016-05-20",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "八王子Pによる巡音ルカの楽曲。約6年ぶりのルカ曲としてニコニコ動画に投稿された。作詞はq*Left、イラストは有坂あこ。ベスト盤『Eight -THE BEST OF 八王子P-』の収録曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "uta-no-sumu-ie",
+    "title": "歌の棲む家～メゾン初音～",
+    "producerIds": ["oster-project", "mitchie-m"],
+    "date": "2018-01-06",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ジャズ", "ポップ"],
+    "description": "OSTER projectとMitchie Mによる初音ミクの楽曲。「メゾン初音」を舞台にした、しゃれた渋谷系のポップス。「マジカルミライ 2017」の10周年記念盤CDに収録され、『バーチャル・ポップスター』にも入った。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "ansatsu-princess",
+    "title": "暗殺プリンセス",
+    "producerIds": ["mitchie-m"],
+    "date": "2019-10-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ジャズ", "ポップ"],
+    "description": "Mitchie Mによる初音ミクの楽曲。60年代のスパイ映画のようなサウンドと効果音を背景に、初音ミクがスナイパーを演じる。漫画風の映像で、アルバム『バーチャル・ポップスター』の発売直前に公開された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "redial",
+    "title": "Redial",
+    "producerIds": ["livetune"],
+    "date": "2013-03-21",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロポップ"],
+    "description": "livetune（kz）による初音ミクの楽曲。5年間の歩みをまとめたアルバム『Re:Dial』の新曲で、発売に合わせて村上隆が参加した3Dアニメーションの映像が公開された。",
+    "relatedSongIds": []
   }
 ]

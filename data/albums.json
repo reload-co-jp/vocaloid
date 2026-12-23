@@ -1,0 +1,2975 @@
+[
+  {
+    "id": "re-package",
+    "title": "Re:package",
+    "artist": "livetune",
+    "kind": "artist",
+    "releasedAt": "2008-08-27",
+    "label": "ビクターエンタテインメント",
+    "source": "https://vocadb.net/Al/343",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "Anthem"
+      },
+      {
+        "title": "Packaged",
+        "songId": "packaged"
+      },
+      {
+        "title": "over16bit!"
+      },
+      {
+        "title": "シューティング☆スター"
+      },
+      {
+        "title": "虹色"
+      },
+      {
+        "title": "椛"
+      },
+      {
+        "title": "Light Song",
+        "songId": "light-song"
+      },
+      {
+        "title": "リラホルン"
+      },
+      {
+        "title": "日々の夢想い"
+      },
+      {
+        "title": "ファインダー",
+        "songId": "finder"
+      },
+      {
+        "title": "ドキドキ♪ハートチューン"
+      },
+      {
+        "title": "ストロボナイツ",
+        "songId": "strobe-nights"
+      },
+      {
+        "title": "Last Night, Good Night",
+        "songId": "last-night-good-night"
+      },
+      {
+        "title": "Packaged (piano ver.)",
+        "songId": "packaged"
+      },
+      {
+        "title": "our music"
+      }
+    ]
+  },
+  {
+    "id": "supercell",
+    "title": "supercell",
+    "artist": "supercell",
+    "kind": "artist",
+    "releasedAt": "2009-03-04",
+    "label": "ソニー・ミュージックエンタテインメント",
+    "source": "https://vocadb.net/Al/47",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "恋は戦争",
+        "songId": "koi-wa-sensou"
+      },
+      {
+        "title": "ハートブレイカー"
+      },
+      {
+        "title": "メルト",
+        "songId": "melt"
+      },
+      {
+        "title": "ブラック★ロックシューター",
+        "songId": "black-rock-shooter"
+      },
+      {
+        "title": "くるくるまーくのすごいやつ"
+      },
+      {
+        "title": "ライン"
+      },
+      {
+        "title": "ワールドイズマイン",
+        "songId": "world-is-mine"
+      },
+      {
+        "title": "初めての恋が終わる時",
+        "songId": "hajimete-no-koi"
+      },
+      {
+        "title": "嘘つきのパレード"
+      },
+      {
+        "title": "その一秒スローモーション"
+      },
+      {
+        "title": "ひねくれ者"
+      },
+      {
+        "title": "またね"
+      }
+    ]
+  },
+  {
+    "id": "vocalostar",
+    "title": "EXIT TUNES PRESENTS Vocalostar feat. 初音ミク",
+    "artist": "コンピレーション",
+    "kind": "compilation",
+    "releasedAt": "2009-06-17",
+    "label": "EXIT TUNES",
+    "source": "https://vocadb.net/Al/412",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "炉心融解",
+        "songId": "roshin-yuukai"
+      },
+      {
+        "title": "サイハテ",
+        "songId": "saihate"
+      },
+      {
+        "title": "RIP=RELEASE",
+        "songId": "rip-release"
+      },
+      {
+        "title": "卑怯戦隊うろたんだー",
+        "songId": "urotander"
+      },
+      {
+        "title": "ココロ",
+        "songId": "kokoro"
+      },
+      {
+        "title": "カンタレラ",
+        "songId": "cantarella"
+      },
+      {
+        "title": "ぽっぴっぽー",
+        "songId": "poppippo"
+      },
+      {
+        "title": "私の時間",
+        "songId": "watashi-no-jikan"
+      },
+      {
+        "title": "桜の季節",
+        "songId": "sakura-no-kisetsu"
+      },
+      {
+        "title": "トルコ行進曲 - オワタ＼(^o^)／",
+        "songId": "turkish-march-owata"
+      },
+      {
+        "title": "夢みることり",
+        "songId": "yume-miru-kotori"
+      },
+      {
+        "title": "サンドリヨン",
+        "songId": "cendrillon"
+      },
+      {
+        "title": "雲の遺跡 ver.len",
+        "credit": "yanagiP"
+      },
+      {
+        "title": "もっと　伸びろ　ぼくの　動画",
+        "credit": "卑屈P"
+      },
+      {
+        "title": "Happy fruit!",
+        "credit": "azuma"
+      },
+      {
+        "title": "サウンド",
+        "songId": "sound"
+      },
+      {
+        "title": "from Y to Y",
+        "songId": "from-y-to-y"
+      }
+    ]
+  },
+  {
+    "id": "miku-best-memories",
+    "title": "初音ミクベスト ～memories～",
+    "artist": "コンピレーション",
+    "kind": "compilation",
+    "releasedAt": "2009-08-26",
+    "label": "ソニー・ミュージックエンタテインメント",
+    "source": "https://vocadb.net/Al/1248",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "intro ~memories~",
+        "credit": "ケフィアP"
+      },
+      {
+        "title": "ハジメテノオト",
+        "songId": "hajimete-no-oto"
+      },
+      {
+        "title": "メルト",
+        "songId": "melt"
+      },
+      {
+        "title": "ワールドイズマイン",
+        "songId": "world-is-mine"
+      },
+      {
+        "title": "ミラクルペイント",
+        "songId": "miracle-paint"
+      },
+      {
+        "title": "白の季節",
+        "songId": "shiro-no-kisetsu"
+      },
+      {
+        "title": "サイハテ",
+        "songId": "saihate"
+      },
+      {
+        "title": "あなたの歌姫 Complete ver.",
+        "songId": "anata-no-utahime"
+      },
+      {
+        "title": "えれくとりっく・えんじぇぅ",
+        "songId": "electric-angel"
+      },
+      {
+        "title": "White Letter",
+        "songId": "white-letter"
+      },
+      {
+        "title": "melody...",
+        "songId": "melody-mikuru"
+      },
+      {
+        "title": "そばかす",
+        "credit": "ぢょんP"
+      },
+      {
+        "title": "celluloid -retake-",
+        "songId": "celluloid"
+      },
+      {
+        "title": "Packaged",
+        "songId": "packaged"
+      },
+      {
+        "title": "from Y to Y",
+        "songId": "from-y-to-y"
+      },
+      {
+        "title": "歌に形はないけれど",
+        "songId": "uta-ni-katachi"
+      },
+      {
+        "title": "outro ~タイムリミット -Endless-~",
+        "credit": "North-T"
+      }
+    ]
+  },
+  {
+    "id": "miku-best-impacts",
+    "title": "初音ミクベスト ～impacts～",
+    "artist": "コンピレーション",
+    "kind": "compilation",
+    "releasedAt": "2009-08-26",
+    "label": "ソニー・ミュージックエンタテインメント",
+    "source": "https://vocadb.net/Al/1398",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "intro ~らんらんるー~",
+        "credit": "OSTER project"
+      },
+      {
+        "title": "みくみくにしてあげる♪【してやんよ】",
+        "songId": "miku-miku"
+      },
+      {
+        "title": "恋スルVOC@LOID",
+        "songId": "koisuru-vocaloid"
+      },
+      {
+        "title": "少し楽しくなる時報",
+        "songId": "sukoshi-tanoshiku-naru-jihou"
+      },
+      {
+        "title": "ハト",
+        "credit": "秦野P"
+      },
+      {
+        "title": "ブラック★ロックシューター",
+        "songId": "black-rock-shooter"
+      },
+      {
+        "title": "Ievan Polkka (Replica ver.)",
+        "songId": "ievan-polkka"
+      },
+      {
+        "title": "Last Night, Good Night",
+        "songId": "last-night-good-night"
+      },
+      {
+        "title": "ぽっぴっぽー",
+        "songId": "poppippo"
+      },
+      {
+        "title": "方向音痴",
+        "songId": "houkou-onchi"
+      },
+      {
+        "title": "恋は戦争",
+        "songId": "koi-wa-sensou"
+      },
+      {
+        "title": "君をのせて",
+        "credit": "麻太郎P"
+      },
+      {
+        "title": "magnet",
+        "songId": "magnet"
+      },
+      {
+        "title": "ロミオとシンデレラ",
+        "songId": "romeo-cinderella"
+      },
+      {
+        "title": "サラリーマンのうた",
+        "songId": "salaryman-no-uta"
+      },
+      {
+        "title": "outro ~ふぅ、アリガト!ぺこり♪~",
+        "credit": "デッドボールP"
+      },
+      {
+        "title": "卑怯戦隊うろたんだー",
+        "songId": "urotander"
+      }
+    ]
+  },
+  {
+    "id": "vocalolegend",
+    "title": "EXIT TUNES PRESENTS Vocalolegend feat. 初音ミク",
+    "artist": "コンピレーション",
+    "kind": "compilation",
+    "releasedAt": "2010-01-20",
+    "label": "EXIT TUNES",
+    "source": "https://vocadb.net/Al/413",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "悪ノ娘",
+        "songId": "aku-no-musume"
+      },
+      {
+        "title": "悪ノ召使",
+        "songId": "aku-no-meshitsukai"
+      },
+      {
+        "title": "結ンデ開イテ羅刹ト骸",
+        "songId": "musunde-hiraite"
+      },
+      {
+        "title": "炉心融解(Hard-R.K.mix)",
+        "songId": "roshin-yuukai"
+      },
+      {
+        "title": "裏表ラバーズ",
+        "songId": "ura-omote-lovers"
+      },
+      {
+        "title": "1925",
+        "songId": "1925"
+      },
+      {
+        "title": "ストラトスフィア -VocaLege edit-",
+        "credit": "うたたP"
+      },
+      {
+        "title": "StargazeR",
+        "songId": "stargazer"
+      },
+      {
+        "title": "星屑ユートピア",
+        "songId": "hoshikuzu-utopia"
+      },
+      {
+        "title": "SPiCa",
+        "songId": "spica"
+      },
+      {
+        "title": "よっこらせっくす",
+        "songId": "yokkora"
+      },
+      {
+        "title": "ジェミニ",
+        "songId": "gemini-dixie"
+      },
+      {
+        "title": "VOiCE",
+        "songId": "voice"
+      },
+      {
+        "title": "いつもより泣き虫な空",
+        "credit": "れるりり"
+      },
+      {
+        "title": "No Logic",
+        "songId": "no-logic"
+      },
+      {
+        "title": "SUPER DEADBALL BEAT(脱げばいいってモンじゃない！New Remix)",
+        "credit": "デッドボールP"
+      }
+    ]
+  },
+  {
+    "id": "souaisei-riron-album",
+    "title": "相愛性理論",
+    "artist": "DECO*27",
+    "kind": "artist",
+    "releasedAt": "2010-04-21",
+    "label": "U/M/A/A",
+    "source": "https://vocadb.net/Al/216",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "相愛性理論",
+        "songId": "souaisei-riron"
+      },
+      {
+        "title": "ハルイチ。",
+        "songId": "haruichi"
+      },
+      {
+        "title": "愛+K=aKi"
+      },
+      {
+        "title": "心壊サミット",
+        "songId": "shinkai-summit"
+      },
+      {
+        "title": "愛言葉",
+        "songId": "aikotoba"
+      },
+      {
+        "title": "恋様シート"
+      },
+      {
+        "title": "僕みたいな君、君みたいな僕。",
+        "songId": "boku-mitai-na-kimi"
+      },
+      {
+        "title": "キミ以上、ボク未満。",
+        "songId": "kimi-ijou-boku-miman"
+      },
+      {
+        "title": "好きよ好きよも好きのうち"
+      },
+      {
+        "title": "罪と罰",
+        "songId": "tsumi-to-batsu"
+      },
+      {
+        "title": "\"bye-bye\" by my 愛"
+      },
+      {
+        "title": "愛 think so,",
+        "songId": "ai-think-so"
+      },
+      {
+        "title": "二息歩行",
+        "songId": "nisoku-hokou"
+      },
+      {
+        "title": "一人ぼっちで二人きり"
+      },
+      {
+        "title": "愛 think so,",
+        "songId": "ai-think-so"
+      },
+      {
+        "title": "ハルイチ。 (kous Remix)",
+        "songId": "haruichi"
+      },
+      {
+        "title": "愛言葉 (sasakure.UK Remix)",
+        "songId": "aikotoba"
+      },
+      {
+        "title": "相愛性理論 (Treow Remix)",
+        "songId": "souaisei-riron"
+      }
+    ]
+  },
+  {
+    "id": "vocalogenesis",
+    "title": "EXIT TUNES PRESENTS Vocalogenesis feat. 初音ミク",
+    "artist": "コンピレーション",
+    "kind": "compilation",
+    "releasedAt": "2010-05-19",
+    "label": "EXIT TUNES",
+    "source": "https://vocadb.net/Al/414",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "右肩の蝶",
+        "songId": "migikata-no-chou"
+      },
+      {
+        "title": "初音ミクの暴走(LONG VERSION)",
+        "songId": "hatsune-miku-no-bousou"
+      },
+      {
+        "title": "いろは唄",
+        "songId": "iroha-uta"
+      },
+      {
+        "title": "ローリンガール",
+        "songId": "rolling-girl"
+      },
+      {
+        "title": "パラジクロロベンゼン",
+        "songId": "paradichlorobenzene"
+      },
+      {
+        "title": "IMITATION BLACK",
+        "songId": "imitation-black"
+      },
+      {
+        "title": "イケ恋歌",
+        "songId": "ike-koiuta"
+      },
+      {
+        "title": "番凩",
+        "songId": "bangarashi"
+      },
+      {
+        "title": "紡唄 -つむぎうた-",
+        "songId": "tsumugiuta"
+      },
+      {
+        "title": "リグレットメッセージ",
+        "songId": "regret-message"
+      },
+      {
+        "title": "しねばいいのに",
+        "songId": "shineba-iinoni"
+      },
+      {
+        "title": "リア充爆発しろ！",
+        "songId": "riajuu-bakuhatsu-shiro"
+      },
+      {
+        "title": "charActer",
+        "credit": "azuma"
+      },
+      {
+        "title": "1/6 – genesis mix -",
+        "songId": "one-sixth"
+      },
+      {
+        "title": "erase or zero Vocalogenesis only NewMix",
+        "songId": "erase-or-zero"
+      },
+      {
+        "title": "Nostalogic (single edit)",
+        "songId": "nostalogic"
+      },
+      {
+        "title": "DYE",
+        "credit": "AVTechNO!"
+      },
+      {
+        "title": "Genesis",
+        "credit": "ジミーサムP"
+      },
+      {
+        "title": "右肩の蝶 -Ver.3.0.1-",
+        "songId": "migikata-no-chou"
+      }
+    ]
+  },
+  {
+    "id": "kocchi-muite-baby-yellow",
+    "title": "こっち向いて Baby／Yellow",
+    "artist": "ryo（supercell）／livetune",
+    "kind": "artist",
+    "releasedAt": "2010-07-14",
+    "label": "ソニー・ミュージックエンタテインメント",
+    "source": "https://vocadb.net/Al/399",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "こっち向いて Baby",
+        "songId": "kocchi-muite-baby"
+      },
+      {
+        "title": "Yellow",
+        "songId": "yellow-livetune"
+      },
+      {
+        "title": "ブラック★ロックシューター 2M MIX",
+        "songId": "black-rock-shooter"
+      },
+      {
+        "title": "I Wanna Be Your World"
+      },
+      {
+        "title": "こっち向いて Baby"
+      },
+      {
+        "title": "Yellow"
+      }
+    ]
+  },
+  {
+    "id": "hatsune-miku-no-shoushitsu-album",
+    "title": "初音ミクの消失",
+    "artist": "cosMo@暴走P",
+    "kind": "artist",
+    "releasedAt": "2010-08-04",
+    "label": "EXIT TUNES",
+    "source": "https://vocadb.net/Al/501",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "新世界"
+      },
+      {
+        "title": "初音ミクとあそぼぅ!!"
+      },
+      {
+        "title": "A.I."
+      },
+      {
+        "title": "初音ミクの暴走(LONG VERSION)",
+        "songId": "hatsune-miku-no-bousou"
+      },
+      {
+        "title": "初音ミクの戸惑",
+        "songId": "hatsune-miku-no-tomadoi"
+      },
+      {
+        "title": "初音ミクの分裂→破壊",
+        "songId": "hatsune-miku-no-bunretsu-hakai"
+      },
+      {
+        "title": "さよなら常識空間"
+      },
+      {
+        "title": "0",
+        "songId": "zero-cosmo"
+      },
+      {
+        "title": "初音ミクの終焉"
+      },
+      {
+        "title": "初音ミクの消失 -DEAD END-",
+        "songId": "shoushitsu"
+      },
+      {
+        "title": "Hyper∞LATiON"
+      },
+      {
+        "title": "∞",
+        "songId": "infinity-cosmo"
+      },
+      {
+        "title": "初音ミクの激唱（LONG VERSION）",
+        "songId": "hatsune-miku-no-gekishou"
+      },
+      {
+        "title": "浅黄色のマイルストーン"
+      }
+    ]
+  },
+  {
+    "id": "vocaloanthems",
+    "title": "EXIT TUNES PRESENTS Vocaloanthems feat. 初音ミク",
+    "artist": "コンピレーション",
+    "kind": "compilation",
+    "releasedAt": "2010-09-15",
+    "label": "EXIT TUNES",
+    "source": "https://vocadb.net/Al/23",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "Just Be Friends",
+        "songId": "just-be-friends"
+      },
+      {
+        "title": "鏡音レンの暴走",
+        "songId": "len-no-bousou"
+      },
+      {
+        "title": "ワンダーランドと羊の歌",
+        "songId": "wonderland-to-hitsuji-no-uta"
+      },
+      {
+        "title": "俺のロードローラーだッ！",
+        "songId": "ore-no-road-roller-da"
+      },
+      {
+        "title": "More drive",
+        "credit": "ラマーズP, azuma"
+      },
+      {
+        "title": "人柱アリス",
+        "songId": "hitobashira-alice"
+      },
+      {
+        "title": "悪食娘コンチータ (改)",
+        "songId": "conchita"
+      },
+      {
+        "title": "ひとりかくれんぼ",
+        "credit": "デッドボールP, cosMo@暴走P"
+      },
+      {
+        "title": "時忘人",
+        "songId": "tokiwasurebito"
+      },
+      {
+        "title": "桜前線異常ナシ",
+        "songId": "sakura-zensen"
+      },
+      {
+        "title": "え？あぁ、そう。",
+        "songId": "e-aa-sou"
+      },
+      {
+        "title": "右肩の蝶",
+        "songId": "migikata-no-chou"
+      },
+      {
+        "title": "メランコリック",
+        "songId": "melancholic"
+      },
+      {
+        "title": "ＳＥＴＳＵＮＡ",
+        "songId": "setsuna-shiki"
+      },
+      {
+        "title": "タイムマシン",
+        "songId": "time-machine"
+      },
+      {
+        "title": "はやぶさ",
+        "songId": "hayabusa"
+      },
+      {
+        "title": "Starduster",
+        "songId": "starduster"
+      },
+      {
+        "title": "おちゃめ機能 -Full ver.-",
+        "credit": "ゴジマジＰ"
+      }
+    ]
+  },
+  {
+    "id": "vocalonexus",
+    "title": "EXIT TUNES PRESENTS Vocalonexus feat. 初音ミク",
+    "artist": "コンピレーション",
+    "kind": "compilation",
+    "releasedAt": "2011-01-19",
+    "label": "EXIT TUNES",
+    "source": "https://vocadb.net/Al/24",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "マトリョシカ",
+        "songId": "matryoshka"
+      },
+      {
+        "title": "般若心経ポップ",
+        "songId": "hannya-shingyou-pop"
+      },
+      {
+        "title": "Paranoid Doll",
+        "songId": "paranoid-doll"
+      },
+      {
+        "title": "トリノコシティ",
+        "songId": "torinoko-city"
+      },
+      {
+        "title": "アンチクロロベンゼン",
+        "songId": "antichlorobenzene"
+      },
+      {
+        "title": "秘密警察",
+        "songId": "himitsu-keisatsu"
+      },
+      {
+        "title": "ネトゲ廃人シュプレヒコール",
+        "songId": "netoge-haijin"
+      },
+      {
+        "title": "心拍数♯0822",
+        "songId": "shinpakusuu"
+      },
+      {
+        "title": "マイリスダメー！",
+        "songId": "mylist-damee"
+      },
+      {
+        "title": "ナイフ",
+        "songId": "knife"
+      },
+      {
+        "title": "家に帰ると妻が必ず死んだふりをしています。",
+        "songId": "shindafuri"
+      },
+      {
+        "title": "ggrks-ググれカス-",
+        "songId": "ggrks"
+      },
+      {
+        "title": "暗い森のサーカス",
+        "songId": "kurai-mori-no-circus"
+      },
+      {
+        "title": "Pane dhiria",
+        "songId": "pane-dhiria"
+      },
+      {
+        "title": "秘蜜〜黒の誓い〜",
+        "songId": "himitsu-kuro-no-chikai"
+      },
+      {
+        "title": "黄泉桜",
+        "songId": "yomizakura"
+      },
+      {
+        "title": "ツンデ恋歌",
+        "songId": "tsunde-renka"
+      },
+      {
+        "title": "さよならポラリス",
+        "songId": "sayonara-polaris"
+      },
+      {
+        "title": "またあした",
+        "credit": "ふわりP"
+      },
+      {
+        "title": "トラック 20",
+        "credit": "Unknown producer(s)"
+      }
+    ]
+  },
+  {
+    "id": "gumism",
+    "title": "EXIT TUNES PRESENTS GUMism from Megpoid",
+    "artist": "コンピレーション",
+    "kind": "compilation",
+    "releasedAt": "2011-03-16",
+    "label": "EXIT TUNES",
+    "source": "https://vocadb.net/Al/50",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "会いたい",
+        "songId": "aitai"
+      },
+      {
+        "title": "ポーカーフェイス",
+        "songId": "poker-face"
+      },
+      {
+        "title": "ロゼッタ",
+        "songId": "rosetta"
+      },
+      {
+        "title": "十面相",
+        "songId": "juumensou"
+      },
+      {
+        "title": "Prayer Will Live",
+        "songId": "prayer-will-live"
+      },
+      {
+        "title": "Just a game",
+        "songId": "just-a-game"
+      },
+      {
+        "title": "恋をしたい、もう一度",
+        "credit": "デッドボールP"
+      },
+      {
+        "title": "恋はきっと急上昇☆",
+        "songId": "koi-wa-kitto"
+      },
+      {
+        "title": "わんわんお！",
+        "credit": "Bumpyうるし"
+      },
+      {
+        "title": "AGAINST",
+        "credit": "buzzG"
+      },
+      {
+        "title": "For my soul",
+        "songId": "for-my-soul"
+      },
+      {
+        "title": "Holography",
+        "credit": "ダルビッシュP, Keisuke.N"
+      },
+      {
+        "title": "モノトーンコレクター",
+        "credit": "ORYO"
+      },
+      {
+        "title": "カーニバル",
+        "songId": "carnival-otetsu"
+      },
+      {
+        "title": "最後のリボルバー",
+        "songId": "saigo-no-revolver"
+      },
+      {
+        "title": "さよなら。",
+        "credit": "ラマーズP"
+      },
+      {
+        "title": "グリーンストレート",
+        "credit": "ライブP"
+      },
+      {
+        "title": "家出少年と迷子少女",
+        "songId": "iede-shounen-to-maigo-shoujo"
+      },
+      {
+        "title": "泣き虫アンサンブル",
+        "credit": "TOKOTOKO"
+      }
+    ]
+  },
+  {
+    "id": "unhappy-refrain-album",
+    "title": "アンハッピーリフレイン",
+    "artist": "wowaka",
+    "kind": "artist",
+    "releasedAt": "2011-05-18",
+    "label": "BALLOOM",
+    "source": "https://vocadb.net/Al/79",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "アンハッピーリフレイン",
+        "songId": "unhappy-refrain"
+      },
+      {
+        "title": "ローリンガール",
+        "songId": "rolling-girl"
+      },
+      {
+        "title": "積み木の人形",
+        "songId": "tsumiki-no-ningyou"
+      },
+      {
+        "title": "僕のサイノウ",
+        "songId": "boku-no-sainou"
+      },
+      {
+        "title": "日常と地球の額縁"
+      },
+      {
+        "title": "テノヒラ",
+        "songId": "tenohira-wowaka"
+      },
+      {
+        "title": "とおせんぼ",
+        "songId": "toosenbo"
+      },
+      {
+        "title": "ラインアート",
+        "songId": "line-art"
+      },
+      {
+        "title": "裏表ラバーズ",
+        "songId": "ura-omote-lovers"
+      },
+      {
+        "title": "グレーゾーンにて。",
+        "songId": "gray-zone-nite"
+      },
+      {
+        "title": "ずれていく",
+        "songId": "zureteiku"
+      },
+      {
+        "title": "リバシブルドール"
+      },
+      {
+        "title": "ワールズエンド・ダンスホール",
+        "songId": "worlds-end-dancehall"
+      },
+      {
+        "title": "プリズムキューブ"
+      },
+      {
+        "title": "裏表ラバーズ reverse Edge mix remix by キャプテンミライ",
+        "songId": "ura-omote-lovers"
+      },
+      {
+        "title": "とおせんぼ 天変地異編 remix by acane_madder",
+        "songId": "toosenbo"
+      },
+      {
+        "title": "ローリンガール 風林火山編 remix by acane_madder",
+        "songId": "rolling-girl"
+      },
+      {
+        "title": "僕のサイノウ dnb mix remix by とく feat. ぱごだ",
+        "songId": "boku-no-sainou"
+      },
+      {
+        "title": "積み木の人形 rnb mix remix by とく feat. ぱごだ",
+        "songId": "tsumiki-no-ningyou"
+      },
+      {
+        "title": "ずれていく postrock mix remix by whoo",
+        "songId": "zureteiku"
+      },
+      {
+        "title": "ワールズエンド・ダンスホール dexholic mix remix by dixie flatline",
+        "songId": "worlds-end-dancehall"
+      }
+    ]
+  },
+  {
+    "id": "vocaloid-best-aka",
+    "title": "VOCALOID BEST from ニコニコ動画【あか】",
+    "artist": "コンピレーション",
+    "kind": "compilation",
+    "releasedAt": "2011-06-22",
+    "label": "ソニー・ミュージックエンタテインメント",
+    "source": "https://vocadb.net/Al/943",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "初音ミクの消失 -DEAD END-",
+        "songId": "shoushitsu"
+      },
+      {
+        "title": "ルカルカ★ナイトフィーバー",
+        "songId": "luka-luka"
+      },
+      {
+        "title": "ワールドイズマイン",
+        "songId": "world-is-mine"
+      },
+      {
+        "title": "ロミオとシンデレラ",
+        "songId": "romeo-cinderella"
+      },
+      {
+        "title": "ココロ",
+        "songId": "kokoro"
+      },
+      {
+        "title": "ワールズエンド・ダンスホール",
+        "songId": "worlds-end-dancehall"
+      },
+      {
+        "title": "モザイクロール",
+        "songId": "mosaic-roll"
+      },
+      {
+        "title": "こっち向いて Baby",
+        "songId": "kocchi-muite-baby"
+      },
+      {
+        "title": "ハッピーシンセサイザ",
+        "songId": "happy-synthesizer"
+      },
+      {
+        "title": "Packaged",
+        "songId": "packaged"
+      },
+      {
+        "title": "Alice",
+        "credit": "古川P"
+      },
+      {
+        "title": "ダンシング☆サムライ",
+        "songId": "dancing-samurai"
+      },
+      {
+        "title": "カンタレラ",
+        "songId": "cantarella"
+      },
+      {
+        "title": "右肩の蝶",
+        "songId": "migikata-no-chou"
+      },
+      {
+        "title": "え？あぁ、そう。",
+        "songId": "e-aa-sou"
+      },
+      {
+        "title": "鎖の少女",
+        "songId": "kusari-no-shoujo"
+      },
+      {
+        "title": "Fire◎Flower",
+        "songId": "fire-flower"
+      },
+      {
+        "title": "タイムマシン",
+        "songId": "time-machine"
+      },
+      {
+        "title": "メルト",
+        "songId": "melt"
+      }
+    ]
+  },
+  {
+    "id": "vocaloid-best-ao",
+    "title": "VOCALOID BEST from ニコニコ動画【あお】",
+    "artist": "コンピレーション",
+    "kind": "compilation",
+    "releasedAt": "2011-06-22",
+    "label": "ソニー・ミュージックエンタテインメント",
+    "source": "https://vocadb.net/Al/942",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "ARiA",
+        "songId": "aria"
+      },
+      {
+        "title": "ネトゲ廃人シュプレヒコール",
+        "songId": "netoge-haijin"
+      },
+      {
+        "title": "みくみくにしてあげる♪【してやんよ】",
+        "songId": "miku-miku"
+      },
+      {
+        "title": "マトリョシカ",
+        "songId": "matryoshka"
+      },
+      {
+        "title": "千年の独奏歌",
+        "songId": "sennen-no-dokusoka"
+      },
+      {
+        "title": "パラジクロロベンゼン",
+        "songId": "paradichlorobenzene"
+      },
+      {
+        "title": "＊ハロー、プラネット。",
+        "songId": "hello-planet"
+      },
+      {
+        "title": "Dear",
+        "songId": "dear"
+      },
+      {
+        "title": "悪ノ召使",
+        "songId": "aku-no-meshitsukai"
+      },
+      {
+        "title": "magnet",
+        "songId": "magnet"
+      },
+      {
+        "title": "1925",
+        "songId": "1925"
+      },
+      {
+        "title": "ダブルラリアット",
+        "songId": "double-lariat"
+      },
+      {
+        "title": "星屑ユートピア",
+        "songId": "hoshikuzu-utopia"
+      },
+      {
+        "title": "PIANO*GIRL",
+        "credit": "OSTER project"
+      },
+      {
+        "title": "Just Be Friends",
+        "songId": "just-be-friends"
+      },
+      {
+        "title": "Yellow",
+        "songId": "yellow-livetune"
+      },
+      {
+        "title": "Calc.",
+        "songId": "calc"
+      },
+      {
+        "title": "メランコリック",
+        "songId": "melancholic"
+      },
+      {
+        "title": "ブラック★ロックシューター",
+        "songId": "black-rock-shooter"
+      }
+    ]
+  },
+  {
+    "id": "chiisana-jibun-to-ookina-sekai",
+    "title": "小さな自分と大きな世界",
+    "artist": "40mP",
+    "kind": "artist",
+    "releasedAt": "2011-07-20",
+    "label": "EXIT TUNES",
+    "source": "https://vocadb.net/Al/15",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "小さな世界"
+      },
+      {
+        "title": "夢地図",
+        "songId": "yumechizu"
+      },
+      {
+        "title": "タイムマシン",
+        "songId": "time-machine"
+      },
+      {
+        "title": "空中アクアリウム",
+        "songId": "kuuchuu-aquarium"
+      },
+      {
+        "title": "トリノコシティ",
+        "songId": "torinoko-city"
+      },
+      {
+        "title": "それでいいなら"
+      },
+      {
+        "title": "からくりピエロ",
+        "songId": "karakuri-pierrot"
+      },
+      {
+        "title": "妄想スケッチ",
+        "songId": "mousou-sketch"
+      },
+      {
+        "title": "キリトリセン",
+        "songId": "kiritorisen"
+      },
+      {
+        "title": "綺麗な世界"
+      },
+      {
+        "title": "396"
+      },
+      {
+        "title": "フタリボシ(acoustic version)",
+        "songId": "futariboshi"
+      },
+      {
+        "title": "夏恋花火"
+      },
+      {
+        "title": "君の手、僕の手",
+        "songId": "kimi-no-te-boku-no-te"
+      },
+      {
+        "title": "大きな世界"
+      },
+      {
+        "title": "Evidence"
+      }
+    ]
+  },
+  {
+    "id": "hanataba",
+    "title": "花束〜the best of doriko feat.初音ミク〜",
+    "artist": "doriko",
+    "kind": "artist",
+    "releasedAt": "2012-01-25",
+    "source": "https://vocadb.net/Al/1013",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "カクザトウ"
+      },
+      {
+        "title": "ロミオとシンデレラ",
+        "songId": "romeo-cinderella"
+      },
+      {
+        "title": "歌に形はないけれど",
+        "songId": "uta-ni-katachi"
+      },
+      {
+        "title": "Shooting Star"
+      },
+      {
+        "title": "夕日坂",
+        "songId": "yuuhi-zaka"
+      },
+      {
+        "title": "Winter Alice",
+        "songId": "winter-alice"
+      },
+      {
+        "title": "キャットフード",
+        "songId": "cat-food"
+      },
+      {
+        "title": "飴か夢"
+      },
+      {
+        "title": "茜コントラスト"
+      },
+      {
+        "title": "エトランゼ"
+      },
+      {
+        "title": "モノクロアクト",
+        "songId": "monochro-act"
+      },
+      {
+        "title": "Reminiscence"
+      },
+      {
+        "title": "letter song",
+        "songId": "letter-song"
+      },
+      {
+        "title": "bouquet"
+      }
+    ]
+  },
+  {
+    "id": "electric-love-album",
+    "title": "electric love",
+    "artist": "八王子P",
+    "kind": "artist",
+    "releasedAt": "2012-02-01",
+    "label": "ソニー・ミュージックエンタテインメント",
+    "source": "https://vocadb.net/Al/693",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "overture"
+      },
+      {
+        "title": "Sweet Devil",
+        "songId": "sweet-devil"
+      },
+      {
+        "title": "Baby Maniacs",
+        "songId": "baby-maniacs"
+      },
+      {
+        "title": "Mad Lovers"
+      },
+      {
+        "title": "Keep Only One Love"
+      },
+      {
+        "title": "エレクトリック・スター"
+      },
+      {
+        "title": "Free"
+      },
+      {
+        "title": "CRAZY GiRL"
+      },
+      {
+        "title": "LOVE IS OVER"
+      },
+      {
+        "title": "サクラサク"
+      },
+      {
+        "title": "whiteout"
+      },
+      {
+        "title": "Distorted Princess"
+      },
+      {
+        "title": "KiLLER LADY",
+        "songId": "killer-lady"
+      },
+      {
+        "title": "twilight"
+      },
+      {
+        "title": "エレクトリック・ラブ",
+        "songId": "electric-love"
+      }
+    ]
+  },
+  {
+    "id": "tell-your-world-ep",
+    "title": "Tell Your World EP",
+    "artist": "livetune",
+    "kind": "artist",
+    "releasedAt": "2012-03-14",
+    "label": "TOY'S FACTORY",
+    "source": "https://vocadb.net/Al/1008",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "Tell Your World",
+        "songId": "tell-your-world"
+      },
+      {
+        "title": "Far Away"
+      },
+      {
+        "title": "Star Story"
+      },
+      {
+        "title": "Half Step"
+      },
+      {
+        "title": "Fly Out"
+      },
+      {
+        "title": "ジュビリー"
+      },
+      {
+        "title": "Tell Your World (PandaBoY Remix)",
+        "songId": "tell-your-world"
+      },
+      {
+        "title": "Tell Your World (Open the Scenery Rmx by fu_mou)",
+        "songId": "tell-your-world"
+      }
+    ]
+  },
+  {
+    "id": "mekakucity-days",
+    "title": "メカクシティデイズ",
+    "artist": "じん",
+    "kind": "artist",
+    "releasedAt": "2012-05-30",
+    "label": "ソニー・ミュージックエンタテインメント",
+    "source": "https://vocadb.net/Al/1397",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "ロスタイムプロローグ"
+      },
+      {
+        "title": "カゲロウデイズ",
+        "songId": "kagerou-days"
+      },
+      {
+        "title": "ヘッドフォンアクター",
+        "songId": "headphone-actor"
+      },
+      {
+        "title": "空想フォレスト",
+        "songId": "souzou-forest"
+      },
+      {
+        "title": "エネの電脳紀行"
+      },
+      {
+        "title": "デッドアンドシーク"
+      },
+      {
+        "title": "人造エネミー",
+        "songId": "jinzou-enemy"
+      },
+      {
+        "title": "透明アンサー"
+      },
+      {
+        "title": "如月アテンション",
+        "songId": "kisaragi-attention"
+      },
+      {
+        "title": "メカクシコード",
+        "songId": "mekakushi-code"
+      },
+      {
+        "title": "コノハの世界事情",
+        "songId": "konoha-no-sekai-jijou"
+      },
+      {
+        "title": "シニガミレコード"
+      },
+      {
+        "title": "カイエンパンザマスト"
+      }
+    ]
+  },
+  {
+    "id": "obscure-questions",
+    "title": "オブスキュア クエスチョンズ",
+    "artist": "ピノキオピー",
+    "kind": "artist",
+    "releasedAt": "2012-07-04",
+    "label": "EXIT TUNES",
+    "source": "https://vocadb.net/Al/1530",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "ありふれたせかいせいふく",
+        "songId": "arifureta-sekai-seifuku"
+      },
+      {
+        "title": "化物宇宙",
+        "songId": "bakemono-uchuu"
+      },
+      {
+        "title": "からっぽのまにまに",
+        "songId": "karappo-no-manimani"
+      },
+      {
+        "title": "玉葱"
+      },
+      {
+        "title": "おもひでしゃばだば"
+      },
+      {
+        "title": "Fireworks"
+      },
+      {
+        "title": "ポンコツ天使"
+      },
+      {
+        "title": "ジゼミ・イン・ザ・アンダーグラウンド"
+      },
+      {
+        "title": "マッシュルームマザー",
+        "songId": "mushroom-mother"
+      },
+      {
+        "title": "サイケデリックスマイル"
+      },
+      {
+        "title": "ラブソングを殺さないで",
+        "songId": "love-song-wo-korosanaide"
+      },
+      {
+        "title": "好き好き好き好き好き好き好き好き好き",
+        "songId": "suki-suki-suki"
+      },
+      {
+        "title": "ボーカロイドのうた"
+      },
+      {
+        "title": "Floating Shelter",
+        "songId": "floating-shelter"
+      },
+      {
+        "title": "腐れ外道とチョコレゐト",
+        "songId": "kusare-gedou"
+      },
+      {
+        "title": "どうしてちゃんのテーマ"
+      },
+      {
+        "title": "eight hundred",
+        "songId": "eight-hundred"
+      },
+      {
+        "title": "不思議のコハナサイチ",
+        "songId": "fushigi-no-kohanasaichi"
+      },
+      {
+        "title": "Obscure Questions"
+      }
+    ]
+  },
+  {
+    "id": "odds-and-ends-sky-of-beginning",
+    "title": "ODDS&ENDS ／ Sky of Beginning",
+    "artist": "ryo（supercell）／じん",
+    "kind": "artist",
+    "releasedAt": "2012-08-29",
+    "label": "ソニー・ミュージックエンタテインメント",
+    "source": "https://vocadb.net/Al/1709",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "ODDS&ENDS",
+        "songId": "odds-and-ends"
+      },
+      {
+        "title": "Sky of Beginning",
+        "songId": "sky-of-beginning"
+      },
+      {
+        "title": "ODDS&ENDS"
+      },
+      {
+        "title": "Sky of Beginning"
+      }
+    ]
+  },
+  {
+    "id": "sekai-seifuku",
+    "title": "世界征服",
+    "artist": "Neru",
+    "kind": "artist",
+    "releasedAt": "2013-03-06",
+    "label": "EXIT TUNES",
+    "source": "https://vocadb.net/Al/2045",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "東京テディベア",
+        "songId": "tokyo-teddy-bear"
+      },
+      {
+        "title": "ロストワンの号哭",
+        "songId": "lost-one-no-goukoku"
+      },
+      {
+        "title": "アブストラクト・ナンセンス",
+        "songId": "abstract-nonsense"
+      },
+      {
+        "title": "延命治療",
+        "songId": "enmei-chiryou"
+      },
+      {
+        "title": "グッバイ、ロックンロール"
+      },
+      {
+        "title": "かなしみのなみにおぼれる",
+        "songId": "kanashimi-no-nami-ni-oboreru"
+      },
+      {
+        "title": "オーヴァースレプト"
+      },
+      {
+        "title": "21世紀イグゼンプリファイ"
+      },
+      {
+        "title": "優しい人になりたい"
+      },
+      {
+        "title": "再教育",
+        "songId": "saikyouiku"
+      },
+      {
+        "title": "少年少女カメレオンシンプトム",
+        "songId": "chameleon-symptom"
+      },
+      {
+        "title": "ガラクタ・パレード"
+      },
+      {
+        "title": "小生劇場"
+      },
+      {
+        "title": "ハウトゥー世界征服",
+        "songId": "how-to-sekai-seifuku"
+      }
+    ]
+  },
+  {
+    "id": "re-dial",
+    "title": "Re:Dial",
+    "artist": "livetune",
+    "kind": "artist",
+    "releasedAt": "2013-03-20",
+    "label": "TOY'S FACTORY",
+    "source": "https://vocadb.net/Al/2123",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "Redial",
+        "songId": "redial"
+      },
+      {
+        "title": "Tell Your World",
+        "songId": "tell-your-world"
+      },
+      {
+        "title": "Packaged",
+        "songId": "packaged"
+      },
+      {
+        "title": "ファインダー",
+        "songId": "finder"
+      },
+      {
+        "title": "Light Song",
+        "songId": "light-song"
+      },
+      {
+        "title": "ストロボナイツ",
+        "songId": "strobe-nights"
+      },
+      {
+        "title": "Yellow (Re:Dialed)",
+        "songId": "yellow-livetune"
+      },
+      {
+        "title": "Magnetic"
+      },
+      {
+        "title": "Fly Out"
+      },
+      {
+        "title": "ウィークエンダーガール",
+        "songId": "weekender-girl"
+      },
+      {
+        "title": "Heart Beat"
+      },
+      {
+        "title": "D.E.N.P.A. (Re:edit)"
+      },
+      {
+        "title": "our music (kz’s The Beginning of The End remix)"
+      },
+      {
+        "title": "Last Night, Good Night (Re:Dialed)",
+        "songId": "last-night-good-night"
+      },
+      {
+        "title": "Tell Your World (English Version)",
+        "songId": "tell-your-world"
+      }
+    ]
+  },
+  {
+    "id": "pandora-voxx-complete",
+    "title": "PANDORA VOXX complete",
+    "artist": "kemu",
+    "kind": "artist",
+    "releasedAt": "2013-03-27",
+    "label": "エイベックス・エンタテインメント",
+    "source": "https://vocadb.net/Al/2231",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "Opening"
+      },
+      {
+        "title": "人生リセットボタン",
+        "songId": "jinsei-reset-button"
+      },
+      {
+        "title": "カミサマネジマキ",
+        "songId": "kamisama-nejimaki"
+      },
+      {
+        "title": "君にモテたい"
+      },
+      {
+        "title": "Buzzing"
+      },
+      {
+        "title": "モップヒロイズム"
+      },
+      {
+        "title": "タイムマシンと入道雲"
+      },
+      {
+        "title": "六兆年と一夜物語",
+        "songId": "rokuchounen"
+      },
+      {
+        "title": "Intron"
+      },
+      {
+        "title": "ぼくらの報復政策"
+      },
+      {
+        "title": "独白"
+      },
+      {
+        "title": "インビジブル",
+        "songId": "invisible"
+      },
+      {
+        "title": "Mythology"
+      },
+      {
+        "title": "リンカーネイション",
+        "songId": "reincarnation"
+      },
+      {
+        "title": "地球最後の告白を",
+        "songId": "chikyuu-saigo-no-kokuhaku"
+      },
+      {
+        "title": "天才シンガー凡才シンガー"
+      },
+      {
+        "title": "期末試験の帝王"
+      },
+      {
+        "title": "Daze"
+      },
+      {
+        "title": "嘘つきシューティングスター"
+      },
+      {
+        "title": "イカサマライフゲイム",
+        "songId": "ikasama-life-game"
+      },
+      {
+        "title": "何でもない朝に"
+      },
+      {
+        "title": "敗北の少年",
+        "songId": "haiboku-no-shounen"
+      },
+      {
+        "title": "Ending"
+      }
+    ]
+  },
+  {
+    "id": "boku-wa-hatsune-miku-to-kiss-wo-shita-album",
+    "title": "僕は初音ミクとキスをした",
+    "artist": "みきとP",
+    "kind": "artist",
+    "releasedAt": "2013-04-17",
+    "label": "EXIT TUNES",
+    "source": "https://vocadb.net/Al/2112",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "僕は初音ミクとキスをした",
+        "songId": "boku-wa-hatsune-miku-to-kiss-wo-shita"
+      },
+      {
+        "title": "心臓デモクラシー",
+        "songId": "shinzou-democracy"
+      },
+      {
+        "title": "夕暮れツイッター"
+      },
+      {
+        "title": "クノイチでも恋がしたい",
+        "songId": "kunoichi-demo-koi-ga-shitai"
+      },
+      {
+        "title": "世田谷ナイトサファリ",
+        "songId": "setagaya-night-safari"
+      },
+      {
+        "title": "東京駅"
+      },
+      {
+        "title": "夕立のりぼん",
+        "songId": "yuudachi-no-ribbon"
+      },
+      {
+        "title": "絆創膏"
+      },
+      {
+        "title": "非公開日誌",
+        "songId": "hikoukai-nisshi"
+      },
+      {
+        "title": "いーあるふぁんくらぶ",
+        "songId": "ii-aru-fanclub"
+      },
+      {
+        "title": "うぇんずでー・ぶるー"
+      },
+      {
+        "title": "刹那プラス",
+        "songId": "setsuna-plus"
+      },
+      {
+        "title": "サリシノハラ",
+        "songId": "sarishinohara"
+      },
+      {
+        "title": "SECRET DVD"
+      },
+      {
+        "title": "サラバーにゃカウダ"
+      },
+      {
+        "title": "ガリベン広瀬の勝利"
+      },
+      {
+        "title": "小夜子",
+        "songId": "sayoko"
+      },
+      {
+        "title": "kiss"
+      }
+    ]
+  },
+  {
+    "id": "mekakucity-records-album",
+    "title": "メカクシティレコーズ",
+    "artist": "じん",
+    "kind": "artist",
+    "releasedAt": "2013-05-29",
+    "label": "ソニー・ミュージックエンタテインメント",
+    "source": "https://vocadb.net/Al/2261",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "サマーエンドロール"
+      },
+      {
+        "title": "チルドレンレコード (Re Ver.)",
+        "songId": "children-record"
+      },
+      {
+        "title": "夜咄ディセイブ",
+        "songId": "yobanashi-deceive"
+      },
+      {
+        "title": "少年ブレイヴ"
+      },
+      {
+        "title": "夕景イエスタデイ",
+        "songId": "yuukei-yesterday"
+      },
+      {
+        "title": "群青レイン(Re Ver.)"
+      },
+      {
+        "title": "アウターサイエンス",
+        "songId": "outer-science"
+      },
+      {
+        "title": "オツキミリサイタル",
+        "songId": "otsukimi-recital"
+      },
+      {
+        "title": "ロスタイムメモリー",
+        "songId": "lost-time-memory"
+      },
+      {
+        "title": "アヤノの幸福理論",
+        "songId": "ayano-no-koufuku-riron"
+      },
+      {
+        "title": "マリーの架空世界"
+      },
+      {
+        "title": "クライングプロローグ"
+      },
+      {
+        "title": "サマータイムレコード",
+        "songId": "summertime-record"
+      }
+    ]
+  },
+  {
+    "id": "greatest-idol",
+    "title": "グレイテスト・アイドル",
+    "artist": "Mitchie M",
+    "kind": "artist",
+    "releasedAt": "2013-11-06",
+    "label": "ソニー・ミュージックエンタテインメント",
+    "source": "https://vocadb.net/Al/6213",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "FREELY TOMORROW",
+        "songId": "freely-tomorrow"
+      },
+      {
+        "title": "アゲアゲアゲイン",
+        "songId": "ageage-again"
+      },
+      {
+        "title": "愛Dee",
+        "songId": "ai-dee"
+      },
+      {
+        "title": "ビバハピ",
+        "songId": "viva-happy"
+      },
+      {
+        "title": "Bye Bye Blue Memory"
+      },
+      {
+        "title": "Aizu～会津～"
+      },
+      {
+        "title": "イージーデンス",
+        "songId": "easy-dance"
+      },
+      {
+        "title": "悲しみは愛情のように"
+      },
+      {
+        "title": "短気呑気男子"
+      },
+      {
+        "title": "アイドルを咲かせ",
+        "songId": "idol-wo-sakase"
+      },
+      {
+        "title": "Believe (ver.HD)"
+      },
+      {
+        "title": "シティー・ボーイ"
+      },
+      {
+        "title": "Birthday Song for ミク",
+        "songId": "birthday-song-for-miku"
+      },
+      {
+        "title": "コズみっく バラッド"
+      },
+      {
+        "title": "Birthday Song for ミク (10th Anniversary Version)",
+        "songId": "birthday-song-for-miku"
+      }
+    ]
+  },
+  {
+    "id": "hana-to-mizuame-saishuu-densha",
+    "title": "花と水飴、最終電車",
+    "artist": "n-buna",
+    "kind": "artist",
+    "releasedAt": "2015-07-22",
+    "source": "https://vocadb.net/Al/12596",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "もうじき夏が終わるから"
+      },
+      {
+        "title": "無人駅",
+        "songId": "mujineki"
+      },
+      {
+        "title": "始発とカフカ",
+        "songId": "shihatsu-to-kafka"
+      },
+      {
+        "title": "ウミユリ海底譚",
+        "songId": "umiyuri-kaiteitan"
+      },
+      {
+        "title": "昼青"
+      },
+      {
+        "title": "拝啓、夏に溺れる",
+        "songId": "haikei-natsu-ni-oboreru"
+      },
+      {
+        "title": "ヒグレギ"
+      },
+      {
+        "title": "透明エレジー",
+        "songId": "toumei-elegy"
+      },
+      {
+        "title": "夜祭前に"
+      },
+      {
+        "title": "メリュー",
+        "songId": "meru"
+      },
+      {
+        "title": "着火、カウントダウン"
+      },
+      {
+        "title": "敬具"
+      },
+      {
+        "title": "ずっと空を見ていた"
+      },
+      {
+        "title": "夜明けと蛍",
+        "songId": "yoake-to-hotaru"
+      },
+      {
+        "title": "花と水飴、最終電車"
+      }
+    ]
+  },
+  {
+    "id": "eight-hachioji-p",
+    "title": "Eight -THE BEST OF 八王子P-",
+    "artist": "八王子P",
+    "kind": "artist",
+    "releasedAt": "2016-06-15",
+    "label": "TOY'S FACTORY",
+    "source": "https://vocadb.net/Al/18033",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "気まぐれメルシィ",
+        "songId": "kimagure-mercy"
+      },
+      {
+        "title": "Sweet Devil -Eight Mix-",
+        "songId": "sweet-devil"
+      },
+      {
+        "title": "Baby Maniacs -Eight Mix-",
+        "songId": "baby-maniacs"
+      },
+      {
+        "title": "fake doll"
+      },
+      {
+        "title": "Little Scarlet Bad Girl",
+        "songId": "little-scarlet-bad-girl"
+      },
+      {
+        "title": "Carry Me Off",
+        "songId": "carry-me-off"
+      },
+      {
+        "title": "KiLLER LADY -Eight Mix-",
+        "songId": "killer-lady"
+      },
+      {
+        "title": "GAME OVER"
+      },
+      {
+        "title": "Heart Chrome",
+        "songId": "heart-chrome"
+      },
+      {
+        "title": "Mad Lovers -Eight Mix-"
+      },
+      {
+        "title": "Free -Eight Mix-"
+      },
+      {
+        "title": "candii -Eight Mix-"
+      },
+      {
+        "title": "REWRITER"
+      },
+      {
+        "title": "rock -Eight Mix-"
+      },
+      {
+        "title": "Distorted Princess -Eight Mix-"
+      },
+      {
+        "title": "Dream Creator"
+      },
+      {
+        "title": "Beautiful Nightmare",
+        "songId": "beautiful-nightmare"
+      },
+      {
+        "title": "Queen of the Night"
+      },
+      {
+        "title": "Eight Megamix -Black Star-"
+      },
+      {
+        "title": "Blue Star",
+        "songId": "blue-star-8-ouji"
+      },
+      {
+        "title": "ウィークエンダーガール",
+        "songId": "weekender-girl"
+      },
+      {
+        "title": "エレクトリック・ラブ -Eight Mix-",
+        "songId": "electric-love"
+      },
+      {
+        "title": "デスクトップ・シンデレラ"
+      },
+      {
+        "title": "Twinkle World"
+      },
+      {
+        "title": "HORIZON"
+      },
+      {
+        "title": "シューティングスター"
+      },
+      {
+        "title": "Keep Only One Love -Eight Mix-"
+      },
+      {
+        "title": "Tomorrow"
+      },
+      {
+        "title": "TRAP×TRAP"
+      },
+      {
+        "title": "エレクトリック・スター -Eight Mix-"
+      },
+      {
+        "title": "FUTURE DRIVER"
+      },
+      {
+        "title": "エレクトリック・マジック"
+      },
+      {
+        "title": "whiteout -Eight Mix-"
+      },
+      {
+        "title": "フカヨミ"
+      },
+      {
+        "title": "弱虫ロケット"
+      },
+      {
+        "title": "Yeah! Yeah!! Yeah!!!"
+      },
+      {
+        "title": "Step To Tomorrow"
+      },
+      {
+        "title": "Eight Megamix -White Moon-"
+      }
+    ]
+  },
+  {
+    "id": "ghost-album",
+    "title": "GHOST",
+    "artist": "DECO*27",
+    "kind": "artist",
+    "releasedAt": "2016-09-28",
+    "label": "U/M/A/A",
+    "source": "https://vocadb.net/Al/18564",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "ゴーストルール",
+        "songId": "ghost-rule"
+      },
+      {
+        "title": "リバーシブル・キャンペーン",
+        "songId": "reversible-campaign"
+      },
+      {
+        "title": "ラブドール",
+        "songId": "love-doll"
+      },
+      {
+        "title": "散散駄目調子"
+      },
+      {
+        "title": "妄想感傷代償連盟",
+        "songId": "mousou-kanshou-daishou-renmei"
+      },
+      {
+        "title": "いいや",
+        "songId": "iiya"
+      },
+      {
+        "title": "正義のタレット"
+      },
+      {
+        "title": "ライアーダンス",
+        "songId": "liar-dance"
+      },
+      {
+        "title": "Find the Light"
+      },
+      {
+        "title": "生心病"
+      },
+      {
+        "title": "針鼠"
+      },
+      {
+        "title": "Sprite Girl"
+      },
+      {
+        "title": "at"
+      }
+    ]
+  },
+  {
+    "id": "seaside-soliloquies",
+    "title": "SEASIDE SOLILOQUIES",
+    "artist": "Orangestar",
+    "kind": "artist",
+    "releasedAt": "2017-01-18",
+    "source": "https://vocadb.net/Al/20109",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "Alice in 冷凍庫",
+        "songId": "alice-in-reitouko"
+      },
+      {
+        "title": "水星"
+      },
+      {
+        "title": "Trash Day"
+      },
+      {
+        "title": "DAYBREAK FRONTLINE",
+        "songId": "daybreak-frontline"
+      },
+      {
+        "title": "Uz",
+        "songId": "uz"
+      },
+      {
+        "title": "Still-GATE"
+      },
+      {
+        "title": "White Landscape"
+      },
+      {
+        "title": "RIP"
+      },
+      {
+        "title": "濫觴生命",
+        "songId": "ranshou-seimei"
+      },
+      {
+        "title": "サンダルリープ"
+      },
+      {
+        "title": "回る空うさぎ",
+        "songId": "mawaru-sora-usagi"
+      },
+      {
+        "title": "八十八鍵の宇宙"
+      },
+      {
+        "title": "Alice in 冷凍庫"
+      },
+      {
+        "title": "濫觴生命"
+      },
+      {
+        "title": "サンダルリープ"
+      },
+      {
+        "title": "回る空うさぎ",
+        "songId": "mawaru-sora-usagi"
+      },
+      {
+        "title": "水星"
+      },
+      {
+        "title": "DAYBREAK FRONTLINE (Acoustic Remix)",
+        "songId": "daybreak-frontline"
+      },
+      {
+        "title": "DAYBREAK FRONTLINE (Acoustic Remix)",
+        "songId": "daybreak-frontline"
+      }
+    ]
+  },
+  {
+    "id": "re-start",
+    "title": "HATSUNE MIKU 10th Anniversary Album 「Re:Start」",
+    "artist": "コンピレーション",
+    "kind": "compilation",
+    "releasedAt": "2017-08-30",
+    "label": "U&R records",
+    "source": "https://vocadb.net/Al/22997",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "アンノウン・マザーグース",
+        "songId": "unknown-mother-goose"
+      },
+      {
+        "title": "ヒバナ",
+        "songId": "hibana"
+      },
+      {
+        "title": "ボロボロだ",
+        "credit": "ナブナ"
+      },
+      {
+        "title": "Initial Song",
+        "songId": "initial-song"
+      },
+      {
+        "title": "大江戸ジュリアナイト",
+        "songId": "ooedo-julia-night"
+      },
+      {
+        "title": "リバースユニバース",
+        "songId": "reverse-universe"
+      },
+      {
+        "title": "快晴",
+        "songId": "kaisei-orangestar"
+      },
+      {
+        "title": "それでも僕は歌わなくちゃ",
+        "credit": "Neru"
+      },
+      {
+        "title": "ひとごろしのバケモノ",
+        "songId": "hitogoroshi-no-bakemono"
+      },
+      {
+        "title": "君が生きてなくてよかった",
+        "songId": "kimi-ga-ikite-nakute"
+      },
+      {
+        "title": "神様からのアンケート",
+        "credit": "れるりり"
+      },
+      {
+        "title": "Steppër",
+        "songId": "stepper"
+      },
+      {
+        "title": "みんなみくみくにしてあげる♪ ",
+        "songId": "miku-miku"
+      },
+      {
+        "title": "Tell Your World",
+        "songId": "tell-your-world"
+      },
+      {
+        "title": "千本桜",
+        "songId": "senbonzakura"
+      },
+      {
+        "title": "初音ミクの消失 -DEAD END-",
+        "songId": "shoushitsu"
+      },
+      {
+        "title": "ロミオとシンデレラ",
+        "songId": "romeo-cinderella"
+      },
+      {
+        "title": "独りんぼエンヴィー",
+        "songId": "hitorinbo-envy"
+      },
+      {
+        "title": "カゲロウデイズ",
+        "songId": "kagerou-days"
+      },
+      {
+        "title": "from Y to Y",
+        "songId": "from-y-to-y"
+      },
+      {
+        "title": "＊ハロー、プラネット。",
+        "songId": "hello-planet"
+      },
+      {
+        "title": "BadBye",
+        "songId": "badbye"
+      },
+      {
+        "title": "オレンジ",
+        "songId": "orange"
+      },
+      {
+        "title": "ハジメテノオト",
+        "songId": "hajimete-no-oto"
+      }
+    ]
+  },
+  {
+    "id": "watashi-no-miseinen-kansoku-album",
+    "title": "わたしの未成年観測",
+    "artist": "和田たけあき（くらげP）",
+    "kind": "artist",
+    "releasedAt": "2018-03-14",
+    "label": "サブカライズレコード",
+    "source": "https://vocadb.net/Al/23711",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "わたしのアール",
+        "songId": "watashi-no-r"
+      },
+      {
+        "title": "チュルリラ・チュルリラ・ダッダッダ！",
+        "songId": "chururira"
+      },
+      {
+        "title": "アマゴイ未成年"
+      },
+      {
+        "title": "チェチェ・チェック・ワンツー！",
+        "songId": "cheche-check"
+      },
+      {
+        "title": "ぼんじんパレード",
+        "songId": "bonjin-parade"
+      },
+      {
+        "title": "わすれんぼう"
+      },
+      {
+        "title": "おどれ！VRダンス！",
+        "songId": "odore-vr-dance"
+      },
+      {
+        "title": "キライ・キライ・ジガヒダイ！",
+        "songId": "kirai-kirai-jigahidai"
+      },
+      {
+        "title": "トラッシュ・アンド・トラッシュ！",
+        "songId": "trash-and-trash"
+      },
+      {
+        "title": "ひとごろしのバケモノ",
+        "songId": "hitogoroshi-no-bakemono"
+      },
+      {
+        "title": "それは、いいことだよ"
+      },
+      {
+        "title": "わたしの未成年観測",
+        "songId": "watashi-no-miseinen-kansoku"
+      },
+      {
+        "title": "サヨナラチェーンソー",
+        "songId": "sayonara-chainsaw"
+      }
+    ]
+  },
+  {
+    "id": "android-girl-album",
+    "title": "アンドロイドガール",
+    "artist": "DECO*27",
+    "kind": "artist",
+    "releasedAt": "2019-05-22",
+    "label": "NBCユニバーサル・エンターテイメント",
+    "source": "https://vocadb.net/Al/26470",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "Reunion"
+      },
+      {
+        "title": "アンドロイドガール",
+        "songId": "android-girl"
+      },
+      {
+        "title": "スクランブル交際",
+        "songId": "scramble-kousai"
+      },
+      {
+        "title": "モスキート"
+      },
+      {
+        "title": "乙女解剖",
+        "songId": "otome-kaibou"
+      },
+      {
+        "title": "人質交換",
+        "songId": "hitojichi-koukan"
+      },
+      {
+        "title": "シンセカイ案内所",
+        "songId": "shinsekai-annaijo"
+      },
+      {
+        "title": "サイコグラム",
+        "songId": "psychogram"
+      },
+      {
+        "title": "夜行性ハイズ",
+        "songId": "yakousei-highs"
+      },
+      {
+        "title": "ヒバナ -Reloaded-",
+        "songId": "hibana"
+      },
+      {
+        "title": "愛言葉Ⅲ",
+        "songId": "aikotoba-3"
+      }
+    ]
+  },
+  {
+    "id": "virtual-pop-star",
+    "title": "バーチャル・ポップスター",
+    "artist": "Mitchie M",
+    "kind": "artist",
+    "releasedAt": "2019-11-06",
+    "label": "ワーナーミュージック・ジャパン",
+    "source": "https://vocadb.net/Al/27162",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "大江戸ジュリアナイト",
+        "songId": "ooedo-julia-night"
+      },
+      {
+        "title": "好き！雪！本気マジック",
+        "songId": "suki-yuki-maji-magic"
+      },
+      {
+        "title": "ぶれないアイで",
+        "songId": "burenai-ai-de"
+      },
+      {
+        "title": "リングの熾天使",
+        "songId": "ring-no-shitenshi"
+      },
+      {
+        "title": "ニュース39",
+        "songId": "news-39"
+      },
+      {
+        "title": "アメイジングマジシャン"
+      },
+      {
+        "title": "自己愛性カワイズム"
+      },
+      {
+        "title": "イメトレブギー"
+      },
+      {
+        "title": "暗殺プリンセス",
+        "songId": "ansatsu-princess"
+      },
+      {
+        "title": "歌の棲む家～メゾン初音～",
+        "songId": "uta-no-sumu-ie"
+      },
+      {
+        "title": "REBEL DIVA"
+      },
+      {
+        "title": "NOISELESS HEART"
+      },
+      {
+        "title": "未来序曲"
+      },
+      {
+        "title": "ガールズフレンドシップ"
+      },
+      {
+        "title": "BELIEVE IN YOURSELF"
+      },
+      {
+        "title": "キュート・メドレー ～アイドル サウンズ～"
+      },
+      {
+        "title": "ガールズフレンドシップ [Symphony ver.]"
+      }
+    ]
+  },
+  {
+    "id": "darling-syndrome",
+    "title": "ダーリンシンドローム",
+    "artist": "かいりきベア",
+    "kind": "artist",
+    "releasedAt": "2021-06-19",
+    "source": "https://vocadb.net/Al/30418",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "ダーリンダンス",
+        "songId": "darling-dance"
+      },
+      {
+        "title": "アンヘル (DARLING SYNDROME ver.)",
+        "songId": "angel-kairiki"
+      },
+      {
+        "title": "ベノム",
+        "songId": "venom"
+      },
+      {
+        "title": "テレストテレス"
+      },
+      {
+        "title": "ルマ",
+        "songId": "ruma"
+      },
+      {
+        "title": "マリオネ"
+      },
+      {
+        "title": "ロジカ",
+        "songId": "logica"
+      },
+      {
+        "title": "ビータ (DARLING SYNDROME ver.)"
+      },
+      {
+        "title": "メアメア"
+      },
+      {
+        "title": "リラルラドリーミング VOCALOID ver."
+      },
+      {
+        "title": "アイ情劣等生 (REBOOT ver.)",
+        "songId": "aijou-rettousei"
+      },
+      {
+        "title": "アルカリレットウセイ -TearDrop Flavor-",
+        "songId": "alkali-rettousei"
+      },
+      {
+        "title": "マイナスレッテル -CherryRed Flavor-",
+        "songId": "minus-label"
+      },
+      {
+        "title": "セイデンキニンゲン -Computer Flavor-",
+        "songId": "seidenki-ningen"
+      },
+      {
+        "title": "ベノム [MARETU Remix]",
+        "songId": "venom"
+      },
+      {
+        "title": "アンヘル -MARETU Remix-",
+        "songId": "angel-kairiki"
+      },
+      {
+        "title": "失敗作少女",
+        "songId": "shippaisaku-shoujo"
+      }
+    ]
+  },
+  {
+    "id": "love-pinocchio-p",
+    "title": "ラヴ",
+    "artist": "ピノキオピー",
+    "kind": "artist",
+    "releasedAt": "2021-08-11",
+    "source": "https://vocadb.net/Al/30255",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "ラヴィット",
+        "songId": "rabbit-pinocchio"
+      },
+      {
+        "title": "アルティメットセンパイ",
+        "songId": "ultimate-senpai"
+      },
+      {
+        "title": "ねぇねぇねぇ。",
+        "songId": "nee-nee-nee"
+      },
+      {
+        "title": "シークレットひみつ",
+        "songId": "secret-himitsu"
+      },
+      {
+        "title": "恋の恋による恋のための恋",
+        "songId": "koi-no-koi"
+      },
+      {
+        "title": "リアルにぶっとばす",
+        "songId": "real-ni-buttobasu"
+      },
+      {
+        "title": "404",
+        "songId": "song-404"
+      },
+      {
+        "title": "変な愛にだまされないで - LOVE ver -"
+      },
+      {
+        "title": "ノンブレス・オブリージュ",
+        "songId": "non-breath-oblige"
+      },
+      {
+        "title": "LOVE"
+      },
+      {
+        "title": "セカイはまだ始まってすらいない - LOVE remix -",
+        "songId": "sekai-wa-mada"
+      },
+      {
+        "title": "愛されなくても君がいる - LOVE remix -",
+        "songId": "aisarenakutemo"
+      }
+    ]
+  },
+  {
+    "id": "kanaria-code",
+    "title": "Kanaria.code",
+    "artist": "Kanaria",
+    "kind": "artist",
+    "releasedAt": "2022-09-21",
+    "source": "https://vocadb.net/Al/33129",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "百鬼祭",
+        "songId": "hyakkisai"
+      },
+      {
+        "title": "KING",
+        "songId": "king-kanaria"
+      },
+      {
+        "title": "エンヴィーベイビー",
+        "songId": "envy-baby"
+      },
+      {
+        "title": "EYE",
+        "songId": "eye-kanaria"
+      },
+      {
+        "title": "アイデンティティ",
+        "songId": "identity-kanaria"
+      },
+      {
+        "title": "酔いどれ知らず",
+        "songId": "yoidore-shirazu"
+      },
+      {
+        "title": "QUEEN",
+        "songId": "queen-kanaria"
+      }
+    ]
+  },
+  {
+    "id": "meta-pinocchio-p",
+    "title": "META",
+    "artist": "ピノキオピー",
+    "kind": "artist",
+    "releasedAt": "2023-05-17",
+    "source": "https://vocadb.net/Al/35905",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "神っぽいな",
+        "songId": "kami-ppoi-na"
+      },
+      {
+        "title": "魔法少女とチョコレゐト",
+        "songId": "mahou-shoujo-to-chocolate"
+      },
+      {
+        "title": "転生林檎",
+        "songId": "tensei-ringo"
+      },
+      {
+        "title": "エゴイスト"
+      },
+      {
+        "title": "甘噛みでおねがい",
+        "songId": "amagami-de-onegai"
+      },
+      {
+        "title": "コスモスパイス",
+        "songId": "cosmo-spice"
+      },
+      {
+        "title": "余命2:30",
+        "songId": "yomei-2-30"
+      },
+      {
+        "title": "キラースパイダー",
+        "songId": "killer-spider"
+      },
+      {
+        "title": "ちきゅう大爆発 – META ver –"
+      },
+      {
+        "title": "匿名M",
+        "songId": "tokumei-m"
+      },
+      {
+        "title": "META"
+      },
+      {
+        "title": "腐れ外道とチョコレゐト – META remix –",
+        "songId": "kusare-gedou"
+      }
+    ]
+  },
+  {
+    "id": "project-sekai-anniversary",
+    "title": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク テーマソング・アニバーサリーソングアルバム",
+    "artist": "コンピレーション",
+    "kind": "compilation",
+    "releasedAt": "2025-12-10",
+    "label": "ブシロードミュージック",
+    "source": "https://vocadb.net/Al/49516",
+    "specialSlug": "cd-songs",
+    "tracks": [
+      {
+        "title": "セカイ",
+        "songId": "sekai-deco"
+      },
+      {
+        "title": "ワーワーワールド",
+        "songId": "wah-wah-world"
+      },
+      {
+        "title": "群青讃歌",
+        "songId": "gunjou-sanka"
+      },
+      {
+        "title": "Journey",
+        "songId": "journey-deco"
+      },
+      {
+        "title": "NEO",
+        "songId": "neo-jin"
+      },
+      {
+        "title": "熱風",
+        "songId": "neppuu"
+      },
+      {
+        "title": "ペンタトニック",
+        "songId": "pentatonic-syudou"
+      },
+      {
+        "title": "セカイ（Instrumental）"
+      },
+      {
+        "title": "ワーワーワールド（Instrumental）"
+      },
+      {
+        "title": "群青讃歌（Instrumental）"
+      },
+      {
+        "title": "Journey（Instrumental）"
+      },
+      {
+        "title": "NEO（Instrumental）"
+      },
+      {
+        "title": "熱風（Instrumental）"
+      },
+      {
+        "title": "ペンタトニック（Instrumental）"
+      },
+      {
+        "title": "ペンタトニック（Leo/need ver.）",
+        "songId": "pentatonic-syudou"
+      },
+      {
+        "title": "ペンタトニック（MORE MORE JUMP！ ver.）",
+        "songId": "pentatonic-syudou"
+      },
+      {
+        "title": "ペンタトニック（Vivid BAD SQUAD ver.）",
+        "songId": "pentatonic-syudou"
+      },
+      {
+        "title": "ペンタトニック（ワンダーランズ×ショウタイム ver.）",
+        "songId": "pentatonic-syudou"
+      },
+      {
+        "title": "ペンタトニック（25時、ナイトコードで。 ver.）",
+        "songId": "pentatonic-syudou"
+      },
+      {
+        "title": "ペンタトニック（バーチャル・シンガー ver.）",
+        "songId": "pentatonic-syudou"
+      }
+    ]
+  }
+]

@@ -379,6 +379,46 @@ describe("concerts", () => {
   })
 })
 
+describe("albums", () => {
+  it("finds the CDs a song was released on in date order", () => {
+    const ids = repo.getAlbumsBySong("packaged").map((a) => a.id)
+    expect(ids[0]).toBe("re-package")
+    expect(new Set(ids).size).toBe(ids.length)
+    expect(repo.getAlbumsBySong("unknown")).toEqual([])
+  })
+
+  it("counts a song once per CD even if it has several versions", () => {
+    repo
+      .getMostReleasedSongs(1)
+      .forEach(({ song, count }) =>
+        expect(count).toBe(repo.getAlbumsBySong(song.id).length)
+      )
+  })
+
+  it("links to an existing special article that lists the tracks", () => {
+    dataset.albums.forEach((a) => {
+      const source = readFileSync(
+        `content/specials/${a.specialSlug}.mdx`,
+        "utf8"
+      )
+      expect(source).toContain(`<AlbumTracks kind="${a.kind}" />`)
+    })
+  })
+
+  it("rejects unknown songs and a non-https source", () => {
+    const a = {
+      ...dataset.albums[0],
+      source: "http://example.com",
+      tracks: [{ title: "a", songId: "unknown" }],
+    }
+    const errors = validateDataset({ ...dataset, albums: [a] })
+    expect(errors).toEqual([
+      `album ${a.id}: 出典が https:// で始まらない "http://example.com"`,
+      `album ${a.id}: 未知の song "unknown"`,
+    ])
+  })
+})
+
 describe("song description", () => {
   it("rejects a non-https description source and duplicate genres", () => {
     const s = {

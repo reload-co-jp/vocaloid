@@ -593,5 +593,23 @@
     "category": "culture",
     "songIds": ["mesmerizer", "kyuukurarin"],
     "producerIds": ["satsuki-32ki", "iyowa"]
+  },
+  {
+    "id": "re-package-released",
+    "date": "2008-08-27",
+    "title": "livetune「Re:package」メジャー発売",
+    "description": "kzとかじゅきPによるアルバム「Re:package」がビクターエンタテインメントから発売。オリコン週間アルバムチャートで初登場5位となり、音声合成ソフトの歌声によるCDとしては異例のヒットになった。",
+    "category": "media",
+    "songIds": ["packaged", "light-song"],
+    "producerIds": ["livetune"]
+  },
+  {
+    "id": "supercell-album",
+    "date": "2009-03-04",
+    "title": "supercell「supercell」メジャー発売",
+    "description": "「メルト」「ワールドイズマイン」などを収めたアルバム「supercell」が発売。オリコン週間アルバムチャートで初登場4位となった。",
+    "category": "media",
+    "songIds": ["melt", "world-is-mine", "koi-wa-sensou"],
+    "producerIds": ["ryo"]
   }
 ]
