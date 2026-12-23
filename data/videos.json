@@ -22518,5 +22518,218 @@
     "kind": "alternate",
     "label": "天樂 -双響-（YouTube公式）",
     "publishedAt": "2023-04-29"
+  },
+  {
+    "id": "yt-VvP9conxskM",
+    "songId": "hikari-to-yami-no-douwa",
+    "platform": "youtube",
+    "videoId": "VvP9conxskM",
+    "kind": "original",
+    "label": "YouTube公式（Sound Horizon）",
+    "publishedAt": "2020-06-23"
+  },
+  {
+    "id": "so17380137",
+    "songId": "love-is-all-music",
+    "platform": "niconico",
+    "videoId": "so17380137",
+    "kind": "original",
+    "label": "公式投稿（avex公式）",
+    "publishedAt": "2012-03-28"
+  },
+  {
+    "id": "yt--5-aMoA4Gxs",
+    "songId": "love-is-all-music",
+    "platform": "youtube",
+    "videoId": "-5-aMoA4Gxs",
+    "kind": "official",
+    "label": "YouTube公式（avex）"
+  },
+  {
+    "id": "yt-BztJ_hx30Q0",
+    "songId": "ginga-tetsudou-no-yoru-tomita",
+    "platform": "youtube",
+    "videoId": "BztJ_hx30Q0",
+    "kind": "original",
+    "label": "YouTube公式（冨田勲）",
+    "publishedAt": "2018-07-10"
+  },
+  {
+    "id": "yt-0-LuF-hPcTw",
+    "songId": "last-night-good-night-re-dialed",
+    "platform": "youtube",
+    "videoId": "0-LuF-hPcTw",
+    "kind": "original",
+    "label": "YouTube公式（Creators）",
+    "publishedAt": "2014-05-13"
+  },
+  {
+    "id": "yt-IimCdaFGj3I",
+    "songId": "through-the-night-slushii",
+    "platform": "youtube",
+    "videoId": "IimCdaFGj3I",
+    "kind": "original",
+    "label": "YouTube公式（Slushii）",
+    "publishedAt": "2018-05-11"
+  },
+  {
+    "id": "sm35947728",
+    "songId": "pocket-ni-fantasy-sachiko",
+    "platform": "niconico",
+    "videoId": "sm35947728",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/35947728/35947728.84277137.M",
+    "publishedAt": "2019-11-15"
+  },
+  {
+    "id": "yt-eVOWYeZm9v8",
+    "songId": "daisy-2-0",
+    "platform": "youtube",
+    "videoId": "eVOWYeZm9v8",
+    "kind": "original",
+    "label": "YouTube公式（Ashnikko）",
+    "publishedAt": "2020-12-23"
+  },
+  {
+    "id": "yt-nIWZfhpnq6M",
+    "songId": "sakurabiyori-to-time-machine",
+    "platform": "youtube",
+    "videoId": "nIWZfhpnq6M",
+    "kind": "original",
+    "label": "YouTube公式（Ado）",
+    "publishedAt": "2024-10-24"
+  },
+  {
+    "id": "sm44254722",
+    "songId": "sakurabiyori-to-time-machine",
+    "platform": "niconico",
+    "videoId": "sm44254722",
+    "kind": "official",
+    "label": "公式投稿（Ado）",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/44254722/44254722.38680430.M",
+    "publishedAt": "2024-10-26"
+  },
+  {
+    "id": "yt-UIQLrKUgPoE",
+    "songId": "bake-no-kawa-maisondes",
+    "platform": "youtube",
+    "videoId": "UIQLrKUgPoE",
+    "kind": "original",
+    "label": "YouTube公式（MAISONdes）",
+    "publishedAt": "2025-11-08"
+  },
+  {
+    "id": "yt-A2xIPEwlQc0",
+    "songId": "cheerleader-porter-robinson",
+    "platform": "youtube",
+    "videoId": "A2xIPEwlQc0",
+    "kind": "original",
+    "label": "YouTube公式（Porter Robinson）",
+    "publishedAt": "2026-11-06"
+  },
+  {
+    "id": "yt-v3rewELybuw",
+    "songId": "miku-maxxing",
+    "platform": "youtube",
+    "videoId": "v3rewELybuw",
+    "kind": "original",
+    "label": "YouTube公式（Grimes）",
+    "publishedAt": "2026-08-14"
+  },
+  {
+    "id": "sm46717864",
+    "songId": "miku-maxxing",
+    "platform": "niconico",
+    "videoId": "sm46717864",
+    "kind": "official",
+    "label": "公式投稿（さたぱんP）",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/46717864/46717864.17350525.M",
+    "publishedAt": "2026-08-24"
+  },
+  {
+    "id": "sm46729784",
+    "songId": "light-beyond-borders",
+    "platform": "niconico",
+    "videoId": "sm46729784",
+    "kind": "original",
+    "label": "オリジナル投稿（picco）",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/46729784/46729784.33439282.M",
+    "publishedAt": "2026-08-28"
+  },
+  {
+    "id": "yt-0mQuFT-XpY0",
+    "songId": "light-beyond-borders",
+    "platform": "youtube",
+    "videoId": "0mQuFT-XpY0",
+    "kind": "official",
+    "label": "YouTube公式（BEYOND BORDERs）",
+    "publishedAt": "2026-08-28"
+  },
+  {
+    "id": "sm46779530",
+    "songId": "party-monster-beyond-borders",
+    "platform": "niconico",
+    "videoId": "sm46779530",
+    "kind": "original",
+    "label": "オリジナル投稿（さたぱんP）",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/46779530/46779530.5713226.M",
+    "publishedAt": "2026-09-09"
+  },
+  {
+    "id": "yt-WmDSfgE4Fn4",
+    "songId": "party-monster-beyond-borders",
+    "platform": "youtube",
+    "videoId": "WmDSfgE4Fn4",
+    "kind": "official",
+    "label": "YouTube公式（BEYOND BORDERs）",
+    "publishedAt": "2026-09-09"
+  },
+  {
+    "id": "sm46844207",
+    "songId": "all-across-the-world",
+    "platform": "niconico",
+    "videoId": "sm46844207",
+    "kind": "original",
+    "label": "オリジナル投稿（picco）",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/46844207/46844207.77881826.M",
+    "publishedAt": "2026-09-25"
+  },
+  {
+    "id": "yt-V6CpshKqSEs",
+    "songId": "all-across-the-world",
+    "platform": "youtube",
+    "videoId": "V6CpshKqSEs",
+    "kind": "official",
+    "label": "YouTube公式（BEYOND BORDERs）",
+    "publishedAt": "2026-09-25"
+  },
+  {
+    "id": "sm46844970",
+    "songId": "choosy-beyond-borders",
+    "platform": "niconico",
+    "videoId": "sm46844970",
+    "kind": "original",
+    "label": "オリジナル投稿（jon-YAKITORY）",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/46844970/46844970.84893381.M",
+    "publishedAt": "2026-09-25"
+  },
+  {
+    "id": "yt-gAQZaKMILd8",
+    "songId": "choosy-beyond-borders",
+    "platform": "youtube",
+    "videoId": "gAQZaKMILd8",
+    "kind": "official",
+    "label": "YouTube公式（BEYOND BORDERs）",
+    "publishedAt": "2026-09-25"
+  },
+  {
+    "id": "yt-pXblC0t0x1w",
+    "songId": "all-mine-beyond-borders",
+    "platform": "youtube",
+    "videoId": "pXblC0t0x1w",
+    "kind": "original",
+    "label": "YouTube公式（BEYOND BORDERs）",
+    "publishedAt": "2026-10-16"
   }
 ]

@@ -13463,11 +13463,12 @@
     "id": "miku-anamanaguchi",
     "title": "Miku",
     "producerIds": ["anamanaguchi"],
-    "date": "2017-03-25",
+    "date": "2016-05-24",
     "voicebanks": ["初音ミク"],
     "genres": ["エレクトロ"],
-    "description": "Anamanaguchiによる初音ミクの楽曲。「初音ミク」本人が自己紹介する英語詞の楽曲で、アメリカのバンド Anamanaguchi が制作した。",
-    "relatedSongIds": []
+    "description": "Anamanaguchiによる初音ミクの楽曲。「初音ミク」本人が自己紹介する英語詞の楽曲で、アメリカのバンド Anamanaguchi が制作した。同年の「HATSUNE MIKU EXPO」北米公演では、バンドがオープニングアクトを務め、この曲もセットリストに加わった。",
+    "relatedSongIds": [],
+    "descriptionSource": "https://en.wikipedia.org/wiki/Miku_(song)"
   },
   {
     "id": "stage-of-sekai",
@@ -17791,5 +17792,217 @@
     "genres": ["ポップ"],
     "description": "imieによる楽曲で、初音ミクのメインボーカルに、鏡音リン・レン、巡音ルカ、MEIKO、KAITOのコーラスが加わる。「マジカルミライ 2026」楽曲コンテストのグランプリ曲で、同年のステージの最後を飾った。イラストも作者自身が手がけた。",
     "relatedSongIds": []
+  },
+  {
+    "id": "hikari-to-yami-no-douwa",
+    "title": "光と闇の童話",
+    "producerIds": ["sound-horizon"],
+    "date": "2010-06-16",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "物語音楽"],
+    "description": "Revoが主宰するSound Horizonの楽曲。シングル『イドへ至る森へ至るイド』の1曲目で、初音ミクが人形の少女エリーゼの声を担当した。Sound HorizonがVOCALOIDを起用した初めての作品で、作詞・作曲はRevoが手がけた。",
+    "descriptionSource": "https://vocadb.net/S/398750",
+    "relatedSongIds": []
+  },
+  {
+    "id": "love-is-all-music",
+    "title": "LOVE IS ALL MUSIC",
+    "producerIds": ["komuro-tetsuya"],
+    "date": "2012-03-28",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "カバー"],
+    "description": "小室哲哉 feat. 初音ミク名義の楽曲。華原朋美が1997年に発表した曲のカバーで、小室の作品をVOCALOIDが歌うアルバム『小室哲哉 meets VOCALOID』に収録された。ミュージックビデオは三重の人が制作した。",
+    "descriptionSource": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%AE%A4%E5%93%B2%E5%93%89_meets_VOCALOID",
+    "relatedSongIds": []
+  },
+  {
+    "id": "ginga-tetsudou-no-yoru-tomita",
+    "title": "銀河鉄道の夜",
+    "producerIds": ["tomita-isao"],
+    "date": "2013-01-23",
+    "voicebanks": ["初音ミク"],
+    "genres": ["物語音楽"],
+    "description": "冨田勲が宮沢賢治の世界を描いた『イーハトーヴ交響曲』の第5曲。2012年11月23日に東京オペラシティ コンサートホールで世界初演され、大友直人の指揮のもと、初音ミクがオーケストラや合唱と共演した。",
+    "descriptionSource": "https://kyodonewsprwire.jp/release/201208266491",
+    "relatedSongIds": []
+  },
+  {
+    "id": "last-night-good-night-re-dialed",
+    "title": "Last Night, Good Night (Re:Dialed) -Pharrell Williams Remix-",
+    "producerIds": ["pharrell-williams", "livetune"],
+    "date": "2014-05-13",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "livetune（kz）の「Last Night, Good Night」をファレル・ウィリアムスがリミックスした楽曲。原曲の新版は村上隆の初監督映画『めめめのくらげ』の主題歌で、村上の依頼によりリミックスが実現した。映像も村上が監督し、ファレル、kz、初音ミクがアニメの姿で共演する。",
+    "descriptionSource": "https://soranews24.com/2014/05/21/hatsune-miku-and-pharrell-williams-team-up-in-new-remix-music-video/",
+    "relatedSongIds": ["last-night-good-night"]
+  },
+  {
+    "id": "through-the-night-slushii",
+    "title": "Through The Night",
+    "producerIds": ["slushii"],
+    "date": "2018-05-11",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "アメリカのプロデューサー・DJのSlushiiが、初音ミクの英語の歌声を迎えたエレクトロ。同年に北米で開かれた「HATSUNE MIKU EXPO 2018」でも歌われた。",
+    "descriptionSource": "https://www.animenewsnetwork.com/feature/2018-07-30/event-report-hatsune-miku-expo-2018-in-new-york-city/.134870",
+    "relatedSongIds": []
+  },
+  {
+    "id": "pocket-ni-fantasy-sachiko",
+    "title": "ポケットにファンタジー【幸子とミク version】",
+    "producerIds": ["kobayashi-sachiko"],
+    "date": "2019-11-15",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "カバー"],
+    "description": "小林幸子が1998年に発売した「ポケットにファンタジー」のセルフカバー。子どもと大人の掛け合いを、小林と初音ミクのデュエットで歌い直した。数多くの初音ミクの曲を歌ってきたことから、小林自身が相手に選んだ。調声はたかぴぃが担当している。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm35947728",
+    "relatedSongIds": []
+  },
+  {
+    "id": "daisy-2-0",
+    "title": "Daisy 2.0",
+    "producerIds": ["ashnikko"],
+    "date": "2020-12-11",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "エレクトロ"],
+    "description": "アメリカ出身のアーティストAshnikkoが、自身のシングル「Daisy」に初音ミクを迎えて作り直した楽曲。英語で歌い合う2人の青い髪も重なる。CGのミュージックビデオでは、荒廃した街などを舞台に2人が共演する。",
+    "descriptionSource": "https://en.wikipedia.org/wiki/Daisy_(Ashnikko_song)",
+    "relatedSongIds": []
+  },
+  {
+    "id": "sakurabiyori-to-time-machine",
+    "title": "桜日和とタイムマシン with 初音ミク",
+    "producerIds": ["ado", "mafumafu", "mitchie-m"],
+    "date": "2024-10-24",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "ロック"],
+    "description": "Adoと初音ミクのデュエット曲。作詞・作曲・編曲をまふまふ、初音ミクの調声をMitchie Mが担当した。同年4月27日に国立競技場で開かれた「Ado SPECIAL LIVE 2024『心臓』」で披露され、Adoの誕生日にあたる10月24日に両A面シングルとして発売された。",
+    "descriptionSource": "https://realsound.jp/2024/08/post-1766251.html",
+    "relatedSongIds": []
+  },
+  {
+    "id": "bake-no-kawa-maisondes",
+    "title": "化けの皮",
+    "producerIds": ["maisondes", "giga", "teddyloid", "misumi"],
+    "date": "2025-10-12",
+    "voicebanks": ["重音テト"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "MAISONdesの楽曲で、テレビアニメ『グノーシア』のオープニングテーマ。VTuberのこぼ・かなえると重音テトが歌い、作曲・編曲をGigaとTeddyLoid、作詞をDUSTCELLのMisumiが担当した。",
+    "descriptionSource": "https://www.sonymusic.co.jp/artist/MAISONdes/info/579021",
+    "relatedSongIds": []
+  },
+  {
+    "id": "cheerleader-porter-robinson",
+    "title": "Cheerleader (feat. Hatsune Miku)",
+    "producerIds": ["porter-robinson", "jamie-paige"],
+    "date": "2026-11-06",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロポップ", "ロック"],
+    "description": "ポーター・ロビンソンが2024年に発表した「Cheerleader」の初音ミク版で、ジェイミー・ペイジが編曲した。アルバム『SMILE! :D』のリミックス盤に収録されている。",
+    "descriptionSource": "https://kai-you.net/article/97081",
+    "relatedSongIds": []
+  },
+  {
+    "id": "miku-maxxing",
+    "title": "Miku-Maxxing",
+    "producerIds": ["grimes", "satapanp"],
+    "date": "2026-08-14",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "カナダ出身のアーティストGrimesと、さたぱんPが共作した楽曲。Grimesの生歌と初音ミクの歌声を重ねたハイパーポップで、日本のボカロPと海外のアーティストが共作したEP『EMERGE M♡DE MIKU』の収録曲として先行公開された。映像は『不思議の国のアリス』をモチーフにしている。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm46717864",
+    "relatedSongIds": [
+      "light-beyond-borders",
+      "party-monster-beyond-borders",
+      "all-across-the-world",
+      "choosy-beyond-borders",
+      "all-mine-beyond-borders"
+    ]
+  },
+  {
+    "id": "light-beyond-borders",
+    "title": "Light",
+    "producerIds": ["slayr", "xamiya", "picco"],
+    "date": "2026-08-28",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "slayr、XAMIYA、piccoによる初音ミクの楽曲。日本のボカロPと海外のアーティストが共作したEP『EMERGE M♡DE MIKU』の収録曲で、「Miku-Maxxing」に続く2曲目のシングルとして公開された。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm46729784",
+    "relatedSongIds": [
+      "miku-maxxing",
+      "party-monster-beyond-borders",
+      "all-across-the-world",
+      "choosy-beyond-borders",
+      "all-mine-beyond-borders"
+    ]
+  },
+  {
+    "id": "party-monster-beyond-borders",
+    "title": "Party Monster",
+    "producerIds": ["odetari", "satapanp"],
+    "date": "2026-09-09",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "ラッパー・プロデューサーのOdetariと、さたぱんPが共作した楽曲。ロック、ヒップホップ、電子音楽を混ぜた重いビートに、Odetariと初音ミクの歌声をのせている。日本のボカロPと海外のアーティストが共作したEP『EMERGE M♡DE MIKU』の収録曲。",
+    "descriptionSource": "https://www.nicovideo.jp/watch/sm46779530",
+    "relatedSongIds": [
+      "miku-maxxing",
+      "light-beyond-borders",
+      "all-across-the-world",
+      "choosy-beyond-borders",
+      "all-mine-beyond-borders"
+    ]
+  },
+  {
+    "id": "all-across-the-world",
+    "title": "All Across The World",
+    "producerIds": ["george-clanton", "picco"],
+    "date": "2026-09-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "George Clantonとpiccoが共作した初音ミクの楽曲。日本のボカロPと海外のアーティストが共作したEP『EMERGE M♡DE MIKU』の収録曲で、EPの配信開始と同じ日に映像が公開された。",
+    "descriptionSource": "https://realsound.jp/tech/2026/09/post-2533865.html",
+    "relatedSongIds": [
+      "miku-maxxing",
+      "light-beyond-borders",
+      "party-monster-beyond-borders",
+      "choosy-beyond-borders",
+      "all-mine-beyond-borders"
+    ]
+  },
+  {
+    "id": "choosy-beyond-borders",
+    "title": "Choosy",
+    "producerIds": ["frost-children", "jon-yakitory"],
+    "date": "2026-09-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "Frost Childrenとjon-YAKITORYが共作した初音ミクの楽曲。日本のボカロPと海外のアーティストが共作したEP『EMERGE M♡DE MIKU』の収録曲で、EPの配信開始と同じ日に映像が公開された。",
+    "descriptionSource": "https://realsound.jp/tech/2026/09/post-2533865.html",
+    "relatedSongIds": [
+      "miku-maxxing",
+      "light-beyond-borders",
+      "party-monster-beyond-borders",
+      "all-across-the-world",
+      "all-mine-beyond-borders"
+    ]
+  },
+  {
+    "id": "all-mine-beyond-borders",
+    "title": "All Mine",
+    "producerIds": ["moliy", "jon-yakitory"],
+    "date": "2026-09-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ダンス", "ポップ"],
+    "description": "MOLIYとjon-YAKITORYが共作した初音ミクの楽曲。ボカロ曲とアフロビーツを組み合わせた、日本のボカロPと海外のアーティストが共作したEP『EMERGE M♡DE MIKU』の収録曲で、EPの中心となる曲に選ばれている。",
+    "descriptionSource": "https://realsound.jp/tech/2026/09/post-2533865.html",
+    "relatedSongIds": [
+      "miku-maxxing",
+      "light-beyond-borders",
+      "party-monster-beyond-borders",
+      "all-across-the-world",
+      "choosy-beyond-borders"
+    ]
   }
 ]

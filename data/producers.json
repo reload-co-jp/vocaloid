@@ -2488,7 +2488,7 @@
     "id": "anamanaguchi",
     "name": "Anamanaguchi",
     "profile": "チップチューンを取り入れたロックで知られるアメリカのバンド。初音ミクの「Miku」の作者。",
-    "activeFrom": 2017,
+    "activeFrom": 2016,
     "relatedProducerIds": []
   },
   {
@@ -3399,6 +3399,139 @@
     "name": "平沢栄司",
     "profile": "ゲーム音楽などを手がける作曲家。初音ミクの発売に先立って公開された製品デモソング「星のカケラ」の作者。",
     "activeFrom": 2007,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "sound-horizon",
+    "name": "Sound Horizon",
+    "profile": "Revoが主宰する音楽プロジェクト。物語を軸にした楽曲で知られ、「光と闇の童話」で初音ミクを起用した。",
+    "activeFrom": 2010,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "komuro-tetsuya",
+    "name": "小室哲哉",
+    "profile": "TM NETWORKやglobeのメンバーとして知られる音楽プロデューサー。初音ミクを迎えた「LOVE IS ALL MUSIC」を発表した。",
+    "activeFrom": 2012,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "tomita-isao",
+    "name": "冨田勲",
+    "profile": "シンセサイザー音楽の先駆者として知られる作曲家。初音ミクをソリストに迎えた『イーハトーヴ交響曲』を発表した。2016年に死去。",
+    "activeFrom": 2012,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "pharrell-williams",
+    "name": "ファレル・ウィリアムス",
+    "profile": "アメリカのアーティスト・音楽プロデューサー。livetuneの「Last Night, Good Night」をリミックスした。",
+    "activeFrom": 2014,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "slushii",
+    "name": "Slushii",
+    "profile": "アメリカの音楽プロデューサー・DJ。初音ミクを迎えた「Through The Night」を発表した。",
+    "activeFrom": 2018,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "kobayashi-sachiko",
+    "name": "小林幸子",
+    "profile": "演歌歌手。ニコニコ動画でボカロ曲のカバーを数多く発表し、「ポケットにファンタジー」のセルフカバーで初音ミクと共演した。",
+    "activeFrom": 2019,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ashnikko",
+    "name": "Ashnikko",
+    "profile": "アメリカ出身のシンガー・ラッパー。初音ミクを迎えた「Daisy 2.0」を発表した。",
+    "activeFrom": 2020,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ado",
+    "name": "Ado",
+    "profile": "歌い手として活動を始め、「うっせぇわ」でメジャーデビューした歌手。「桜日和とタイムマシン」で初音ミクとデュエットした。",
+    "activeFrom": 2022,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "maisondes",
+    "name": "MAISONdes",
+    "profile": "六畳半のアパートを舞台に、曲ごとに異なる歌い手と作り手が参加する音楽プロジェクト。「化けの皮」で重音テトを起用した。",
+    "activeFrom": 2025,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "porter-robinson",
+    "name": "ポーター・ロビンソン",
+    "profile": "アメリカの音楽プロデューサー・シンガー。「Cheerleader」の初音ミク版をリミックス盤に収録した。",
+    "activeFrom": 2026,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "jamie-paige",
+    "name": "ジェイミー・ペイジ",
+    "profile": "アメリカの音楽プロデューサー。「エビチャーハン!」「トリアタマ」など、歌声合成ソフトを使った楽曲を手がける。",
+    "activeFrom": 2023,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "grimes",
+    "name": "Grimes",
+    "profile": "カナダ出身のアーティスト。さたぱんPとの共作「Miku-Maxxing」で初音ミクと共演した。",
+    "activeFrom": 2026,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "satapanp",
+    "name": "さたぱんP",
+    "profile": "「ヤババイナ」「シンギュラリラリ」「ばごーーーん!!!!!」などの作者。GrimesやOdetariとの共作も手がける。",
+    "activeFrom": 2022,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "slayr",
+    "name": "slayr",
+    "profile": "海外のアーティスト。XAMIYA、piccoと「Light」を制作した。",
+    "activeFrom": 2026,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "xamiya",
+    "name": "XAMIYA",
+    "profile": "海外のアーティスト。slayr、piccoと「Light」を制作した。",
+    "activeFrom": 2026,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "odetari",
+    "name": "Odetari",
+    "profile": "アメリカのラッパー・音楽プロデューサー。さたぱんPと「Party Monster」を共作した。",
+    "activeFrom": 2026,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "george-clanton",
+    "name": "George Clanton",
+    "profile": "アメリカのミュージシャン。piccoと「All Across The World」を共作した。",
+    "activeFrom": 2026,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "frost-children",
+    "name": "Frost Children",
+    "profile": "アメリカの音楽デュオ。jon-YAKITORYと「Choosy」を共作した。",
+    "activeFrom": 2026,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "moliy",
+    "name": "MOLIY",
+    "profile": "ガーナ系アメリカ人のシンガーソングライター。jon-YAKITORYと「All Mine」を共作した。",
+    "activeFrom": 2026,
     "relatedProducerIds": []
   }
 ]
