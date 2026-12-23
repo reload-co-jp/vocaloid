@@ -110,6 +110,18 @@ const Page = async ({ params }: Props) => {
       <header className="page-header">
         <p className="page-header__eyebrow">SONG</p>
         <h1 className="page-title">{song.title}</h1>
+        <p className="song-playlist">
+          {track ? (
+            <>
+              <AddToPlaylistButton track={track} variant="text" />
+              <Link href="/playlist/">再生リストを見る →</Link>
+            </>
+          ) : (
+            <span className="muted">
+              原曲の公式動画がYouTubeにないため、再生リストには追加できません
+            </span>
+          )}
+        </p>
       </header>
 
       <div className="song-layout">
@@ -192,12 +204,6 @@ const Page = async ({ params }: Props) => {
               </ul>
             </dd>
           </dl>
-          {track && (
-            <p className="song-layout__playlist">
-              <AddToPlaylistButton track={track} variant="text" />
-              <Link href="/playlist/">再生リストを見る →</Link>
-            </p>
-          )}
           <p>{song.description}</p>
           <p className="song-layout__jump">
             <a href="#about">楽曲解説を読む ↓</a>
