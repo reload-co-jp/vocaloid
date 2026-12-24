@@ -1,4 +1,5 @@
 import albumsJson from "@/data/albums.json"
+import tieupsJson from "@/data/tieups.json"
 import concertsJson from "@/data/concerts.json"
 import erasJson from "@/data/eras.json"
 import eventsJson from "@/data/events.json"
@@ -19,6 +20,8 @@ import type {
   Producer,
   Song,
   Video,
+  Tieup,
+  TieupCategory,
 } from "./types"
 
 export type Dataset = {
@@ -31,6 +34,7 @@ export type Dataset = {
   games: Game[]
   concerts: Concert[]
   albums: Album[]
+  tieups: Tieup[]
 }
 
 export const dataset: Dataset = {
@@ -43,6 +47,7 @@ export const dataset: Dataset = {
   games: gamesJson as Game[],
   concerts: concertsJson as Concert[],
   albums: albumsJson as Album[],
+  tieups: tieupsJson as Tieup[],
 }
 
 export const yearOf = (date: string): number => Number(date.slice(0, 4))
@@ -382,6 +387,13 @@ export const createRepository = (data: Dataset) => {
         )
     },
 
+    /** タイアップの一覧（データの並び順） */
+    getTieups: (category: TieupCategory) =>
+      data.tieups.filter((t) => t.category === category),
+    /** その楽曲のタイアップ先 */
+    getTieupsBySong: (songId: string) =>
+      data.tieups.filter((t) => t.songs.some((s) => s.songId === songId)),
+
     getEras: () => [...data.eras].sort((a, b) => a.year - b.year),
     getEra: (year: number) => data.eras.find((e) => e.year === year),
   }
@@ -439,6 +451,10 @@ export const validateDataset = (data: Dataset): string[] => {
   unique(
     "album",
     data.albums.map((a) => a.id)
+  )
+  unique(
+    "tieup",
+    data.tieups.map((t) => t.id)
   )
   data.songs.forEach((s) => songIds.add(s.id))
 
@@ -629,6 +645,19 @@ export const validateDataset = (data: Dataset): string[] => {
       if (!t.title.trim()) errors.push(`album ${a.id}: 曲名が空の曲があります`)
       if (t.songId !== undefined && !songIds.has(t.songId))
         errors.push(`album ${a.id}: 未知の song "${t.songId}"`)
+    })
+  })
+
+  data.tieups.forEach((t) => {
+    if (t.songs.length === 0)
+      errors.push(`tieup ${t.id}: 掲載している楽曲がありません`)
+    if (new Set(t.songs.map((s) => s.songId)).size !== t.songs.length)
+      errors.push(`tieup ${t.id}: 楽曲が重複しています`)
+    t.songs.forEach((s) => {
+      if (!songIds.has(s.songId))
+        errors.push(`tieup ${t.id}: 未知の song "${s.songId}"`)
+      if (!s.source.startsWith("https://"))
+        errors.push(`tieup ${t.id}: 出典が https:// で始まらない "${s.source}"`)
     })
   })
 

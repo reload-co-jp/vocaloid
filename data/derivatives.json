@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23",
+  "fetchedAt": "2026-12-24",
   "source": "niconico",
   "items": [
     {
@@ -92988,6 +92988,4467 @@
       "ensoushitemita": {
         "count": 0,
         "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "denki-yohou",
+      "tag": "電気予報",
+      "tagTotal": 60,
+      "originalVideoId": "sm43089818",
+      "treeChildren": 88,
+      "utattemita": {
+        "count": 20,
+        "firstAt": "2023-10-06",
+        "top": [
+          {
+            "id": "sm44618435",
+            "title": "【梓川】電気予報 / 稲葉曇【歌ってみた】",
+            "views": 27073,
+            "publishedAt": "2025-02-06"
+          },
+          {
+            "id": "sm42861908",
+            "title": "電気予報　歌ってみた【Neco_】",
+            "views": 18498,
+            "publishedAt": "2023-10-08"
+          },
+          {
+            "id": "sm43096687",
+            "title": "【ポケミク】「電気予報 / 稲葉曇」歌ってみた / 黒兎ウル",
+            "views": 5038,
+            "publishedAt": "2023-12-02"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 1,
+        "firstAt": "2023-10-25",
+        "top": [
+          {
+            "id": "sm42938604",
+            "title": "「電気予報」を家にあったゴミで叩いてみた",
+            "views": 65,
+            "publishedAt": "2023-10-25"
+          }
+        ]
+      },
+      "odottemita": {
+        "count": 3,
+        "firstAt": "2023-11-17",
+        "top": [
+          {
+            "id": "sm43034363",
+            "title": "【オリジナル振付】 電気予報 / 稲葉曇　踊ってみた 【ヤマユリ】",
+            "views": 1635,
+            "publishedAt": "2023-11-17"
+          },
+          {
+            "id": "sm44072350",
+            "title": "【3030】電気予報【踊ってみた】",
+            "views": 637,
+            "publishedAt": "2024-09-06"
+          },
+          {
+            "id": "sm43966722",
+            "title": "【さらさ】電気予報【踊ってみた】",
+            "views": 310,
+            "publishedAt": "2024-09-02"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "gacchuu",
+      "tag": "ガッチュー！",
+      "tagTotal": 28,
+      "originalVideoId": "sm43145752",
+      "treeChildren": 43,
+      "utattemita": {
+        "count": 16,
+        "firstAt": "2023-12-16",
+        "top": [
+          {
+            "id": "sm44349079",
+            "title": "【歌コレ2024秋】ガッチュー！ をほぼポケモンみたいな見た目のキメラが歌ってみた！！【継木マイラ】",
+            "views": 16261,
+            "publishedAt": "2024-11-22"
+          },
+          {
+            "id": "sm43158138",
+            "title": "【ポケミク】「ガッチュー！ / Giga」一人三役で歌ってみた / 黒兎ウル",
+            "views": 5100,
+            "publishedAt": "2023-12-17"
+          },
+          {
+            "id": "sm43936981",
+            "title": "【ポケミク】ガッチュー！【むむ猫 × 冬姫 × 碧芽かぶ 】 歌ってみた",
+            "views": 3374,
+            "publishedAt": "2024-08-09"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 1,
+        "firstAt": "2024-03-20",
+        "top": [
+          {
+            "id": "sm43521948",
+            "title": "【ぽるし×りう×鷹文】ガッチュー！/ Giga 踊ってみた【オリジナル振付】",
+            "views": 4012,
+            "publishedAt": "2024-03-20"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 1,
+        "firstAt": "2026-11-05",
+        "top": [
+          {
+            "id": "sm47010189",
+            "title": "【MMDオリキャラ・少年少女大戦劇】ガッチュー！【DEATH WAR】",
+            "views": 3,
+            "publishedAt": "2026-11-05"
+          }
+        ]
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "hyuu-dorodoro",
+      "tag": "ひゅ～どろどろ",
+      "tagTotal": 20,
+      "originalVideoId": "sm43365493",
+      "treeChildren": 61,
+      "utattemita": {
+        "count": 7,
+        "firstAt": "2024-02-27",
+        "top": [
+          {
+            "id": "sm43555983",
+            "title": "ひゅ～どろどろ/歌ってみた【貴方のあんちゃん】",
+            "views": 14935,
+            "publishedAt": "2024-03-24"
+          },
+          {
+            "id": "sm43456091",
+            "title": "「ひゅ～どろどろ」歌ってみた＠溝",
+            "views": 11104,
+            "publishedAt": "2024-02-27"
+          },
+          {
+            "id": "sm43598584",
+            "title": "ひゅ～どろどろ／紫宮まゐご (cover)",
+            "views": 1238,
+            "publishedAt": "2024-03-31"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 1,
+        "firstAt": "2024-09-24",
+        "top": [
+          {
+            "id": "sm44130299",
+            "title": "【ポテソ×さっち】ひゅ〜どろどろ【踊ってみた】",
+            "views": 1108,
+            "publishedAt": "2024-09-24"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "facade-question",
+      "tag": "ファサード・クエスチョン",
+      "tagTotal": 6,
+      "originalVideoId": "sm44813793",
+      "treeChildren": 44,
+      "utattemita": {
+        "count": 2,
+        "firstAt": "2025-04-12",
+        "top": [
+          {
+            "id": "sm44868615",
+            "title": "【ポケミク】「ファサード・クエスチョン / サツキ」歌ってみた / 黒兎ウル",
+            "views": 2357,
+            "publishedAt": "2025-04-12"
+          },
+          {
+            "id": "sm45230387",
+            "title": "【ウェカリスポット】ファサード・クエスチョンを歌ってみました【製薬】",
+            "views": 76,
+            "publishedAt": "2025-07-27"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "pocket-no-monster",
+      "tag": "ポケットのモンスター",
+      "tagTotal": 57,
+      "originalVideoId": "sm43086737",
+      "treeChildren": 71,
+      "utattemita": {
+        "count": 38,
+        "firstAt": "2023-10-21",
+        "top": [
+          {
+            "id": "so43238167",
+            "title": "【ボイストレーナーが歌う】ポケットのモンスター / ピノキオピー【歌い方解説付き by シアーミュージック】",
+            "views": 3908,
+            "publishedAt": "2024-01-06"
+          },
+          {
+            "id": "sm43096735",
+            "title": "【ポケミク】「ポケットのモンスター / ピノキオピー」歌ってみた / 黒兎ウル",
+            "views": 3021,
+            "publishedAt": "2023-12-02"
+          },
+          {
+            "id": "sm42922500",
+            "title": "ポケットのモンスター/ピノキオピー 歌ってみた【covered by さくら】",
+            "views": 1074,
+            "publishedAt": "2023-10-21"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 2,
+        "firstAt": "2023-11-03",
+        "top": [
+          {
+            "id": "sm42973532",
+            "title": "【賞味もぃ】ポケットのモンスター　踊ってみた【オリジナル振付】",
+            "views": 203,
+            "publishedAt": "2023-11-03"
+          },
+          {
+            "id": "sm43623311",
+            "title": "【オリジナル振付】ポケットのモンスターちょっとだけ踊ってみた",
+            "views": 56,
+            "publishedAt": "2024-04-05"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "party-rock-eternity",
+      "tag": "PARTYROCKETERNITY",
+      "tagTotal": 4,
+      "originalVideoId": "sm43426632",
+      "treeChildren": 76,
+      "utattemita": {
+        "count": 2,
+        "firstAt": "2024-03-22",
+        "top": [
+          {
+            "id": "sm43556797",
+            "title": "PARTY ROCK ETERNITY　covered by 古巣音桜",
+            "views": 1222,
+            "publishedAt": "2024-03-22"
+          },
+          {
+            "id": "sm44790509",
+            "title": "【歌ってみた】PARTY ROCK ETERNITY / 八王子P covered by iro《オリジナルMV》",
+            "views": 252,
+            "publishedAt": "2025-03-21"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 2,
+        "firstAt": "2024-12-27",
+        "top": [
+          {
+            "id": "sm45187393",
+            "title": "【ビジュレジューム】PARTY ROCK ETERNITY 踊ってみた【オリジナル振付】",
+            "views": 4836,
+            "publishedAt": "2025-07-16"
+          },
+          {
+            "id": "sm44468682",
+            "title": "[ りゔだしょみえ ] PARTY ROCK ETERNITY ⚡︎ 踊ってみた [ 初コラボ ]",
+            "views": 1014,
+            "publishedAt": "2024-12-27"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "mirai-donna-darou",
+      "tag": "ミライどんなだろう",
+      "tagTotal": 23,
+      "originalVideoId": "sm43089329",
+      "treeChildren": 30,
+      "utattemita": {
+        "count": 14,
+        "firstAt": "2023-10-14",
+        "top": [
+          {
+            "id": "sm43059161",
+            "title": "【ポケミク】ミライどんなだろう/Mitchie M　歌ってみた【佐羽粋】",
+            "views": 3698,
+            "publishedAt": "2023-11-23"
+          },
+          {
+            "id": "sm43096702",
+            "title": "【ポケミク】「ミライどんなだろう / Mitchie M」歌ってみた / 黒兎ウル",
+            "views": 2571,
+            "publishedAt": "2023-12-02"
+          },
+          {
+            "id": "so43421152",
+            "title": "【ボイストレーナーと生徒が歌う】ミライどんなだろう / Mitchie M【歌い方解説付き by シアーミュージック】",
+            "views": 1675,
+            "publishedAt": "2024-02-21"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 1,
+        "firstAt": "2023-11-10",
+        "top": [
+          {
+            "id": "sm43006511",
+            "title": "「ミライどんなだろう」を家にあったゴミで叩いてみた",
+            "views": 51,
+            "publishedAt": "2023-11-10"
+          }
+        ]
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "ore-ghost-type",
+      "tag": "俺ゴーストタイプ",
+      "tagTotal": 35,
+      "originalVideoId": "sm43315856",
+      "treeChildren": 59,
+      "utattemita": {
+        "count": 15,
+        "firstAt": "2024-01-28",
+        "top": [
+          {
+            "id": "sm43425244",
+            "title": "【がおー】俺ゴーストタイプ【歌ってみた】",
+            "views": 90708,
+            "publishedAt": "2024-02-21"
+          },
+          {
+            "id": "sm43329396",
+            "title": "『俺ゴーストタイプ』歌ってみた",
+            "views": 9279,
+            "publishedAt": "2024-01-29"
+          },
+          {
+            "id": "sm43337088",
+            "title": "【ポケミク】「俺ゴーストタイプ / syudou」歌ってみた / 黒兎ウル",
+            "views": 8550,
+            "publishedAt": "2024-01-31"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 3,
+        "firstAt": "2024-03-30",
+        "top": [
+          {
+            "id": "sm43594754",
+            "title": "俺ゴーストタイプ踊ってみた【シラハン×教授】オリジナル振付",
+            "views": 7848,
+            "publishedAt": "2024-03-30"
+          },
+          {
+            "id": "sm44879283",
+            "title": "【ほり×兄兄】俺ゴーストタイプ【踊ってみた】",
+            "views": 712,
+            "publishedAt": "2025-04-15"
+          },
+          {
+            "id": "ss46206721",
+            "title": "【踊ってみた】俺ゴーストタイプ ポケミク",
+            "views": 222,
+            "publishedAt": "2026-04-21"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "go-bippa-dan",
+      "tag": "ゴー！ビッパ団",
+      "tagTotal": 12,
+      "originalVideoId": "sm43339305",
+      "treeChildren": 46,
+      "utattemita": {
+        "count": 4,
+        "firstAt": "2024-02-10",
+        "top": [
+          {
+            "id": "sm46844274",
+            "title": "【声優歌い手実況者で】ゴー！ビッパ団／歌ってみた【Blooming】",
+            "views": 2873,
+            "publishedAt": "2026-09-25"
+          },
+          {
+            "id": "sm43374466",
+            "title": "【ポケミク】「ゴー！ビッパ団 / WONDERFUL★OPPORTUNITY!」一人三役で歌ってみた / 黒兎ウル",
+            "views": 2727,
+            "publishedAt": "2024-02-10"
+          },
+          {
+            "id": "sm43756854",
+            "title": "【親子で歌ってみた】ゴー！ビッパ団をうたってみた。【NyaKo×にゃこ汰】",
+            "views": 1112,
+            "publishedAt": "2024-05-07"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 2,
+        "firstAt": "2025-07-05",
+        "top": [
+          {
+            "id": "sm45155905",
+            "title": "【あかいろ×リリコ×朱猫】ゴー！ビッパ団【オリジナル振付】",
+            "views": 1110,
+            "publishedAt": "2025-07-05"
+          },
+          {
+            "id": "sm46661674",
+            "title": "【なまりみとん】ゴー！ビッパ団　踊ってみた【オリジナル振付】",
+            "views": 1005,
+            "publishedAt": "2026-08-13"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "esper-esper",
+      "tag": "エスパーエスパー",
+      "tagTotal": 129,
+      "originalVideoId": "sm43462792",
+      "treeChildren": 182,
+      "utattemita": {
+        "count": 20,
+        "firstAt": "2024-03-02",
+        "top": [
+          {
+            "id": "sm43489951",
+            "title": "【ポケミク】「エスパーエスパー / ナユタン星人」歌ってみた / 黒兎ウル",
+            "views": 7950,
+            "publishedAt": "2024-03-06"
+          },
+          {
+            "id": "sm43629034",
+            "title": "【MV】エスパーエスパー／すとぷり【歌ってみた】",
+            "views": 7596,
+            "publishedAt": "2024-04-07"
+          },
+          {
+            "id": "sm43474413",
+            "title": "【ジョイナス】エスパーエスパー/ナユタン星人　歌ってみた（cover）",
+            "views": 2462,
+            "publishedAt": "2024-03-02"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 39,
+        "firstAt": "2024-03-05",
+        "top": [
+          {
+            "id": "sm43542893",
+            "title": "【MOMOR'S】エスパーエスパー / 踊ってみた【オリジナル振付】",
+            "views": 45957,
+            "publishedAt": "2024-03-20"
+          },
+          {
+            "id": "sm43540456",
+            "title": "【あおか】エスパーエスパー　踊ってみた【オリジナル振付】",
+            "views": 16135,
+            "publishedAt": "2024-03-19"
+          },
+          {
+            "id": "sm45256137",
+            "title": "【りっくん×れゆと】エスパーエスパー　踊ってみた",
+            "views": 3694,
+            "publishedAt": "2025-08-05"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 41,
+        "firstAt": "2025-01-26",
+        "top": [
+          {
+            "id": "sm44582837",
+            "title": "【MMD】エスパーエスパー【モーション配布】",
+            "views": 11845,
+            "publishedAt": "2025-01-26"
+          },
+          {
+            "id": "sm46852227",
+            "title": "【MMD艦これ】rim式白雲と吹雪改二でエスパーエスパー",
+            "views": 5942,
+            "publishedAt": "2026-09-27"
+          },
+          {
+            "id": "sm44702029",
+            "title": "【MMD】エスパーエスパー / ナユタン星人 feat. 初音ミク【 Sour式ミク＆リン＆あいな】",
+            "views": 3437,
+            "publishedAt": "2025-02-26"
+          }
+        ]
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "ooparts-nilfruits",
+      "tag": "オーパーツ(煮ル果実)",
+      "tagTotal": 27,
+      "originalVideoId": "sm45413965",
+      "treeChildren": 61,
+      "utattemita": {
+        "count": 11,
+        "firstAt": "2025-09-25",
+        "top": [
+          {
+            "id": "sm45473561",
+            "title": "オーパーツ　歌ってみた－遊",
+            "views": 73722,
+            "publishedAt": "2025-10-03"
+          },
+          {
+            "id": "sm45441330",
+            "title": "オーパーツ / 煮ル果実【OOPÁRTS】 - covered by 甲斐 澄晴【歌ってみた】",
+            "views": 11027,
+            "publishedAt": "2025-09-25"
+          },
+          {
+            "id": "sm45475154",
+            "title": "【ポケミク】「オーパーツ / 煮ル果実」歌ってみた / 黒兎ウル",
+            "views": 6859,
+            "publishedAt": "2025-10-04"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "mugen-no-ticket",
+      "tag": "むげんのチケット",
+      "tagTotal": 49,
+      "originalVideoId": "sm43400125",
+      "treeChildren": 81,
+      "utattemita": {
+        "count": 26,
+        "firstAt": "2024-02-18",
+        "top": [
+          {
+            "id": "sm45180331",
+            "title": "むげんのチケット - さすていん ＆ 芽々子 -【 #歌ってみた 】",
+            "views": 10401,
+            "publishedAt": "2025-07-13"
+          },
+          {
+            "id": "sm44332215",
+            "title": "〖 歌ってみた 〗 むげんのチケット / まらしぃ Covered by るる＆Hayden(SynthV)〖 オリジナルMV 〗",
+            "views": 5180,
+            "publishedAt": "2024-11-22"
+          },
+          {
+            "id": "sm43448140",
+            "title": "【ポケミク】「むげんのチケット / まらしぃ」一人二役で歌ってみた / 黒兎ウル",
+            "views": 4258,
+            "publishedAt": "2024-02-25"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 3,
+        "firstAt": "2024-02-20",
+        "top": [
+          {
+            "id": "sm43421005",
+            "title": "作曲者が「むげんのチケット」を弾いてみた【ポケモン feat. 初音ミク】",
+            "views": 24344,
+            "publishedAt": "2024-02-20"
+          },
+          {
+            "id": "sm46040460",
+            "title": "アンパンマンピアノまとめ part16",
+            "views": 3122,
+            "publishedAt": "2026-03-09"
+          },
+          {
+            "id": "ss46247030",
+            "title": "【ピアノ】むげんのチケット【まだ未完成】【ニコニコショート】",
+            "views": 53,
+            "publishedAt": "2026-04-30"
+          }
+        ]
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "after-epochs",
+      "tag": "アフターエポックス",
+      "tagTotal": 25,
+      "originalVideoId": "sm43766827",
+      "treeChildren": 69,
+      "utattemita": {
+        "count": 9,
+        "firstAt": "2024-05-11",
+        "top": [
+          {
+            "id": "sm43803988",
+            "title": "【ポケミク】「アフターエポックス / sasakure.‌UK」歌ってみた / 黒兎ウル",
+            "views": 2918,
+            "publishedAt": "2024-05-18"
+          },
+          {
+            "id": "sm43777202",
+            "title": "アフターエポックス (sasakure.‌UK)  / ハチミチ【歌ってみた】",
+            "views": 1554,
+            "publishedAt": "2024-05-11"
+          },
+          {
+            "id": "sm43854263",
+            "title": "「アフターエポックス」歌ってみた。【胡麻ちゃん】",
+            "views": 214,
+            "publishedAt": "2024-05-31"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 1,
+        "firstAt": "2026-12-09",
+        "top": [
+          {
+            "id": "sm47138261",
+            "title": "【チャイナ×さくらみか】アフターエポックス/sasakure.UK  踊ってみた【オリジナル振付】",
+            "views": 3307,
+            "publishedAt": "2026-12-09"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "tabi-no-mae-tabi-no-ato",
+      "tag": "たびのまえ、たびのあと",
+      "tagTotal": 19,
+      "originalVideoId": "sm43449029",
+      "treeChildren": 50,
+      "utattemita": {
+        "count": 6,
+        "firstAt": "2024-02-29",
+        "top": [
+          {
+            "id": "sm44512755",
+            "title": "「たびのまえ、たびのあと (tabitabi Remix)」歌ってみた ver.みょみょ",
+            "views": 9662,
+            "publishedAt": "2025-01-07"
+          },
+          {
+            "id": "sm43473827",
+            "title": "【ポケミク】「たびのまえ、たびのあと / いよわ」歌ってみた / 黒兎ウル",
+            "views": 2287,
+            "publishedAt": "2024-03-02"
+          },
+          {
+            "id": "sm45063062",
+            "title": "たびのまえ、たびのあと＿歌ってみた【ななきなな】",
+            "views": 610,
+            "publishedAt": "2025-06-07"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "kimi-to-sora-wo-tobu",
+      "tag": "きみとそらをとぶ",
+      "tagTotal": 16,
+      "originalVideoId": "sm43100974",
+      "treeChildren": 38,
+      "utattemita": {
+        "count": 5,
+        "firstAt": "2023-12-10",
+        "top": [
+          {
+            "id": "sm43130998",
+            "title": "【ポケミク】「きみとそらをとぶ / 傘村トータ」一人二役で歌ってみた / 黒兎ウル",
+            "views": 2131,
+            "publishedAt": "2023-12-10"
+          },
+          {
+            "id": "sm45357393",
+            "title": "【1人2役で】きみとそらをとぶ/傘村トータ　歌ってみた【佐羽粋】",
+            "views": 1074,
+            "publishedAt": "2025-08-31"
+          },
+          {
+            "id": "sm43237667",
+            "title": "【歌ってみた】きみとそらをとぶ／吟華",
+            "views": 52,
+            "publishedAt": "2024-01-05"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "sentou-hatsune-miku",
+      "tag": "戦闘！初音ミク",
+      "tagTotal": 9,
+      "originalVideoId": "sm43088340",
+      "treeChildren": 28,
+      "utattemita": {
+        "count": 2,
+        "firstAt": "2023-12-04",
+        "top": [
+          {
+            "id": "sm43105539",
+            "title": "【ポケミク】「戦闘！初音ミク / cosMo＠暴走P」歌ってみた / 黒兎ウル",
+            "views": 5499,
+            "publishedAt": "2023-12-04"
+          },
+          {
+            "id": "sm43123891",
+            "title": "色違い厨の凛乃音羽が戦闘！初音ミク 歌ってみた",
+            "views": 63,
+            "publishedAt": "2023-12-09"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "encounter-orangestar",
+      "tag": "Encounter(Orangestar)",
+      "tagTotal": 30,
+      "originalVideoId": "sm43395859",
+      "treeChildren": 76,
+      "utattemita": {
+        "count": 18,
+        "firstAt": "2024-02-17",
+        "top": [
+          {
+            "id": "sm43516868",
+            "title": "Encounter/Orangestar cover 冬木 凪",
+            "views": 33496,
+            "publishedAt": "2024-03-13"
+          },
+          {
+            "id": "sm43552276",
+            "title": "Encounter / Orangestar - covered by 甲斐 澄晴【歌ってみた】",
+            "views": 8653,
+            "publishedAt": "2024-03-23"
+          },
+          {
+            "id": "sm43424652",
+            "title": "【ポケミク】「Encounter / Orangestar」歌ってみた / 黒兎ウル",
+            "views": 4363,
+            "publishedAt": "2024-02-21"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 1,
+        "firstAt": "2024-03-29",
+        "top": [
+          {
+            "id": "sm43588299",
+            "title": "【アリスアリア】Encounter feat. 初音ミク/Orangestar 踊ってみた【オリジナル振付】#ポケミク",
+            "views": 763,
+            "publishedAt": "2024-03-29"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "glorious-day-eve",
+      "tag": "GloriousDay",
+      "tagTotal": 2,
+      "originalVideoId": "sm43501233",
+      "treeChildren": 55,
+      "utattemita": {
+        "count": 1,
+        "firstAt": "2026-12-19",
+        "top": [
+          {
+            "id": "sm47185624",
+            "title": "Glorious Day / ポケミク【むむ猫】歌ってみた (cover)",
+            "views": 20,
+            "publishedAt": "2026-12-19"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 1,
+        "firstAt": "2024-04-27",
+        "top": [
+          {
+            "id": "sm43712188",
+            "title": "【ぺすか】Glorious Day 踊ってみた【オリジナル振付】#ぺすか生誕",
+            "views": 4240,
+            "publishedAt": "2024-04-27"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "shinka-shinka-shinka",
+      "tag": "しんかしんかしんか",
+      "tagTotal": 7,
+      "originalVideoId": "sm44395702",
+      "treeChildren": 25,
+      "utattemita": {
+        "count": 3,
+        "firstAt": "2025-04-06",
+        "top": [
+          {
+            "id": "sm45265483",
+            "title": "【歌ってみた】しんかしんかしんか / 原口沙輔 ( covered by かしこまり )",
+            "views": 13112,
+            "publishedAt": "2025-08-08"
+          },
+          {
+            "id": "sm44850645",
+            "title": "【ポケミク】「しんかしんかしんか / 原口沙輔」歌ってみた / 黒兎ウル",
+            "views": 2466,
+            "publishedAt": "2025-04-06"
+          },
+          {
+            "id": "ss47084148",
+            "title": "【ポケミク】「しんかしんかしんか / 原口沙輔」歌ってみた / 黒兎ウル【shorts】",
+            "views": 53,
+            "publishedAt": "2026-11-24"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "1996-ryo",
+      "tag": "1996(ryo)",
+      "tagTotal": 11,
+      "originalVideoId": "sm46932337",
+      "treeChildren": 20,
+      "utattemita": {
+        "count": 5,
+        "firstAt": "2026-10-24",
+        "top": [
+          {
+            "id": "sm47018692",
+            "title": "【ポケミク】「1996 / ryo (supercell)」歌ってみた / 黒兎ウル",
+            "views": 1562,
+            "publishedAt": "2026-11-07"
+          },
+          {
+            "id": "ss46965675",
+            "title": "【ポケミク最新曲】1996/ryo(supercell) 【歌ってみた】",
+            "views": 69,
+            "publishedAt": "2026-10-25"
+          },
+          {
+            "id": "sm46965564",
+            "title": "【ポケミク最新曲】1996/ryo(supercell) covered by 西園寺まこ【歌ってみた】",
+            "views": 56,
+            "publishedAt": "2026-10-25"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "spiral-melodies",
+      "tag": "スパイラル・メロディーズ",
+      "tagTotal": 10,
+      "originalVideoId": "sm45992688",
+      "treeChildren": 44,
+      "utattemita": {
+        "count": 4,
+        "firstAt": "2026-03-06",
+        "top": [
+          {
+            "id": "sm46028508",
+            "title": "スパイラル・メロディーズ / Omoi - covered by 甲斐 澄晴【歌ってみた】",
+            "views": 1647,
+            "publishedAt": "2026-03-06"
+          },
+          {
+            "id": "sm46728285",
+            "title": "【ポケミク】「スパイラル・メロディーズ / Omoi」歌ってみた / 黒兎ウル",
+            "views": 1286,
+            "publishedAt": "2026-08-27"
+          },
+          {
+            "id": "sm46140830",
+            "title": "「スパイラル・メロディーズ」を歌ってみた　りらかver.",
+            "views": 871,
+            "publishedAt": "2026-04-07"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 1,
+        "firstAt": "2026-12-01",
+        "top": [
+          {
+            "id": "sm47110574",
+            "title": "【チャイナ×文月きい】スパイラル・メロディーズ 踊ってみた【オリジナル振付】",
+            "views": 4567,
+            "publishedAt": "2026-12-01"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "hitoribocchi-no-ufo",
+      "tag": "ひとりぼっちのユーエフオー",
+      "tagTotal": 29,
+      "originalVideoId": "sm21274195",
+      "treeChildren": 28,
+      "utattemita": {
+        "count": 9,
+        "firstAt": "2013-07-07",
+        "top": [
+          {
+            "id": "sm29413933",
+            "title": "ひとりぼっちのユーエフオー 歌った 【あらき】",
+            "views": 240011,
+            "publishedAt": "2016-08-10"
+          },
+          {
+            "id": "sm32570822",
+            "title": "ひとりぼっちのユーエフオー　歌ってみた。　nameless",
+            "views": 46071,
+            "publishedAt": "2018-01-12"
+          },
+          {
+            "id": "sm21302243",
+            "title": "『ひとりぼっちのユーエフオー』歌ってみた＠bloke",
+            "views": 1106,
+            "publishedAt": "2013-07-07"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 2,
+        "firstAt": "2013-10-20",
+        "top": [
+          {
+            "id": "sm23773155",
+            "title": "【ピノキオP】二台ピアノ+vocalの為の『ひとりぼっちのユーエフオー』",
+            "views": 1542,
+            "publishedAt": "2014-06-14"
+          },
+          {
+            "id": "sm22086027",
+            "title": "【弾いてみた】 ひとりぼっちのユーエフオー 【ピック飛んだ】",
+            "views": 637,
+            "publishedAt": "2013-10-20"
+          }
+        ]
+      },
+      "odottemita": {
+        "count": 1,
+        "firstAt": "2013-12-05",
+        "top": [
+          {
+            "id": "sm22396049",
+            "title": "【踊ったの】ひとりぼっちのユーエフオー【しおね】",
+            "views": 781,
+            "publishedAt": "2013-12-05"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "technology-ni-yume-nosete",
+      "tag": "テクノロジーに夢乗せて",
+      "tagTotal": 17,
+      "originalVideoId": "sm21894027",
+      "treeChildren": 19,
+      "utattemita": {
+        "count": 4,
+        "firstAt": "2013-09-28",
+        "top": [
+          {
+            "id": "sm22087479",
+            "title": "テクノロジーに夢乗せて を歌ってみた　Akkey I/O",
+            "views": 2530,
+            "publishedAt": "2013-10-21"
+          },
+          {
+            "id": "sm21926141",
+            "title": "【歌ってみた】テクノロジーに夢乗せて",
+            "views": 835,
+            "publishedAt": "2013-09-28"
+          },
+          {
+            "id": "sm26205070",
+            "title": "テクノロジーに夢乗せて【やえ７人でよってたかって歌ってみた】",
+            "views": 302,
+            "publishedAt": "2015-05-08"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 1,
+        "firstAt": "2013-09-25",
+        "top": [
+          {
+            "id": "sm21906525",
+            "title": "【アコギを”利用して”】テクノロジーに夢乗せて【演奏してみた】",
+            "views": 587,
+            "publishedAt": "2013-09-25"
+          }
+        ]
+      },
+      "odottemita": {
+        "count": 1,
+        "firstAt": "2017-02-13",
+        "top": [
+          {
+            "id": "sm30625342",
+            "title": "【しょまとがんそと...】テクノロジーに夢乗せて【踊り歩いてみた】",
+            "views": 15528,
+            "publishedAt": "2017-02-13"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "tarinai-kabocha",
+      "tag": "たりないかぼちゃ",
+      "tagTotal": 84,
+      "originalVideoId": "sm24639589",
+      "treeChildren": 53,
+      "utattemita": {
+        "count": 11,
+        "firstAt": "2014-10-09",
+        "top": [
+          {
+            "id": "sm24653849",
+            "title": "たりないかぼちゃ【しぇフが歌ってみた】",
+            "views": 7504,
+            "publishedAt": "2014-10-09"
+          },
+          {
+            "id": "sm24800393",
+            "title": "風邪引いてファミマ入ったら・・・[たりないかぼちゃ]",
+            "views": 4658,
+            "publishedAt": "2014-10-30"
+          },
+          {
+            "id": "sm24765011",
+            "title": "【はるかす】たりないかぼちゃ歌ってみた＊",
+            "views": 2479,
+            "publishedAt": "2014-10-25"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 43,
+        "firstAt": "2014-10-30",
+        "top": [
+          {
+            "id": "sm30707148",
+            "title": "【りりり(犬)】たりないかぼちゃ【@小豆(犬)】",
+            "views": 43822,
+            "publishedAt": "2017-02-26"
+          },
+          {
+            "id": "sm28793330",
+            "title": "【やっこ×わた】たりないかぼちゃ 踊ってみた【フゥ～】",
+            "views": 31623,
+            "publishedAt": "2016-05-07"
+          },
+          {
+            "id": "sm32553319",
+            "title": "【美夜美とゆーか】たりないかぼちゃ 踊ってみた",
+            "views": 28135,
+            "publishedAt": "2018-01-08"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "aoi-convenience-de-aimashou",
+      "tag": "青いコンビニであいましょう",
+      "tagTotal": 52,
+      "originalVideoId": "sm15531682",
+      "treeChildren": 36,
+      "utattemita": {
+        "count": 28,
+        "firstAt": "2013-02-01",
+        "top": [
+          {
+            "id": "sm20617961",
+            "title": "【バル】「青いコンビニであいましょう-part II-」を歌ってみた。",
+            "views": 31171,
+            "publishedAt": "2013-04-15"
+          },
+          {
+            "id": "sm20637961",
+            "title": "青いコンビニであいましょう-part II-　歌ってみた【なゆごろう】",
+            "views": 29950,
+            "publishedAt": "2013-04-18"
+          },
+          {
+            "id": "sm20595952",
+            "title": "青いコンビニであいましょう-part II-歌ってみた*kana",
+            "views": 6314,
+            "publishedAt": "2013-04-13"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 1,
+        "firstAt": "2016-05-15",
+        "top": [
+          {
+            "id": "sm28852153",
+            "title": "【艦これMMD】鹿島にローソンであいましょう【MAD_PV】",
+            "views": 694,
+            "publishedAt": "2016-05-15"
+          }
+        ]
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "turkish-march-convenience",
+      "tag": "トルコ行進曲 - コンビニ＼(^o^)／",
+      "tagTotal": 0,
+      "originalVideoId": "sm15538494",
+      "treeChildren": 4,
+      "utattemita": {
+        "count": 0,
+        "top": []
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "convenience-yotte-kaerou-yo",
+      "tag": "コンビニよって帰ろうよ",
+      "tagTotal": 3,
+      "originalVideoId": "sm20975872",
+      "treeChildren": 7,
+      "utattemita": {
+        "count": 0,
+        "top": []
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "cyan-blue-police",
+      "tag": "シアンブルー",
+      "tagTotal": 2,
+      "originalVideoId": "so45742235",
+      "treeChildren": 13,
+      "utattemita": {
+        "count": 0,
+        "top": []
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "e-no-umakatta-tomodachi",
+      "tag": "絵の上手かった友達",
+      "tagTotal": 18,
+      "originalVideoId": "sm23298444",
+      "treeChildren": 13,
+      "utattemita": {
+        "count": 4,
+        "firstAt": "2014-04-12",
+        "top": [
+          {
+            "id": "sm23356136",
+            "title": "『絵の上手かった友達』歌ってみた（ちょこっとだけ描いてみた） by FEVER",
+            "views": 898,
+            "publishedAt": "2014-04-18"
+          },
+          {
+            "id": "sm23332427",
+            "title": "【Masaru】絵の上手かった友達　優しく歌ってみた",
+            "views": 884,
+            "publishedAt": "2014-04-15"
+          },
+          {
+            "id": "sm23312485",
+            "title": "[歌ってみた]絵の上手かった友達[お湯]",
+            "views": 339,
+            "publishedAt": "2014-04-12"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "rakugaki-picasso",
+      "tag": "ラクガキピカソ",
+      "tagTotal": 31,
+      "originalVideoId": "sm23346876",
+      "treeChildren": 45,
+      "utattemita": {
+        "count": 16,
+        "firstAt": "2014-04-17",
+        "top": [
+          {
+            "id": "sm23357894",
+            "title": "【れにゃた】 ラクガキピカソ ✿歌ってみた",
+            "views": 3941,
+            "publishedAt": "2014-04-18"
+          },
+          {
+            "id": "sm23353747",
+            "title": "【コロ子✶*】ラクガキピカソ　【歌ってみた】 ",
+            "views": 615,
+            "publishedAt": "2014-04-18"
+          },
+          {
+            "id": "sm23456136",
+            "title": "きなこ好きが　『ラクガキピカソ』　歌ってみた",
+            "views": 446,
+            "publishedAt": "2014-05-07"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 1,
+        "firstAt": "2014-04-17",
+        "top": [
+          {
+            "id": "sm23350540",
+            "title": "【ベース】ラクガキピカソ オッサンがやはりスラップで演奏してみた",
+            "views": 356,
+            "publishedAt": "2014-04-17"
+          }
+        ]
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "n-wada-takeaki",
+      "tag": "エヌ",
+      "tagTotal": 62,
+      "originalVideoId": "sm31017510",
+      "treeChildren": 33,
+      "utattemita": {
+        "count": 17,
+        "firstAt": "2011-01-05",
+        "top": [
+          {
+            "id": "sm31192716",
+            "title": "エヌ 　歌ってみた　【un:c （あんく）】",
+            "views": 214807,
+            "publishedAt": "2017-05-11"
+          },
+          {
+            "id": "sm31112360",
+            "title": "「エヌ」を歌ってみた＊ななひら",
+            "views": 43364,
+            "publishedAt": "2017-04-28"
+          },
+          {
+            "id": "sm31110321",
+            "title": "N",
+            "views": 26509,
+            "publishedAt": "2017-04-28"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 1,
+        "firstAt": "2017-05-04",
+        "top": [
+          {
+            "id": "sm31150423",
+            "title": "「エヌ」弾いてみた",
+            "views": 619,
+            "publishedAt": "2017-05-04"
+          }
+        ]
+      },
+      "odottemita": {
+        "count": 9,
+        "firstAt": "2021-02-25",
+        "top": [
+          {
+            "id": "sm46641555",
+            "title": "【のんびりぐみ】III 踊ってみた",
+            "views": 2757,
+            "publishedAt": "2026-08-08"
+          },
+          {
+            "id": "sm42245738",
+            "title": "【えぬ×シキ】Over dose 【踊ってみた】",
+            "views": 1796,
+            "publishedAt": "2023-05-20"
+          },
+          {
+            "id": "sm41683107",
+            "title": "【えぬ】回る空うさぎ 踊ってみた【オリジナル振付】",
+            "views": 1307,
+            "publishedAt": "2023-01-21"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "naponapo-returnmatch",
+      "tag": "ナポナポリターンマッチ",
+      "tagTotal": 35,
+      "originalVideoId": "sm31022957",
+      "treeChildren": 27,
+      "utattemita": {
+        "count": 6,
+        "firstAt": "2017-04-27",
+        "top": [
+          {
+            "id": "sm31114203",
+            "title": "ナポナポリターンマッチを歌ってみた ver96猫",
+            "views": 177899,
+            "publishedAt": "2017-04-29"
+          },
+          {
+            "id": "sm31109805",
+            "title": "「ナポナポリターンマッチ」を歌ってみた＊ななひら",
+            "views": 25020,
+            "publishedAt": "2017-04-28"
+          },
+          {
+            "id": "sm31106920",
+            "title": "ナポナポリターンマッチ、歌ってみた：S!N",
+            "views": 11029,
+            "publishedAt": "2017-04-27"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 20,
+        "firstAt": "2017-04-28",
+        "top": [
+          {
+            "id": "sm31109874",
+            "title": "【仮面ライアー217】ナポナポリターンマッチ【踊ってみた】",
+            "views": 49713,
+            "publishedAt": "2017-04-28"
+          },
+          {
+            "id": "sm32596862",
+            "title": "【みゅん♪*】ナポナポリターンマッチ　踊ってみた【ナポ!】",
+            "views": 10950,
+            "publishedAt": "2018-01-17"
+          },
+          {
+            "id": "sm34107699",
+            "title": "【ゆっきー】ナポナポリターンマッチ 踊ってみた【6歳】",
+            "views": 7574,
+            "publishedAt": "2018-11-02"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 1,
+        "firstAt": "2019-10-08",
+        "top": [
+          {
+            "id": "sm35788855",
+            "title": "【ヒプマイMMD】ナポナポリターンマッチ【いちぬい・さまぬい】",
+            "views": 2964,
+            "publishedAt": "2019-10-08"
+          }
+        ]
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "hanauta-biyori",
+      "tag": "ハナウタ日和～掃除、洗濯、家事、ワタシ～",
+      "tagTotal": 9,
+      "originalVideoId": "sm29765704",
+      "treeChildren": 17,
+      "utattemita": {
+        "count": 4,
+        "firstAt": "2016-10-04",
+        "top": [
+          {
+            "id": "sm29770220",
+            "title": "実家で『ハナウタ日和～掃除、洗濯、家事、ワタシ～』歌ってみた　I.И.E",
+            "views": 1664,
+            "publishedAt": "2016-10-04"
+          },
+          {
+            "id": "sm29769579",
+            "title": "「ハナウタ日和 ～掃除、洗濯、家事、ワタシ～」歌ってみた　りらかver.",
+            "views": 1137,
+            "publishedAt": "2016-10-04"
+          },
+          {
+            "id": "sm29774471",
+            "title": "「ハナウタ日和～掃除、洗濯、家事、ワタシ～」歌ってみました",
+            "views": 289,
+            "publishedAt": "2016-10-05"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "cocorovoice",
+      "tag": "cocorovoice",
+      "tagTotal": 1,
+      "originalVideoId": "sm29796036",
+      "treeChildren": 1,
+      "utattemita": {
+        "count": 0,
+        "top": []
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "find-your-voice-satsuki",
+      "tag": "Find your voice",
+      "tagTotal": 0,
+      "originalVideoId": "so44705426",
+      "treeChildren": 4,
+      "utattemita": {
+        "count": 0,
+        "top": []
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "believe-day",
+      "tag": "BELIEVE DAY",
+      "tagTotal": 0,
+      "originalVideoId": "so45198505",
+      "treeChildren": 2,
+      "utattemita": {
+        "count": 0,
+        "top": []
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "props-police",
+      "tag": "Props",
+      "tagTotal": 12,
+      "originalVideoId": "so41832085",
+      "treeChildren": null,
+      "utattemita": {
+        "count": 0,
+        "top": []
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "diva-chinozo",
+      "tag": "ディーバ",
+      "tagTotal": 37,
+      "ambiguous": true,
+      "originalVideoId": "so42043058",
+      "treeChildren": 1,
+      "utattemita": {
+        "count": 2,
+        "firstAt": "2007-07-13",
+        "top": [
+          {
+            "id": "sm5613282",
+            "title": "タクティクスオウガ「FortuneTeller2」を歌ってみた。【まやろーやる】",
+            "views": 64541,
+            "publishedAt": "2008-12-21"
+          },
+          {
+            "id": "sm605258",
+            "title": "ホイットニー降臨",
+            "views": 16484,
+            "publishedAt": "2007-07-13"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "strawberry-candy-ze",
+      "tag": "Strawberry Candy",
+      "tagTotal": 0,
+      "originalVideoId": "so43771021",
+      "treeChildren": 2,
+      "utattemita": {
+        "count": 0,
+        "top": []
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "rest-nejishiki",
+      "tag": "レスト",
+      "tagTotal": 26,
+      "ambiguous": true,
+      "originalVideoId": "so43759374",
+      "treeChildren": 4,
+      "utattemita": {
+        "count": 2,
+        "firstAt": "2010-01-18",
+        "top": [
+          {
+            "id": "sm9421685",
+            "title": "1925 歌ってみた。",
+            "views": 832,
+            "publishedAt": "2010-01-18"
+          },
+          {
+            "id": "sm17197288",
+            "title": "【誰得】  男三人で紅一葉 【歌ってみた】",
+            "views": 673,
+            "publishedAt": "2012-03-09"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 8,
+        "firstAt": "2013-07-09",
+        "top": [
+          {
+            "id": "sm23160735",
+            "title": "【ラブライブ！】No brand girls弾いてみた【ギター】",
+            "views": 1355,
+            "publishedAt": "2014-03-23"
+          },
+          {
+            "id": "sm23738862",
+            "title": "【ラブライブ！】純愛レンズ 弾いてみた【東條希誕生祭】",
+            "views": 947,
+            "publishedAt": "2014-06-09"
+          },
+          {
+            "id": "sm24064211",
+            "title": "【ラブライブ！】まほうつかいはじめました！ 弾いてみた【にこ誕生祭】",
+            "views": 499,
+            "publishedAt": "2014-07-22"
+          }
+        ]
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "hirahira-agoaniki",
+      "tag": "ひらひら",
+      "tagTotal": 125,
+      "ambiguous": true,
+      "originalVideoId": "sm27335408",
+      "treeChildren": 20,
+      "utattemita": {
+        "count": 13,
+        "firstAt": "2008-10-19",
+        "top": [
+          {
+            "id": "sm26980065",
+            "title": "【MMDワートリ】太刀川隊でチェックメイト",
+            "views": 14452,
+            "publishedAt": "2015-08-21"
+          },
+          {
+            "id": "sm27837005",
+            "title": "宙船(そらふね)／中島みゆき",
+            "views": 2479,
+            "publishedAt": "2015-12-21"
+          },
+          {
+            "id": "sm27843687",
+            "title": "糸／中島みゆき",
+            "views": 1074,
+            "publishedAt": "2015-12-22"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 4,
+        "firstAt": "2008-05-04",
+        "top": [
+          {
+            "id": "sm3191163",
+            "title": "【カンタレラ】をちょっとヒラヒラの洋服を着て弾いてみた♪",
+            "views": 2145,
+            "publishedAt": "2008-05-04"
+          },
+          {
+            "id": "sm3351961",
+            "title": "ヒラヒラで【アンインストール】を弾いてみた",
+            "views": 1739,
+            "publishedAt": "2008-05-18"
+          },
+          {
+            "id": "sm27346858",
+            "title": "【ベース】ひらひら　弾いてみた【hoda】",
+            "views": 340,
+            "publishedAt": "2015-10-11"
+          }
+        ]
+      },
+      "odottemita": {
+        "count": 3,
+        "firstAt": "2015-10-17",
+        "top": [
+          {
+            "id": "sm27385093",
+            "title": "【枚方市民が】ひらひら 踊ってみた【The Ferris Crew】",
+            "views": 856,
+            "publishedAt": "2015-10-17"
+          },
+          {
+            "id": "sm29883668",
+            "title": "[KinKi Kids】ひらひら踊ってみた【U-Tears】",
+            "views": 319,
+            "publishedAt": "2016-10-22"
+          },
+          {
+            "id": "sm43723359",
+            "title": "【夢咲おと】SPiCa -HPT ReACT- リアレンジ【踊ってみた】",
+            "views": 226,
+            "publishedAt": "2024-04-29"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 2,
+        "firstAt": "2013-12-22",
+        "top": [
+          {
+            "id": "sm22501120",
+            "title": "Lily＆KAITOでGLIDE",
+            "views": 715,
+            "publishedAt": "2013-12-22"
+          },
+          {
+            "id": "sm43653162",
+            "title": "【MMD】うちゅうだいばくはつはつらつミクさんヒラヒラカワイイヤッター",
+            "views": 253,
+            "publishedAt": "2024-04-13"
+          }
+        ]
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "shimizu-motsu-curry-no-uta",
+      "tag": "清水もつカレーのうた",
+      "tagTotal": 5,
+      "originalVideoId": "sm20704019",
+      "treeChildren": 13,
+      "utattemita": {
+        "count": 2,
+        "firstAt": "2013-04-28",
+        "top": [
+          {
+            "id": "sm20722612",
+            "title": "「清水もつカレーのうた」を歌ってみた＊ななひら",
+            "views": 38180,
+            "publishedAt": "2013-04-28"
+          },
+          {
+            "id": "sm20884533",
+            "title": "清水もつカレーのうたを歌ってみた@ヤマイ",
+            "views": 24240,
+            "publishedAt": "2013-05-17"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "kisetsu-no-hoho-to-wonderland",
+      "tag": "季節の頬とワンダーランド",
+      "tagTotal": 11,
+      "originalVideoId": "so42102391",
+      "treeChildren": 14,
+      "utattemita": {
+        "count": 3,
+        "firstAt": "2023-05-19",
+        "top": [
+          {
+            "id": "sm42241589",
+            "title": "【めちゃ元気】季節の頬とワンダーランド / Kai 【山崎しずく】",
+            "views": 2567,
+            "publishedAt": "2023-05-19"
+          },
+          {
+            "id": "sm44928300",
+            "title": "季節の頬とワンダーランド_cover",
+            "views": 206,
+            "publishedAt": "2025-04-29"
+          },
+          {
+            "id": "sm44178690",
+            "title": "季節の頬とワンダーランド/Kai（Cover：ながたかな）",
+            "views": 156,
+            "publishedAt": "2024-10-05"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 1,
+        "firstAt": "2023-06-25",
+        "top": [
+          {
+            "id": "sm42397916",
+            "title": "【MMD】季節の頬とワンダーランド【重音テト　波音リツ】",
+            "views": 82,
+            "publishedAt": "2023-06-25"
+          }
+        ]
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "snow-bloom-rsd",
+      "tag": "snow bloom",
+      "tagTotal": 0,
+      "originalVideoId": "so44371148",
+      "treeChildren": 2,
+      "utattemita": {
+        "count": 0,
+        "top": []
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "hana-no-tayori-doriko",
+      "tag": "花の便り",
+      "tagTotal": 2,
+      "originalVideoId": "so44809321",
+      "treeChildren": 4,
+      "utattemita": {
+        "count": 0,
+        "top": []
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "ungai-souten",
+      "tag": "雲外蒼天",
+      "tagTotal": 37,
+      "originalVideoId": "sm17625594",
+      "treeChildren": 4,
+      "utattemita": {
+        "count": 6,
+        "firstAt": "2012-06-16",
+        "top": [
+          {
+            "id": "sm23290958",
+            "title": "SOUL'd OUTのニタニタTHERAPY歌ってたら救急車来ちゃった…",
+            "views": 472,
+            "publishedAt": "2014-04-09"
+          },
+          {
+            "id": "sm18104827",
+            "title": "【歌ってみた】雲外蒼天【小野ユウ】",
+            "views": 381,
+            "publishedAt": "2012-06-16"
+          },
+          {
+            "id": "sm23302334",
+            "title": "Parasite Paradise Lonesomeを歌ってみた【雲外蒼天】",
+            "views": 358,
+            "publishedAt": "2014-04-11"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "wochirare",
+      "tag": "ヲチラレ",
+      "tagTotal": 2,
+      "originalVideoId": "so45216965",
+      "treeChildren": 6,
+      "utattemita": {
+        "count": 0,
+        "top": []
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "ghost-summon",
+      "tag": "ゴーストサモン",
+      "tagTotal": 5,
+      "originalVideoId": "sm46807955",
+      "treeChildren": 14,
+      "utattemita": {
+        "count": 0,
+        "top": []
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "hakudou",
+      "tag": "拍動",
+      "tagTotal": 10,
+      "originalVideoId": "sm45025054",
+      "treeChildren": 19,
+      "utattemita": {
+        "count": 0,
+        "top": []
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 4,
+        "firstAt": "2025-06-23",
+        "top": [
+          {
+            "id": "sm45116957",
+            "title": "【あおか】拍動　踊ってみた【オリジナル振付】",
+            "views": 11723,
+            "publishedAt": "2025-06-23"
+          },
+          {
+            "id": "sm46219950",
+            "title": "【MOMOR'S】拍動 - Giga & 堀江晶太(kemu)(feat.GUMI SV) / 踊ってみた【オリジナル振付】",
+            "views": 1206,
+            "publishedAt": "2026-04-24"
+          },
+          {
+            "id": "sm46582652",
+            "title": "【复冻】拍動 踊ってみた【あおか誕2026】",
+            "views": 78,
+            "publishedAt": "2026-07-24"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "kokoro-dream",
+      "tag": "ココロドリーム",
+      "tagTotal": 7,
+      "originalVideoId": "so45023064",
+      "treeChildren": 8,
+      "utattemita": {
+        "count": 0,
+        "top": []
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 3,
+        "firstAt": "2025-06-19",
+        "top": [
+          {
+            "id": "sm45101561",
+            "title": "【わっぺん。】ココロドリーム　踊ってみた【オリジナル振付】",
+            "views": 11598,
+            "publishedAt": "2025-06-19"
+          },
+          {
+            "id": "sm45342758",
+            "title": "【#コンパスコスプレで】ココロドリーム 踊ってみた【りつ×みずあめ】",
+            "views": 1270,
+            "publishedAt": "2025-08-27"
+          },
+          {
+            "id": "sm45736469",
+            "title": "【#コンパス】ココロドリーム 踊ってみた／めーとる×AMU【オリジナル振付】",
+            "views": 1106,
+            "publishedAt": "2025-12-17"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "kokoro-palette",
+      "tag": "ココロ＊パレット",
+      "tagTotal": 168,
+      "originalVideoId": "sm22294993",
+      "treeChildren": 127,
+      "utattemita": {
+        "count": 97,
+        "firstAt": "2013-11-21",
+        "top": [
+          {
+            "id": "sm26259882",
+            "title": "【伊東歌詞太郎】ココロ＊パレット【歌ってみた】",
+            "views": 490028,
+            "publishedAt": "2015-05-15"
+          },
+          {
+            "id": "sm22352419",
+            "title": "フツーダムに「ココロ＊パレット」を歌ってみた【＿＿】",
+            "views": 220844,
+            "publishedAt": "2013-11-29"
+          },
+          {
+            "id": "sm22300137",
+            "title": "∵ココロ＊パレット　歌ってみた",
+            "views": 62618,
+            "publishedAt": "2013-11-21"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 3,
+        "firstAt": "2013-12-05",
+        "top": [
+          {
+            "id": "sm39462542",
+            "title": "ココロ＊パレット自分らしく演奏してみた！！【The Vocaloid Collection】【ボカコレ演奏してみた部門】【ボカコレ】",
+            "views": 87373,
+            "publishedAt": "2021-10-15"
+          },
+          {
+            "id": "sm22526058",
+            "title": "【GUMI】ココロ＊パレットのサックスソロだけ吹いた【40㍍P】",
+            "views": 354,
+            "publishedAt": "2013-12-25"
+          },
+          {
+            "id": "sm22394888",
+            "title": "【ヴァイオリン】ココロ＊パレット【弾いてみた】",
+            "views": 190,
+            "publishedAt": "2013-12-05"
+          }
+        ]
+      },
+      "odottemita": {
+        "count": 2,
+        "firstAt": "2013-12-09",
+        "top": [
+          {
+            "id": "sm36429461",
+            "title": "【春山さくら】ココロ*パレット 踊ってみた【オリジナル振付】",
+            "views": 810,
+            "publishedAt": "2020-02-27"
+          },
+          {
+            "id": "sm22424005",
+            "title": "【MMD】ココロ＊パレット【みったん】",
+            "views": 653,
+            "publishedAt": "2013-12-09"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 2,
+        "firstAt": "2014-05-19",
+        "top": [
+          {
+            "id": "sm23587560",
+            "title": "ココロ＊パレットをMidさん(防火？)たちに踊ってもらいました",
+            "views": 263,
+            "publishedAt": "2014-05-19"
+          },
+          {
+            "id": "sm37039045",
+            "title": "【重音テト　櫻花アリス】 ココロ＊パレット 【MMD】",
+            "views": 168,
+            "publishedAt": "2020-06-15"
+          }
+        ]
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "black-liar-yugica",
+      "tag": "ブラックライア",
+      "tagTotal": 10,
+      "originalVideoId": "sm41932161",
+      "treeChildren": 15,
+      "utattemita": {
+        "count": 1,
+        "firstAt": "2023-05-22",
+        "top": [
+          {
+            "id": "sm42231229",
+            "title": "【切り絵×MV】ブラックライア／そーだー【歌ってみた】",
+            "views": 5107,
+            "publishedAt": "2023-05-22"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "kaze-to-nare-neru",
+      "tag": "風となれ",
+      "tagTotal": 18,
+      "originalVideoId": "sm42548635",
+      "treeChildren": 29,
+      "utattemita": {
+        "count": 4,
+        "firstAt": "2023-09-01",
+        "top": [
+          {
+            "id": "sm43487420",
+            "title": "【歌て（かいて）みのこ】風となれ【歩詩木乃】",
+            "views": 495,
+            "publishedAt": "2024-03-22"
+          },
+          {
+            "id": "sm42698153",
+            "title": "風となれ 歌ってみた【るーく】",
+            "views": 235,
+            "publishedAt": "2023-09-01"
+          },
+          {
+            "id": "sm43113183",
+            "title": "【初心者が歌ってみた】風となれ【湊戸アサギリ】",
+            "views": 113,
+            "publishedAt": "2023-12-06"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 1,
+        "firstAt": "2023-08-09",
+        "top": [
+          {
+            "id": "sm42600051",
+            "title": "【MMD】風となれ【重音テト　櫻花アリス】",
+            "views": 166,
+            "publishedAt": "2023-08-09"
+          }
+        ]
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "rewind-world",
+      "tag": "リワインドワールド",
+      "tagTotal": 1,
+      "originalVideoId": "sm43442859",
+      "treeChildren": 12,
+      "utattemita": {
+        "count": 0,
+        "top": []
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "housou-haraguchi",
+      "tag": "放送✴︎",
+      "tagTotal": 14,
+      "originalVideoId": "sm45965243",
+      "treeChildren": 23,
+      "utattemita": {
+        "count": 3,
+        "firstAt": "2026-02-23",
+        "top": [
+          {
+            "id": "sm45986724",
+            "title": "【感情的に】放送✴︎ 歌った【Nah】",
+            "views": 579,
+            "publishedAt": "2026-02-23"
+          },
+          {
+            "id": "sm46027550",
+            "title": "放送✴︎／原口沙輔 を歌ってみた【もみくち】",
+            "views": 169,
+            "publishedAt": "2026-03-06"
+          },
+          {
+            "id": "sm47182483",
+            "title": "【アマネロ】放送✴︎ / 原口沙輔【歌ってみた】",
+            "views": 16,
+            "publishedAt": "2026-12-19"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "find-the-light",
+      "tag": "Find The Light",
+      "tagTotal": 0,
+      "originalVideoId": "sm27460140",
+      "treeChildren": 9,
+      "utattemita": {
+        "count": 0,
+        "top": []
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "amazing-magician",
+      "tag": "アメイジング・マジシャン",
+      "tagTotal": 16,
+      "originalVideoId": "sm27472694",
+      "treeChildren": 17,
+      "utattemita": {
+        "count": 2,
+        "firstAt": "2015-11-09",
+        "top": [
+          {
+            "id": "sm32137419",
+            "title": "◇アメイジング・マジシャン　歌ってみた⁂鳥越なるみ",
+            "views": 948,
+            "publishedAt": "2017-10-22"
+          },
+          {
+            "id": "sm27554756",
+            "title": "「アメイジング・マジシャン」　を歌ってみた 【soraniP】",
+            "views": 588,
+            "publishedAt": "2015-11-09"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 1,
+        "firstAt": "2015-11-04",
+        "top": [
+          {
+            "id": "sm27518969",
+            "title": "黒猫のウィズ×初音ミク 『アメイジング・マジシャン』弾いてみた",
+            "views": 645,
+            "publishedAt": "2015-11-04"
+          }
+        ]
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "jikoai-kawaism",
+      "tag": "自己愛性カワイズム",
+      "tagTotal": 121,
+      "originalVideoId": "sm31825017",
+      "treeChildren": 195,
+      "utattemita": {
+        "count": 4,
+        "firstAt": "2017-09-10",
+        "top": [
+          {
+            "id": "sm31980561",
+            "title": "☆*.「自己愛性カワイズム」歌ってみたぁ 【かなキ】",
+            "views": 5127,
+            "publishedAt": "2017-09-23"
+          },
+          {
+            "id": "sm31899711",
+            "title": "自己愛性カワイズム　歌ってみた　【あかみみ】",
+            "views": 725,
+            "publishedAt": "2017-09-10"
+          },
+          {
+            "id": "sm35387918",
+            "title": "【白猫プロジェクト5周年】自己愛性カワイズム【うたってみた】",
+            "views": 599,
+            "publishedAt": "2019-07-14"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 1,
+        "firstAt": "2017-10-28",
+        "top": [
+          {
+            "id": "sm32173812",
+            "title": "自己愛性カワイズムが可愛すぎてギター弾いた。",
+            "views": 133,
+            "publishedAt": "2017-10-28"
+          }
+        ]
+      },
+      "odottemita": {
+        "count": 20,
+        "firstAt": "2018-03-23",
+        "top": [
+          {
+            "id": "sm41985083",
+            "title": "【いつのん】自己愛性カワイズム 踊ってみた【7歳差姉妹】",
+            "views": 23339,
+            "publishedAt": "2023-03-26"
+          },
+          {
+            "id": "sm32932372",
+            "title": "【わたりりあ】自己愛性カワイズム 踊ってみた【オリジナル振付】",
+            "views": 20924,
+            "publishedAt": "2018-03-23"
+          },
+          {
+            "id": "sm36590542",
+            "title": "【まや×しらす+】自己愛性カワイズム【踊ってみた】",
+            "views": 16485,
+            "publishedAt": "2020-03-29"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 62,
+        "firstAt": "2018-08-04",
+        "top": [
+          {
+            "id": "sm36142943",
+            "title": "【MMDポケモン】自己愛性カワイズム【マリィ&ユウリ】",
+            "views": 40544,
+            "publishedAt": "2019-12-27"
+          },
+          {
+            "id": "sm35871337",
+            "title": "【MMD】自己愛性カワイズム【エル＆おーちゃん】《カメラ配布》",
+            "views": 10951,
+            "publishedAt": "2019-10-27"
+          },
+          {
+            "id": "sm34357339",
+            "title": "【MMD艦これ】サンタ鈴谷と熊野で自己愛性カワイズム【カメラ配布】",
+            "views": 6532,
+            "publishedAt": "2018-12-22"
+          }
+        ]
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "sampling-monster",
+      "tag": "S∀MPLING MΘNSTER",
+      "tagTotal": 0,
+      "originalVideoId": "sm31827247",
+      "treeChildren": 6,
+      "utattemita": {
+        "count": 0,
+        "top": []
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "rooters-song",
+      "tag": "Rooter'sSong",
+      "tagTotal": 4,
+      "originalVideoId": "sm24960251",
+      "treeChildren": 74,
+      "utattemita": {
+        "count": 3,
+        "firstAt": "2014-11-22",
+        "top": [
+          {
+            "id": "sm35340959",
+            "title": "【さななみ】Rooter's song　踊ってみた【特別な】",
+            "views": 2678,
+            "publishedAt": "2019-07-01"
+          },
+          {
+            "id": "sm24968537",
+            "title": "【元気よく！】Rooter's Song【歌ってみた】",
+            "views": 1020,
+            "publishedAt": "2014-11-22"
+          },
+          {
+            "id": "sm31871003",
+            "title": "初音ミク１０周年記念！Rooter'sSong歌ってみた！　マーク",
+            "views": 195,
+            "publishedAt": "2017-09-05"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 2,
+        "firstAt": "2018-12-02",
+        "top": [
+          {
+            "id": "sm35340959",
+            "title": "【さななみ】Rooter's song　踊ってみた【特別な】",
+            "views": 2678,
+            "publishedAt": "2019-07-01"
+          },
+          {
+            "id": "sm34259558",
+            "title": "【しーたん】Rooter's Song【踊ってみた】",
+            "views": 2229,
+            "publishedAt": "2018-12-02"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "sorezore-ni-jinsei-ga-aru",
+      "tag": "それぞれに人生がある",
+      "tagTotal": 21,
+      "originalVideoId": "sm22748403",
+      "treeChildren": 17,
+      "utattemita": {
+        "count": 4,
+        "firstAt": "2014-02-01",
+        "top": [
+          {
+            "id": "sm22789699",
+            "title": "人生に悩みながら「それぞれに人生がある」歌ってみた",
+            "views": 3304,
+            "publishedAt": "2014-02-01"
+          },
+          {
+            "id": "sm22835558",
+            "title": "【神家】それぞれに人生がある【歌ってみた】",
+            "views": 2168,
+            "publishedAt": "2014-02-07"
+          },
+          {
+            "id": "sm22807163",
+            "title": "それぞれに人生があるを歌ったんだ",
+            "views": 374,
+            "publishedAt": "2014-02-03"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 1,
+        "firstAt": "2014-02-04",
+        "top": [
+          {
+            "id": "sm22812830",
+            "title": "【テリシア】 それぞれに人生がある 踊ってみた 【ペーパーマン】",
+            "views": 5265,
+            "publishedAt": "2014-02-04"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "decadence-sasakure",
+      "tag": "ディカダンス",
+      "tagTotal": 16,
+      "originalVideoId": "sm39827193",
+      "treeChildren": 21,
+      "utattemita": {
+        "count": 6,
+        "firstAt": "2022-01-08",
+        "top": [
+          {
+            "id": "sm39871178",
+            "title": "ディカダンス 歌ってみたのはメガテラ・ゼロ",
+            "views": 283736,
+            "publishedAt": "2022-01-08"
+          },
+          {
+            "id": "sm41107581",
+            "title": "【立体音響風】ディカダンス【メガテラ・ゼロ様】",
+            "views": 957,
+            "publishedAt": "2022-09-20"
+          },
+          {
+            "id": "sm44168157",
+            "title": "【オリジナルMV】「ディカダンス」歌ってみた。【胡麻ちゃん】",
+            "views": 218,
+            "publishedAt": "2024-10-01"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 1,
+        "firstAt": "2022-02-21",
+        "top": [
+          {
+            "id": "sm40076193",
+            "title": "【MMD】ディカダンス【重音テト　闇音レンリ　初音ミク】",
+            "views": 196,
+            "publishedAt": "2022-02-21"
+          }
+        ]
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "harmonize-manbou",
+      "tag": "Harmonize",
+      "tagTotal": 13,
+      "originalVideoId": "so43727576",
+      "treeChildren": 5,
+      "utattemita": {
+        "count": 0,
+        "top": []
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "da-shi-te-harokeru",
+      "tag": "だ・し・て",
+      "tagTotal": 7,
+      "originalVideoId": "sm46193443",
+      "treeChildren": 20,
+      "utattemita": {
+        "count": 2,
+        "firstAt": "2026-05-02",
+        "top": [
+          {
+            "id": "sm46257828",
+            "title": "【1人で色んな声で】だ・し・て 歌ってみた（covered by ほまめ）",
+            "views": 547,
+            "publishedAt": "2026-05-02"
+          },
+          {
+            "id": "sm46257343",
+            "title": "だ・し・て 歌ってみた",
+            "views": 39,
+            "publishedAt": "2026-05-02"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "parallel-layer",
+      "tag": "パラレルレイヤー",
+      "tagTotal": 35,
+      "originalVideoId": "sm37728658",
+      "treeChildren": 83,
+      "utattemita": {
+        "count": 5,
+        "firstAt": "2020-11-04",
+        "top": [
+          {
+            "id": "sm37770484",
+            "title": "【#コンパス】パラレルレイヤー／歌ってみた【すたじお：ほねかるば→】",
+            "views": 5671,
+            "publishedAt": "2020-11-04"
+          },
+          {
+            "id": "sm42703510",
+            "title": "【歌コレ2023秋】 パラレルレイヤー/lumo 【猫戸珀】",
+            "views": 3077,
+            "publishedAt": "2023-09-01"
+          },
+          {
+            "id": "sm39515103",
+            "title": "パラレルレイヤー 歌ってみた【Rue×himi+】",
+            "views": 1409,
+            "publishedAt": "2021-10-22"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 5,
+        "firstAt": "2020-10-24",
+        "top": [
+          {
+            "id": "sm41085836",
+            "title": "【#コンパス】パラレルレイヤー/零夜 踊ってみた【オリジナル振付】",
+            "views": 1970,
+            "publishedAt": "2022-09-16"
+          },
+          {
+            "id": "sm43115354",
+            "title": "【おでんガールズ】  パラレルレイヤー 踊ってみた  【オリジナル振付】 ほぼ定点/ShortVer.",
+            "views": 1624,
+            "publishedAt": "2023-12-08"
+          },
+          {
+            "id": "sm37715030",
+            "title": "【じょんどぅ】パラレルレイヤー　踊ってみた【オリジナル振付】",
+            "views": 720,
+            "publishedAt": "2020-10-24"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "alice-blue-honeyworks",
+      "tag": "アリスブルー",
+      "tagTotal": 201,
+      "originalVideoId": "sm38696181",
+      "treeChildren": 95,
+      "utattemita": {
+        "count": 5,
+        "firstAt": "2021-05-16",
+        "top": [
+          {
+            "id": "sm38744182",
+            "title": "【女子高校生が】アリスブルー/如月有栖【歌ってみた】【#コンパス】",
+            "views": 440,
+            "publishedAt": "2021-05-16"
+          },
+          {
+            "id": "sm40693125",
+            "title": "｡❀ﾟ 恋する気持ちで『アリスブルー/HoneyWorks』歌って演じてみた ver 成咲 実。 ﾟ❀｡ 【#コンパス】",
+            "views": 310,
+            "publishedAt": "2022-06-30"
+          },
+          {
+            "id": "sm44994350",
+            "title": "アリスブルー/remuria【歌ってみた】",
+            "views": 306,
+            "publishedAt": "2025-05-18"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 1,
+        "firstAt": "2021-08-22",
+        "top": [
+          {
+            "id": "sm39223870",
+            "title": "コンパスの【フルートのアンサンブルで】アリスブルー【演奏してみた】Ver.F",
+            "views": 4452,
+            "publishedAt": "2021-08-22"
+          }
+        ]
+      },
+      "odottemita": {
+        "count": 26,
+        "firstAt": "2021-06-27",
+        "top": [
+          {
+            "id": "sm38950123",
+            "title": "【足太ぺんた】アリスブルー feat. 初音ミク　踊ってみた【#コンパス】",
+            "views": 152829,
+            "publishedAt": "2021-06-27"
+          },
+          {
+            "id": "sm44832340",
+            "title": "アリスブルー 踊ってみた 【さゆき。】",
+            "views": 27338,
+            "publishedAt": "2025-04-04"
+          },
+          {
+            "id": "sm45194984",
+            "title": "【MOMOR'S】アリスブルー(HoneyWorks) / 踊ってみた #コンパス【オリジナル振付】",
+            "views": 13237,
+            "publishedAt": "2025-07-17"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "rhythm-deco",
+      "tag": "リズム",
+      "tagTotal": 307,
+      "ambiguous": true,
+      "originalVideoId": "sm39383441",
+      "treeChildren": 86,
+      "utattemita": {
+        "count": 25,
+        "firstAt": "2007-09-14",
+        "top": [
+          {
+            "id": "sm1057752",
+            "title": "SoundHorizon Ark を歌ってみた。",
+            "views": 8883,
+            "publishedAt": "2007-09-14"
+          },
+          {
+            "id": "sm10007736",
+            "title": "【うっちー】チェリー【いえろ～ぜぶら】",
+            "views": 4707,
+            "publishedAt": "2010-03-13"
+          },
+          {
+            "id": "sm39411137",
+            "title": "【私の中の最速高クオで】リズム【歌ってみた】ゐさな",
+            "views": 3810,
+            "publishedAt": "2021-09-30"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 22,
+        "firstAt": "2009-11-27",
+        "top": [
+          {
+            "id": "sm26740590",
+            "title": "ドラムをたたく美少女達",
+            "views": 4420,
+            "publishedAt": "2015-07-19"
+          },
+          {
+            "id": "sm23442295",
+            "title": "【超合わせてみた】　ハッピーシンセサイザ　【超ニコラジⅢ】",
+            "views": 2010,
+            "publishedAt": "2014-04-30"
+          },
+          {
+            "id": "sm28127208",
+            "title": "リズム 叩いてみた",
+            "views": 721,
+            "publishedAt": "2016-02-01"
+          }
+        ]
+      },
+      "odottemita": {
+        "count": 49,
+        "firstAt": "2011-01-19",
+        "top": [
+          {
+            "id": "sm24706819",
+            "title": "【りずむ と さくら】ようかい体操第一【踊ってみた】",
+            "views": 6134,
+            "publishedAt": "2014-10-17"
+          },
+          {
+            "id": "sm21594689",
+            "title": "【１歳の赤さんが】残念な英才教育【らんらんるー】",
+            "views": 4665,
+            "publishedAt": "2013-08-17"
+          },
+          {
+            "id": "sm40449828",
+            "title": "【ぴぎー】リズム　踊ってみた",
+            "views": 4402,
+            "publishedAt": "2022-05-11"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 12,
+        "firstAt": "2022-08-13",
+        "top": [
+          {
+            "id": "sm41359188",
+            "title": "【MMD】リズム【モーション配布】【修正版】",
+            "views": 8121,
+            "publishedAt": "2022-11-11"
+          },
+          {
+            "id": "sm41956458",
+            "title": "【MMD】KS式初音ミクでリズム",
+            "views": 743,
+            "publishedAt": "2023-03-19"
+          },
+          {
+            "id": "sm41719077",
+            "title": "【MMD艦これ】「リズム」- お宮式祥鳳さん",
+            "views": 731,
+            "publishedAt": "2023-01-29"
+          }
+        ]
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "steal-you-omoi",
+      "tag": "スティールユー",
+      "tagTotal": 256,
+      "originalVideoId": "sm40065313",
+      "treeChildren": 350,
+      "utattemita": {
+        "count": 21,
+        "firstAt": "2022-02-20",
+        "top": [
+          {
+            "id": "sm40656735",
+            "title": "スティールユー 歌ってみた【びーべ】",
+            "views": 15652,
+            "publishedAt": "2022-06-21"
+          },
+          {
+            "id": "sm40189248",
+            "title": "スティールユー/omoi  歌ってみた  【エナ】",
+            "views": 11305,
+            "publishedAt": "2022-03-19"
+          },
+          {
+            "id": "sm40103363",
+            "title": "『スティールユー / Omoi』covered by 端希",
+            "views": 2572,
+            "publishedAt": "2022-02-27"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 1,
+        "firstAt": "2022-10-08",
+        "top": [
+          {
+            "id": "sm41196761",
+            "title": "【箏】スティールユー",
+            "views": 111,
+            "publishedAt": "2022-10-08"
+          }
+        ]
+      },
+      "odottemita": {
+        "count": 4,
+        "firstAt": "2022-05-06",
+        "top": [
+          {
+            "id": "sm40427210",
+            "title": "【TOBY HOMES】スティールユー 踊ってみた【オリジナル振付】",
+            "views": 82807,
+            "publishedAt": "2022-05-06"
+          },
+          {
+            "id": "sm41069203",
+            "title": "【平来ミナ】スティールユー 踊ってみた【オリジナル振付】",
+            "views": 4972,
+            "publishedAt": "2022-09-12"
+          },
+          {
+            "id": "sm40489723",
+            "title": "スティールユー/cover踊ってみた【狡噛ゆえ】",
+            "views": 581,
+            "publishedAt": "2022-05-20"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 179,
+        "firstAt": "2022-10-26",
+        "top": [
+          {
+            "id": "sm41284874",
+            "title": "【第2回MMD廃】【MMD】スティールユー（モーション配布）",
+            "views": 16085,
+            "publishedAt": "2022-10-26"
+          },
+          {
+            "id": "sm41336577",
+            "title": "【MMD艦これ】スティールユー【陽炎・不知火・黒潮】",
+            "views": 10334,
+            "publishedAt": "2022-11-06"
+          },
+          {
+            "id": "sm41300381",
+            "title": "【MMDカメラ配布】スティールユー／Sour式ミク・リン・レン【第2回MMD廃】",
+            "views": 5153,
+            "publishedAt": "2022-10-30"
+          }
+        ]
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "burning-burning-burning",
+      "tag": "Burning Burning Burning",
+      "tagTotal": 352,
+      "ambiguous": true,
+      "originalVideoId": "sm42060670",
+      "treeChildren": 27,
+      "utattemita": {
+        "count": 15,
+        "firstAt": "2015-08-21",
+        "top": [
+          {
+            "id": "sm40012094",
+            "title": "【東方】ボンデージ姫様でBURNING【3D東方】",
+            "views": 13618,
+            "publishedAt": "2022-02-10"
+          },
+          {
+            "id": "sm29508711",
+            "title": "【MMD獄都】獄卒BURNING",
+            "views": 10506,
+            "publishedAt": "2016-08-23"
+          },
+          {
+            "id": "sm34147732",
+            "title": "【梅とら様の BURNING】歌ってみた【Яei(れい)】",
+            "views": 3503,
+            "publishedAt": "2018-11-09"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 1,
+        "firstAt": "2014-06-01",
+        "top": [
+          {
+            "id": "sm23680564",
+            "title": "Burning Hearts ~炎のAngel~ 演奏してみた",
+            "views": 343,
+            "publishedAt": "2014-06-01"
+          }
+        ]
+      },
+      "odottemita": {
+        "count": 52,
+        "firstAt": "2015-08-16",
+        "top": [
+          {
+            "id": "sm27127655",
+            "title": "【AMU】ＢＵＲＮＩＮＧ 踊ってみた【髪バッサリ】",
+            "views": 47407,
+            "publishedAt": "2015-09-11"
+          },
+          {
+            "id": "sm27921015",
+            "title": "【いりぽんゆじまる】BURNING【踊ってみた】",
+            "views": 38955,
+            "publishedAt": "2016-01-01"
+          },
+          {
+            "id": "sm26948509",
+            "title": "【反転】BURNING【牛泥棒】",
+            "views": 29076,
+            "publishedAt": "2015-08-16"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 57,
+        "firstAt": "2015-12-12",
+        "top": [
+          {
+            "id": "sm29027945",
+            "title": "【ダンガンロンパMMD】狛枝でBURNING【絶望編狛枝&日向モデル配布】",
+            "views": 15625,
+            "publishedAt": "2016-06-11"
+          },
+          {
+            "id": "sm28054326",
+            "title": "【MMD艦これ】鹿島のBURNING",
+            "views": 8372,
+            "publishedAt": "2016-01-22"
+          },
+          {
+            "id": "sm35300863",
+            "title": "【東方MMD】美鈴  BURNING 【1080p】",
+            "views": 6648,
+            "publishedAt": "2019-06-24"
+          }
+        ]
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "blindness-john",
+      "tag": "BLINDNESS",
+      "tagTotal": 94,
+      "ambiguous": true,
+      "originalVideoId": "sm42743030",
+      "treeChildren": 22,
+      "utattemita": {
+        "count": 61,
+        "firstAt": "2009-12-18",
+        "top": [
+          {
+            "id": "sm9449939",
+            "title": "【F9】 Blindness 歌ってみた",
+            "views": 549179,
+            "publishedAt": "2010-01-21"
+          },
+          {
+            "id": "sm11602178",
+            "title": "『Blindness』を歌わせて頂きました。【灯油】",
+            "views": 107600,
+            "publishedAt": "2010-08-02"
+          },
+          {
+            "id": "sm21549447",
+            "title": "【耽美にプログレってみた】 Blindness 【＋α／あるふぁきゅん。】",
+            "views": 94507,
+            "publishedAt": "2013-08-09"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 1,
+        "firstAt": "2010-01-09",
+        "top": [
+          {
+            "id": "sm9334729",
+            "title": "「Blindness」をトロンボーンで吹いてみた",
+            "views": 2539,
+            "publishedAt": "2010-01-09"
+          }
+        ]
+      },
+      "odottemita": {
+        "count": 1,
+        "firstAt": "2026-10-05",
+        "top": [
+          {
+            "id": "sm46884598",
+            "title": "【#コンパス】BLINDNESS 踊ってみた【オリジナル振付】",
+            "views": 397,
+            "publishedAt": "2026-10-05"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "dimension-yunosuke",
+      "tag": "ディメンション(雄之助)",
+      "tagTotal": 12,
+      "originalVideoId": "sm43001284",
+      "treeChildren": 31,
+      "utattemita": {
+        "count": 4,
+        "firstAt": "2023-11-10",
+        "top": [
+          {
+            "id": "sm43006626",
+            "title": "【最速カバー】ディメンション/雄之助　歌ってみた【佐羽粋】＃コンパス",
+            "views": 7729,
+            "publishedAt": "2023-11-10"
+          },
+          {
+            "id": "sm43375633",
+            "title": "ディメンション/雄之助　歌ってみた　くいと【初投稿】",
+            "views": 518,
+            "publishedAt": "2024-02-10"
+          },
+          {
+            "id": "sm46033493",
+            "title": "【歌唱】ディメンション【ナるミ】",
+            "views": 130,
+            "publishedAt": "2026-03-07"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 2,
+        "firstAt": "2024-10-03",
+        "top": [
+          {
+            "id": "sm45445590",
+            "title": "【初投稿】ディメンション　踊ってみた【コンパス】",
+            "views": 5007,
+            "publishedAt": "2025-09-26"
+          },
+          {
+            "id": "sm44173941",
+            "title": "[ MOMOR'S ] ディメンション / 踊ってみた #コンパス  [ オリジナル振付 ]",
+            "views": 2978,
+            "publishedAt": "2024-10-03"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "red-rose-magnetite",
+      "tag": "RedRose",
+      "tagTotal": 137,
+      "originalVideoId": "sm43853429",
+      "treeChildren": 404,
+      "utattemita": {
+        "count": 6,
+        "firstAt": "2024-06-05",
+        "top": [
+          {
+            "id": "sm43876869",
+            "title": "【原キーで気高く】Red Rose/柊マグネタイト 歌ってみた【佐羽粋】#コンパス",
+            "views": 6699,
+            "publishedAt": "2024-06-05"
+          },
+          {
+            "id": "sm44095930",
+            "title": "【#コンパス民監修】Red Rose 歌いました【REVOLVER・ざっと】",
+            "views": 1420,
+            "publishedAt": "2024-09-13"
+          },
+          {
+            "id": "sm44285337",
+            "title": "【ゆづねえ】Red Rose　歌ってみた",
+            "views": 1334,
+            "publishedAt": "2024-11-03"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 1,
+        "firstAt": "2024-10-09",
+        "top": [
+          {
+            "id": "sm44193199",
+            "title": "【箏】Red Rose",
+            "views": 68,
+            "publishedAt": "2024-10-09"
+          }
+        ]
+      },
+      "odottemita": {
+        "count": 1,
+        "firstAt": "2024-08-16",
+        "top": [
+          {
+            "id": "sm43976986",
+            "title": "【ぽるし】Red Rose オリジナル振り付け【#コンパス】",
+            "views": 11030,
+            "publishedAt": "2024-08-16"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 100,
+        "firstAt": "2024-11-13",
+        "top": [
+          {
+            "id": "sm44317433",
+            "title": "【MMD】Red Rose（モーション配布）",
+            "views": 24177,
+            "publishedAt": "2024-11-13"
+          },
+          {
+            "id": "sm44430664",
+            "title": "【ハジメテノミク2】Red Rose　[REM式初音ミクV4x]",
+            "views": 3825,
+            "publishedAt": "2024-12-16"
+          },
+          {
+            "id": "sm44799016",
+            "title": "【MMD艦これ】Red Rose / 秋雲＆秋月【薔薇の赤い意志】",
+            "views": 2888,
+            "publishedAt": "2025-03-23"
+          }
+        ]
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "shura-bara",
+      "tag": "修羅薔薇",
+      "tagTotal": 160,
+      "originalVideoId": "sm43971315",
+      "treeChildren": 243,
+      "utattemita": {
+        "count": 52,
+        "firstAt": "2024-08-05",
+        "top": [
+          {
+            "id": "sm43898429",
+            "title": "修羅薔薇 - てにをは / (cover) ゆずる",
+            "views": 25619,
+            "publishedAt": "2024-08-05"
+          },
+          {
+            "id": "sm44492208",
+            "title": "【女性vo】修羅薔薇/てにをは【歌ってみた】",
+            "views": 17705,
+            "publishedAt": "2025-01-01"
+          },
+          {
+            "id": "sm43983365",
+            "title": "修羅薔薇 を 歌ってみました【ひめりんご】",
+            "views": 13240,
+            "publishedAt": "2024-08-17"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 1,
+        "firstAt": "2024-08-11",
+        "top": [
+          {
+            "id": "sm43927843",
+            "title": "【和楽器】修羅薔薇を三線で弾いてみた",
+            "views": 1401,
+            "publishedAt": "2024-08-11"
+          }
+        ]
+      },
+      "odottemita": {
+        "count": 7,
+        "firstAt": "2024-08-08",
+        "top": [
+          {
+            "id": "sm45925978",
+            "title": "【十魁】修羅薔薇　踊ってみた【オリジナル振付】",
+            "views": 2695,
+            "publishedAt": "2026-02-09"
+          },
+          {
+            "id": "sm43925884",
+            "title": "【賞味もぃ】修羅薔薇 踊ってみた【オリジナル振り付け】",
+            "views": 1756,
+            "publishedAt": "2024-08-08"
+          },
+          {
+            "id": "sm44598689",
+            "title": "【藍音】修羅薔薇/てにをは 踊ってみた 【オリジナル振付】",
+            "views": 1731,
+            "publishedAt": "2025-02-01"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 51,
+        "firstAt": "2024-08-25",
+        "top": [
+          {
+            "id": "sm45614436",
+            "title": "【MMD刀剣乱舞】修羅薔薇【京極・乱】",
+            "views": 24682,
+            "publishedAt": "2025-11-11"
+          },
+          {
+            "id": "sm44021088",
+            "title": "【修羅薔薇】テトさんに踊ってもらった【MMDモーション配布あり】",
+            "views": 16977,
+            "publishedAt": "2024-08-25"
+          },
+          {
+            "id": "sm44910371",
+            "title": "【MMD刀剣乱舞】大倶利伽羅で「修羅薔薇」【カメラ配布】",
+            "views": 7241,
+            "publishedAt": "2025-04-24"
+          }
+        ]
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "tomoshibi-wotaku",
+      "tag": "燭(wotaku)",
+      "tagTotal": 13,
+      "originalVideoId": "sm44206354",
+      "treeChildren": 32,
+      "utattemita": {
+        "count": 6,
+        "firstAt": "2024-10-16",
+        "top": [
+          {
+            "id": "sm44221299",
+            "title": "燭 / 歌ってみた 【めいぢ】",
+            "views": 7661,
+            "publishedAt": "2024-10-16"
+          },
+          {
+            "id": "sm44996581",
+            "title": "【女性が低音で】燭/wotaku　歌ってみた【佐羽粋】",
+            "views": 2622,
+            "publishedAt": "2025-05-18"
+          },
+          {
+            "id": "sm44601263",
+            "title": "【元声優ハスキー中低音女性が】燭　歌ってみた【Yakapon】",
+            "views": 248,
+            "publishedAt": "2025-02-01"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 1,
+        "firstAt": "2026-08-21",
+        "top": [
+          {
+            "id": "sm46701804",
+            "title": "【中の人が】燭 - wotaku【踊ってみた】ありく/ARIKU ［オリジナル振付］",
+            "views": 439,
+            "publishedAt": "2026-08-21"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "zombie-attack-divela",
+      "tag": "ゾンビアタック",
+      "tagTotal": 73,
+      "originalVideoId": "sm44907235",
+      "treeChildren": 37,
+      "utattemita": {
+        "count": 4,
+        "firstAt": "2025-09-26",
+        "top": [
+          {
+            "id": "sm45438765",
+            "title": "【朱猫×わたし】ゾンビアタック 歌って踊ってみた【歌踊コラボ部門】",
+            "views": 2015,
+            "publishedAt": "2025-09-26"
+          },
+          {
+            "id": "sm45497684",
+            "title": "ゾンビアタック を 歌ってみました【ひめりんご】",
+            "views": 1572,
+            "publishedAt": "2025-10-10"
+          },
+          {
+            "id": "sm45932721",
+            "title": "【歌唱】ゾンビアタック【Notmix】",
+            "views": 60,
+            "publishedAt": "2026-02-11"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 4,
+        "firstAt": "2025-04-26",
+        "top": [
+          {
+            "id": "sm44912739",
+            "title": "【わた】ゾンビアタック 踊ってみた【オリジナル振付 】",
+            "views": 3690,
+            "publishedAt": "2025-04-26"
+          },
+          {
+            "id": "sm45438765",
+            "title": "【朱猫×わたし】ゾンビアタック 歌って踊ってみた【歌踊コラボ部門】",
+            "views": 2015,
+            "publishedAt": "2025-09-26"
+          },
+          {
+            "id": "sm46398370",
+            "title": "【中国踊り手10人】ZONE BEAT ATTACK ゾンビアタック【#Compass】【第十乐章】",
+            "views": 273,
+            "publishedAt": "2026-06-05"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "avert-satsuki",
+      "tag": "アヴァート",
+      "tagTotal": 8,
+      "originalVideoId": "sm45709196",
+      "treeChildren": 21,
+      "utattemita": {
+        "count": 2,
+        "firstAt": "2026-01-17",
+        "top": [
+          {
+            "id": "sm46568536",
+            "title": "【歌唱】アヴァート【Notmix】",
+            "views": 42,
+            "publishedAt": "2026-07-20"
+          },
+          {
+            "id": "sm45847529",
+            "title": "【part162】歌いたい曲を少し歌ってまとめた【Notmix】",
+            "views": 30,
+            "publishedAt": "2026-01-17"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 1,
+        "firstAt": "2026-10-01",
+        "top": [
+          {
+            "id": "sm46870312",
+            "title": "【#コンパス 】アヴァート/サツキ 踊ってみた 【モーションアクター】（えとう）",
+            "views": 483,
+            "publishedAt": "2026-10-01"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "gone-utsu-p",
+      "tag": "gONE(鬱P)",
+      "tagTotal": 36,
+      "originalVideoId": "sm46180736",
+      "treeChildren": 55,
+      "utattemita": {
+        "count": 30,
+        "firstAt": "2026-04-18",
+        "top": [
+          {
+            "id": "sm46841692",
+            "title": "歌コレ2026秋鬱P部門【鬱P】gONE 魔王が歌ってみた【梵人】",
+            "views": 38339,
+            "publishedAt": "2026-09-25"
+          },
+          {
+            "id": "sm46839101",
+            "title": "gONE / 鬱P 原キーで歌ってみた まおん 歌コレ2026秋鬱P部門",
+            "views": 8062,
+            "publishedAt": "2026-09-25"
+          },
+          {
+            "id": "sm46844867",
+            "title": "gONE / umare",
+            "views": 3502,
+            "publishedAt": "2026-09-25"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "little-wings-caz",
+      "tag": "LittleWings",
+      "tagTotal": 14,
+      "originalVideoId": "sm9355254",
+      "treeChildren": 2,
+      "utattemita": {
+        "count": 8,
+        "firstAt": "2010-01-15",
+        "top": [
+          {
+            "id": "sm9501817",
+            "title": "「Little Wings」歌ってみた【柿チョコ】",
+            "views": 47878,
+            "publishedAt": "2010-01-26"
+          },
+          {
+            "id": "sm12659732",
+            "title": "【MIXER's album01-05】Little Wings.ver＊noa＊",
+            "views": 15144,
+            "publishedAt": "2010-11-06"
+          },
+          {
+            "id": "sm12778214",
+            "title": "【兎餅】Little　Wings【歌ってみた】",
+            "views": 1357,
+            "publishedAt": "2010-11-17"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 2,
+        "firstAt": "2010-10-28",
+        "top": [
+          {
+            "id": "sm12569491",
+            "title": "【パンチラ】Little Wingsをチューニングできない人が履いてみた。",
+            "views": 589,
+            "publishedAt": "2010-10-28"
+          },
+          {
+            "id": "sm13336062",
+            "title": "【初音ミク】　Little Wings　【弾いてみた】",
+            "views": 527,
+            "publishedAt": "2011-01-17"
+          }
+        ]
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "one-avtechno",
+      "tag": "one",
+      "tagTotal": 2543,
+      "ambiguous": true,
+      "originalVideoId": "sm30961331",
+      "treeChildren": 5,
+      "utattemita": {
+        "count": 165,
+        "firstAt": "2007-10-07",
+        "top": [
+          {
+            "id": "sm21422321",
+            "title": "【Gero】    one    【クロスフェード】",
+            "views": 86948,
+            "publishedAt": "2013-07-24"
+          },
+          {
+            "id": "sm30190197",
+            "title": "ワンピースＯＰ",
+            "views": 9683,
+            "publishedAt": "2016-12-08"
+          },
+          {
+            "id": "sm39186880",
+            "title": "【女子だけで】Finale【歌ってみた】",
+            "views": 7151,
+            "publishedAt": "2021-08-15"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 80,
+        "firstAt": "2007-03-17",
+        "top": [
+          {
+            "id": "sm33536386",
+            "title": "【ワンオク】フリーザが「完全感覚Dreamer」叩いてみた【ONE OK ROCK】",
+            "views": 19822,
+            "publishedAt": "2018-07-16"
+          },
+          {
+            "id": "sm9177039",
+            "title": "くりとすらでMetallicaのOneをやってみた",
+            "views": 15940,
+            "publishedAt": "2009-12-24"
+          },
+          {
+            "id": "sm6273253",
+            "title": "ピアノでMetallicaのOneを弾いてみた",
+            "views": 14854,
+            "publishedAt": "2009-02-26"
+          }
+        ]
+      },
+      "odottemita": {
+        "count": 27,
+        "firstAt": "2009-02-03",
+        "top": [
+          {
+            "id": "sm12645577",
+            "title": "【東方】札幌オタクバンドフェスティバルLv.3【北海道ダンサーズ】",
+            "views": 14513,
+            "publishedAt": "2010-11-04"
+          },
+          {
+            "id": "sm27196351",
+            "title": "【あーちん】おねがいダーリン踊ってみた",
+            "views": 7461,
+            "publishedAt": "2015-09-20"
+          },
+          {
+            "id": "sm11347165",
+            "title": "【ゆーしょー】Bad Apple!!【One】",
+            "views": 6485,
+            "publishedAt": "2010-07-11"
+          }
+        ]
+      },
+      "mmd": {
+        "count": 158,
+        "firstAt": "2015-02-07",
+        "top": [
+          {
+            "id": "sm32823668",
+            "title": "【MMDさわってみた】アスノヨゾラ哨戒班【IA・OИE・IO】",
+            "views": 30862,
+            "publishedAt": "2018-03-03"
+          },
+          {
+            "id": "sm28345018",
+            "title": "遊佐未森 one mmd",
+            "views": 12667,
+            "publishedAt": "2016-03-03"
+          },
+          {
+            "id": "sm25520501",
+            "title": "【MMD】　IAさんの妹モデルONE(オネ)さんで Soleil",
+            "views": 5372,
+            "publishedAt": "2015-02-07"
+          }
+        ]
+      },
+      "answer": {
+        "count": 2,
+        "firstAt": "2026-07-21",
+        "top": [
+          {
+            "id": "sm46538027",
+            "title": "【VoiSonaカバー曲】ONEちゃんに「テルミーアンサー」を歌って踊ってもらいました",
+            "views": 618,
+            "publishedAt": "2026-07-21"
+          },
+          {
+            "id": "sm46575266",
+            "title": "【VoiSonaカバー曲】IAちゃんとONEちゃんに「テルミーアンサー」を歌って踊ってもらいました",
+            "views": 394,
+            "publishedAt": "2026-08-09"
+          }
+        ]
+      }
+    },
+    {
+      "songId": "rennfahrer",
+      "tag": "Rennfahrer",
+      "tagTotal": 2,
+      "originalVideoId": "sm32855565",
+      "treeChildren": 3,
+      "utattemita": {
+        "count": 0,
+        "top": []
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "burning-divela",
+      "tag": "Burning!!",
+      "tagTotal": 5,
+      "originalVideoId": "so37202208",
+      "treeChildren": 3,
+      "utattemita": {
+        "count": 1,
+        "firstAt": "2011-11-08",
+        "top": [
+          {
+            "id": "nm16118221",
+            "title": "「BURNING'!!」を歌ってみた 〔シンちゃん〕",
+            "views": 1739,
+            "publishedAt": "2011-11-08"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 0,
+        "top": []
+      },
+      "odottemita": {
+        "count": 0,
+        "top": []
+      },
+      "mmd": {
+        "count": 0,
+        "top": []
+      },
+      "answer": {
+        "count": 0,
+        "top": []
+      }
+    },
+    {
+      "songId": "setsuna-drive",
+      "tag": "セツナドライブ",
+      "tagTotal": 35,
+      "originalVideoId": "so22111664",
+      "treeChildren": 14,
+      "utattemita": {
+        "count": 8,
+        "firstAt": "2014-08-30",
+        "top": [
+          {
+            "id": "sm28876154",
+            "title": "セツナドライブ",
+            "views": 35313,
+            "publishedAt": "2016-05-19"
+          },
+          {
+            "id": "sm24353800",
+            "title": "【こーたん＠実況者】セツナドライブ【歌ってみた】",
+            "views": 5213,
+            "publishedAt": "2014-08-30"
+          },
+          {
+            "id": "sm26931654",
+            "title": "【歌ってみた】　セツナドライブ　【JIGGY】",
+            "views": 1046,
+            "publishedAt": "2015-08-14"
+          }
+        ]
+      },
+      "ensoushitemita": {
+        "count": 8,
+        "firstAt": "2013-10-29",
+        "top": [
+          {
+            "id": "sm22142594",
+            "title": "【IA】セツナドライブ　弾いてみた",
+            "views": 6706,
+            "publishedAt": "2013-10-29"
+          },
+          {
+            "id": "sm23000505",
+            "title": "【IA】セツナドライブ一人で演奏してみた【滝善充（9mmPrabellumBullet)】",
+            "views": 5963,
+            "publishedAt": "2014-03-02"
+          },
+          {
+            "id": "sm22163343",
+            "title": "【IA】「セツナドライブ」滝 善充（9mm Parabellum Bullet）弾いてみた tab譜有り",
+            "views": 5527,
+            "publishedAt": "2013-11-01"
+          }
+        ]
       },
       "odottemita": {
         "count": 0,

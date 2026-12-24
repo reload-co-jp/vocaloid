@@ -419,6 +419,32 @@ describe("albums", () => {
   })
 })
 
+describe("tieups", () => {
+  it("finds the clients a song was tied up with", () => {
+    const ids = repo.getTieupsBySong("tell-your-world").map((t) => t.id)
+    expect(ids).toEqual(["google-chrome"])
+    expect(repo.getTieupsBySong("unknown")).toEqual([])
+  })
+
+  it("lists every category in the special article", () => {
+    const source = readFileSync("content/specials/tie-up-songs.mdx", "utf8")
+    new Set(dataset.tieups.map((t) => t.category)).forEach((category) =>
+      expect(source).toContain(`<TieupSongs category="${category}" />`)
+    )
+  })
+
+  it("rejects unknown or duplicate songs and a non-https source", () => {
+    const song = { songId: "unknown", source: "http://example.com" }
+    const t = { ...dataset.tieups[0], songs: [song, song] }
+    const errors = validateDataset({ ...dataset, tieups: [t] })
+    expect(errors).toContain(`tieup ${t.id}: 楽曲が重複しています`)
+    expect(errors).toContain(`tieup ${t.id}: 未知の song "unknown"`)
+    expect(errors).toContain(
+      `tieup ${t.id}: 出典が https:// で始まらない "http://example.com"`
+    )
+  })
+})
+
 describe("song description", () => {
   it("rejects a non-https description source and duplicate genres", () => {
     const s = {

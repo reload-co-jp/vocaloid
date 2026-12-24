@@ -3603,5 +3603,47 @@
     "profile": "「White Letter」の作者。初音ミクの発売直後から楽曲を発表している。",
     "activeFrom": 2007,
     "relatedProducerIds": []
+  },
+  {
+    "id": "ehamic",
+    "name": "EHAMIC",
+    "profile": "「青いコンビニであいましょう」の作者。ローソンとVOCALOIDのコラボ「ボーカローソン」に参加した。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "caz",
+    "name": "Caz",
+    "profile": "「Little Wings」の作者。初音ミクによるロックやメタルを発表している。",
+    "activeFrom": 2009,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "avtechno",
+    "name": "AVTechNO!",
+    "profile": "「one」の作者。2008年から、テクノポップなどの楽曲を発表している。",
+    "activeFrom": 2008,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "taki-yoshimitsu",
+    "name": "滝善充",
+    "profile": "ロックバンド 9mm Parabellum Bullet のギタリスト。IAが歌う「セツナドライブ」を作曲した。",
+    "activeFrom": 2013,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "ze",
+    "name": "是",
+    "profile": "「Strawberry Candy」の作者。2017年から、ボーカロイド曲を発表している。",
+    "activeFrom": 2017,
+    "relatedProducerIds": []
+  },
+  {
+    "id": "inosoo",
+    "name": "inosoo",
+    "profile": "「HoYoHoYoにしてあげる♪」のリミックスを手がけた音楽クリエイター。",
+    "activeFrom": 2021,
+    "relatedProducerIds": []
   }
 ]
