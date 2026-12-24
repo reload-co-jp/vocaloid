@@ -19826,20 +19826,12 @@
   {
     "id": "negi-soldier",
     "title": "ネギソルジャー",
-    "producerIds": [
-      "yukopi"
-    ],
+    "producerIds": ["yukopi"],
     "date": "2025-08-18",
-    "voicebanks": [
-      "初音ミク"
-    ],
-    "genres": [
-      "ポップ"
-    ],
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
     "description": "ゆこぴによる初音ミクの楽曲。TBSのショートアニメ『ンめねこ』に初音ミクが特別出演した回のエンディングとして書き下ろされた、30秒の短い曲。イラストと動画はてんてこが手がけた。",
     "descriptionSource": "https://blog.piapro.net/2025/07/f2507311-1.html",
-    "relatedSongIds": [
-      "kyoufuu-all-back"
-    ]
+    "relatedSongIds": ["kyoufuu-all-back"]
   }
 ]
