@@ -13306,7 +13306,7 @@
     "date": "2020-08-13",
     "voicebanks": ["初音ミク"],
     "genres": ["ロック", "ポップ"],
-    "description": "まらしぃによる初音ミクの楽曲。「プロジェクトセカイ」にも収録されている。イラストは長谷梨加が手がけた。",
+    "description": "まらしぃによる初音ミクの楽曲。「ポカリスエット」のWEBムービーに使われ、「プロジェクトセカイ」にも収録されている。イラストは長谷梨加が手がけた。",
     "relatedSongIds": []
   },
   {
@@ -18770,6 +18770,1057 @@
     "voicebanks": ["初音ミク"],
     "genres": ["エレクトロポップ"],
     "description": "livetune（kz）による初音ミクの楽曲。5年間の歩みをまとめたアルバム『Re:Dial』の新曲で、発売に合わせて村上隆が参加した3Dアニメーションの映像が公開された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "denki-yohou",
+    "title": "電気予報",
+    "producerIds": ["inabakumori"],
+    "date": "2023-10-06",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "稲葉曇による初音ミクの楽曲。「ポケモン feat. 初音ミク Project VOLTAGE 18 Types/Songs」の一曲。イラストはぬくぬくにぎりめしが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "gacchuu",
+    "title": "ガッチュー！",
+    "producerIds": ["giga"],
+    "date": "2023-12-15",
+    "voicebanks": ["初音ミク", "鏡音リン", "鏡音レン"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "ギガによる初音ミク・鏡音リン・レンの楽曲。「ポケモン feat. 初音ミク Project VOLTAGE 18 Types/Songs」の一曲で、「うんめいてきな であい」を歌う。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hyuu-dorodoro",
+    "title": "ひゅ～どろどろ",
+    "producerIds": ["kuriyama-yuri"],
+    "date": "2024-02-09",
+    "voicebanks": ["初音ミク", "MEIKO"],
+    "genres": ["ロック", "和風"],
+    "description": "栗山夕璃による初音ミクとMEIKOの楽曲。「ポケモン feat. 初音ミク Project VOLTAGE 18 Types/Songs」の一曲。アニメーションはsakiyamaが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "facade-question",
+    "title": "ファサード・クエスチョン",
+    "producerIds": ["satsuki-32ki"],
+    "date": "2025-04-01",
+    "voicebanks": ["初音ミク", "重音テト"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "サツキによる初音ミクと重音テトの楽曲。「ポケモン feat. 初音ミク Project VOLTAGE High↑」の一曲で、アルバム『Critical Damage』にも収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "pocket-no-monster",
+    "title": "ポケットのモンスター",
+    "producerIds": ["pinocchio-p"],
+    "date": "2023-10-20",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロポップ", "ポップ"],
+    "description": "ピノキオピーによる初音ミクの楽曲。「ポケモン feat. 初音ミク Project VOLTAGE 18 Types/Songs」の一曲。「強くても 弱くても 人気でも 不人気でも」という言葉とともに投稿された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "party-rock-eternity",
+    "title": "PARTY ROCK ETERNITY",
+    "producerIds": ["hachioji-p"],
+    "date": "2024-02-23",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "八王子Pによる初音ミクの楽曲。「ポケモン feat. 初音ミク Project VOLTAGE 18 Types/Songs」の一曲。イラストは赤倉、動画はomuが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "mirai-donna-darou",
+    "title": "ミライどんなだろう",
+    "producerIds": ["mitchie-m"],
+    "date": "2023-10-13",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロポップ", "ポップ"],
+    "description": "Mitchie Mによる初音ミクの楽曲。「ポケモン feat. 初音ミク Project VOLTAGE 18 Types/Songs」の一曲で、歴代『ポケットモンスター』のゲームBGMのフレーズやサンプリングを盛り込んでいる。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "ore-ghost-type",
+    "title": "俺ゴーストタイプ",
+    "producerIds": ["syudou"],
+    "date": "2024-01-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "syudouによる初音ミクの楽曲。「ポケモン feat. 初音ミク Project VOLTAGE 18 Types/Songs」の一曲。「マサラの仲間と勝ってく曲」と紹介されている。イラストと動画はくろうめが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "go-bippa-dan",
+    "title": "ゴー！ビッパ団",
+    "producerIds": ["jesus-p"],
+    "date": "2024-02-02",
+    "voicebanks": ["鏡音リン", "鏡音レン", "初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "じーざすP（ワンダフル☆オポチュニティ！）による鏡音リン・レンと初音ミクの楽曲。「ポケモン feat. 初音ミク Project VOLTAGE 18 Types/Songs」の一曲。ポケモンのビッパを題材にしている。イラストはグライダーが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "esper-esper",
+    "title": "エスパーエスパー",
+    "producerIds": ["nayutan"],
+    "date": "2024-03-01",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "ナユタン星人による初音ミクの楽曲。「ポケモン feat. 初音ミク Project VOLTAGE 18 Types/Songs」の一曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "champion-kanaria",
+    "title": "チャンピオン",
+    "producerIds": ["kanaria"],
+    "date": "2024-07-19",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "Kanariaによる初音ミクの楽曲。ポケモンと初音ミクのコラボレーション「Project VOLTAGE」の一曲。イラストはLAMが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "ooparts-nilfruits",
+    "title": "オーパーツ",
+    "producerIds": ["niru-kajitsu"],
+    "date": "2025-09-18",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "煮ル果実による初音ミクの楽曲。「ポケモン feat. 初音ミク Project VOLTAGE High↑」の一曲。イラストと映像はBAKUIが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "mugen-no-ticket",
+    "title": "むげんのチケット",
+    "producerIds": ["marasy"],
+    "date": "2024-02-17",
+    "voicebanks": ["初音ミク", "KAITO"],
+    "genres": ["ポップ"],
+    "description": "まらしぃによる初音ミクとKAITOの楽曲。「ポケモン feat. 初音ミク Project VOLTAGE 18 Types/Songs」の一曲で、学生時代に夢中になったラティアスとラティオスへの思いを込めたという。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "after-epochs",
+    "title": "アフターエポックス",
+    "producerIds": ["sasakure-uk"],
+    "date": "2024-05-10",
+    "voicebanks": ["初音ミク"],
+    "genres": ["テクノポップ", "エレクトロ"],
+    "description": "sasakure.UKによる初音ミクの楽曲。「ポケモン feat. 初音ミク Project VOLTAGE 18 Types/Songs」の一曲で、「ポケットの中の未来を愛した人たちへ」という言葉が添えられている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "tabi-no-mae-tabi-no-ato",
+    "title": "たびのまえ、たびのあと",
+    "producerIds": ["iyowa"],
+    "date": "2024-02-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "いよわによる初音ミクの楽曲。「ポケモン feat. 初音ミク Project VOLTAGE 18 Types/Songs」の一曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kimi-to-sora-wo-tobu",
+    "title": "きみとそらをとぶ",
+    "producerIds": ["kasamura-tota"],
+    "date": "2023-12-08",
+    "voicebanks": ["初音ミク", "巡音ルカ"],
+    "genres": ["バラード"],
+    "description": "傘村トータによる初音ミクと巡音ルカの楽曲。「ポケモン feat. 初音ミク Project VOLTAGE 18 Types/Songs」の一曲で、仲良しのミズゴロウとペリッパーを題材にしている。イラストはあか子が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "sentou-hatsune-miku",
+    "title": "戦闘！初音ミク",
+    "producerIds": ["cosmo"],
+    "date": "2023-12-01",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "高速曲"],
+    "description": "cosMo@暴走Pによる初音ミクの楽曲。「ポケモン feat. 初音ミク Project VOLTAGE 18 Types/Songs」の一曲で、ポケモントレーナーのように初音ミクが勝負をしかけてくる。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "encounter-orangestar",
+    "title": "Encounter",
+    "producerIds": ["orangestar"],
+    "date": "2024-02-16",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "Orangestarによる初音ミクの楽曲。「ポケモン feat. 初音ミク Project VOLTAGE 18 Types/Songs」の一曲。イラストはM.Bが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "glorious-day-eve",
+    "title": "Glorious Day",
+    "producerIds": ["eve"],
+    "date": "2024-03-09",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "Eveによる初音ミクの楽曲。「ポケモン feat. 初音ミク Project VOLTAGE 18 Types/Songs」の一曲で、歴代チャンピオンへの敬意を込めて書かれた。編曲には沼能友樹とZingaiが参加している。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "shinka-shinka-shinka",
+    "title": "しんかしんかしんか",
+    "producerIds": ["haraguchi-sasuke"],
+    "date": "2024-12-06",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "原口沙輔による初音ミクの楽曲。「ポケモン feat. 初音ミク Project VOLTAGE High↑」の一曲。「キミといれば 大丈夫」という言葉とともに投稿された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "dokidoki-surii",
+    "title": "ドキドキ！",
+    "producerIds": ["surii"],
+    "date": "2025-10-21",
+    "voicebanks": ["初音ミク", "鏡音レン"],
+    "genres": ["ロック"],
+    "description": "すりぃによる初音ミクと鏡音レンの楽曲。ポケモンと初音ミクのコラボレーション「Project VOLTAGE」の一曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "1996-ryo",
+    "title": "1996",
+    "producerIds": ["ryo"],
+    "date": "2026-10-23",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "ryoによる初音ミクの楽曲。「ポケモン feat. 初音ミク Project VOLTAGE High↑」の一曲で、題名は初代『ポケットモンスター』が発売された年にあたる。「1996年に忘れ物をしたので、取りにきました」という言葉とともに投稿された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "spiral-melodies",
+    "title": "スパイラル・メロディーズ",
+    "producerIds": ["omoi"],
+    "date": "2026-02-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "Omoiによる初音ミクの楽曲。「ポケモン feat. 初音ミク Project VOLTAGE High↑」の一曲で、初音ミクがポケモンのメロエッタとともに歌う。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hitoribocchi-no-ufo",
+    "title": "ひとりぼっちのユーエフオー",
+    "producerIds": ["pinocchio-p"],
+    "date": "2013-07-04",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "ピノキオピーによる初音ミクの楽曲。スマートフォン「Xperia feat. HATSUNE MIKU」と連動したコンセプトCD『ミクスペリエンス e.p.』に収録された。動画はエジエレキが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "technology-ni-yume-nosete",
+    "title": "テクノロジーに夢乗せて",
+    "producerIds": ["kikuo"],
+    "date": "2013-09-23",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "きくおによる初音ミクの楽曲。ほぼすべてを歴代の携帯電話の着信音や物理音で組み立てた曲で、スマートフォン「Xperia feat. HATSUNE MIKU」と連動したCD『ミクスペリエンス e.p.』で発表された。映像はまさたかPが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "tarinai-kabocha",
+    "title": "たりないかぼちゃ",
+    "producerIds": ["pinocchio-p"],
+    "date": "2014-10-08",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "ジャズ"],
+    "description": "ピノキオピーによる初音ミクの楽曲。ファミリーマートの初音ミクキャンペーン（2014年）のハロウィンに合わせて作られ、アルバム『しぼう』にも収録された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "aoi-convenience-de-aimashou",
+    "title": "青いコンビニであいましょう",
+    "producerIds": ["ehamic"],
+    "date": "2011-09-06",
+    "voicebanks": ["あきこロイドちゃん"],
+    "genres": ["ロック"],
+    "description": "EHAMICによるあきこロイドちゃんの楽曲。2011年9月にローソンが行った「ボーカローソン」のキャンペーンソングで、コンビニでの待ち合わせを題名にしている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "turkish-march-convenience",
+    "title": "トルコ行進曲 - コンビニ＼(^o^)／",
+    "producerIds": ["owata-p"],
+    "date": "2011-09-07",
+    "voicebanks": ["あきこロイドちゃん"],
+    "genres": ["ネタ曲"],
+    "description": "ガルナ（オワタP）によるあきこロイドちゃんの楽曲。2011年9月にローソンが行った「ボーカローソン」のキャンペーンソングで、自身の「トルコ行進曲 - オワタ＼(^o^)／」をコンビニ版に仕立てた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "convenience-yotte-kaerou-yo",
+    "title": "コンビニよって帰ろうよ",
+    "producerIds": ["ishifuro"],
+    "date": "2013-05-28",
+    "voicebanks": ["あきこロイドちゃん"],
+    "genres": ["ロック"],
+    "description": "石風呂によるあきこロイドちゃんの楽曲。ローソンの店内放送「ユウグレチャンネル」のテーマソング。イラストも石風呂が描いている。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "cyan-blue-police",
+    "title": "シアンブルー",
+    "producerIds": ["police-piccadilly"],
+    "date": "2025-12-22",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ダンス", "ポップ"],
+    "description": "ポリスピカデリーによる初音ミクの楽曲。「初音ミク LAWSON 50th Anniversary Special LIVE」のテーマソング。イラストはs!onが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "e-no-umakatta-tomodachi",
+    "title": "絵の上手かった友達",
+    "producerIds": ["pinocchio-p"],
+    "date": "2014-04-10",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "ピノキオピーによる初音ミクの楽曲。文具メーカーぺんてるの「初音ミク×i+（アイプラス）」とのコラボ曲で、絵の上手だった友達を題名にしている。動画は森井ケンシロウが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "rakugaki-picasso",
+    "title": "ラクガキピカソ",
+    "producerIds": ["40mp"],
+    "date": "2014-04-17",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "40mPによる初音ミクの楽曲。文具メーカーぺんてるの「初音ミク×i+（アイプラス）」とのコラボ曲。動画は森井ケンシロウが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "n-wada-takeaki",
+    "title": "エヌ",
+    "producerIds": ["wada-takeaki"],
+    "date": "2017-04-14",
+    "voicebanks": ["鏡音リン"],
+    "genres": ["ロック"],
+    "description": "和田たけあき（くらげP）による鏡音リンの楽曲。カゴメのナポリタン企画「ナポリたんスタジアム」のために作られた。イラストは寺田てらが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "naponapo-returnmatch",
+    "title": "ナポナポリターンマッチ",
+    "producerIds": ["oster-project"],
+    "date": "2017-04-14",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "OSTER projectによる初音ミクの楽曲。カゴメのナポリタン企画「ナポリたんスタジアム」のために、ナポリタンが食べたくなる曲として書き下ろされた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "wolf-yuyoyuppe",
+    "title": "Wolf",
+    "producerIds": ["yuyoyuppe"],
+    "date": "2017-04-12",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "ゆよゆっぺによる初音ミクの楽曲。初音ミクの10周年を記念したドン・キホーテとのコラボ企画「HATSUNE MIKU METAL EDITION」のために作られたメタル曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "curio-city",
+    "title": "キュリオ・シティ",
+    "producerIds": ["teniwoha"],
+    "date": "2021-03-19",
+    "voicebanks": ["初音ミク", "鏡音リン", "鏡音レン"],
+    "genres": ["ポップ", "R&B"],
+    "description": "てにをはによる初音ミクと鏡音リン・レンの楽曲。2021年の「初音ミク×ドン・キホーテ コラボ」のテーマソング。イラストはLAMが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "neo-neon-deco",
+    "title": "ネオネオン",
+    "producerIds": ["deco27"],
+    "date": "2020-11-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "DECO*27による初音ミクの楽曲。ポカリスエットの広告テーマソングで、編曲はTeddyLoidが手がけた。",
+    "relatedSongIds": [],
+    "descriptionSource": "https://zh.moegirl.org.cn/%E9%9C%93%E8%99%B9%E7%81%AF"
+  },
+  {
+    "id": "hanauta-biyori",
+    "title": "ハナウタ日和 ～掃除、洗濯、家事、ワタシ～",
+    "producerIds": ["40mp"],
+    "date": "2016-10-03",
+    "voicebanks": ["ココロボ"],
+    "genres": ["ポップ", "ロック"],
+    "description": "40mPによるココロボの楽曲。シャープの歌うロボット家電「COCOROBO」のオフィシャルソングで、2016年のCEATEC JAPANでの披露に合わせて公開された、働く家電の歌。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "cocorovoice",
+    "title": "cocorovoice",
+    "producerIds": ["tilt-six"],
+    "date": "2016-10-08",
+    "voicebanks": ["ココロボ"],
+    "genres": ["エレクトロポップ", "ダンス"],
+    "description": "tilt-sixによるココロボの楽曲。シャープの歌うロボット家電「COCOROBO」のオフィシャルソングの一つで、2016年のCEATEC JAPANでの披露に合わせて公開された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "find-your-voice-satsuki",
+    "title": "Find your voice",
+    "producerIds": ["satsuki-32ki"],
+    "date": "2025-03-04",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "サツキによる初音ミクの楽曲。カンロ「ボイスケアのど飴」と初音ミクのコラボを記念したテーマソングで、好きな人へ声を届けたい気持ちを応援する。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "believe-day",
+    "title": "BELIEVE DAY",
+    "producerIds": ["harihara-tsubasa"],
+    "date": "2025-07-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "針原翼（はりーP）による初音ミクの楽曲。ソニーのイヤホン「LinkBuds Fit」と初音ミクのコラボの公式イメージソング。編曲は日高真夢、イラストはろくたが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "props-police",
+    "title": "Props",
+    "producerIds": ["police-piccadilly"],
+    "date": "2023-02-24",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "ポリスピカデリーによる初音ミクの楽曲。「初音ミク × イセタン ～ Happy 16th Celebration in ISETAN !! ～」の公式テーマソング。イラストはtamimoonが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "diva-chinozo",
+    "title": "ディーバ",
+    "producerIds": ["chinozo"],
+    "date": "2023-04-07",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "Chinozoによる初音ミクの楽曲。アミューズメント施設ROUND1と初音ミクのコラボのイメージソング。イラストと映像はアルセチカが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "strawberry-candy-ze",
+    "title": "Strawberry Candy",
+    "producerIds": ["ze"],
+    "date": "2024-05-15",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "ロック"],
+    "description": "是による初音ミクの楽曲。ファッションブランド「FILL,more」と初音ミクのコラボのために書き下ろされた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "rest-nejishiki",
+    "title": "レスト",
+    "producerIds": ["nejishiki"],
+    "date": "2024-05-07",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "ねじ式による初音ミクの楽曲。「初音ミク×サーマルテイク」のテーマソング。イラストはmapleが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "jidai-wo-koeta-asobiba-de",
+    "title": "時代を超えた遊び場で",
+    "producerIds": ["sena-wataru"],
+    "date": "2021-07-16",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "瀬名航による初音ミクの楽曲。日本初の民間放送局として1951年に開局したCBCラジオの、開局70周年キャンペーンソング。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hirahira-agoaniki",
+    "title": "ひらひら",
+    "producerIds": ["agoaniki"],
+    "date": "2015-10-10",
+    "voicebanks": ["初音ミク", "巡音ルカ"],
+    "genres": ["ロック"],
+    "description": "アゴアニキによる初音ミクと巡音ルカの楽曲。大阪の遊園地、ひらかたパークの初音ミクコラボイベントのテーマソング。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "another-memory-capchii",
+    "title": "Another Memory",
+    "producerIds": ["capchii"],
+    "date": "2023-01-23",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "Capchiiによる初音ミクの楽曲。「初音ミク×よみうりランド2023」のコラボテーマ曲。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "mugen-vision",
+    "title": "無限∞VISION",
+    "producerIds": ["40mp"],
+    "date": "2021-11-20",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロポップ"],
+    "description": "40mPによる初音ミクの楽曲。2021年に大阪府松原市で開業したショッピングセンター「セブンパーク天美」のオリジナルソングで、開業イベントでは520インチの大型ビジョンに映し出された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "shimizu-motsu-curry-no-uta",
+    "title": "清水もつカレーのうた",
+    "producerIds": ["kikuo"],
+    "date": "2013-04-26",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ネタ曲"],
+    "description": "きくおによる初音ミクの楽曲。静岡もえしょくプロジェクトの依頼で作られた、静岡・清水の「もつカレー」の歌。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kisetsu-no-hoho-to-wonderland",
+    "title": "季節の頬とワンダーランド",
+    "producerIds": ["kai"],
+    "date": "2023-04-19",
+    "voicebanks": ["初音ミク"],
+    "genres": ["テクノポップ"],
+    "description": "Kaiによる初音ミクの楽曲。青森県弘前市と北海道函館市の連携事業「ひろはこ」の、春の観光キャンペーンのテーマソング。イラストはakuyaが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "snowflakes-story",
+    "title": "Snowflakes Story",
+    "producerIds": ["heavenz"],
+    "date": "2023-12-01",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ジャズ"],
+    "description": "Heavenzによる初音ミクの楽曲。青森県弘前市と北海道函館市の連携事業「ひろはこ」のテーマソング。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "snow-bloom-rsd",
+    "title": "snow bloom",
+    "producerIds": ["r-sound-design"],
+    "date": "2024-11-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["テクノポップ"],
+    "description": "R Sound Designによる初音ミクの楽曲。青森県弘前市と北海道函館市の連携事業「ひろはこ」の、2024〜2025年冬の観光キャンペーンのテーマソング。イラストはsashimiが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hana-no-tayori-doriko",
+    "title": "花の便り",
+    "producerIds": ["doriko"],
+    "date": "2025-03-28",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード", "R&B"],
+    "description": "dorikoによる初音ミクの楽曲。青森県弘前市と北海道函館市の連携事業「ひろはこ」の、2025年春の観光キャンペーンのテーマソング。アニメーションはタミウラが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "jump-up-deco",
+    "title": "JUMP UP",
+    "producerIds": ["deco27"],
+    "date": "2021-08-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "DECO*27による初音ミクの楽曲。「初音ミク×spiritale」のフィギュア化を記念して、hakusaiのイラスト「Pretty Rabbit」に合わせて書き下ろされた。編曲はRockwell。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "starry-start",
+    "title": "スターリースタート",
+    "producerIds": ["kairiki-bear"],
+    "date": "2022-08-31",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "かいりきベアによる初音ミクの楽曲。初音ミク15周年の「初音ミク×spiritale」フィギュア化企画で、Rellaのイラストとともに公開された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "ungai-souten",
+    "title": "雲外蒼天",
+    "producerIds": ["deadball-p"],
+    "date": "2012-04-23",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "デッドボールPによる初音ミクの楽曲。中国のガレージキットチーム「EasyToys」とのコラボで、フィギュア「浮云姬・初音ミク」のテーマ曲として作られた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "wochirare",
+    "title": "ヲチラレ",
+    "producerIds": ["steaka"],
+    "date": "2025-07-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "STEAKAによる初音ミクの楽曲。お化け屋敷を手がけるオバケンとの体験型ホラーイベントのもとになった曲で、公演ごとに異なる解釈の物語が用意された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "ghost-summon",
+    "title": "ゴーストサモン",
+    "producerIds": ["kashii-moimi"],
+    "date": "2026-09-18",
+    "voicebanks": ["KAITO"],
+    "genres": ["ポップ"],
+    "description": "香椎モイミによるKAITOの楽曲。ピアプロキャラクターズとオバケンの体験型ホラーイベントのために公開された。イラストは革蝉が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "idol-senshi",
+    "title": "アイドル戦士",
+    "producerIds": ["mitchie-m"],
+    "date": "2025-03-08",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロポップ", "ポップ"],
+    "description": "Mitchie Mによる初音ミクの楽曲。ガンダムシリーズ45周年と初音ミクのコラボレーション楽曲で、3月9日（ザク×ミク）の日に合わせて公開された。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "meisaku-kessaku-masterpiece",
+    "title": "名作！傑作！マスターピース！",
+    "producerIds": ["livetune", "hachioji-p"],
+    "date": "2018-03-21",
+    "voicebanks": ["初音ミク"],
+    "genres": ["和風", "ポップ"],
+    "description": "kz（livetune）と八王子Pによる初音ミクの楽曲。NHK Eテレ「ビットワールド」内で放送されたショートアニメ『あはれ！名作くん』の主題歌。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "thank-you-dropkick",
+    "title": "サンキュードロップキック！",
+    "producerIds": ["kinoshita"],
+    "date": "2021-10-02",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ダンス", "ポップ"],
+    "description": "キノシタによる楽曲で、邪神ちゃん（CV：鈴木愛奈）と初音ミクがデュエットする。北海道の魅力を伝えるコラボとして公開され、アニメ『邪神ちゃんドロップキックX』の本編でも使われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hakudou",
+    "title": "拍動",
+    "producerIds": ["giga", "kemu"],
+    "date": "2025-05-27",
+    "voicebanks": ["GUMI"],
+    "genres": ["エレクトロ", "ロック"],
+    "description": "ギガと堀江晶太（kemu）によるGUMIの楽曲。テレビアニメ『#コンパス2.0 戦闘摂理解析システム』に合わせて公開された。イラストは大島つくもが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kokoro-dream",
+    "title": "ココロドリーム",
+    "producerIds": ["kairiki-bear"],
+    "date": "2025-05-27",
+    "voicebanks": ["初音ミク", "鏡音リン"],
+    "genres": ["ロック"],
+    "description": "かいりきベアによる初音ミクと鏡音リンの楽曲。テレビアニメ『#コンパス2.0 戦闘摂理解析システム』の挿入歌。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kokoro-palette",
+    "title": "ココロ＊パレット",
+    "producerIds": ["40mp"],
+    "date": "2013-11-20",
+    "voicebanks": ["GUMI"],
+    "genres": ["ポップ"],
+    "description": "40mPによるGUMIの楽曲。「電撃マオウ」で連載された漫画『この美術部には問題がある！』とのコラボで、作品をイメージして制作された。イラストは原作者のいみぎむるが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "black-liar-yugica",
+    "title": "ブラックライア",
+    "producerIds": ["yugica"],
+    "date": "2023-03-19",
+    "voicebanks": ["鳴花ミコト"],
+    "genres": ["ロック"],
+    "description": "ユギカによる鳴花ミコトの楽曲。「コロコロコミック×ボカコレ」企画の第一弾で、連載漫画『ブラックチャンネル』をテーマにしている。イラストは原作者のきさいちさとしが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kaze-to-nare-neru",
+    "title": "風となれ",
+    "producerIds": ["neru"],
+    "date": "2023-08-05",
+    "voicebanks": ["重音テト"],
+    "genres": ["ロック"],
+    "description": "Neruによる重音テトの楽曲。「コロコロコミック×ボカコレ」企画の第二弾で、連載漫画『運命の巻戻士』をテーマにしている。イラストは木村風太。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "rewind-world",
+    "title": "リワインドワールド",
+    "producerIds": ["rerulili"],
+    "date": "2024-02-24",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["ポップ"],
+    "description": "れるりりによる鏡音レンの楽曲。「コロコロコミック×ボカコレ」企画の第三弾で、連載漫画『運命の巻戻士』をテーマにしている。編曲はShuが担当した。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "housou-haraguchi",
+    "title": "放送✴︎",
+    "producerIds": ["haraguchi-sasuke"],
+    "date": "2026-02-19",
+    "voicebanks": ["重音テト"],
+    "genres": ["エレクトロ", "ポップ"],
+    "description": "原口沙輔による重音テトの楽曲。塗田一帆のライトノベル『1/nのワトソン』の公式イメージソングでCMソング。日本の放送開始から100年の節目にちなみ、放送の歩みを振り返る曲でもある。イラストはとり餡子。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "ubugoe-kikuo",
+    "title": "産声",
+    "producerIds": ["kikuo"],
+    "date": "2014-10-10",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード"],
+    "description": "きくおによる初音ミクの楽曲。ゲームクリエイターの故・飯野賢治が生前に提案した最後のゲームを実現しようとするプロジェクト「KAKEXUN」の主題歌。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "find-the-light",
+    "title": "Find The Light",
+    "producerIds": ["deco27"],
+    "date": "2015-10-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "DECO*27による初音ミクの楽曲。スマホゲーム『クイズRPG 魔法使いと黒猫のウィズ』と初音ミクのコラボイベントのクエスト曲として書き下ろされた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "amazing-magician",
+    "title": "アメイジング・マジシャン",
+    "producerIds": ["mitchie-m"],
+    "date": "2015-10-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "エレクトロポップ"],
+    "description": "Mitchie Mによる初音ミクの楽曲。スマホゲーム『クイズRPG 魔法使いと黒猫のウィズ』とのコラボイベント「初音ミクの歌声ファンタジー」のために作られ、裏声の表現にも挑んだ。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "jikoai-kawaism",
+    "title": "自己愛性カワイズム",
+    "producerIds": ["mitchie-m"],
+    "date": "2017-08-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["テクノポップ", "ポップ"],
+    "description": "Mitchie Mによる初音ミクの楽曲。スマホゲーム『白猫プロジェクト』と初音ミクのコラボ曲で、可愛いもの好きで自己愛の強い女子高生のミクを描く。イラストはBUZZが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "sampling-monster",
+    "title": "S∀MPLING MΘNSTER",
+    "producerIds": ["sasakure-uk"],
+    "date": "2017-08-29",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロポップ", "エレクトロ"],
+    "description": "sasakure.UKによる初音ミクの楽曲。スマホゲーム『白猫プロジェクト』と初音ミクのコラボ曲。イラストはなぎみそが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "rooters-song",
+    "title": "Rooter's Song",
+    "producerIds": ["deco27"],
+    "date": "2014-11-21",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "DECO*27による初音ミクの楽曲。スマホゲーム『初音ミク ぐらフィコレクション なぞの音楽すい星』のテーマソング。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "sorezore-ni-jinsei-ga-aru",
+    "title": "それぞれに人生がある",
+    "producerIds": ["pinocchio-p"],
+    "date": "2014-01-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "エレクトロ"],
+    "description": "ピノキオピーによる初音ミクの楽曲。オンラインゲーム会社ゲームポットと初音ミクのコラボに合わせて公開された。動画とイラストはクロユキが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "childhood-shiina-mota",
+    "title": "チャイルドフッド",
+    "producerIds": ["shiina-mota"],
+    "date": "2014-06-27",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロポップ", "ダンス"],
+    "description": "椎名もたによる初音ミクの楽曲。スマホゲーム『ディバインゲート』の初音ミクコラボで、フィールド曲として使われた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "kuro-kuro-kuro",
+    "title": "クロクロクロ",
+    "producerIds": ["kairiki-bear"],
+    "date": "2018-01-23",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "かいりきベアによる初音ミクの楽曲。スマホゲーム『クラッシュフィーバー』と初音ミクのコラボ第3弾のイベント専用BGMとして作られた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "glare-livetune",
+    "title": "glare",
+    "producerIds": ["livetune"],
+    "date": "2019-11-03",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "livetune（kz）による初音ミクの楽曲。スマホゲーム『禍つヴァールハイト』とのコラボ「MIKU x WAHRHEIT LIVE 2019 -glare-」のメインテーマ曲。映像はまさたかPが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "decadence-sasakure",
+    "title": "ディカダンス",
+    "producerIds": ["sasakure-uk"],
+    "date": "2021-12-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["テクノポップ"],
+    "description": "sasakure.UKによる初音ミクの楽曲。ゲーム『フィギュアストーリー』の初音ミクコラボイベントを記念して作られた。イラストは革蝉が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "connected-mwk",
+    "title": "Connected",
+    "producerIds": ["mwk"],
+    "date": "2022-02-03",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "和風"],
+    "description": "Mwkによる初音ミクの楽曲。トレーディングカードゲーム『マジック：ザ・ギャザリング』のカードセット「神河：輝ける世界」の発売を記念して作られた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "harmonize-manbou",
+    "title": "Harmonize",
+    "producerIds": ["manbou-p"],
+    "date": "2024-04-30",
+    "voicebanks": ["初音ミク"],
+    "genres": ["バラード", "ロック"],
+    "description": "家の裏でマンボウが死んでるP（タカハシヨウ）による初音ミクの楽曲。『マジック：ザ・ギャザリング』の「Secret Lair」と初音ミクのコラボのうち、春をテーマにしたカードセットに合わせて公開された。イラストは波多ヒロ。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "memimemi-myunmyun",
+    "title": "メミメミ♡ミュンミュン",
+    "producerIds": ["mitchie-m"],
+    "date": "2025-11-07",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロポップ", "ポップ"],
+    "description": "Mitchie Mによる初音ミクの楽曲。ゲーム『崩壊：スターレイル』のキャラクター「ミュリオン」の曲として、HoYoFair 2025のために作られた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "side-quest-king-kisai",
+    "title": "Side Quest King (KISAI remix)",
+    "producerIds": ["kira"],
+    "date": "2026-04-26",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "エレクトロ"],
+    "description": "ゲーム『崩壊：スターレイル』の3周年テーマソング「Side Quest King」を、KIRAがリミックスし、初音ミクが歌った特別バージョン。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "hoyohoyo-ni-shite-ageru",
+    "title": "HoYoHoYoにしてあげる♪",
+    "producerIds": ["inosoo", "ika"],
+    "date": "2026-04-23",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロポップ", "カバー"],
+    "description": "ikaの「みくみくにしてあげる♪」をもとにした、ゲーム『崩壊：スターレイル』とのコラボ曲。初音ミクが「銀狼LV.999」とともに登場する。リミックスはinosooが手がけた。",
+    "relatedSongIds": ["miku-miku"]
+  },
+  {
+    "id": "da-shi-te-harokeru",
+    "title": "だ・し・て",
+    "producerIds": ["harokeru"],
+    "date": "2026-04-17",
+    "voicebanks": ["初音ミク", "重音テト"],
+    "genres": ["エレクトロ"],
+    "description": "はろけるによる初音ミクと重音テトの楽曲。ゲーム『ゼンレスゾーンゼロ』のキャラクター「シーシィア」のイメージソングで、捕まってしまった彼女が助けを求める。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "yadorigi-eve",
+    "title": "やどりぎ",
+    "producerIds": ["eve"],
+    "date": "2019-01-28",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ", "ロック"],
+    "description": "Eveによる初音ミクの楽曲。スマホゲーム「#コンパス」のヒーロー「ソーン=ユーリエフ」のテーマソング。編曲は沼能友樹が担当した。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "parallel-layer",
+    "title": "パラレルレイヤー",
+    "producerIds": ["lumo"],
+    "date": "2020-10-28",
+    "voicebanks": ["初音ミク", "VY2"],
+    "genres": ["エレクトロポップ"],
+    "description": "lumoによる初音ミクとVY2の楽曲。スマホゲーム「#コンパス」のヒーロー「零夜」のテーマソング。映像はchamooiが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "alice-blue-honeyworks",
+    "title": "アリスブルー",
+    "producerIds": ["honeyworks"],
+    "date": "2021-05-06",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック", "ポップ"],
+    "description": "HoneyWorksによる初音ミクの楽曲。スマホゲーム「#コンパス」のヒーロー「青春 アリス」のテーマソング。HoneyWorksはこのキャラクターのプロデュースも手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "rhythm-deco",
+    "title": "リズム",
+    "producerIds": ["deco27"],
+    "date": "2021-09-26",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "DECO*27による初音ミクの楽曲。リズムゲーム『#コンパス ライブアリーナ』のために書き下ろされたイメージソング。編曲はRockwell。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "steal-you-omoi",
+    "title": "スティールユー",
+    "producerIds": ["omoi"],
+    "date": "2022-02-19",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "Omoiによる初音ミクの楽曲。スマホゲーム「#コンパス」のヒーロー「Bugdoll」のテーマソング。イラストはずみまつが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "burning-burning-burning",
+    "title": "Burning Burning Burning",
+    "producerIds": ["yuyoyuppe"],
+    "date": "2023-04-09",
+    "voicebanks": ["巡音ルカ"],
+    "genres": ["ロック"],
+    "description": "ゆよゆっぺによる巡音ルカの楽曲。スマホゲーム「#コンパス」のヒーロー「天空王 ぶれいずどらごん」のテーマソングで、激しいメタルサウンドが特徴。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "blindness-john",
+    "title": "BLINDNESS",
+    "producerIds": ["john"],
+    "date": "2023-09-10",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "johnによる初音ミクの楽曲。スマホゲーム「#コンパス」のヒーロー「某」のテーマソング。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "dimension-yunosuke",
+    "title": "ディメンション",
+    "producerIds": ["yunosuke"],
+    "date": "2023-11-09",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ"],
+    "description": "雄之助による初音ミクの楽曲。スマホゲーム「#コンパス」のヒーロー「クー・シー」のテーマソング。作詞は牛肉、調声は攻が担当した。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "red-rose-magnetite",
+    "title": "Red Rose",
+    "producerIds": ["hiiragi-magnetite"],
+    "date": "2024-05-31",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "柊マグネタイトによる初音ミクの楽曲。スマホゲーム「#コンパス」のヒーロー「アミスター」のテーマソング。イラストは秋赤音が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "shura-bara",
+    "title": "修羅薔薇",
+    "producerIds": ["teniwoha"],
+    "date": "2024-06-25",
+    "voicebanks": ["v flower"],
+    "genres": ["和風", "ロック"],
+    "description": "てにをはによるv flowerの楽曲。スマホゲーム「#コンパス」のヒーロー「鬼ヶ式うら」のテーマソング。イラストと映像はORIHARAが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "tomoshibi-wotaku",
+    "title": "燭",
+    "producerIds": ["wotaku"],
+    "date": "2024-10-12",
+    "voicebanks": ["鏡音レン"],
+    "genres": ["エレクトロ", "高速曲"],
+    "description": "wotakuによる鏡音レンの楽曲。スマホゲーム「#コンパス」のヒーロー「コラプス」のテーマソング。イラストは水豹が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "zombie-attack-divela",
+    "title": "ゾンビアタック",
+    "producerIds": ["divela"],
+    "date": "2025-04-25",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "DIVELAによる初音ミクの楽曲。スマホゲーム「#コンパス」のヒーロー「みりぽゆ」のテーマソング。イラストはうなみやが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "avert-satsuki",
+    "title": "アヴァート",
+    "producerIds": ["satsuki-32ki"],
+    "date": "2025-12-12",
+    "voicebanks": ["初音ミク", "ナースロボ_タイプT"],
+    "genres": ["エレクトロ"],
+    "description": "サツキによる初音ミクとナースロボ_タイプTの楽曲。スマホゲーム「#コンパス」のヒーロー「メルーニャ・ランチェルナ」のテーマソング。ベースで堀江晶太（kemu）が参加した。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "gone-utsu-p",
+    "title": "gONE",
+    "producerIds": ["utsu-p"],
+    "date": "2026-04-17",
+    "voicebanks": ["重音テト"],
+    "genres": ["ロック"],
+    "description": "鬱Pによる重音テトの楽曲。スマホゲーム「#コンパス」のヒーロー「ファースト」のテーマソングで、重音テトが自分の歩んできた道に疑問を抱く。イラストと動画は金子開発が手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "little-wings-caz",
+    "title": "Little Wings",
+    "producerIds": ["caz"],
+    "date": "2010-01-11",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "Cazによる初音ミクの楽曲。初音ミクをまとったレーシングカーで参戦するGOODSMILE RACING（ミクGT）の、2010年シーズンのテーマソングに選ばれた。イラストはhaqが手がけた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "one-avtechno",
+    "title": "one",
+    "producerIds": ["avtechno"],
+    "date": "2017-04-04",
+    "voicebanks": ["初音ミク"],
+    "genres": ["テクノポップ"],
+    "description": "AVTechNO!による初音ミクの楽曲。GOODSMILE RACINGの2017年のテーマ曲。イラストはTony、映像の監督はコヤマシゲトが務めた。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "rennfahrer",
+    "title": "Rennfahrer",
+    "producerIds": ["hanasoumen-p"],
+    "date": "2018-03-09",
+    "voicebanks": ["初音ミク"],
+    "genres": ["エレクトロ", "ダンス"],
+    "description": "鼻そうめんP（かんざきひろ）による初音ミクの楽曲。GOODSMILE RACING & TeamUKYOの2018年公式応援テーマ曲。この年のレーシングミクのイラストも本人が担当している。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "burning-divela",
+    "title": "Burning!!",
+    "producerIds": ["divela"],
+    "date": "2020-07-17",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ロック"],
+    "description": "DIVELAによる初音ミクの楽曲。「初音ミク GTプロジェクト」の公式テーマソング。",
+    "relatedSongIds": []
+  },
+  {
+    "id": "setsuna-drive",
+    "title": "セツナドライブ",
+    "producerIds": ["taki-yoshimitsu"],
+    "date": "2013-10-24",
+    "voicebanks": ["IA"],
+    "genres": ["ロック"],
+    "description": "9mm Parabellum Bulletの滝善充が作曲・編曲したIAの楽曲。SUPER GTの20周年を記念したアルバム『CiRCUiT BEATS』の収録曲で、作詞は尾形回帰が担当した。",
     "relatedSongIds": []
   }
 ]

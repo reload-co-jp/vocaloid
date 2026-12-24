@@ -201,6 +201,19 @@ export type Album = {
   tracks: AlbumTrack[]
 }
 
+/** product: 商品・企業 / place: 地域・施設 / game: ゲーム / media: アニメ・漫画・番組など / racing: モータースポーツ */
+export type TieupCategory = "product" | "place" | "game" | "media" | "racing"
+
+/** 企業・商品・作品などとのタイアップと、その楽曲 */
+export type Tieup = {
+  id: string
+  category: TieupCategory
+  /** タイアップ先の企業・商品・作品の名前 */
+  client: string
+  /** 発表順。note は実施年や担当キャラクターなど、source はタイアップを確認した出典 URL */
+  songs: { songId: string; note?: string; source: string }[]
+}
+
 /** 派生動画のカテゴリ（ニコニコ動画のタグで集計） */
 export type DerivativeKind =
   "utattemita" | "ensoushitemita" | "odottemita" | "mmd" | "answer"

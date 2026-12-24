@@ -66,6 +66,7 @@ const Page = async ({ params }: Props) => {
   const games = repo.getGamesBySong(song.id)
   const concerts = repo.getConcertsBySong(song.id)
   const albums = repo.getAlbumsBySong(song.id)
+  const tieups = repo.getTieupsBySong(song.id)
   const covers = getCovers(song.id)
   const track = repo.getPlaylistTrack(song)
 
@@ -198,6 +199,22 @@ const Page = async ({ params }: Props) => {
                       <li key={c.id}>
                         <Link href={`${specialPath(c.specialSlug)}#${c.id}`}>
                           {c.shortName}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </dd>
+              </>
+            )}
+            {tieups.length > 0 && (
+              <>
+                <dt>タイアップ</dt>
+                <dd>
+                  <ul className="info__games">
+                    {tieups.map((t) => (
+                      <li key={t.id}>
+                        <Link href={`${specialPath("tie-up-songs")}#${t.id}`}>
+                          {t.client}
                         </Link>
                       </li>
                     ))}

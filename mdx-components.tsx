@@ -4,6 +4,7 @@ import { SongCards, SongLink, SongVideo } from "@/components/archive"
 import { ConcertSetlists, MostPerformedSongs } from "@/components/concerts"
 import { DerivativeRanking } from "@/components/derivatives"
 import { GameSongs } from "@/components/games"
+import { TieupSongs } from "@/components/tieups"
 
 const components: MDXComponents = {
   SongLink,
@@ -15,6 +16,7 @@ const components: MDXComponents = {
   MostPerformedSongs,
   AlbumTracks,
   MostReleasedSongs,
+  TieupSongs,
 }
 
 export function useMDXComponents(): MDXComponents {

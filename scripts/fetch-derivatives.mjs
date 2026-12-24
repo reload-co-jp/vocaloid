@@ -148,6 +148,15 @@ const treeChildren = async (videoId) => {
   }
 }
 
+/** 件数の比では判定できないが、楽曲タグが別の意味の動画（曲の投稿より前の動画など）に多く使われていると確認した楽曲 */
+const AMBIGUOUS_IDS = new Set([
+  "rest-nejishiki",
+  "hirahira-agoaniki",
+  "rhythm-deco",
+  "blindness-john",
+  "burning-burning-burning",
+])
+
 const pickTag = async (song, tags, children) => {
   const base = titleVariants(song.title)
   const baseNorm = base.map(normalize).filter((s) => s.length > 0)
@@ -192,7 +201,9 @@ const pickTag = async (song, tags, children) => {
   return {
     ...best,
     total: all.totalCount,
-    ambiguous: all.totalCount > Math.max(1, children ?? 0) * 15,
+    ambiguous:
+      AMBIGUOUS_IDS.has(song.id) ||
+      all.totalCount > Math.max(1, children ?? 0) * 15,
   }
 }
 

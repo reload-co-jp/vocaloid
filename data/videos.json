@@ -23872,5 +23872,1753 @@
     "kind": "original",
     "label": "YouTube公式（kz-livetune）",
     "publishedAt": "2013-03-21"
+  },
+  {
+    "id": "sm43089818",
+    "songId": "denki-yohou",
+    "platform": "niconico",
+    "videoId": "sm43089818",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-12-01",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43089818/43089818.7953470.M"
+  },
+  {
+    "id": "yt-Imcr7rsBxsc",
+    "songId": "denki-yohou",
+    "platform": "youtube",
+    "videoId": "Imcr7rsBxsc",
+    "kind": "official",
+    "label": "YouTube公式（稲葉曇）",
+    "publishedAt": "2023-10-06"
+  },
+  {
+    "id": "sm43145752",
+    "songId": "gacchuu",
+    "platform": "niconico",
+    "videoId": "sm43145752",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-12-15",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43145752/43145752.51123924.M"
+  },
+  {
+    "id": "yt-Dq2HJl5vKbY",
+    "songId": "gacchuu",
+    "platform": "youtube",
+    "videoId": "Dq2HJl5vKbY",
+    "kind": "official",
+    "label": "YouTube公式（Giga）",
+    "publishedAt": "2023-12-15"
+  },
+  {
+    "id": "sm43365493",
+    "songId": "hyuu-dorodoro",
+    "platform": "niconico",
+    "videoId": "sm43365493",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-02-09",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43365493/43365493.91414763.M"
+  },
+  {
+    "id": "yt-8D_7-jNaErg",
+    "songId": "hyuu-dorodoro",
+    "platform": "youtube",
+    "videoId": "8D_7-jNaErg",
+    "kind": "official",
+    "label": "YouTube公式（栗山夕璃）",
+    "publishedAt": "2024-02-09"
+  },
+  {
+    "id": "sm44813793",
+    "songId": "facade-question",
+    "platform": "niconico",
+    "videoId": "sm44813793",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2025-04-01",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/44813793/44813793.93281245.M"
+  },
+  {
+    "id": "yt-njKdvdYQ-xE",
+    "songId": "facade-question",
+    "platform": "youtube",
+    "videoId": "njKdvdYQ-xE",
+    "kind": "official",
+    "label": "YouTube公式（サツキ）",
+    "publishedAt": "2025-04-01"
+  },
+  {
+    "id": "sm43086737",
+    "songId": "pocket-no-monster",
+    "platform": "niconico",
+    "videoId": "sm43086737",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-12-01",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43086737/43086737.26944605.M"
+  },
+  {
+    "id": "yt-lIoi2r3f5fU",
+    "songId": "pocket-no-monster",
+    "platform": "youtube",
+    "videoId": "lIoi2r3f5fU",
+    "kind": "official",
+    "label": "YouTube公式（ピノキオピー PINOCCHIOP OFFICIAL CHANNEL）",
+    "publishedAt": "2023-10-20"
+  },
+  {
+    "id": "sm43426632",
+    "songId": "party-rock-eternity",
+    "platform": "niconico",
+    "videoId": "sm43426632",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-02-23",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43426632/43426632.89919007.M"
+  },
+  {
+    "id": "yt-MyV8DhouDXY",
+    "songId": "party-rock-eternity",
+    "platform": "youtube",
+    "videoId": "MyV8DhouDXY",
+    "kind": "official",
+    "label": "YouTube公式（八王子P）",
+    "publishedAt": "2024-02-23"
+  },
+  {
+    "id": "sm43089329",
+    "songId": "mirai-donna-darou",
+    "platform": "niconico",
+    "videoId": "sm43089329",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-12-01",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43089329/43089329.6654931.M"
+  },
+  {
+    "id": "yt-EG05Sm68z4s",
+    "songId": "mirai-donna-darou",
+    "platform": "youtube",
+    "videoId": "EG05Sm68z4s",
+    "kind": "official",
+    "label": "YouTube公式（Mitchie M）",
+    "publishedAt": "2023-10-13"
+  },
+  {
+    "id": "sm43315856",
+    "songId": "ore-ghost-type",
+    "platform": "niconico",
+    "videoId": "sm43315856",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-01-27",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43315856/43315856.78165660.M"
+  },
+  {
+    "id": "yt-tVSSFcP90k0",
+    "songId": "ore-ghost-type",
+    "platform": "youtube",
+    "videoId": "tVSSFcP90k0",
+    "kind": "official",
+    "label": "YouTube公式（syudou）",
+    "publishedAt": "2024-01-27"
+  },
+  {
+    "id": "sm43339305",
+    "songId": "go-bippa-dan",
+    "platform": "niconico",
+    "videoId": "sm43339305",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-02-02",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43339305/43339305.80746463.M"
+  },
+  {
+    "id": "yt-OtSKbj_Nz_c",
+    "songId": "go-bippa-dan",
+    "platform": "youtube",
+    "videoId": "OtSKbj_Nz_c",
+    "kind": "official",
+    "label": "YouTube公式（WONDERFUL★OPPORTUNITY!）",
+    "publishedAt": "2024-02-02"
+  },
+  {
+    "id": "sm43462792",
+    "songId": "esper-esper",
+    "platform": "niconico",
+    "videoId": "sm43462792",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-03-01",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43462792/43462792.87710025.M"
+  },
+  {
+    "id": "yt-VA35FGCCX0E",
+    "songId": "esper-esper",
+    "platform": "youtube",
+    "videoId": "VA35FGCCX0E",
+    "kind": "official",
+    "label": "YouTube公式（ナユタン星人Official / NayutalieN）",
+    "publishedAt": "2024-03-01"
+  },
+  {
+    "id": "yt-VxjledMkwyk",
+    "songId": "champion-kanaria",
+    "platform": "youtube",
+    "videoId": "VxjledMkwyk",
+    "kind": "original",
+    "label": "YouTube公式（Kanaria）",
+    "publishedAt": "2024-07-19"
+  },
+  {
+    "id": "sm45413965",
+    "songId": "ooparts-nilfruits",
+    "platform": "niconico",
+    "videoId": "sm45413965",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2025-09-18",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/45413965/45413965.76115224.M"
+  },
+  {
+    "id": "yt-LFZK8GbCmQY",
+    "songId": "ooparts-nilfruits",
+    "platform": "youtube",
+    "videoId": "LFZK8GbCmQY",
+    "kind": "official",
+    "label": "YouTube公式（煮ル果実 / NILFRUITS）",
+    "publishedAt": "2025-09-18"
+  },
+  {
+    "id": "sm43400125",
+    "songId": "mugen-no-ticket",
+    "platform": "niconico",
+    "videoId": "sm43400125",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-02-17",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43400125/43400125.24246017.M"
+  },
+  {
+    "id": "yt-k7Y30h8S7Uw",
+    "songId": "mugen-no-ticket",
+    "platform": "youtube",
+    "videoId": "k7Y30h8S7Uw",
+    "kind": "official",
+    "label": "YouTube公式（marasy8）",
+    "publishedAt": "2024-02-17"
+  },
+  {
+    "id": "sm43766827",
+    "songId": "after-epochs",
+    "platform": "niconico",
+    "videoId": "sm43766827",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-05-10",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43766827/43766827.98027206.M"
+  },
+  {
+    "id": "yt-pykE4kMhUUU",
+    "songId": "after-epochs",
+    "platform": "youtube",
+    "videoId": "pykE4kMhUUU",
+    "kind": "official",
+    "label": "YouTube公式（sasakure. UK）",
+    "publishedAt": "2024-05-10"
+  },
+  {
+    "id": "sm43449029",
+    "songId": "tabi-no-mae-tabi-no-ato",
+    "platform": "niconico",
+    "videoId": "sm43449029",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-02-27",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43449029/43449029.12681832.M"
+  },
+  {
+    "id": "yt-HbS1T4d1P70",
+    "songId": "tabi-no-mae-tabi-no-ato",
+    "platform": "youtube",
+    "videoId": "HbS1T4d1P70",
+    "kind": "official",
+    "label": "YouTube公式（いよわ/ iyowa）",
+    "publishedAt": "2024-02-27"
+  },
+  {
+    "id": "sm43100974",
+    "songId": "kimi-to-sora-wo-tobu",
+    "platform": "niconico",
+    "videoId": "sm43100974",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-12-08",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43100974/43100974.69256910.M"
+  },
+  {
+    "id": "yt-pwBImZgRnVU",
+    "songId": "kimi-to-sora-wo-tobu",
+    "platform": "youtube",
+    "videoId": "pwBImZgRnVU",
+    "kind": "official",
+    "label": "YouTube公式（傘村トータ）",
+    "publishedAt": "2023-12-08"
+  },
+  {
+    "id": "sm43088340",
+    "songId": "sentou-hatsune-miku",
+    "platform": "niconico",
+    "videoId": "sm43088340",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-12-01",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43088340/43088340.78870197.M"
+  },
+  {
+    "id": "yt-knxWl1LzJ10",
+    "songId": "sentou-hatsune-miku",
+    "platform": "youtube",
+    "videoId": "knxWl1LzJ10",
+    "kind": "official",
+    "label": "YouTube公式（cosMo@暴走P）",
+    "publishedAt": "2023-12-01"
+  },
+  {
+    "id": "sm43395859",
+    "songId": "encounter-orangestar",
+    "platform": "niconico",
+    "videoId": "sm43395859",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-02-16",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43395859/43395859.50110629.M"
+  },
+  {
+    "id": "yt-EUMn-kJbNc0",
+    "songId": "encounter-orangestar",
+    "platform": "youtube",
+    "videoId": "EUMn-kJbNc0",
+    "kind": "official",
+    "label": "YouTube公式（Orangestar）",
+    "publishedAt": "2024-02-16"
+  },
+  {
+    "id": "sm43501233",
+    "songId": "glorious-day-eve",
+    "platform": "niconico",
+    "videoId": "sm43501233",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-03-09",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43501233/43501233.68350756.M"
+  },
+  {
+    "id": "yt-ABQvefYR9ec",
+    "songId": "glorious-day-eve",
+    "platform": "youtube",
+    "videoId": "ABQvefYR9ec",
+    "kind": "official",
+    "label": "YouTube公式（Eve）",
+    "publishedAt": "2024-03-09"
+  },
+  {
+    "id": "sm44395702",
+    "songId": "shinka-shinka-shinka",
+    "platform": "niconico",
+    "videoId": "sm44395702",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-12-06",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/44395702/44395702.53380751.M"
+  },
+  {
+    "id": "yt-O_kA7kM3Sos",
+    "songId": "shinka-shinka-shinka",
+    "platform": "youtube",
+    "videoId": "O_kA7kM3Sos",
+    "kind": "official",
+    "label": "YouTube公式（原口沙輔）",
+    "publishedAt": "2024-12-06"
+  },
+  {
+    "id": "yt-rpPqsJj2YwQ",
+    "songId": "dokidoki-surii",
+    "platform": "youtube",
+    "videoId": "rpPqsJj2YwQ",
+    "kind": "original",
+    "label": "YouTube公式（すりぃ）",
+    "publishedAt": "2025-10-21"
+  },
+  {
+    "id": "sm46932337",
+    "songId": "1996-ryo",
+    "platform": "niconico",
+    "videoId": "sm46932337",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2026-10-23",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/46932337/46932337.10417316.M"
+  },
+  {
+    "id": "yt-It-5v1kgaak",
+    "songId": "1996-ryo",
+    "platform": "youtube",
+    "videoId": "It-5v1kgaak",
+    "kind": "official",
+    "label": "YouTube公式（ryo (supercell)）",
+    "publishedAt": "2026-10-23"
+  },
+  {
+    "id": "sm45992688",
+    "songId": "spiral-melodies",
+    "platform": "niconico",
+    "videoId": "sm45992688",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2026-02-27",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/45992688/45992688.88744833.M"
+  },
+  {
+    "id": "yt-yNw89sQOKas",
+    "songId": "spiral-melodies",
+    "platform": "youtube",
+    "videoId": "yNw89sQOKas",
+    "kind": "official",
+    "label": "YouTube公式（Omoi）",
+    "publishedAt": "2026-02-27"
+  },
+  {
+    "id": "sm21274195",
+    "songId": "hitoribocchi-no-ufo",
+    "platform": "niconico",
+    "videoId": "sm21274195",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2013-07-04"
+  },
+  {
+    "id": "yt-WOJlJd0nAMI",
+    "songId": "hitoribocchi-no-ufo",
+    "platform": "youtube",
+    "videoId": "WOJlJd0nAMI",
+    "kind": "official",
+    "label": "YouTube公式（ピノキオピー PINOCCHIOP OFFICIAL CHANNEL）",
+    "publishedAt": "2013-07-29"
+  },
+  {
+    "id": "sm21894027",
+    "songId": "technology-ni-yume-nosete",
+    "platform": "niconico",
+    "videoId": "sm21894027",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2013-09-23"
+  },
+  {
+    "id": "yt-gPIjhBsWPN4",
+    "songId": "technology-ni-yume-nosete",
+    "platform": "youtube",
+    "videoId": "gPIjhBsWPN4",
+    "kind": "official",
+    "label": "YouTube公式（Sony Music (Japan)）"
+  },
+  {
+    "id": "sm24639589",
+    "songId": "tarinai-kabocha",
+    "platform": "niconico",
+    "videoId": "sm24639589",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2014-10-08"
+  },
+  {
+    "id": "yt-A8hnlbtMsUs",
+    "songId": "tarinai-kabocha",
+    "platform": "youtube",
+    "videoId": "A8hnlbtMsUs",
+    "kind": "official",
+    "label": "YouTube公式（ピノキオピー PINOCCHIOP OFFICIAL CHANNEL）",
+    "publishedAt": "2014-10-08"
+  },
+  {
+    "id": "sm15531682",
+    "songId": "aoi-convenience-de-aimashou",
+    "platform": "niconico",
+    "videoId": "sm15531682",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-09-06"
+  },
+  {
+    "id": "sm15538494",
+    "songId": "turkish-march-convenience",
+    "platform": "niconico",
+    "videoId": "sm15538494",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2011-09-07"
+  },
+  {
+    "id": "yt-lI8W7h5Ph5Q",
+    "songId": "turkish-march-convenience",
+    "platform": "youtube",
+    "videoId": "lI8W7h5Ph5Q",
+    "kind": "official",
+    "label": "YouTube公式（ガルナ(オワタP)）",
+    "publishedAt": "2019-09-07"
+  },
+  {
+    "id": "sm20975872",
+    "songId": "convenience-yotte-kaerou-yo",
+    "platform": "niconico",
+    "videoId": "sm20975872",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2013-05-28"
+  },
+  {
+    "id": "so45742235",
+    "songId": "cyan-blue-police",
+    "platform": "niconico",
+    "videoId": "so45742235",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2025-12-22",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/45742235/45742235.79895284.M"
+  },
+  {
+    "id": "yt-H7PR6K7xff0",
+    "songId": "cyan-blue-police",
+    "platform": "youtube",
+    "videoId": "H7PR6K7xff0",
+    "kind": "official",
+    "label": "YouTube公式（Hatsune Miku）",
+    "publishedAt": "2025-12-22"
+  },
+  {
+    "id": "sm23298444",
+    "songId": "e-no-umakatta-tomodachi",
+    "platform": "niconico",
+    "videoId": "sm23298444",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2014-04-10"
+  },
+  {
+    "id": "yt-0tluBqFbAgQ",
+    "songId": "e-no-umakatta-tomodachi",
+    "platform": "youtube",
+    "videoId": "0tluBqFbAgQ",
+    "kind": "official",
+    "label": "YouTube公式（miku pentel）",
+    "publishedAt": "2014-04-10"
+  },
+  {
+    "id": "sm23346876",
+    "songId": "rakugaki-picasso",
+    "platform": "niconico",
+    "videoId": "sm23346876",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2014-04-17"
+  },
+  {
+    "id": "yt-3BPqNgDpReI",
+    "songId": "rakugaki-picasso",
+    "platform": "youtube",
+    "videoId": "3BPqNgDpReI",
+    "kind": "official",
+    "label": "YouTube公式（miku pentel）",
+    "publishedAt": "2014-04-17"
+  },
+  {
+    "id": "sm31017510",
+    "songId": "n-wada-takeaki",
+    "platform": "niconico",
+    "videoId": "sm31017510",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2017-04-14"
+  },
+  {
+    "id": "sm31022957",
+    "songId": "naponapo-returnmatch",
+    "platform": "niconico",
+    "videoId": "sm31022957",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2017-04-14"
+  },
+  {
+    "id": "yt-1YsJgcq-xUA",
+    "songId": "naponapo-returnmatch",
+    "platform": "youtube",
+    "videoId": "1YsJgcq-xUA",
+    "kind": "official",
+    "label": "YouTube公式（OSTER projectテスロ&ロゼット）",
+    "publishedAt": "2017-04-14"
+  },
+  {
+    "id": "yt-qOAKgQRcPg4",
+    "songId": "wolf-yuyoyuppe",
+    "platform": "youtube",
+    "videoId": "qOAKgQRcPg4",
+    "kind": "original",
+    "label": "YouTube公式（ドン・キホーテ公式チャンネル）",
+    "publishedAt": "2017-04-12"
+  },
+  {
+    "id": "yt-7ss1eoETcOY",
+    "songId": "curio-city",
+    "platform": "youtube",
+    "videoId": "7ss1eoETcOY",
+    "kind": "original",
+    "label": "YouTube公式（Hatsune Miku）",
+    "publishedAt": "2021-03-19"
+  },
+  {
+    "id": "yt-D7HH-3wkCJc",
+    "songId": "neo-neon-deco",
+    "platform": "youtube",
+    "videoId": "D7HH-3wkCJc",
+    "kind": "original",
+    "label": "YouTube公式（DECO*27）",
+    "publishedAt": "2020-11-27"
+  },
+  {
+    "id": "sm29765704",
+    "songId": "hanauta-biyori",
+    "platform": "niconico",
+    "videoId": "sm29765704",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2016-10-03"
+  },
+  {
+    "id": "yt-YbEn5rDRqFo",
+    "songId": "hanauta-biyori",
+    "platform": "youtube",
+    "videoId": "YbEn5rDRqFo",
+    "kind": "official",
+    "label": "YouTube公式（40meterP）",
+    "publishedAt": "2016-10-03"
+  },
+  {
+    "id": "sm29796036",
+    "songId": "cocorovoice",
+    "platform": "niconico",
+    "videoId": "sm29796036",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2016-10-08"
+  },
+  {
+    "id": "yt-kn1mfl471-g",
+    "songId": "cocorovoice",
+    "platform": "youtube",
+    "videoId": "kn1mfl471-g",
+    "kind": "official",
+    "label": "YouTube公式（tilt six）",
+    "publishedAt": "2016-10-08"
+  },
+  {
+    "id": "so44705426",
+    "songId": "find-your-voice-satsuki",
+    "platform": "niconico",
+    "videoId": "so44705426",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2025-03-04",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/44705426/44705426.51221157.M"
+  },
+  {
+    "id": "yt-rQwimqfxjR8",
+    "songId": "find-your-voice-satsuki",
+    "platform": "youtube",
+    "videoId": "rQwimqfxjR8",
+    "kind": "official",
+    "label": "YouTube公式（Hatsune Miku）",
+    "publishedAt": "2025-03-04"
+  },
+  {
+    "id": "so45198505",
+    "songId": "believe-day",
+    "platform": "niconico",
+    "videoId": "so45198505",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2025-07-30",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/45198505/45198505.94575348.M"
+  },
+  {
+    "id": "yt-5uRFlH4gCaM",
+    "songId": "believe-day",
+    "platform": "youtube",
+    "videoId": "5uRFlH4gCaM",
+    "kind": "official",
+    "label": "YouTube公式（Hatsune Miku）",
+    "publishedAt": "2025-07-30"
+  },
+  {
+    "id": "so41832085",
+    "songId": "props-police",
+    "platform": "niconico",
+    "videoId": "so41832085",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-02-24",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/41832085/41832085.71953515.M"
+  },
+  {
+    "id": "yt-N1vcMBMIha8",
+    "songId": "props-police",
+    "platform": "youtube",
+    "videoId": "N1vcMBMIha8",
+    "kind": "official",
+    "label": "YouTube公式（Hatsune Miku）",
+    "publishedAt": "2023-02-24"
+  },
+  {
+    "id": "so42043058",
+    "songId": "diva-chinozo",
+    "platform": "niconico",
+    "videoId": "so42043058",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-04-07",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/42043058/42043058.99619010.M"
+  },
+  {
+    "id": "yt-3_a7B6Xa-xU",
+    "songId": "diva-chinozo",
+    "platform": "youtube",
+    "videoId": "3_a7B6Xa-xU",
+    "kind": "official",
+    "label": "YouTube公式（Hatsune Miku）",
+    "publishedAt": "2023-04-07"
+  },
+  {
+    "id": "so43771021",
+    "songId": "strawberry-candy-ze",
+    "platform": "niconico",
+    "videoId": "so43771021",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-05-15",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43771021/43771021.61299550.M"
+  },
+  {
+    "id": "yt-f2c4faX6hR8",
+    "songId": "strawberry-candy-ze",
+    "platform": "youtube",
+    "videoId": "f2c4faX6hR8",
+    "kind": "official",
+    "label": "YouTube公式（Hatsune Miku）",
+    "publishedAt": "2024-05-15"
+  },
+  {
+    "id": "so43759374",
+    "songId": "rest-nejishiki",
+    "platform": "niconico",
+    "videoId": "so43759374",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-05-07",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43759374/43759374.41791635.M"
+  },
+  {
+    "id": "yt-MPvkHqzINo8",
+    "songId": "rest-nejishiki",
+    "platform": "youtube",
+    "videoId": "MPvkHqzINo8",
+    "kind": "official",
+    "label": "YouTube公式（Hatsune Miku）",
+    "publishedAt": "2024-05-07"
+  },
+  {
+    "id": "so39053633",
+    "songId": "jidai-wo-koeta-asobiba-de",
+    "platform": "niconico",
+    "videoId": "so39053633",
+    "kind": "official",
+    "label": "ニコニコ公式（クリプトン公式チャンネル）",
+    "publishedAt": "2021-07-20",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/39053633/39053633.89686826.M"
+  },
+  {
+    "id": "yt--pdYINexYDI",
+    "songId": "jidai-wo-koeta-asobiba-de",
+    "platform": "youtube",
+    "videoId": "-pdYINexYDI",
+    "kind": "original",
+    "label": "YouTube公式（Hatsune Miku）",
+    "publishedAt": "2021-07-16"
+  },
+  {
+    "id": "sm27335408",
+    "songId": "hirahira-agoaniki",
+    "platform": "niconico",
+    "videoId": "sm27335408",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2015-10-10"
+  },
+  {
+    "id": "yt-zqB8R5Nuw1c",
+    "songId": "hirahira-agoaniki",
+    "platform": "youtube",
+    "videoId": "zqB8R5Nuw1c",
+    "kind": "official",
+    "label": "YouTube公式（アゴアニキ）",
+    "publishedAt": "2015-10-11"
+  },
+  {
+    "id": "yt-6vkcFND8uN4",
+    "songId": "another-memory-capchii",
+    "platform": "youtube",
+    "videoId": "6vkcFND8uN4",
+    "kind": "original",
+    "label": "YouTube公式（Hatsune Miku）",
+    "publishedAt": "2023-01-23"
+  },
+  {
+    "id": "yt-AeE_Ue2ok0g",
+    "songId": "mugen-vision",
+    "platform": "youtube",
+    "videoId": "AeE_Ue2ok0g",
+    "kind": "original",
+    "label": "YouTube公式（40meterP）",
+    "publishedAt": "2021-11-20"
+  },
+  {
+    "id": "sm20704019",
+    "songId": "shimizu-motsu-curry-no-uta",
+    "platform": "niconico",
+    "videoId": "sm20704019",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2013-04-26"
+  },
+  {
+    "id": "so42102391",
+    "songId": "kisetsu-no-hoho-to-wonderland",
+    "platform": "niconico",
+    "videoId": "so42102391",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-04-19",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/42102391/42102391.97488733.M"
+  },
+  {
+    "id": "yt-Rjt6t5EESM8",
+    "songId": "kisetsu-no-hoho-to-wonderland",
+    "platform": "youtube",
+    "videoId": "Rjt6t5EESM8",
+    "kind": "official",
+    "label": "YouTube公式（Hatsune Miku）",
+    "publishedAt": "2023-04-19"
+  },
+  {
+    "id": "yt-KwAtJVZ9eEw",
+    "songId": "snowflakes-story",
+    "platform": "youtube",
+    "videoId": "KwAtJVZ9eEw",
+    "kind": "original",
+    "label": "YouTube公式（Hatsune Miku）",
+    "publishedAt": "2023-12-01"
+  },
+  {
+    "id": "so44371148",
+    "songId": "snow-bloom-rsd",
+    "platform": "niconico",
+    "videoId": "so44371148",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-11-29",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/44371148/44371148.75873572.M"
+  },
+  {
+    "id": "yt-_E40b7C64Oo",
+    "songId": "snow-bloom-rsd",
+    "platform": "youtube",
+    "videoId": "_E40b7C64Oo",
+    "kind": "official",
+    "label": "YouTube公式（Hatsune Miku）",
+    "publishedAt": "2024-11-29"
+  },
+  {
+    "id": "so44809321",
+    "songId": "hana-no-tayori-doriko",
+    "platform": "niconico",
+    "videoId": "so44809321",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2025-03-28",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/44809321/44809321.67419036.M"
+  },
+  {
+    "id": "yt-vaXCJkcYpgU",
+    "songId": "hana-no-tayori-doriko",
+    "platform": "youtube",
+    "videoId": "vaXCJkcYpgU",
+    "kind": "official",
+    "label": "YouTube公式（Hatsune Miku）",
+    "publishedAt": "2025-03-28"
+  },
+  {
+    "id": "so39328194",
+    "songId": "jump-up-deco",
+    "platform": "niconico",
+    "videoId": "so39328194",
+    "kind": "official",
+    "label": "ニコニコ公式（クリプトン公式チャンネル）",
+    "publishedAt": "2021-09-16",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/39328194/39328194.72043703.M"
+  },
+  {
+    "id": "yt-7LE25_3CCco",
+    "songId": "jump-up-deco",
+    "platform": "youtube",
+    "videoId": "7LE25_3CCco",
+    "kind": "original",
+    "label": "YouTube公式（Hatsune Miku）",
+    "publishedAt": "2021-08-30"
+  },
+  {
+    "id": "so43086829",
+    "songId": "starry-start",
+    "platform": "niconico",
+    "videoId": "so43086829",
+    "kind": "official",
+    "label": "ニコニコ公式（クリプトン公式チャンネル）",
+    "publishedAt": "2023-12-15",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43086829/43086829.8972375.M"
+  },
+  {
+    "id": "yt-pvG05Z4J8s0",
+    "songId": "starry-start",
+    "platform": "youtube",
+    "videoId": "pvG05Z4J8s0",
+    "kind": "original",
+    "label": "YouTube公式（Hatsune Miku）",
+    "publishedAt": "2022-08-31"
+  },
+  {
+    "id": "sm17625594",
+    "songId": "ungai-souten",
+    "platform": "niconico",
+    "videoId": "sm17625594",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2012-04-23"
+  },
+  {
+    "id": "so45216965",
+    "songId": "wochirare",
+    "platform": "niconico",
+    "videoId": "so45216965",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2025-07-25",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/45216965/45216965.52398732.M"
+  },
+  {
+    "id": "yt-UWnFV68cpQM",
+    "songId": "wochirare",
+    "platform": "youtube",
+    "videoId": "UWnFV68cpQM",
+    "kind": "official",
+    "label": "YouTube公式（Hatsune Miku）",
+    "publishedAt": "2025-07-25"
+  },
+  {
+    "id": "sm46807955",
+    "songId": "ghost-summon",
+    "platform": "niconico",
+    "videoId": "sm46807955",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2026-09-18",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/46807955/46807955.22727200.M"
+  },
+  {
+    "id": "yt-38CEVdlTgBI",
+    "songId": "ghost-summon",
+    "platform": "youtube",
+    "videoId": "38CEVdlTgBI",
+    "kind": "official",
+    "label": "YouTube公式（香椎モイミ）",
+    "publishedAt": "2026-09-18"
+  },
+  {
+    "id": "so44750083",
+    "songId": "idol-senshi",
+    "platform": "niconico",
+    "videoId": "so44750083",
+    "kind": "official",
+    "label": "ニコニコ公式（クリプトン公式チャンネル）",
+    "publishedAt": "2025-03-11",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/44750083/44750083.44924826.M"
+  },
+  {
+    "id": "yt-0EXWmuKg-RI",
+    "songId": "idol-senshi",
+    "platform": "youtube",
+    "videoId": "0EXWmuKg-RI",
+    "kind": "original",
+    "label": "YouTube公式（ガンダムチャンネル）",
+    "publishedAt": "2025-03-08"
+  },
+  {
+    "id": "yt-2oOPlAnbUtQ",
+    "songId": "meisaku-kessaku-masterpiece",
+    "platform": "youtube",
+    "videoId": "2oOPlAnbUtQ",
+    "kind": "original",
+    "label": "YouTube公式（あはれ!名作くん）",
+    "publishedAt": "2018-03-21"
+  },
+  {
+    "id": "sm44036082",
+    "songId": "thank-you-dropkick",
+    "platform": "niconico",
+    "videoId": "sm44036082",
+    "kind": "official",
+    "label": "ニコニコ公式（邪神ちゃんドロップキック）",
+    "publishedAt": "2024-08-29",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/44036082/44036082.76177649.M"
+  },
+  {
+    "id": "yt-GQSX6jbTw2g",
+    "songId": "thank-you-dropkick",
+    "platform": "youtube",
+    "videoId": "GQSX6jbTw2g",
+    "kind": "original",
+    "label": "YouTube公式（【公式】邪神ちゃんねる【切り抜きOK】）",
+    "publishedAt": "2021-10-02"
+  },
+  {
+    "id": "sm45025054",
+    "songId": "hakudou",
+    "platform": "niconico",
+    "videoId": "sm45025054",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2025-05-27",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/45025054/45025054.80642359.M"
+  },
+  {
+    "id": "yt-4Lo9ChANhr4",
+    "songId": "hakudou",
+    "platform": "youtube",
+    "videoId": "4Lo9ChANhr4",
+    "kind": "official",
+    "label": "YouTube公式（Giga）",
+    "publishedAt": "2025-05-27"
+  },
+  {
+    "id": "so45023064",
+    "songId": "kokoro-dream",
+    "platform": "niconico",
+    "videoId": "so45023064",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2025-05-27",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/45023064/45023064.82527848.M"
+  },
+  {
+    "id": "yt-bgjxAHqxi1Q",
+    "songId": "kokoro-dream",
+    "platform": "youtube",
+    "videoId": "bgjxAHqxi1Q",
+    "kind": "official",
+    "label": "YouTube公式（#コンパス 戦闘摂理解析システム 公式チャンネル）",
+    "publishedAt": "2025-05-27"
+  },
+  {
+    "id": "sm22294993",
+    "songId": "kokoro-palette",
+    "platform": "niconico",
+    "videoId": "sm22294993",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2013-11-20"
+  },
+  {
+    "id": "yt-mC_cqOD3WV8",
+    "songId": "kokoro-palette",
+    "platform": "youtube",
+    "videoId": "mC_cqOD3WV8",
+    "kind": "official",
+    "label": "YouTube公式（40meterP）",
+    "publishedAt": "2014-03-26"
+  },
+  {
+    "id": "sm41932161",
+    "songId": "black-liar-yugica",
+    "platform": "niconico",
+    "videoId": "sm41932161",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-03-19",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/41932161/41932161.26583771.M"
+  },
+  {
+    "id": "yt-Ch-uvPM7Tdg",
+    "songId": "black-liar-yugica",
+    "platform": "youtube",
+    "videoId": "Ch-uvPM7Tdg",
+    "kind": "official",
+    "label": "YouTube公式（ブラックチャンネル）",
+    "publishedAt": "2023-03-19"
+  },
+  {
+    "id": "sm42548635",
+    "songId": "kaze-to-nare-neru",
+    "platform": "niconico",
+    "videoId": "sm42548635",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-08-05",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/42548635/42548635.70212296.M"
+  },
+  {
+    "id": "yt-2VGF_qW26S8",
+    "songId": "kaze-to-nare-neru",
+    "platform": "youtube",
+    "videoId": "2VGF_qW26S8",
+    "kind": "official",
+    "label": "YouTube公式（運命の巻戻士 公式チャンネル）",
+    "publishedAt": "2023-08-05"
+  },
+  {
+    "id": "sm43442859",
+    "songId": "rewind-world",
+    "platform": "niconico",
+    "videoId": "sm43442859",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-02-24",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43442859/43442859.2984261.M"
+  },
+  {
+    "id": "yt-jd6FDqnr_K8",
+    "songId": "rewind-world",
+    "platform": "youtube",
+    "videoId": "jd6FDqnr_K8",
+    "kind": "official",
+    "label": "YouTube公式（運命の巻戻士 公式チャンネル）",
+    "publishedAt": "2024-02-24"
+  },
+  {
+    "id": "sm45965243",
+    "songId": "housou-haraguchi",
+    "platform": "niconico",
+    "videoId": "sm45965243",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2026-02-19",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/45965243/45965243.75777486.M"
+  },
+  {
+    "id": "yt-Tp4pTeTTQz4",
+    "songId": "housou-haraguchi",
+    "platform": "youtube",
+    "videoId": "Tp4pTeTTQz4",
+    "kind": "official",
+    "label": "YouTube公式（原口沙輔）",
+    "publishedAt": "2026-02-19"
+  },
+  {
+    "id": "yt-khfoOOarBiY",
+    "songId": "ubugoe-kikuo",
+    "platform": "youtube",
+    "videoId": "khfoOOarBiY",
+    "kind": "original",
+    "label": "YouTube公式（KAKEXUN）",
+    "publishedAt": "2014-10-10"
+  },
+  {
+    "id": "sm27460140",
+    "songId": "find-the-light",
+    "platform": "niconico",
+    "videoId": "sm27460140",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2015-10-27"
+  },
+  {
+    "id": "sm27472694",
+    "songId": "amazing-magician",
+    "platform": "niconico",
+    "videoId": "sm27472694",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2015-10-29",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/27472694/27472694.99546875.M"
+  },
+  {
+    "id": "yt-H_13BVmiANU",
+    "songId": "amazing-magician",
+    "platform": "youtube",
+    "videoId": "H_13BVmiANU",
+    "kind": "official",
+    "label": "YouTube公式（Mitchie M）",
+    "publishedAt": "2016-02-13"
+  },
+  {
+    "id": "sm31825017",
+    "songId": "jikoai-kawaism",
+    "platform": "niconico",
+    "videoId": "sm31825017",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2017-08-29",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/31825017/31825017.12962535.M"
+  },
+  {
+    "id": "yt-AqyCNIllQ7o",
+    "songId": "jikoai-kawaism",
+    "platform": "youtube",
+    "videoId": "AqyCNIllQ7o",
+    "kind": "official",
+    "label": "YouTube公式（Mitchie M）",
+    "publishedAt": "2017-08-29"
+  },
+  {
+    "id": "sm31827247",
+    "songId": "sampling-monster",
+    "platform": "niconico",
+    "videoId": "sm31827247",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2017-08-29"
+  },
+  {
+    "id": "yt-pU6-mLhPKGA",
+    "songId": "sampling-monster",
+    "platform": "youtube",
+    "videoId": "pU6-mLhPKGA",
+    "kind": "official",
+    "label": "YouTube公式（sasakure.UK_UMAA）",
+    "publishedAt": "2017-08-29"
+  },
+  {
+    "id": "sm24960251",
+    "songId": "rooters-song",
+    "platform": "niconico",
+    "videoId": "sm24960251",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2014-11-21"
+  },
+  {
+    "id": "yt-7DCgArsBq4s",
+    "songId": "rooters-song",
+    "platform": "youtube",
+    "videoId": "7DCgArsBq4s",
+    "kind": "official",
+    "label": "YouTube公式（U/M/A/A Inc.）",
+    "publishedAt": "2014-11-21"
+  },
+  {
+    "id": "sm22748403",
+    "songId": "sorezore-ni-jinsei-ga-aru",
+    "platform": "niconico",
+    "videoId": "sm22748403",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2014-01-27"
+  },
+  {
+    "id": "yt--t3gg6NH_kA",
+    "songId": "sorezore-ni-jinsei-ga-aru",
+    "platform": "youtube",
+    "videoId": "-t3gg6NH_kA",
+    "kind": "official",
+    "label": "YouTube公式（ピノキオピー PINOCCHIOP OFFICIAL CHANNEL）",
+    "publishedAt": "2014-01-27"
+  },
+  {
+    "id": "yt-F5lJUwNxNVQ",
+    "songId": "childhood-shiina-mota",
+    "platform": "youtube",
+    "videoId": "F5lJUwNxNVQ",
+    "kind": "original",
+    "label": "YouTube公式（ディバインチャンネル）",
+    "publishedAt": "2014-06-27"
+  },
+  {
+    "id": "yt-V6d2GRXRmMw",
+    "songId": "kuro-kuro-kuro",
+    "platform": "youtube",
+    "videoId": "V6d2GRXRmMw",
+    "kind": "original",
+    "label": "YouTube公式（クラッシュフィーバー公式）",
+    "publishedAt": "2018-01-23"
+  },
+  {
+    "id": "yt-lPCiuR2_IR4",
+    "songId": "glare-livetune",
+    "platform": "youtube",
+    "videoId": "lPCiuR2_IR4",
+    "kind": "original",
+    "label": "YouTube公式（kz-livetune）",
+    "publishedAt": "2019-11-03"
+  },
+  {
+    "id": "sm39827193",
+    "songId": "decadence-sasakure",
+    "platform": "niconico",
+    "videoId": "sm39827193",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2021-12-30",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/39827193/39827193.99294746.M"
+  },
+  {
+    "id": "yt-76FXPXzEl7w",
+    "songId": "decadence-sasakure",
+    "platform": "youtube",
+    "videoId": "76FXPXzEl7w",
+    "kind": "official",
+    "label": "YouTube公式（sasakure. UK）",
+    "publishedAt": "2021-12-30"
+  },
+  {
+    "id": "yt-t6wmQy-5EAM",
+    "songId": "connected-mwk",
+    "platform": "youtube",
+    "videoId": "t6wmQy-5EAM",
+    "kind": "original",
+    "label": "YouTube公式（Hatsune Miku）",
+    "publishedAt": "2022-02-03"
+  },
+  {
+    "id": "so43727576",
+    "songId": "harmonize-manbou",
+    "platform": "niconico",
+    "videoId": "so43727576",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-04-30",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43727576/43727576.13878174.M"
+  },
+  {
+    "id": "yt-3zhn-nFnaOM",
+    "songId": "harmonize-manbou",
+    "platform": "youtube",
+    "videoId": "3zhn-nFnaOM",
+    "kind": "official",
+    "label": "YouTube公式（Hatsune Miku）",
+    "publishedAt": "2024-04-30"
+  },
+  {
+    "id": "yt-RF7PdpU95UE",
+    "songId": "memimemi-myunmyun",
+    "platform": "youtube",
+    "videoId": "RF7PdpU95UE",
+    "kind": "original",
+    "label": "YouTube公式（Mitchie M）",
+    "publishedAt": "2025-11-07"
+  },
+  {
+    "id": "so46239386",
+    "songId": "side-quest-king-kisai",
+    "platform": "niconico",
+    "videoId": "so46239386",
+    "kind": "official",
+    "label": "ニコニコ公式（クリプトン公式チャンネル）",
+    "publishedAt": "2026-04-29",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/46239386/46239386.9513757.M"
+  },
+  {
+    "id": "yt-WSDSWdIt3jY",
+    "songId": "side-quest-king-kisai",
+    "platform": "youtube",
+    "videoId": "WSDSWdIt3jY",
+    "kind": "original",
+    "label": "YouTube公式（Hatsune Miku）",
+    "publishedAt": "2026-04-26"
+  },
+  {
+    "id": "so46239368",
+    "songId": "hoyohoyo-ni-shite-ageru",
+    "platform": "niconico",
+    "videoId": "so46239368",
+    "kind": "official",
+    "label": "ニコニコ公式（クリプトン公式チャンネル）",
+    "publishedAt": "2026-04-28",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/46239368/46239368.12818492.M"
+  },
+  {
+    "id": "yt-A7KbelltKEM",
+    "songId": "hoyohoyo-ni-shite-ageru",
+    "platform": "youtube",
+    "videoId": "A7KbelltKEM",
+    "kind": "original",
+    "label": "YouTube公式（Hatsune Miku）",
+    "publishedAt": "2026-04-23"
+  },
+  {
+    "id": "sm46193443",
+    "songId": "da-shi-te-harokeru",
+    "platform": "niconico",
+    "videoId": "sm46193443",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2026-04-19",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/46193443/46193443.79524952.M"
+  },
+  {
+    "id": "yt-c4UFhgGrRCk",
+    "songId": "da-shi-te-harokeru",
+    "platform": "youtube",
+    "videoId": "c4UFhgGrRCk",
+    "kind": "official",
+    "label": "YouTube公式（はろける・HALLO CEL）",
+    "publishedAt": "2026-04-17"
+  },
+  {
+    "id": "so43309410",
+    "songId": "yadorigi-eve",
+    "platform": "niconico",
+    "videoId": "so43309410",
+    "kind": "official",
+    "label": "ニコニコ公式（#コンパス 戦闘摂理解析システム）",
+    "publishedAt": "2024-01-28",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43309410/43309410.41316012.M"
+  },
+  {
+    "id": "sm37728658",
+    "songId": "parallel-layer",
+    "platform": "niconico",
+    "videoId": "sm37728658",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2020-10-28",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/37728658/37728658.78978326.M"
+  },
+  {
+    "id": "yt-AegqO851dwY",
+    "songId": "parallel-layer",
+    "platform": "youtube",
+    "videoId": "AegqO851dwY",
+    "kind": "official",
+    "label": "YouTube公式（lu mo）",
+    "publishedAt": "2020-10-28"
+  },
+  {
+    "id": "sm38696181",
+    "songId": "alice-blue-honeyworks",
+    "platform": "niconico",
+    "videoId": "sm38696181",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2021-05-06",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/38696181/38696181.21279032.M"
+  },
+  {
+    "id": "yt-GZy-zHU1daw",
+    "songId": "alice-blue-honeyworks",
+    "platform": "youtube",
+    "videoId": "GZy-zHU1daw",
+    "kind": "official",
+    "label": "YouTube公式（HoneyWorks OFFICIAL）",
+    "publishedAt": "2021-05-06"
+  },
+  {
+    "id": "sm39383441",
+    "songId": "rhythm-deco",
+    "platform": "niconico",
+    "videoId": "sm39383441",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2021-09-26",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/39383441/39383441.84958899.M"
+  },
+  {
+    "id": "yt-pyTeUQpAOwY",
+    "songId": "rhythm-deco",
+    "platform": "youtube",
+    "videoId": "pyTeUQpAOwY",
+    "kind": "official",
+    "label": "YouTube公式（DECO*27）",
+    "publishedAt": "2021-09-26"
+  },
+  {
+    "id": "sm40065313",
+    "songId": "steal-you-omoi",
+    "platform": "niconico",
+    "videoId": "sm40065313",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2022-02-19",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/40065313/40065313.91698126.M"
+  },
+  {
+    "id": "yt-0RjORldjjWA",
+    "songId": "steal-you-omoi",
+    "platform": "youtube",
+    "videoId": "0RjORldjjWA",
+    "kind": "official",
+    "label": "YouTube公式（Omoi）",
+    "publishedAt": "2022-02-19"
+  },
+  {
+    "id": "sm42060670",
+    "songId": "burning-burning-burning",
+    "platform": "niconico",
+    "videoId": "sm42060670",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-04-10",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/42060670/42060670.3056983.M"
+  },
+  {
+    "id": "yt-EsVcxLXl4pE",
+    "songId": "burning-burning-burning",
+    "platform": "youtube",
+    "videoId": "EsVcxLXl4pE",
+    "kind": "official",
+    "label": "YouTube公式（ゆよゆっぺ）",
+    "publishedAt": "2023-04-09"
+  },
+  {
+    "id": "sm42743030",
+    "songId": "blindness-john",
+    "platform": "niconico",
+    "videoId": "sm42743030",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-09-10",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/42743030/42743030.63305628.M"
+  },
+  {
+    "id": "yt-vOyl7a9zAG0",
+    "songId": "blindness-john",
+    "platform": "youtube",
+    "videoId": "vOyl7a9zAG0",
+    "kind": "official",
+    "label": "YouTube公式（john / TOOBOE）",
+    "publishedAt": "2023-09-10"
+  },
+  {
+    "id": "sm43001284",
+    "songId": "dimension-yunosuke",
+    "platform": "niconico",
+    "videoId": "sm43001284",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2023-11-09",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43001284/43001284.7046721.M"
+  },
+  {
+    "id": "yt-tM6S7sUn1qw",
+    "songId": "dimension-yunosuke",
+    "platform": "youtube",
+    "videoId": "tM6S7sUn1qw",
+    "kind": "official",
+    "label": "YouTube公式（雄之助/Yunosuke）",
+    "publishedAt": "2023-11-09"
+  },
+  {
+    "id": "sm43853429",
+    "songId": "red-rose-magnetite",
+    "platform": "niconico",
+    "videoId": "sm43853429",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-05-31",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43853429/43853429.8351728.M"
+  },
+  {
+    "id": "yt-4cjuCsOrXGI",
+    "songId": "red-rose-magnetite",
+    "platform": "youtube",
+    "videoId": "4cjuCsOrXGI",
+    "kind": "official",
+    "label": "YouTube公式（柊マグネタイト）",
+    "publishedAt": "2024-05-31"
+  },
+  {
+    "id": "sm43971315",
+    "songId": "shura-bara",
+    "platform": "niconico",
+    "videoId": "sm43971315",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-08-15",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43971315/43971315.17222545.M"
+  },
+  {
+    "id": "yt-SkzHGOLdvsA",
+    "songId": "shura-bara",
+    "platform": "youtube",
+    "videoId": "SkzHGOLdvsA",
+    "kind": "official",
+    "label": "YouTube公式（てにをは）",
+    "publishedAt": "2024-06-25"
+  },
+  {
+    "id": "sm44206354",
+    "songId": "tomoshibi-wotaku",
+    "platform": "niconico",
+    "videoId": "sm44206354",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2024-10-12",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/44206354/44206354.26440524.M"
+  },
+  {
+    "id": "yt-npEandV0PZo",
+    "songId": "tomoshibi-wotaku",
+    "platform": "youtube",
+    "videoId": "npEandV0PZo",
+    "kind": "official",
+    "label": "YouTube公式（wotaku）",
+    "publishedAt": "2024-10-12"
+  },
+  {
+    "id": "sm44907235",
+    "songId": "zombie-attack-divela",
+    "platform": "niconico",
+    "videoId": "sm44907235",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2025-04-25",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/44907235/44907235.22510053.M"
+  },
+  {
+    "id": "yt-y97tZYe9Fkc",
+    "songId": "zombie-attack-divela",
+    "platform": "youtube",
+    "videoId": "y97tZYe9Fkc",
+    "kind": "official",
+    "label": "YouTube公式（DIVELA / Official）",
+    "publishedAt": "2025-04-25"
+  },
+  {
+    "id": "sm45709196",
+    "songId": "avert-satsuki",
+    "platform": "niconico",
+    "videoId": "sm45709196",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2025-12-12",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/45709196/45709196.31670212.M"
+  },
+  {
+    "id": "yt-dFNh-Ibxt-Y",
+    "songId": "avert-satsuki",
+    "platform": "youtube",
+    "videoId": "dFNh-Ibxt-Y",
+    "kind": "official",
+    "label": "YouTube公式（サツキ）",
+    "publishedAt": "2025-12-12"
+  },
+  {
+    "id": "sm46180736",
+    "songId": "gone-utsu-p",
+    "platform": "niconico",
+    "videoId": "sm46180736",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2026-04-17",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/46180736/46180736.80823751.M"
+  },
+  {
+    "id": "yt-lv1M-a8baCQ",
+    "songId": "gone-utsu-p",
+    "platform": "youtube",
+    "videoId": "lv1M-a8baCQ",
+    "kind": "official",
+    "label": "YouTube公式（鬱P / Utsu-P）",
+    "publishedAt": "2026-04-17"
+  },
+  {
+    "id": "sm9355254",
+    "songId": "little-wings-caz",
+    "platform": "niconico",
+    "videoId": "sm9355254",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2010-01-11"
+  },
+  {
+    "id": "sm30961331",
+    "songId": "one-avtechno",
+    "platform": "niconico",
+    "videoId": "sm30961331",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2017-04-04"
+  },
+  {
+    "id": "yt-C_rFS-XFd3A",
+    "songId": "one-avtechno",
+    "platform": "youtube",
+    "videoId": "C_rFS-XFd3A",
+    "kind": "official",
+    "label": "YouTube公式（AVTechNO）",
+    "publishedAt": "2017-04-04"
+  },
+  {
+    "id": "sm32855565",
+    "songId": "rennfahrer",
+    "platform": "niconico",
+    "videoId": "sm32855565",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2018-03-09"
+  },
+  {
+    "id": "yt-1dRY09oVX_8",
+    "songId": "rennfahrer",
+    "platform": "youtube",
+    "videoId": "1dRY09oVX_8",
+    "kind": "official",
+    "label": "YouTube公式（かんざきひろ / Kanzaki Hiro）",
+    "publishedAt": "2018-03-09"
+  },
+  {
+    "id": "so37202208",
+    "songId": "burning-divela",
+    "platform": "niconico",
+    "videoId": "so37202208",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2020-07-17",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/37202208/37202208.61713023.M"
+  },
+  {
+    "id": "yt-9iaggAt68v0",
+    "songId": "burning-divela",
+    "platform": "youtube",
+    "videoId": "9iaggAt68v0",
+    "kind": "official",
+    "label": "YouTube公式（Hatsune Miku）",
+    "publishedAt": "2020-07-17"
+  },
+  {
+    "id": "so22111664",
+    "songId": "setsuna-drive",
+    "platform": "niconico",
+    "videoId": "so22111664",
+    "kind": "original",
+    "label": "オリジナル投稿",
+    "publishedAt": "2013-10-24"
+  },
+  {
+    "id": "yt-ya2T0QGdr4M",
+    "songId": "setsuna-drive",
+    "platform": "youtube",
+    "videoId": "ya2T0QGdr4M",
+    "kind": "official",
+    "label": "YouTube公式（IA PROJECT）",
+    "publishedAt": "2013-10-24"
   }
 ]

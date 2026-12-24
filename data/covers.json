@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23",
+  "fetchedAt": "2026-12-24",
   "items": [
     {
       "songId": "ievan-polkka",
@@ -26218,6 +26218,331 @@
       "publishedAt": "2020-12-16",
       "views": 21138,
       "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/37970116/37970116.34599525.M"
+    },
+    {
+      "songId": "denki-yohou",
+      "platform": "niconico",
+      "videoId": "sm44618435",
+      "title": "【梓川】電気予報 / 稲葉曇【歌ってみた】",
+      "author": "梓川",
+      "publishedAt": "2025-02-06",
+      "views": 27073,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/44618435/44618435.46155392.M"
+    },
+    {
+      "songId": "denki-yohou",
+      "platform": "niconico",
+      "videoId": "sm42861908",
+      "title": "電気予報　歌ってみた【Neco_】",
+      "author": "Neco_",
+      "publishedAt": "2023-10-08",
+      "views": 18498,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/42861908/42861908.5686814.M"
+    },
+    {
+      "songId": "gacchuu",
+      "platform": "niconico",
+      "videoId": "sm44349079",
+      "title": "【歌コレ2024秋】ガッチュー！ をほぼポケモンみたいな見た目のキメラが歌ってみた！！【継木マイラ】",
+      "author": "継木マイラ",
+      "publishedAt": "2024-11-22",
+      "views": 16261,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/44349079/44349079.69606027.M"
+    },
+    {
+      "songId": "hyuu-dorodoro",
+      "platform": "niconico",
+      "videoId": "sm43555983",
+      "title": "ひゅ～どろどろ/歌ってみた【貴方のあんちゃん】",
+      "author": "貴方のあんちゃんVAMKISS",
+      "publishedAt": "2024-03-24",
+      "views": 14935,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43555983/43555983.29471518.M"
+    },
+    {
+      "songId": "hyuu-dorodoro",
+      "platform": "niconico",
+      "videoId": "sm43456091",
+      "title": "「ひゅ～どろどろ」歌ってみた＠溝",
+      "author": "うぽつ絶対殺すマン",
+      "publishedAt": "2024-02-27",
+      "views": 11104,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43456091/43456091.4890675.M"
+    },
+    {
+      "songId": "ore-ghost-type",
+      "platform": "niconico",
+      "videoId": "sm43425244",
+      "title": "【がおー】俺ゴーストタイプ【歌ってみた】",
+      "author": "がおー",
+      "publishedAt": "2024-02-21",
+      "views": 90708,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43425244/43425244.58828000.M"
+    },
+    {
+      "songId": "ooparts-nilfruits",
+      "platform": "niconico",
+      "videoId": "sm45473561",
+      "title": "オーパーツ　歌ってみた－遊",
+      "author": "宮下遊",
+      "publishedAt": "2025-10-03",
+      "views": 73722,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/45473561/45473561.90893689.M"
+    },
+    {
+      "songId": "ooparts-nilfruits",
+      "platform": "niconico",
+      "videoId": "sm45441330",
+      "title": "オーパーツ / 煮ル果実【OOPÁRTS】 - covered by 甲斐 澄晴【歌ってみた】",
+      "author": "ろけっと560",
+      "publishedAt": "2025-09-25",
+      "views": 11027,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/45441330/45441330.84780.M"
+    },
+    {
+      "songId": "mugen-no-ticket",
+      "platform": "niconico",
+      "videoId": "sm45180331",
+      "title": "むげんのチケット - さすていん ＆ 芽々子 -【 #歌ってみた 】",
+      "author": "芽々子ஐ*",
+      "publishedAt": "2025-07-13",
+      "views": 10401,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/45180331/45180331.18091584.M"
+    },
+    {
+      "songId": "encounter-orangestar",
+      "platform": "niconico",
+      "videoId": "sm43516868",
+      "title": "Encounter/Orangestar cover 冬木 凪",
+      "author": "冬木 凪",
+      "publishedAt": "2024-03-13",
+      "views": 33496,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43516868/43516868.9114267.M"
+    },
+    {
+      "songId": "shinka-shinka-shinka",
+      "platform": "niconico",
+      "videoId": "sm45265483",
+      "title": "【歌ってみた】しんかしんかしんか / 原口沙輔 ( covered by かしこまり )",
+      "author": "かしこまり",
+      "publishedAt": "2025-08-08",
+      "views": 13112,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/45265483/45265483.31610487.M"
+    },
+    {
+      "songId": "hitoribocchi-no-ufo",
+      "platform": "niconico",
+      "videoId": "sm29413933",
+      "title": "ひとりぼっちのユーエフオー 歌った 【あらき】",
+      "author": "あらき",
+      "publishedAt": "2016-08-10",
+      "views": 240011
+    },
+    {
+      "songId": "hitoribocchi-no-ufo",
+      "platform": "niconico",
+      "videoId": "sm32570822",
+      "title": "ひとりぼっちのユーエフオー　歌ってみた。　nameless",
+      "author": "nameless",
+      "publishedAt": "2018-01-12",
+      "views": 46071
+    },
+    {
+      "songId": "n-wada-takeaki",
+      "platform": "niconico",
+      "videoId": "sm31192716",
+      "title": "エヌ 　歌ってみた　【un:c （あんく）】",
+      "author": "un:c",
+      "publishedAt": "2017-05-11",
+      "views": 214807
+    },
+    {
+      "songId": "n-wada-takeaki",
+      "platform": "niconico",
+      "videoId": "sm31112360",
+      "title": "「エヌ」を歌ってみた＊ななひら",
+      "author": "ななひら",
+      "publishedAt": "2017-04-28",
+      "views": 43364
+    },
+    {
+      "songId": "naponapo-returnmatch",
+      "platform": "niconico",
+      "videoId": "sm31114203",
+      "title": "ナポナポリターンマッチを歌ってみた ver96猫",
+      "author": "96猫",
+      "publishedAt": "2017-04-29",
+      "views": 177899
+    },
+    {
+      "songId": "naponapo-returnmatch",
+      "platform": "niconico",
+      "videoId": "sm31109805",
+      "title": "「ナポナポリターンマッチ」を歌ってみた＊ななひら",
+      "author": "ななひら",
+      "publishedAt": "2017-04-28",
+      "views": 25020
+    },
+    {
+      "songId": "naponapo-returnmatch",
+      "platform": "niconico",
+      "videoId": "sm31106920",
+      "title": "ナポナポリターンマッチ、歌ってみた：S!N",
+      "author": "S!N",
+      "publishedAt": "2017-04-27",
+      "views": 11029
+    },
+    {
+      "songId": "neo-neon-deco",
+      "platform": "niconico",
+      "videoId": "sm37932559",
+      "title": "ネオネオン / DECO*27  Ver.みつき【歌ってみた】",
+      "author": "みつき",
+      "publishedAt": "2020-12-09",
+      "views": 33237,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/37932559/37932559.55035390.M"
+    },
+    {
+      "songId": "shimizu-motsu-curry-no-uta",
+      "platform": "niconico",
+      "videoId": "sm20722612",
+      "title": "「清水もつカレーのうた」を歌ってみた＊ななひら",
+      "author": "ななひら",
+      "publishedAt": "2013-04-28",
+      "views": 38180
+    },
+    {
+      "songId": "shimizu-motsu-curry-no-uta",
+      "platform": "niconico",
+      "videoId": "sm20884533",
+      "title": "清水もつカレーのうたを歌ってみた@ヤマイ",
+      "author": "ヤマイ",
+      "publishedAt": "2013-05-17",
+      "views": 24240
+    },
+    {
+      "songId": "kokoro-palette",
+      "platform": "niconico",
+      "videoId": "sm26259882",
+      "title": "【伊東歌詞太郎】ココロ＊パレット【歌ってみた】",
+      "author": "伊東歌詞太郎",
+      "publishedAt": "2015-05-15",
+      "views": 490028
+    },
+    {
+      "songId": "kokoro-palette",
+      "platform": "niconico",
+      "videoId": "sm22352419",
+      "title": "フツーダムに「ココロ＊パレット」を歌ってみた【＿＿】",
+      "author": "＿＿（アンダーバー）",
+      "publishedAt": "2013-11-29",
+      "views": 220844
+    },
+    {
+      "songId": "kokoro-palette",
+      "platform": "niconico",
+      "videoId": "sm22300137",
+      "title": "∵ココロ＊パレット　歌ってみた",
+      "author": "あいす氏 / aisushi",
+      "publishedAt": "2013-11-21",
+      "views": 62618
+    },
+    {
+      "songId": "decadence-sasakure",
+      "platform": "niconico",
+      "videoId": "sm39871178",
+      "title": "ディカダンス 歌ってみたのはメガテラ・ゼロ",
+      "author": "メガテラ・ゼロ",
+      "publishedAt": "2022-01-08",
+      "views": 283736,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/39871178/39871178.19259516.M"
+    },
+    {
+      "songId": "steal-you-omoi",
+      "platform": "niconico",
+      "videoId": "sm40656735",
+      "title": "スティールユー 歌ってみた【びーべ】",
+      "author": "びーべ",
+      "publishedAt": "2022-06-21",
+      "views": 15652,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/40656735/40656735.49096990.M"
+    },
+    {
+      "songId": "steal-you-omoi",
+      "platform": "niconico",
+      "videoId": "sm40189248",
+      "title": "スティールユー/omoi  歌ってみた  【エナ】",
+      "author": "エナ",
+      "publishedAt": "2022-03-19",
+      "views": 11305,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/40189248/40189248.81640911.M"
+    },
+    {
+      "songId": "shura-bara",
+      "platform": "niconico",
+      "videoId": "sm43898429",
+      "title": "修羅薔薇 - てにをは / (cover) ゆずる",
+      "author": "ゆずる。",
+      "publishedAt": "2024-08-05",
+      "views": 25619,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43898429/43898429.70024924.M"
+    },
+    {
+      "songId": "shura-bara",
+      "platform": "niconico",
+      "videoId": "sm44492208",
+      "title": "【女性vo】修羅薔薇/てにをは【歌ってみた】",
+      "author": "歌うスクワット",
+      "publishedAt": "2025-01-01",
+      "views": 17705,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/44492208/44492208.17266353.M"
+    },
+    {
+      "songId": "shura-bara",
+      "platform": "niconico",
+      "videoId": "sm43983365",
+      "title": "修羅薔薇 を 歌ってみました【ひめりんご】",
+      "author": "ひめりんご",
+      "publishedAt": "2024-08-17",
+      "views": 13240,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/43983365/43983365.51672593.M"
+    },
+    {
+      "songId": "gone-utsu-p",
+      "platform": "niconico",
+      "videoId": "sm46841692",
+      "title": "歌コレ2026秋鬱P部門【鬱P】gONE 魔王が歌ってみた【梵人】",
+      "author": "梵人",
+      "publishedAt": "2026-09-25",
+      "views": 38339,
+      "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/46841692/46841692.82865126.M"
+    },
+    {
+      "songId": "little-wings-caz",
+      "platform": "niconico",
+      "videoId": "sm9501817",
+      "title": "「Little Wings」歌ってみた【柿チョコ】",
+      "author": "柿チョコ",
+      "publishedAt": "2010-01-26",
+      "views": 47878
+    },
+    {
+      "songId": "little-wings-caz",
+      "platform": "niconico",
+      "videoId": "sm12659732",
+      "title": "【MIXER's album01-05】Little Wings.ver＊noa＊",
+      "author": "HYBRID SENSE",
+      "publishedAt": "2010-11-06",
+      "views": 15144
+    },
+    {
+      "songId": "setsuna-drive",
+      "platform": "niconico",
+      "videoId": "sm28876154",
+      "title": "セツナドライブ",
+      "author": "s.t",
+      "publishedAt": "2016-05-19",
+      "views": 35313
     }
   ]
 }
