@@ -19822,5 +19822,16 @@
     "genres": ["ロック"],
     "description": "9mm Parabellum Bulletの滝善充が作曲・編曲したIAの楽曲。SUPER GTの20周年を記念したアルバム『CiRCUiT BEATS』の収録曲で、作詞は尾形回帰が担当した。",
     "relatedSongIds": []
+  },
+  {
+    "id": "negi-soldier",
+    "title": "ネギソルジャー",
+    "producerIds": ["yukopi"],
+    "date": "2025-08-18",
+    "voicebanks": ["初音ミク"],
+    "genres": ["ポップ"],
+    "description": "ゆこぴによる初音ミクの楽曲。TBSのショートアニメ『ンめねこ』に初音ミクが特別出演した回のエンディングとして書き下ろされた、30秒の短い曲。イラストと動画はてんてこが手がけた。",
+    "descriptionSource": "https://blog.piapro.net/2025/07/f2507311-1.html",
+    "relatedSongIds": ["kyoufuu-all-back"]
   }
 ]

@@ -25620,5 +25620,24 @@
     "kind": "official",
     "label": "YouTube公式（IA PROJECT）",
     "publishedAt": "2013-10-24"
+  },
+  {
+    "id": "so45303284",
+    "songId": "negi-soldier",
+    "platform": "niconico",
+    "videoId": "so45303284",
+    "kind": "original",
+    "label": "公式投稿（クリプトン公式チャンネル）",
+    "publishedAt": "2025-08-18",
+    "thumbnailUrl": "https://nicovideo.cdn.nimg.jp/thumbnails/45303284/45303284.72397496.M"
+  },
+  {
+    "id": "yt-EfQOFVTs_lM",
+    "songId": "negi-soldier",
+    "platform": "youtube",
+    "videoId": "EfQOFVTs_lM",
+    "kind": "official",
+    "label": "YouTube公式（初音ミク）",
+    "publishedAt": "2025-08-18"
   }
 ]
