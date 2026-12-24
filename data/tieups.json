@@ -1080,6 +1080,18 @@
     ]
   },
   {
+    "id": "nmeneko",
+    "category": "media",
+    "client": "アニメ『ンめねこ』",
+    "songs": [
+      {
+        "songId": "negi-soldier",
+        "note": "エンディング",
+        "source": "https://blog.piapro.net/2025/07/f2507311-1.html"
+      }
+    ]
+  },
+  {
     "id": "gundam",
     "category": "media",
     "client": "ガンダム",
