@@ -14,6 +14,30 @@ export type Genre = {
   vocaloid?: string
 }
 
+/** 歌声ライブラリ（歌声別ページの URL に id を使う） */
+export type Voicebank = {
+  id: string
+  /** songs.json の voicebanks に書く名前 */
+  name: string
+  /** 発売日。重音テトのように製品より先にキャラクターが生まれた場合はその日 */
+  debutAt: PartialDate
+  /** 歌声ライブラリ・キャラクターの説明 */
+  description: string
+  /** description を調べて書いたときの出典 URL */
+  descriptionSource?: string
+  /** 掲載曲の傾向・代表曲の説明 */
+  songTrend: string
+}
+
+/** 2人組の歌声の曲（デュエット曲ページの URL に id を使う） */
+export type Duet = {
+  id: string
+  /** voicebanks.json の id */
+  voicebankIds: [string, string]
+  /** 2人が歌う曲の傾向・代表曲の説明 */
+  description: string
+}
+
 export type Song = {
   id: string
   title: string

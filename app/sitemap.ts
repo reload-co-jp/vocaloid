@@ -1,6 +1,11 @@
 import type { MetadataRoute } from "next"
-import { genrePath, genreProducerPath } from "@/components/archive"
-import { GENRE_PAGE_SIZE, pageCount, repo } from "@/lib/data"
+import {
+  duetPath,
+  genrePath,
+  genreProducerPath,
+  voicebankPath,
+} from "@/components/archive"
+import { SONGS_PAGE_SIZE, pageCount, repo } from "@/lib/data"
 import { site } from "@/lib/site"
 import { getSpecialSlugs } from "@/lib/specials"
 
@@ -13,6 +18,8 @@ const sitemap = (): MetadataRoute.Sitemap => {
     "/song/",
     "/producer/",
     "/genre/",
+    "/voicebank/",
+    "/duet/",
     "/special/",
     "/search/",
     "/privacy/",
@@ -23,13 +30,25 @@ const sitemap = (): MetadataRoute.Sitemap => {
         {
           length: pageCount(
             repo.getSongsByGenre(g.name).length,
-            GENRE_PAGE_SIZE
+            SONGS_PAGE_SIZE
           ),
         },
         (_, i) => genrePath(g.id, i + 1)
       ),
       genreProducerPath(g.id),
     ]),
+    ...repo.getVoicebanks().flatMap((v) =>
+      Array.from(
+        {
+          length: pageCount(
+            repo.getSongsByVoicebank(v.name).length,
+            SONGS_PAGE_SIZE
+          ),
+        },
+        (_, i) => voicebankPath(v.id, i + 1)
+      )
+    ),
+    ...repo.getDuets().map((d) => duetPath(d.id)),
     ...repo.getSongs().map((s) => `/song/${s.id}/`),
     ...repo.getProducers().map((p) => `/producer/${p.id}/`),
     ...getSpecialSlugs().map((slug) => `/special/${slug}/`),

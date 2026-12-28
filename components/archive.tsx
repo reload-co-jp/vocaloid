@@ -17,7 +17,7 @@ import {
   watchUrl,
   youtubeThumbnail,
 } from "@/lib/format"
-import type { HistoryEvent, Producer, Song, Video } from "@/lib/types"
+import type { Duet, HistoryEvent, Producer, Song, Video } from "@/lib/types"
 
 export const songPath = (id: string) => `/song/${id}/`
 export const producerPath = (id: string) => `/producer/${id}/`
@@ -25,6 +25,9 @@ export const producerYearPath = (year: number) => `/producer/year/${year}/`
 export const genrePath = (id: string, page = 1) =>
   page > 1 ? `/genre/${id}/page/${page}/` : `/genre/${id}/`
 export const genreProducerPath = (id: string) => `/genre/${id}/producer/`
+export const voicebankPath = (id: string, page = 1) =>
+  page > 1 ? `/voicebank/${id}/page/${page}/` : `/voicebank/${id}/`
+export const duetPath = (id: string) => `/duet/${id}/`
 export const eraPath = (year: number) => `/era/${year}/`
 export const specialPath = (slug: string) => `/special/${slug}/`
 
@@ -133,6 +136,103 @@ export const GenreNav: FC<{
     </ul>
   </nav>
 )
+
+/** 歌声ライブラリの名前。歌声別ページがあればリンクにする */
+export const VoicebankName: FC<{ name: string; className?: string }> = ({
+  name,
+  className,
+}) => {
+  const voicebank = repo.getVoicebankByName(name)
+  return voicebank ? (
+    <Link className={className} href={voicebankPath(voicebank.id)}>
+      {name}
+    </Link>
+  ) : (
+    <>{name}</>
+  )
+}
+
+/** 歌声別ページへ移動するナビゲーション */
+export const VoicebankNav: FC<{ current?: string }> = ({ current }) => (
+  <nav aria-label="歌声" className="genre-nav">
+    <ul>
+      {repo.getVoicebanks().map((v) => (
+        <li key={v.id}>
+          <Link
+            className="chip"
+            href={voicebankPath(v.id)}
+            aria-current={v.id === current ? "page" : undefined}
+          >
+            {v.name}
+          </Link>
+        </li>
+      ))}
+    </ul>
+  </nav>
+)
+
+/** デュエット曲ページへ移動するナビゲーション */
+export const DuetNav: FC<{ duets: Duet[]; current?: string }> = ({
+  duets,
+  current,
+}) => (
+  <nav aria-label="デュエット曲" className="genre-nav">
+    <ul>
+      {duets.map((d) => (
+        <li key={d.id}>
+          <Link
+            className="chip"
+            href={duetPath(d.id)}
+            aria-current={d.id === current ? "page" : undefined}
+          >
+            {repo
+              .getDuetVoicebanks(d)
+              .map((v) => v.name)
+              .join("×")}
+          </Link>
+        </li>
+      ))}
+    </ul>
+  </nav>
+)
+
+/** 番号付きのページ送り（1ページだけのときは表示しない） */
+export const Pager: FC<{
+  page: number
+  pages: number
+  path: (page: number) => string
+}> = ({ page, pages, path }) =>
+  pages > 1 ? (
+    <nav aria-label="ページ" className="pager">
+      {page > 1 ? (
+        <Link href={path(page - 1)} aria-label="前のページ">
+          ←
+        </Link>
+      ) : (
+        <span />
+      )}
+      <span className="pager__pages">
+        {Array.from({ length: pages }, (_, i) => i + 1).map((n) =>
+          n === page ? (
+            <span key={n} aria-current="page">
+              {n}
+            </span>
+          ) : (
+            <Link key={n} href={path(n)}>
+              {n}
+            </Link>
+          )
+        )}
+      </span>
+      {page < pages ? (
+        <Link href={path(page + 1)} aria-label="次のページ">
+          →
+        </Link>
+      ) : (
+        <span />
+      )}
+    </nav>
+  ) : null
 
 /** 下ネタ・性的な表現を含む楽曲の注意表示 */
 export const ExplicitBadge: FC = () => (
@@ -406,16 +506,20 @@ export const YearTrend: FC<{
       {text && <p className="year-trend__text">{text}</p>}
       <dl className="info year-trend__info">
         {[
-          { label: "ジャンル", items: stats.genres },
-          { label: "音声ライブラリ", items: stats.voicebanks },
-        ].map(({ label, items }) => (
+          { label: "ジャンル", items: stats.genres, Name: GenreName },
+          {
+            label: "音声ライブラリ",
+            items: stats.voicebanks,
+            Name: VoicebankName,
+          },
+        ].map(({ label, items, Name }) => (
           <Fragment key={label}>
             <dt>{label}</dt>
             <dd>
               <ul className="producer-counts">
                 {items.slice(0, TREND_ITEMS_LIMIT).map((item) => (
                   <li key={item.name}>
-                    {item.name}
+                    <Name name={item.name} />
                     <small>{item.count}曲</small>
                   </li>
                 ))}

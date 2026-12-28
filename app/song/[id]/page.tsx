@@ -7,6 +7,7 @@ import { absoluteUrl, pageMetadata, videoJsonLd } from "@/lib/seo"
 import type { Metadata } from "next"
 import Link from "next/link"
 import { notFound } from "next/navigation"
+import { Fragment } from "react"
 import {
   Breadcrumbs,
   eraPath,
@@ -22,6 +23,7 @@ import {
   Tags,
   Timeline,
   VideoEmbed,
+  VoicebankName,
 } from "@/components/archive"
 import { getCovers } from "@/lib/covers"
 import { repo, yearOf } from "@/lib/data"
@@ -155,7 +157,14 @@ const Page = async ({ params }: Props) => {
               </>
             )}
             <dt>音声ライブラリ</dt>
-            <dd>{song.voicebanks.join("・")}</dd>
+            <dd>
+              {song.voicebanks.map((v, i) => (
+                <Fragment key={v}>
+                  {i > 0 && "・"}
+                  <VoicebankName name={v} />
+                </Fragment>
+              ))}
+            </dd>
             <dt>ジャンル</dt>
             <dd>
               <ul className="tags" aria-label="ジャンル">

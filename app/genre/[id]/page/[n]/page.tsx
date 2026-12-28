@@ -1,5 +1,5 @@
 import type { Metadata } from "next"
-import { GENRE_PAGE_SIZE, pageCount, repo } from "@/lib/data"
+import { SONGS_PAGE_SIZE, pageCount, repo } from "@/lib/data"
 import { GenreSongs, genreSongsMetadata } from "../../view"
 
 type Props = { params: Promise<{ id: string; n: string }> }
@@ -12,7 +12,7 @@ export const generateStaticParams = () =>
     Array.from(
       {
         length:
-          pageCount(repo.getSongsByGenre(name).length, GENRE_PAGE_SIZE) - 1,
+          pageCount(repo.getSongsByGenre(name).length, SONGS_PAGE_SIZE) - 1,
       },
       (_, i) => ({ id, n: String(i + 2) })
     )
