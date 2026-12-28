@@ -982,6 +982,23 @@ h2 small {
   line-height: 1.9;
   max-width: 48rem;
 }
+.popular-songs {
+  list-style: decimal;
+  margin-bottom: 1rem;
+  max-width: 48rem;
+  padding-left: 1.75rem;
+}
+.popular-songs li {
+  border-bottom: 1px solid var(--line);
+  padding: 0.75rem 0;
+}
+.popular-songs__title {
+  font-weight: 700;
+}
+.popular-songs__meta {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
 .pager__pages {
   display: flex;
   flex-wrap: wrap;

@@ -6,13 +6,14 @@ import {
   GenreNav,
   genrePath,
   genreProducerPath,
+  Pager,
   Section,
   SongGrid,
   songPath,
 } from "@/components/archive"
 import { JsonLd } from "@/components/json-ld"
 import { RandomPlaylist } from "@/components/random-playlist"
-import { GENRE_PAGE_SIZE, pageCount, repo } from "@/lib/data"
+import { SONGS_PAGE_SIZE, pageCount, repo } from "@/lib/data"
 import { absoluteUrl, itemListJsonLd, pageMetadata } from "@/lib/seo"
 
 const titleOf = (name: string, page: number): string =>
@@ -22,7 +23,7 @@ const load = (id: string, page: number) => {
   const genre = repo.getGenre(id)
   if (!genre) notFound()
   const all = repo.getSongsByGenre(genre.name)
-  const songs = all.slice((page - 1) * GENRE_PAGE_SIZE, page * GENRE_PAGE_SIZE)
+  const songs = all.slice((page - 1) * SONGS_PAGE_SIZE, page * SONGS_PAGE_SIZE)
   const examples = songs
     .filter((s) => !s.explicit)
     .slice(0, 4)
@@ -34,7 +35,7 @@ const load = (id: string, page: number) => {
     // 候補の曲のデータを HTML に含めるため、表示する1ページ目だけに渡す
     tracks: page === 1 ? repo.getPlaylistTracks(all) : [],
     total: all.length,
-    pages: pageCount(all.length, GENRE_PAGE_SIZE),
+    pages: pageCount(all.length, SONGS_PAGE_SIZE),
     title: titleOf(genre.name, page),
     description: `${examples ? `${examples}など、` : ""}ジャンルが「${genre.name}」のボーカロイド楽曲${all.length}曲の一覧。動画・ボカロP・関連楽曲へ移動できます。`,
   }
@@ -51,7 +52,7 @@ export const GenreSongs = ({ id, page }: { id: string; page: number }) => {
     id,
     page
   )
-  const first = (page - 1) * GENRE_PAGE_SIZE + 1
+  const first = (page - 1) * SONGS_PAGE_SIZE + 1
   return (
     <>
       <JsonLd
@@ -111,37 +112,7 @@ export const GenreSongs = ({ id, page }: { id: string; page: number }) => {
       <Section en="SONGS" title="楽曲一覧" id="songs">
         <SongGrid songs={songs} />
       </Section>
-      {pages > 1 && (
-        <nav aria-label="ページ" className="pager">
-          {page > 1 ? (
-            <Link href={genrePath(id, page - 1)} aria-label="前のページ">
-              ←
-            </Link>
-          ) : (
-            <span />
-          )}
-          <span className="pager__pages">
-            {Array.from({ length: pages }, (_, i) => i + 1).map((n) =>
-              n === page ? (
-                <span key={n} aria-current="page">
-                  {n}
-                </span>
-              ) : (
-                <Link key={n} href={genrePath(id, n)}>
-                  {n}
-                </Link>
-              )
-            )}
-          </span>
-          {page < pages ? (
-            <Link href={genrePath(id, page + 1)} aria-label="次のページ">
-              →
-            </Link>
-          ) : (
-            <span />
-          )}
-        </nav>
-      )}
+      <Pager page={page} pages={pages} path={(n) => genrePath(id, n)} />
     </>
   )
 }

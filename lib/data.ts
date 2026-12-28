@@ -7,12 +7,15 @@ import gamesJson from "@/data/games.json"
 import genresJson from "@/data/genres.json"
 import producersJson from "@/data/producers.json"
 import songsJson from "@/data/songs.json"
+import duetsJson from "@/data/duets.json"
+import voicebanksJson from "@/data/voicebanks.json"
 import videosJson from "@/data/videos.json"
 import type { PlaylistTrack } from "./playlist"
 import type {
   Album,
   AlbumKind,
   Concert,
+  Duet,
   Era,
   Game,
   Genre,
@@ -22,6 +25,7 @@ import type {
   Video,
   Tieup,
   TieupCategory,
+  Voicebank,
 } from "./types"
 
 export type Dataset = {
@@ -35,6 +39,8 @@ export type Dataset = {
   concerts: Concert[]
   albums: Album[]
   tieups: Tieup[]
+  voicebanks: Voicebank[]
+  duets: Duet[]
 }
 
 export const dataset: Dataset = {
@@ -48,6 +54,8 @@ export const dataset: Dataset = {
   concerts: concertsJson as Concert[],
   albums: albumsJson as Album[],
   tieups: tieupsJson as Tieup[],
+  voicebanks: voicebanksJson as Voicebank[],
+  duets: duetsJson as Duet[],
 }
 
 export const yearOf = (date: string): number => Number(date.slice(0, 4))
@@ -69,16 +77,21 @@ const tally = (values: string[]): { name: string; count: number }[] => {
     .sort((a, b) => b.count - a.count)
 }
 
-/** ジャンル別ページで1ページに載せる楽曲数 */
-export const GENRE_PAGE_SIZE = 60
+/** ジャンル別・歌声別ページで1ページに載せる楽曲数 */
+export const SONGS_PAGE_SIZE = 60
 
 export const pageCount = (total: number, size: number): number =>
   Math.max(1, Math.ceil(total / size))
+
+/** 歌声別・デュエット曲ページを作るのに必要な掲載曲数（内容の薄いページを増やさないため） */
+export const VOICE_PAGE_MIN_SONGS = 5
 
 /** 楽曲で使われた音声ライブラリとジャンルの集計（多い順） */
 export const songStats = (songs: Song[]) => ({
   voicebanks: tally(songs.flatMap((s) => s.voicebanks)),
   genres: tally(songs.flatMap((s) => s.genres)),
+  /** name はボカロPの ID */
+  producers: tally(songs.flatMap((s) => s.producerIds)),
 })
 
 /** そのライブで披露された楽曲の ID（日替わり曲を含む・重複なし） */
@@ -326,6 +339,43 @@ export const createRepository = (data: Dataset) => {
         .sort((a, b) => (counts.get(b.id) ?? 0) - (counts.get(a.id) ?? 0))
     },
 
+    /** 歌声別ページのある歌声ライブラリ（掲載曲数の多い順） */
+    getVoicebanks: () =>
+      data.voicebanks
+        .map((voicebank) => ({
+          voicebank,
+          count: repo.getSongsByVoicebank(voicebank.name).length,
+        }))
+        .sort((a, b) => b.count - a.count)
+        .map((x) => x.voicebank),
+    getVoicebank: (id: string) => data.voicebanks.find((v) => v.id === id),
+    getVoicebankByName: (name: string) =>
+      data.voicebanks.find((v) => v.name === name),
+    /** その歌声が参加している楽曲（投稿日順） */
+    getSongsByVoicebank: (name: string) =>
+      byDate(data.songs.filter((s) => s.voicebanks.includes(name))),
+
+    /** デュエット曲ページの組み合わせ（掲載曲数の多い順） */
+    getDuets: () =>
+      data.duets
+        .map((duet) => ({ duet, count: repo.getSongsByDuet(duet).length }))
+        .sort((a, b) => b.count - a.count)
+        .map((x) => x.duet),
+    getDuet: (id: string) => data.duets.find((d) => d.id === id),
+    getDuetVoicebanks: (duet: Duet) =>
+      duet.voicebankIds.flatMap((id) => repo.getVoicebank(id) ?? []),
+    /** その2人だけが歌う楽曲（投稿日順。3人以上の曲は含めない） */
+    getSongsByDuet: (duet: Duet) => {
+      const names = repo.getDuetVoicebanks(duet).map((v) => v.name)
+      return byDate(
+        data.songs.filter(
+          (s) =>
+            s.voicebanks.length === names.length &&
+            names.every((n) => s.voicebanks.includes(n))
+        )
+      )
+    },
+
     getEvents: () => byDate(data.events),
     getEventsByYear: (year: number) =>
       byDate(data.events.filter((e) => yearOf(e.date) === year)),
@@ -456,7 +506,57 @@ export const validateDataset = (data: Dataset): string[] => {
     "tieup",
     data.tieups.map((t) => t.id)
   )
+  unique(
+    "voicebank",
+    data.voicebanks.map((v) => v.id)
+  )
+  unique(
+    "duet",
+    data.duets.map((d) => d.id)
+  )
   data.songs.forEach((s) => songIds.add(s.id))
+
+  if (
+    new Set(data.voicebanks.map((v) => v.name)).size !== data.voicebanks.length
+  )
+    errors.push("voicebank: name が重複しています")
+  data.voicebanks.forEach((v) => {
+    const count = data.songs.filter((s) => s.voicebanks.includes(v.name)).length
+    if (count < VOICE_PAGE_MIN_SONGS)
+      errors.push(
+        `voicebank ${v.id}: 掲載曲が${VOICE_PAGE_MIN_SONGS}曲未満（${count}曲）`
+      )
+    if (!dateRe.test(v.debutAt))
+      errors.push(`voicebank ${v.id}: 日付形式が不正 "${v.debutAt}"`)
+    if (!v.description.trim() || !v.songTrend.trim())
+      errors.push(`voicebank ${v.id}: description か songTrend が空`)
+    if (
+      v.descriptionSource !== undefined &&
+      !v.descriptionSource.startsWith("https://")
+    )
+      errors.push(
+        `voicebank ${v.id}: descriptionSource が https:// で始まらない`
+      )
+  })
+  data.duets.forEach((d) => {
+    const names = d.voicebankIds.flatMap(
+      (id) => data.voicebanks.find((v) => v.id === id)?.name ?? []
+    )
+    if (new Set(names).size !== 2) {
+      errors.push(`duet ${d.id}: voicebankIds が不正`)
+      return
+    }
+    const count = data.songs.filter(
+      (s) =>
+        s.voicebanks.length === 2 &&
+        names.every((n) => s.voicebanks.includes(n))
+    ).length
+    if (count < VOICE_PAGE_MIN_SONGS)
+      errors.push(
+        `duet ${d.id}: 掲載曲が${VOICE_PAGE_MIN_SONGS}曲未満（${count}曲）`
+      )
+    if (!d.description.trim()) errors.push(`duet ${d.id}: description が空`)
+  })
 
   const genreNames = new Set(data.genres.map((g) => g.name))
   if (genreNames.size !== data.genres.length)

@@ -27,6 +27,10 @@
 | `/genre/`                | ジャンル一覧                                                                                             |
 | `/genre/[id]/`           | ジャンルの説明・ランダムプレイリスト・楽曲一覧（60曲ごとに `page/[n]/` へ分割）                          |
 | `/genre/[id]/producer/`  | ジャンルごとのボカロP一覧                                                                                |
+| `/voicebank/`            | 歌声別一覧                                                                                               |
+| `/voicebank/[id]/`       | 歌声ライブラリの説明・定番曲・デュエット曲・楽曲一覧（60曲ごとに `page/[n]/` へ分割）                    |
+| `/duet/`                 | デュエット曲の組み合わせ一覧                                                                             |
+| `/duet/[id]/`            | 2人の歌声によるデュエット曲の一覧                                                                        |
 | `/special/`              | 特集一覧                                                                                                 |
 | `/special/[slug]/`       | 特集記事（MDX）                                                                                          |
 | `/playlist/`             | マイ再生リスト（追加した曲の連続再生。ブラウザの localStorage に保存）                                   |
@@ -51,6 +55,8 @@
 │   ├── concerts.json
 │   ├── albums.json
 │   ├── tieups.json
+│   ├── voicebanks.json
+│   ├── duets.json
 │   └── eras.json
 ├── lib/
 │   ├── types.ts          # データの型定義
@@ -166,6 +172,15 @@ node scripts/fetch-covers.mjs --youtube # YouTube の動画の情報だけ補完
 出来事は `songIds` / `producerIds` で楽曲・ボカロPと紐付けます。新しい年代を追加する場合は `eras.json` に年を追加すると、ERA ページ・年表・一覧に反映されます（その年の楽曲・出来事も追加してください）。
 
 `eras.json` の `songTrend` は `/era/[year]/` に、`producerTrend` は `/producer/year/[year]/` に「傾向と特徴」として表示されます。その年に楽曲・活動を始めたボカロPがいる場合は必須です（テストで検出）。ジャンルと音声ライブラリの曲数は掲載データから自動で集計されるため、文章には具体的な曲数を書かないでください。
+
+### 歌声（`data/voicebanks.json`）・デュエット（`data/duets.json`）
+
+`/voicebank/[id]/` と `/duet/[id]/` のページになります。検索から直接訪れる人に向けたページのため、内容の薄いページを増やさないよう、掲載曲が5曲以上あるものだけを追加します（テストで検出）。
+
+- `voicebanks.json` の `name` は `songs.json` の `voicebanks` に書く名前と一致させる。`description` に製品・キャラクターの説明、`songTrend` に掲載曲の傾向を書き、調べて書いたときは `descriptionSource` に出典 URL を記録する
+- `duets.json` の `voicebankIds` は `voicebanks.json` の `id` を2つ書く。対象になるのはその2人だけが歌う曲で、3人以上の曲は含まない
+- 「定番曲」は `derivatives.json` の「歌ってみた」の件数から自動で選ばれる
+- 曲数は自動で集計されるため、文章には具体的な曲数を書かない
 
 ### ゲームの収録曲（`data/games.json`）
 

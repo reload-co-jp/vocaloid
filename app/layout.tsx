@@ -82,6 +82,12 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
                   <Link href="/genre/">ジャンル別一覧</Link>
                 </li>
                 <li>
+                  <Link href="/voicebank/">歌声別一覧</Link>
+                </li>
+                <li>
+                  <Link href="/duet/">デュエット曲</Link>
+                </li>
+                <li>
                   <Link href="/history/">歴史年表</Link>
                 </li>
                 <li>

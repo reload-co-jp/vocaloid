@@ -2,6 +2,7 @@ import derivativesJson from "@/data/derivatives.json"
 import type {
   DerivativeKind,
   DerivativesDataset,
+  Song,
   SongDerivatives,
 } from "./types"
 
@@ -65,6 +66,22 @@ export const derivativeRanking = (
   [...derivatives.items]
     .filter((d) => d[key].count > 0 && !isReferenceOnly(d))
     .sort((a, b) => b[key].count - a[key].count)
+    .slice(0, limit)
+
+/** songs を件数の多い順に並べた定番曲（件数が0か参考値の曲と explicit の曲は除く） */
+export const popularSongs = (
+  songs: Song[],
+  key: DerivativeKind,
+  limit = 10
+): { song: Song; count: number }[] =>
+  songs
+    .flatMap((song) => {
+      const d = byId.get(song.id)
+      return d && !song.explicit && !isReferenceOnly(d) && d[key].count > 0
+        ? [{ song, count: d[key].count }]
+        : []
+    })
+    .sort((a, b) => b.count - a.count)
     .slice(0, limit)
 
 /** その楽曲のカテゴリ内順位（1 始まり。件数 0 は undefined） */

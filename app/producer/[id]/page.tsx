@@ -18,6 +18,7 @@ import {
   songPath,
   specialPath,
   Timeline,
+  VoicebankName,
   VideoEmbed,
 } from "@/components/archive"
 import { repo, yearOf } from "@/lib/data"
@@ -177,7 +178,7 @@ const Page = async ({ params }: Props) => {
                 <ul className="producer-counts">
                   {stats.voicebanks.map((v) => (
                     <li key={v.name}>
-                      {v.name}
+                      <VoicebankName name={v.name} />
                       {stats.songCount > 1 && <small>{v.count}曲</small>}
                     </li>
                   ))}

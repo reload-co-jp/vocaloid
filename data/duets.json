@@ -1,0 +1,47 @@
+[
+  {
+    "id": "rin-len",
+    "voicebankIds": ["kagamine-rin", "kagamine-len"],
+    "description": "ひとつのパッケージで発売された2人だけに、2人組の曲のなかでも掲載曲が最も多い。「スキキライ」のような恋の掛け合い、「劣等上等」のような攻めた曲、ひとしずくPの物語曲と幅が広く、「右肩の蝶」のようにリン版とレン版が別々に投稿された曲もある。"
+  },
+  {
+    "id": "miku-gumi",
+    "voicebankIds": ["hatsune-miku", "gumi"],
+    "description": "ハチの「マトリョシカ」やれるりりの「脳漿炸裂ガール」など、2010年代前半のヒット曲で知られる組み合わせ。早口や勢いのあるロックが目立つ一方、40mP の「フタリボシ」のような静かなデュエットもある。"
+  },
+  {
+    "id": "miku-rin",
+    "voicebankIds": ["hatsune-miku", "kagamine-rin"],
+    "description": "はややPの「夢みることり」のような初期の和風曲から、八王子Pとギガの「Gimme×Gimme」まで、明るく華やかな曲が多い。近年は「ワーワーワールド」など「プロジェクトセカイ」のための書き下ろし曲が増えている。"
+  },
+  {
+    "id": "miku-teto",
+    "voicebankIds": ["hatsune-miku", "kasane-teto"],
+    "description": "2008年の「驫麤～とりぷるばか～」から続く組み合わせ。2023年に重音テトの Synthesizer V 版が登場してから曲が急増し、サツキの「メズマライザー」、雨良 Amala の「ダイダイダイダイダイキライ」と、掛け合いを軸にした大ヒット曲が生まれた。"
+  },
+  {
+    "id": "miku-luka",
+    "voicebankIds": ["hatsune-miku", "megurine-luka"],
+    "description": "minato（流星P）の「magnet」が、複数のボーカロイドによる掛け合いの魅力を広めた。wowaka の高速ロック「ワールズエンド・ダンスホール」、ルカの英語ラップが入る Mitchie M の「愛Dee」など、2人の声の対比を生かした曲が並ぶ。"
+  },
+  {
+    "id": "miku-kaito",
+    "voicebankIds": ["hatsune-miku", "kaito"],
+    "description": "2008年に黒うさPの「カンタレラ」とシグナルPの「サンドリヨン」が人気を集め、物語性のある男女デュエットの定番になった。近年は「トンデモワンダーズ」など「プロジェクトセカイ」に関わる明るい曲も多い。"
+  },
+  {
+    "id": "miku-flower",
+    "voicebankIds": ["hatsune-miku", "v-flower"],
+    "description": "透き通った声と中性的で力強い声の組み合わせ。いよわが「水死体にもどらないで」「さよならジャックポット」「たぶん終わり」で繰り返し起用しているほか、syudou とバルーンの共作「ペンタトニック」もある。"
+  },
+  {
+    "id": "miku-kafu",
+    "voicebankIds": ["hatsune-miku", "kafu"],
+    "description": "可不が発売された翌年の2022年から曲が増えた組み合わせ。MIMI の「くうになる」「はぐ」のような寄り添う曲と、メドミアの「キッカイケッタイ」や syudou の「デイバイデイズ」のような不穏で言葉数の多い曲の両方がある。"
+  },
+  {
+    "id": "miku-meiko",
+    "voicebankIds": ["hatsune-miku", "meiko"],
+    "description": "掲載曲のほとんどを栗山夕璃（蜂屋ななし）が手がけている。MEIKO の15周年を祝った「ジターバグ」のほか、「フェレス」「フィラメントフィーバー」「ひゅ～どろどろ」と、大人びた声を生かした曲が続く。"
+  }
+]
