@@ -3,7 +3,12 @@ import { JsonLd } from "@/components/json-ld"
 import { InArticleAd } from "@/components/in-article-ad"
 import { SongCovers } from "@/components/covers"
 import { SongDerivativesPanel } from "@/components/derivatives"
-import { absoluteUrl, pageMetadata, videoJsonLd } from "@/lib/seo"
+import {
+  absoluteUrl,
+  pageMetadata,
+  videoJsonLd,
+  voicebankLabel,
+} from "@/lib/seo"
 import type { Metadata } from "next"
 import Link from "next/link"
 import { notFound } from "next/navigation"
@@ -48,7 +53,7 @@ export const generateMetadata = async ({
     .map((p) => p.name)
     .join("・")
   return pageMetadata({
-    title: `${song.title} / ${producers} feat. ${song.voicebanks.join("・")}`,
+    title: `${song.title} / ${producers} feat. ${voicebankLabel(song.voicebanks)}`,
     description: `${producers}「${song.title}」（${formatDate(song.date)}投稿）の動画と楽曲情報。${song.description}`,
     path: songPath(song.id),
     image: `${songPath(song.id)}og.png`,

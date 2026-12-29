@@ -5,7 +5,7 @@ import { Breadcrumbs, eraPath, Timeline } from "@/components/archive"
 import { repo } from "@/lib/data"
 
 export const metadata: Metadata = pageMetadata({
-  title: "歴史年表",
+  title: "ボカロの歴史年表（2007〜2026年）",
   description:
     "2007年の初音ミク発売から2026年まで、ボカロ文化の主要な出来事を年表でたどる。鏡音リン・レン、巡音ルカ、GUMI、IAの発売、マジカルミライなどのライブ、プロジェクトセカイやボカコレ、Project VOLTAGE、ヒット曲など、関連する楽曲・ボカロPへ移動できます。",
   path: "/history/",
@@ -16,7 +16,7 @@ const Page = () => {
   return (
     <>
       <Breadcrumbs items={[{ label: "HISTORY" }]} />
-      <h1 className="page-title">歴史年表</h1>
+      <h1 className="page-title">ボカロの歴史年表</h1>
       <p className="lead">
         ボカロ文化の主要な出来事を年ごとにたどります。出来事から関連する楽曲やボカロPのページへ移動できます。
       </p>

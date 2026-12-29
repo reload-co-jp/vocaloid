@@ -21,6 +21,12 @@ export const derivativeKinds: {
   { key: "answer", label: "アンサーソング" },
 ]
 
+/** ランキングページを作るカテゴリ（アンサーソングは件数が少ないため除く） */
+export const rankingKinds = derivativeKinds.filter((k) => k.key !== "answer")
+
+/** ランキングページに載せる曲数 */
+export const RANKING_SIZE = 100
+
 export const derivativeLabel = (key: DerivativeKind): string =>
   derivativeKinds.find((k) => k.key === key)?.label ?? key
 

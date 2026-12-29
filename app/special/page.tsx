@@ -6,8 +6,9 @@ import { formatDate } from "@/lib/format"
 import { getSpecials } from "@/lib/specials"
 
 export const metadata: Metadata = pageMetadata({
-  title: "特集",
-  description: "テーマ別にボカロ文化の歴史を解説する特集記事。",
+  title: "ボカロの特集記事一覧",
+  description:
+    "初音ミクの登場とボカロの歴史、プロセカの収録曲、マジカルミライのセットリスト、アニメやCMのタイアップ曲など、ボカロ文化をテーマ別に解説する特集記事の一覧。",
   path: "/special/",
 })
 

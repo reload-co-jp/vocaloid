@@ -32,7 +32,8 @@ export const PopularSongs: FC<{
       <p className="muted">
         ニコニコ動画の「歌ってみた」の件数が多い順（
         {formatDate(derivatives.fetchedAt)}
-        時点）。同じ名前の別の曲と区別できないなど、件数が参考値の曲は除いています。
+        時点）。全曲の順位は<Link href="/ranking/">人気曲ランキング</Link>
+        に掲載しています。同じ名前の別の曲と区別できないなど、件数が参考値の曲は除いています。
       </p>
     </Section>
   ) : null

@@ -15,8 +15,10 @@ import {
   YearPager,
   YearTrend,
 } from "@/components/archive"
+import { PopularSongs } from "@/components/popular-songs"
 import { RandomPlaylist } from "@/components/random-playlist"
 import { repo } from "@/lib/data"
+import { popularSongs } from "@/lib/derivatives"
 
 type Props = { params: Promise<{ year: string }> }
 
@@ -36,7 +38,7 @@ export const generateMetadata = async ({
     .map((s) => `「${s.title}」`)
     .join("")
   return pageMetadata({
-    title: `${era.year}年のボカロ曲一覧 ${era.title}`,
+    title: `${era.year}年のボカロ人気曲・代表曲一覧`,
     description: `${era.summary}${examples}など${era.year}年のボカロ曲${songs.length}曲の一覧と、出来事・ボカロPを紹介。`,
     path: eraPath(era.year),
     image: `${eraPath(era.year)}og.png`,
@@ -55,7 +57,7 @@ const Page = async ({ params }: Props) => {
         data={{
           "@context": "https://schema.org",
           "@type": "CollectionPage",
-          name: `${year}年 ${era.title}`,
+          name: `${year}年のボカロ曲 ${era.title}`,
           description: era.description,
           url: absoluteUrl(eraPath(year)),
           inLanguage: "ja",
@@ -71,11 +73,16 @@ const Page = async ({ params }: Props) => {
       <header className="page-header">
         <p className="page-header__eyebrow">ERA {year}</p>
         <h1 className="page-title">
-          {year}年 <span>{era.title}</span>
+          {year}年のボカロ曲 <span>{era.title}</span>
         </h1>
         <p className="lead">{era.description}</p>
         <Tags items={era.trends} label="この年の流行・ジャンル" />
       </header>
+
+      <PopularSongs
+        label={`${year}年`}
+        items={popularSongs(songs, "utattemita")}
+      />
 
       <YearTrend
         text={era.songTrend}

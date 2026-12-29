@@ -1,6 +1,6 @@
 import Link from "next/link"
 import { FC } from "react"
-import { songPath } from "@/components/archive"
+import { rankingPath, songPath } from "@/components/archive"
 import { repo } from "@/lib/data"
 import {
   contentTreeUrl,
@@ -14,6 +14,7 @@ import {
   getDerivatives,
   getSharedTagSongIds,
   isReferenceOnly,
+  RANKING_SIZE,
   summarizeDerivatives,
   youtubeSearchUrl,
 } from "@/lib/derivatives"
@@ -84,7 +85,13 @@ export const SongDerivativesPanel: FC<{ song: Song }> = ({ song }) => {
                 </span>
                 {rank && (
                   <span className="derivatives__rank">
-                    全{total}曲中 {rank}位
+                    {rank <= RANKING_SIZE && key !== "answer" ? (
+                      <Link href={rankingPath(key)}>
+                        全{total}曲中 {rank}位
+                      </Link>
+                    ) : (
+                      `全${total}曲中 ${rank}位`
+                    )}
                   </span>
                 )}
               </div>

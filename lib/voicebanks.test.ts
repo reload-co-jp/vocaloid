@@ -49,6 +49,9 @@ describe("voicebanks and duets", () => {
     const urls = sitemap().map((x) => new URL(x.url).pathname)
     expect(new Set(urls).size).toBe(urls.length)
     expect(urls).toContain("/voicebank/")
+    expect(urls).toContain("/ranking/")
+    expect(urls).toContain("/ranking/utattemita/")
+    expect(urls).not.toContain("/ranking/answer/")
     expect(urls).toContain("/voicebank/hatsune-miku/page/2/")
     repo
       .getVoicebanks()

@@ -5,7 +5,7 @@ import { repo } from "@/lib/data"
 import { pageMetadata } from "@/lib/seo"
 
 export const metadata: Metadata = pageMetadata({
-  title: "ジャンル別一覧",
+  title: "ボカロ曲のジャンル別一覧",
   description:
     "ロック、ポップ、エレクトロ、バラード、物語音楽など、ジャンルごとにボカロ曲とボカロPを探せる一覧。",
   path: "/genre/",
@@ -14,7 +14,7 @@ export const metadata: Metadata = pageMetadata({
 const Page = () => (
   <>
     <Breadcrumbs items={[{ label: "GENRE" }]} />
-    <h1 className="page-title">ジャンル別一覧</h1>
+    <h1 className="page-title">ボカロ曲のジャンル別一覧</h1>
     <p className="lead">
       ジャンルごとに楽曲とボカロPを掲載しています。ジャンルを選んでください。
     </p>

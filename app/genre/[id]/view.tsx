@@ -12,26 +12,35 @@ import {
   songPath,
 } from "@/components/archive"
 import { JsonLd } from "@/components/json-ld"
+import { PopularSongs } from "@/components/popular-songs"
 import { RandomPlaylist } from "@/components/random-playlist"
 import { SONGS_PAGE_SIZE, pageCount, repo } from "@/lib/data"
+import { popularSongs } from "@/lib/derivatives"
 import { absoluteUrl, itemListJsonLd, pageMetadata } from "@/lib/seo"
 
 const titleOf = (name: string, page: number): string =>
-  `${name}のボカロ曲一覧${page > 1 ? `（${page}ページ目）` : ""}`
+  page > 1
+    ? `${name}のボカロ曲一覧（${page}ページ目）`
+    : `${name}のボカロ曲一覧・人気曲`
 
 const load = (id: string, page: number) => {
   const genre = repo.getGenre(id)
   if (!genre) notFound()
   const all = repo.getSongsByGenre(genre.name)
   const songs = all.slice((page - 1) * SONGS_PAGE_SIZE, page * SONGS_PAGE_SIZE)
-  const examples = songs
-    .filter((s) => !s.explicit)
+  const popular = page === 1 ? popularSongs(all, "utattemita") : []
+  const examples = (
+    popular.length > 0
+      ? popular.map((x) => x.song)
+      : songs.filter((s) => !s.explicit)
+  )
     .slice(0, 4)
     .map((s) => `「${s.title}」`)
     .join("")
   return {
     genre,
     songs,
+    popular,
     // 候補の曲のデータを HTML に含めるため、表示する1ページ目だけに渡す
     tracks: page === 1 ? repo.getPlaylistTracks(all) : [],
     total: all.length,
@@ -48,10 +57,8 @@ export const genreSongsMetadata = (id: string, page: number): Metadata => {
 
 /** ジャンルごとの楽曲一覧（1ページ目と page/[n] で共用） */
 export const GenreSongs = ({ id, page }: { id: string; page: number }) => {
-  const { genre, songs, tracks, total, pages, title, description } = load(
-    id,
-    page
-  )
+  const { genre, songs, popular, tracks, total, pages, title, description } =
+    load(id, page)
   const first = (page - 1) * SONGS_PAGE_SIZE + 1
   return (
     <>
@@ -104,6 +111,7 @@ export const GenreSongs = ({ id, page }: { id: string; page: number }) => {
           )}
         </Section>
       )}
+      <PopularSongs label={genre.name} items={popular} />
       {tracks.length > 0 && (
         <Section en="PLAYLIST" title="ランダムプレイリスト" id="playlist">
           <RandomPlaylist label={genre.name} tracks={tracks} />

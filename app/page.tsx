@@ -20,6 +20,7 @@ import {
 import { HeroCarousel, type HeroSlide } from "@/components/hero-carousel"
 import { jacketBackground } from "@/lib/colors"
 import { dataset, repo } from "@/lib/data"
+import { popularSongs } from "@/lib/derivatives"
 import { formatDot, videoThumbnail, videoThumbnailSize } from "@/lib/format"
 import { getSpecials } from "@/lib/specials"
 
@@ -31,6 +32,9 @@ export const metadata: Metadata = pageMetadata({
 const Page = async () => {
   const eras = repo.getEras()
   const featured = repo.getFeaturedSongs()
+  const popular = popularSongs(repo.getSongs(), "utattemita", 12).map(
+    (x) => x.song
+  )
   const specials = await getSpecials()
   const pickups = dataset.videos
     .filter((v) => v.platform === "youtube")
@@ -107,6 +111,15 @@ const Page = async () => {
             more={{ href: "/song/", label: "楽曲一覧をチェック" }}
           >
             <SongGrid songs={featured} />
+          </Section>
+
+          <Section
+            en="RANKING"
+            title="歌ってみたで人気の曲"
+            id="ranking"
+            more={{ href: "/ranking/", label: "人気曲ランキング" }}
+          >
+            <SongGrid songs={popular} />
           </Section>
 
           {specials.length > 0 && (
