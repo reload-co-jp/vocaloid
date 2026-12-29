@@ -23,12 +23,15 @@ const minutes = (seconds: number): string =>
 const percent = (value: number): string => `${Math.round(value)}%`
 
 const GENERAL = "vocaloid-report-2026"
+const COVERS = "vocaloid-report-covers-2026"
 const TITLES = "vocaloid-report-titles-2026"
 const SEKAI = "vocaloid-report-project-sekai-2026"
 const MIRAI = "vocaloid-report-magical-mirai-2026"
 
 const VIDEO_SOURCE = "ニコニコ動画の本家動画1,554本（2026-12-29 集計）"
 const TITLE_SOURCE = "ボカロアーカイブの掲載曲1,680曲（2026-12-29 集計）"
+const COVER_SOURCE =
+  "ニコニコ動画のタグ検索（2026-12-24 集計、件数が参考値の曲を除く）"
 const SEKAI_SOURCE =
   "投稿日のわかる、書き下ろし以外の収録曲（2026-12-22 時点の収録曲を集計）"
 const MIRAI_SOURCE = "マジカルミライ全14回のセットリスト（2026-12-29 集計）"
@@ -65,10 +68,50 @@ const definitions: ChartDefinition[] = [
     slug: GENERAL,
     title: "2014年以降、MMD で広がる曲が増えた",
     subtitle: "投稿年ごとの、歌ってみた100件あたりの MMD 動画の件数",
-    source: "ニコニコ動画のタグ検索（2026-12-24 集計、件数が参考値の曲を除く）",
+    source: COVER_SOURCE,
     rowLabel: "投稿年",
     ticks: [0, 20, 40, 60],
     format: (v) => `${Math.round(v)}件`,
+  },
+  {
+    id: "cover-count",
+    slug: COVERS,
+    title: "歌ってみたが最も多いのは2010年の曲",
+    subtitle: "投稿年ごとの、1曲あたりの歌ってみたの件数の中央値",
+    source: COVER_SOURCE,
+    rowLabel: "投稿年",
+    ticks: [0, 100, 200, 300],
+    format: (v) => `${Math.round(v)}件`,
+  },
+  {
+    id: "cover-first-week",
+    slug: COVERS,
+    title: "歌ってみたがある曲の8割は、1週間以内に歌われた",
+    subtitle: "投稿年ごとの、最初の歌ってみたが7日以内に投稿された曲の割合（歌ってみたがある曲のみ）",
+    source: COVER_SOURCE,
+    rowLabel: "投稿年",
+    ticks: [0, 20, 40, 60, 80, 100],
+    format: percent,
+  },
+  {
+    id: "dance",
+    slug: COVERS,
+    title: "踊ってみたの割合は、2014年の曲が最も高い",
+    subtitle: "投稿年ごとの、歌ってみた100件あたりの踊ってみたの件数",
+    source: COVER_SOURCE,
+    rowLabel: "投稿年",
+    ticks: [0, 10, 20, 30, 40],
+    format: (v) => `${Math.round(v)}件`,
+  },
+  {
+    id: "instrument",
+    slug: COVERS,
+    title: "演奏してみたの割合は、2007年の曲が最も高い",
+    subtitle: "投稿年ごとの、歌ってみた100件あたりの演奏してみたの件数",
+    source: COVER_SOURCE,
+    rowLabel: "投稿年",
+    ticks: [0, 5, 10, 15, 20],
+    format: (v) => (Number.isInteger(v) ? `${v}件` : `${v.toFixed(1)}件`),
   },
   {
     id: "title-katakana",
@@ -141,6 +184,13 @@ export const reportCharts: ReportChart[] = definitions.map((d) => ({
 /** 本家動画の再生数の上位曲 */
 export const mostViewed: { songId: string; views: number }[] =
   reportJson.mostViewed
+
+/** 再生数のわりに歌ってみたが多い曲（rate は本家動画100万回再生あたりの件数） */
+export const mostCoveredPerView: {
+  songId: string
+  count: number
+  rate: number
+}[] = reportJson.mostCoveredPerView
 
 export const getReportChart = (id: string): ReportChart | undefined =>
   reportCharts.find((c) => c.id === id)

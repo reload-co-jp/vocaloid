@@ -67,6 +67,37 @@ const countable = derivatives.items.filter(
   (d) => !d.ambiguous && tagSongs.get(tagKey(d.tag)) === 1
 )
 
+/** 歌ってみた100件あたりの、ほかの派生動画の件数 */
+const per100 = (kind) => (group) =>
+  (sum(group.map((d) => d[kind].count)) /
+    sum(group.map((d) => d.utattemita.count))) *
+  100
+
+/** 本家の投稿から最初の歌ってみたまでの日数（本家より前の動画しか残っていない曲は除く） */
+const firstCovers = countable
+  .filter((d) => d.utattemita.firstAt)
+  .map((d) => ({
+    songId: d.songId,
+    days:
+      (Date.parse(d.utattemita.firstAt) -
+        Date.parse(songById.get(d.songId).date)) /
+      86400000,
+  }))
+  .filter((d) => d.days >= 0)
+
+/** 再生数のわりに歌ってみたが多い曲（100万回以上再生された曲） */
+const viewsOf = new Map(stats.items.map((v) => [v.songId, v.views]))
+const coverRates = countable
+  .filter(
+    (d) => viewsOf.get(d.songId) >= 1000000 && !songById.get(d.songId).explicit
+  )
+  .map((d) => ({
+    songId: d.songId,
+    count: d.utattemita.count,
+    rate: Math.round((d.utattemita.count / viewsOf.get(d.songId)) * 1000000),
+  }))
+  .sort((a, b) => b.rate - a.rate)
+
 // 曲名（記号と空白を除いた文字。カタカナの判定では数字も除く）
 const titleChars = (title) =>
   title.normalize("NFKC").replace(/[\s\p{P}\p{S}]/gu, "")
@@ -103,13 +134,15 @@ const charts = {
   "short-songs": byYear(stats.items, videoYear, (v) =>
     percent(v, (i) => i.seconds < 180)
   ),
-  mmd: byYear(
-    countable,
-    videoYear,
-    (v) =>
-      (sum(v.map((d) => d.mmd.count)) / sum(v.map((d) => d.utattemita.count))) *
-      100
+  mmd: byYear(countable, videoYear, per100("mmd")),
+  "cover-count": byYear(countable, videoYear, (v) =>
+    median(v.map((d) => d.utattemita.count))
   ),
+  "cover-first-week": byYear(firstCovers, videoYear, (v) =>
+    percent(v, (d) => d.days <= 7)
+  ),
+  dance: byYear(countable, videoYear, per100("odottemita")),
+  instrument: byYear(countable, videoYear, per100("ensoushitemita")),
   "title-katakana": byYear(
     songs,
     (s) => yearOf(s.date),
@@ -154,6 +187,7 @@ fs.writeFileSync(
       mostViewed: mostViewed
         .slice(0, 10)
         .map(({ songId, views }) => ({ songId, views })),
+      mostCoveredPerView: coverRates.slice(0, 10),
     },
     null,
     2
@@ -189,6 +223,17 @@ console.log(
       ).length,
       sekaiTracks: sum(sekai.groups.map((g) => g.songs.length)),
       sekaiExistingDated: sekaiExisting.length,
+      covers: {
+        songs: countable.length,
+        rated: coverRates.length,
+        medianRate: median(coverRates.map((c) => c.rate)),
+        ranks: ["senbonzakura", "melt", "miku-miku", "karakuri-pierrot"].map(
+          (id) => [id, coverRates.findIndex((c) => c.songId === id) + 1]
+        ),
+        firstCovers: firstCovers.length,
+        within1: round(percent(firstCovers, (d) => d.days <= 1)),
+        within7: round(percent(firstCovers, (d) => d.days <= 7)),
+      },
       miraiSongs: times.size,
       miraiOnce: [...times.values()].filter((n) => n === 1).length,
       charts,

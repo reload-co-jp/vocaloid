@@ -2,7 +2,12 @@ import Link from "next/link"
 import { FC } from "react"
 import { ProducerNames, songPath, specialPath } from "@/components/archive"
 import { repo } from "@/lib/data"
-import { getReportChart, mostViewed, reportChartPath } from "@/lib/report"
+import {
+  getReportChart,
+  mostCoveredPerView,
+  mostViewed,
+  reportChartPath,
+} from "@/lib/report"
 import { absoluteUrl } from "@/lib/seo"
 import { site } from "@/lib/site"
 
@@ -53,11 +58,13 @@ export const ReportFigure: FC<{ id: string }> = ({ id }) => {
   )
 }
 
-/** MDX から、本家動画の再生数の上位曲を載せる */
-export const MostViewedSongs: FC<{ limit?: number }> = ({ limit = 10 }) => (
+/** 楽曲名・ボカロP・年と、集計した値を並べた順位 */
+const RankedSongs: FC<{ items: { songId: string; value: string }[] }> = ({
+  items,
+}) => (
   <ol className="popular-songs">
-    {mostViewed.slice(0, limit).map((stats) => {
-      const song = repo.getSong(stats.songId)
+    {items.map(({ songId, value }) => {
+      const song = repo.getSong(songId)
       return (
         song && (
           <li key={song.id}>
@@ -67,12 +74,31 @@ export const MostViewedSongs: FC<{ limit?: number }> = ({ limit = 10 }) => (
             <p className="popular-songs__meta">
               <ProducerNames ids={song.producerIds} />
               {" ・ "}
-              {song.date.slice(0, 4)}年 ・ {stats.views.toLocaleString("ja-JP")}
-              回再生
+              {song.date.slice(0, 4)}年 ・ {value}
             </p>
           </li>
         )
       )
     })}
   </ol>
+)
+
+/** MDX から、本家動画の再生数の上位曲を載せる */
+export const MostViewedSongs: FC<{ limit?: number }> = ({ limit = 10 }) => (
+  <RankedSongs
+    items={mostViewed.slice(0, limit).map(({ songId, views }) => ({
+      songId,
+      value: `${views.toLocaleString("ja-JP")}回再生`,
+    }))}
+  />
+)
+
+/** MDX から、再生数のわりに歌ってみたが多い曲を載せる */
+export const MostCoveredPerView: FC = () => (
+  <RankedSongs
+    items={mostCoveredPerView.map(({ songId, count, rate }) => ({
+      songId,
+      value: `100万回再生あたり${rate.toLocaleString("ja-JP")}件（歌ってみた${count.toLocaleString("ja-JP")}件）`,
+    }))}
+  />
 )
