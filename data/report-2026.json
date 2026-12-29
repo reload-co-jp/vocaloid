@@ -1,0 +1,1294 @@
+{
+  "charts": {
+    "length": [
+      {
+        "label": "2007",
+        "value": 255,
+        "samples": 22
+      },
+      {
+        "label": "2008",
+        "value": 260.5,
+        "samples": 60
+      },
+      {
+        "label": "2009",
+        "value": 246,
+        "samples": 93
+      },
+      {
+        "label": "2010",
+        "value": 242,
+        "samples": 81
+      },
+      {
+        "label": "2011",
+        "value": 235.5,
+        "samples": 84
+      },
+      {
+        "label": "2012",
+        "value": 230,
+        "samples": 109
+      },
+      {
+        "label": "2013",
+        "value": 227.5,
+        "samples": 102
+      },
+      {
+        "label": "2014",
+        "value": 238.5,
+        "samples": 74
+      },
+      {
+        "label": "2015",
+        "value": 222.5,
+        "samples": 60
+      },
+      {
+        "label": "2016",
+        "value": 222,
+        "samples": 69
+      },
+      {
+        "label": "2017",
+        "value": 229.5,
+        "samples": 96
+      },
+      {
+        "label": "2018",
+        "value": 229,
+        "samples": 81
+      },
+      {
+        "label": "2019",
+        "value": 220.5,
+        "samples": 68
+      },
+      {
+        "label": "2020",
+        "value": 209.5,
+        "samples": 58
+      },
+      {
+        "label": "2021",
+        "value": 201,
+        "samples": 79
+      },
+      {
+        "label": "2022",
+        "value": 198,
+        "samples": 87
+      },
+      {
+        "label": "2023",
+        "value": 194,
+        "samples": 103
+      },
+      {
+        "label": "2024",
+        "value": 191,
+        "samples": 87
+      },
+      {
+        "label": "2025",
+        "value": 182,
+        "samples": 70
+      },
+      {
+        "label": "2026",
+        "value": 195,
+        "samples": 71
+      }
+    ],
+    "short-songs": [
+      {
+        "label": "2007",
+        "value": 18.18,
+        "samples": 22
+      },
+      {
+        "label": "2008",
+        "value": 6.67,
+        "samples": 60
+      },
+      {
+        "label": "2009",
+        "value": 8.6,
+        "samples": 93
+      },
+      {
+        "label": "2010",
+        "value": 9.88,
+        "samples": 81
+      },
+      {
+        "label": "2011",
+        "value": 3.57,
+        "samples": 84
+      },
+      {
+        "label": "2012",
+        "value": 4.59,
+        "samples": 109
+      },
+      {
+        "label": "2013",
+        "value": 3.92,
+        "samples": 102
+      },
+      {
+        "label": "2014",
+        "value": 6.76,
+        "samples": 74
+      },
+      {
+        "label": "2015",
+        "value": 6.67,
+        "samples": 60
+      },
+      {
+        "label": "2016",
+        "value": 7.25,
+        "samples": 69
+      },
+      {
+        "label": "2017",
+        "value": 3.13,
+        "samples": 96
+      },
+      {
+        "label": "2018",
+        "value": 11.11,
+        "samples": 81
+      },
+      {
+        "label": "2019",
+        "value": 5.88,
+        "samples": 68
+      },
+      {
+        "label": "2020",
+        "value": 5.17,
+        "samples": 58
+      },
+      {
+        "label": "2021",
+        "value": 31.65,
+        "samples": 79
+      },
+      {
+        "label": "2022",
+        "value": 36.78,
+        "samples": 87
+      },
+      {
+        "label": "2023",
+        "value": 38.83,
+        "samples": 103
+      },
+      {
+        "label": "2024",
+        "value": 32.18,
+        "samples": 87
+      },
+      {
+        "label": "2025",
+        "value": 45.71,
+        "samples": 70
+      },
+      {
+        "label": "2026",
+        "value": 33.8,
+        "samples": 71
+      }
+    ],
+    "mmd": [
+      {
+        "label": "2007",
+        "value": 19.34,
+        "samples": 19
+      },
+      {
+        "label": "2008",
+        "value": 5.49,
+        "samples": 49
+      },
+      {
+        "label": "2009",
+        "value": 8.02,
+        "samples": 81
+      },
+      {
+        "label": "2010",
+        "value": 7.14,
+        "samples": 71
+      },
+      {
+        "label": "2011",
+        "value": 6.02,
+        "samples": 80
+      },
+      {
+        "label": "2012",
+        "value": 12.34,
+        "samples": 98
+      },
+      {
+        "label": "2013",
+        "value": 15.89,
+        "samples": 86
+      },
+      {
+        "label": "2014",
+        "value": 31.54,
+        "samples": 65
+      },
+      {
+        "label": "2015",
+        "value": 15.15,
+        "samples": 50
+      },
+      {
+        "label": "2016",
+        "value": 29.8,
+        "samples": 59
+      },
+      {
+        "label": "2017",
+        "value": 38.9,
+        "samples": 88
+      },
+      {
+        "label": "2018",
+        "value": 36.96,
+        "samples": 73
+      },
+      {
+        "label": "2019",
+        "value": 36.76,
+        "samples": 54
+      },
+      {
+        "label": "2020",
+        "value": 35.31,
+        "samples": 45
+      },
+      {
+        "label": "2021",
+        "value": 28.46,
+        "samples": 45
+      },
+      {
+        "label": "2022",
+        "value": 34.66,
+        "samples": 43
+      },
+      {
+        "label": "2023",
+        "value": 38.05,
+        "samples": 37
+      },
+      {
+        "label": "2024",
+        "value": 38.73,
+        "samples": 31
+      },
+      {
+        "label": "2025",
+        "value": 57.27,
+        "samples": 22
+      },
+      {
+        "label": "2026",
+        "value": 17.89,
+        "samples": 30
+      }
+    ],
+    "cover-count": [
+      {
+        "label": "2007",
+        "value": 88,
+        "samples": 19
+      },
+      {
+        "label": "2008",
+        "value": 194,
+        "samples": 49
+      },
+      {
+        "label": "2009",
+        "value": 141,
+        "samples": 81
+      },
+      {
+        "label": "2010",
+        "value": 279,
+        "samples": 71
+      },
+      {
+        "label": "2011",
+        "value": 210,
+        "samples": 80
+      },
+      {
+        "label": "2012",
+        "value": 215.5,
+        "samples": 98
+      },
+      {
+        "label": "2013",
+        "value": 155,
+        "samples": 86
+      },
+      {
+        "label": "2014",
+        "value": 228,
+        "samples": 65
+      },
+      {
+        "label": "2015",
+        "value": 73.5,
+        "samples": 50
+      },
+      {
+        "label": "2016",
+        "value": 109,
+        "samples": 59
+      },
+      {
+        "label": "2017",
+        "value": 64.5,
+        "samples": 88
+      },
+      {
+        "label": "2018",
+        "value": 137,
+        "samples": 73
+      },
+      {
+        "label": "2019",
+        "value": 81.5,
+        "samples": 54
+      },
+      {
+        "label": "2020",
+        "value": 99,
+        "samples": 45
+      },
+      {
+        "label": "2021",
+        "value": 53,
+        "samples": 45
+      },
+      {
+        "label": "2022",
+        "value": 69,
+        "samples": 43
+      },
+      {
+        "label": "2023",
+        "value": 34,
+        "samples": 37
+      },
+      {
+        "label": "2024",
+        "value": 9,
+        "samples": 31
+      },
+      {
+        "label": "2025",
+        "value": 2,
+        "samples": 22
+      },
+      {
+        "label": "2026",
+        "value": 7,
+        "samples": 30
+      }
+    ],
+    "cover-first-week": [
+      {
+        "label": "2007",
+        "value": 27.78,
+        "samples": 18
+      },
+      {
+        "label": "2008",
+        "value": 67.39,
+        "samples": 46
+      },
+      {
+        "label": "2009",
+        "value": 75.64,
+        "samples": 78
+      },
+      {
+        "label": "2010",
+        "value": 86.96,
+        "samples": 69
+      },
+      {
+        "label": "2011",
+        "value": 85.33,
+        "samples": 75
+      },
+      {
+        "label": "2012",
+        "value": 85.42,
+        "samples": 96
+      },
+      {
+        "label": "2013",
+        "value": 89.33,
+        "samples": 75
+      },
+      {
+        "label": "2014",
+        "value": 93.44,
+        "samples": 61
+      },
+      {
+        "label": "2015",
+        "value": 90.7,
+        "samples": 43
+      },
+      {
+        "label": "2016",
+        "value": 90.91,
+        "samples": 55
+      },
+      {
+        "label": "2017",
+        "value": 74.36,
+        "samples": 78
+      },
+      {
+        "label": "2018",
+        "value": 83.1,
+        "samples": 71
+      },
+      {
+        "label": "2019",
+        "value": 81.63,
+        "samples": 49
+      },
+      {
+        "label": "2020",
+        "value": 82.93,
+        "samples": 41
+      },
+      {
+        "label": "2021",
+        "value": 78.38,
+        "samples": 37
+      },
+      {
+        "label": "2022",
+        "value": 80,
+        "samples": 35
+      },
+      {
+        "label": "2023",
+        "value": 68.75,
+        "samples": 32
+      },
+      {
+        "label": "2024",
+        "value": 61.54,
+        "samples": 26
+      },
+      {
+        "label": "2025",
+        "value": 45.45,
+        "samples": 11
+      },
+      {
+        "label": "2026",
+        "value": 80,
+        "samples": 20
+      }
+    ],
+    "dance": [
+      {
+        "label": "2007",
+        "value": 27.04,
+        "samples": 19
+      },
+      {
+        "label": "2008",
+        "value": 7.05,
+        "samples": 49
+      },
+      {
+        "label": "2009",
+        "value": 14.15,
+        "samples": 81
+      },
+      {
+        "label": "2010",
+        "value": 16.88,
+        "samples": 71
+      },
+      {
+        "label": "2011",
+        "value": 6.73,
+        "samples": 80
+      },
+      {
+        "label": "2012",
+        "value": 13.78,
+        "samples": 98
+      },
+      {
+        "label": "2013",
+        "value": 14.86,
+        "samples": 86
+      },
+      {
+        "label": "2014",
+        "value": 35.69,
+        "samples": 65
+      },
+      {
+        "label": "2015",
+        "value": 32.43,
+        "samples": 50
+      },
+      {
+        "label": "2016",
+        "value": 26.19,
+        "samples": 59
+      },
+      {
+        "label": "2017",
+        "value": 22.59,
+        "samples": 88
+      },
+      {
+        "label": "2018",
+        "value": 17.65,
+        "samples": 73
+      },
+      {
+        "label": "2019",
+        "value": 11.12,
+        "samples": 54
+      },
+      {
+        "label": "2020",
+        "value": 16.18,
+        "samples": 45
+      },
+      {
+        "label": "2021",
+        "value": 14.49,
+        "samples": 45
+      },
+      {
+        "label": "2022",
+        "value": 17.83,
+        "samples": 43
+      },
+      {
+        "label": "2023",
+        "value": 22.43,
+        "samples": 37
+      },
+      {
+        "label": "2024",
+        "value": 15.56,
+        "samples": 31
+      },
+      {
+        "label": "2025",
+        "value": 22.29,
+        "samples": 22
+      },
+      {
+        "label": "2026",
+        "value": 11.47,
+        "samples": 30
+      }
+    ],
+    "instrument": [
+      {
+        "label": "2007",
+        "value": 17.72,
+        "samples": 19
+      },
+      {
+        "label": "2008",
+        "value": 6.35,
+        "samples": 49
+      },
+      {
+        "label": "2009",
+        "value": 5.57,
+        "samples": 81
+      },
+      {
+        "label": "2010",
+        "value": 5.78,
+        "samples": 71
+      },
+      {
+        "label": "2011",
+        "value": 5.94,
+        "samples": 80
+      },
+      {
+        "label": "2012",
+        "value": 4.79,
+        "samples": 98
+      },
+      {
+        "label": "2013",
+        "value": 6.49,
+        "samples": 86
+      },
+      {
+        "label": "2014",
+        "value": 2.75,
+        "samples": 65
+      },
+      {
+        "label": "2015",
+        "value": 3.16,
+        "samples": 50
+      },
+      {
+        "label": "2016",
+        "value": 4.7,
+        "samples": 59
+      },
+      {
+        "label": "2017",
+        "value": 3.72,
+        "samples": 88
+      },
+      {
+        "label": "2018",
+        "value": 2.66,
+        "samples": 73
+      },
+      {
+        "label": "2019",
+        "value": 1.77,
+        "samples": 54
+      },
+      {
+        "label": "2020",
+        "value": 1.88,
+        "samples": 45
+      },
+      {
+        "label": "2021",
+        "value": 2.14,
+        "samples": 45
+      },
+      {
+        "label": "2022",
+        "value": 2.58,
+        "samples": 43
+      },
+      {
+        "label": "2023",
+        "value": 5.88,
+        "samples": 37
+      },
+      {
+        "label": "2024",
+        "value": 2.36,
+        "samples": 31
+      },
+      {
+        "label": "2025",
+        "value": 1.85,
+        "samples": 22
+      },
+      {
+        "label": "2026",
+        "value": 12.39,
+        "samples": 30
+      }
+    ],
+    "title-katakana": [
+      {
+        "label": "2007",
+        "value": 26.09,
+        "samples": 23
+      },
+      {
+        "label": "2008",
+        "value": 27.87,
+        "samples": 61
+      },
+      {
+        "label": "2009",
+        "value": 21.51,
+        "samples": 93
+      },
+      {
+        "label": "2010",
+        "value": 34.88,
+        "samples": 86
+      },
+      {
+        "label": "2011",
+        "value": 31.4,
+        "samples": 86
+      },
+      {
+        "label": "2012",
+        "value": 21.05,
+        "samples": 114
+      },
+      {
+        "label": "2013",
+        "value": 23.58,
+        "samples": 106
+      },
+      {
+        "label": "2014",
+        "value": 25.93,
+        "samples": 81
+      },
+      {
+        "label": "2015",
+        "value": 31.15,
+        "samples": 61
+      },
+      {
+        "label": "2016",
+        "value": 36.62,
+        "samples": 71
+      },
+      {
+        "label": "2017",
+        "value": 40.21,
+        "samples": 97
+      },
+      {
+        "label": "2018",
+        "value": 44.83,
+        "samples": 87
+      },
+      {
+        "label": "2019",
+        "value": 43.24,
+        "samples": 74
+      },
+      {
+        "label": "2020",
+        "value": 39.39,
+        "samples": 66
+      },
+      {
+        "label": "2021",
+        "value": 45.65,
+        "samples": 92
+      },
+      {
+        "label": "2022",
+        "value": 36,
+        "samples": 100
+      },
+      {
+        "label": "2023",
+        "value": 31.53,
+        "samples": 111
+      },
+      {
+        "label": "2024",
+        "value": 31.31,
+        "samples": 99
+      },
+      {
+        "label": "2025",
+        "value": 50.57,
+        "samples": 87
+      },
+      {
+        "label": "2026",
+        "value": 29.41,
+        "samples": 85
+      }
+    ],
+    "title-length": [
+      {
+        "label": "2007",
+        "value": 7.3,
+        "samples": 23
+      },
+      {
+        "label": "2008",
+        "value": 7.15,
+        "samples": 61
+      },
+      {
+        "label": "2009",
+        "value": 7.82,
+        "samples": 93
+      },
+      {
+        "label": "2010",
+        "value": 8,
+        "samples": 86
+      },
+      {
+        "label": "2011",
+        "value": 7.92,
+        "samples": 86
+      },
+      {
+        "label": "2012",
+        "value": 8.58,
+        "samples": 114
+      },
+      {
+        "label": "2013",
+        "value": 8.22,
+        "samples": 106
+      },
+      {
+        "label": "2014",
+        "value": 8.37,
+        "samples": 81
+      },
+      {
+        "label": "2015",
+        "value": 8.66,
+        "samples": 61
+      },
+      {
+        "label": "2016",
+        "value": 8.58,
+        "samples": 71
+      },
+      {
+        "label": "2017",
+        "value": 7.88,
+        "samples": 97
+      },
+      {
+        "label": "2018",
+        "value": 7.28,
+        "samples": 87
+      },
+      {
+        "label": "2019",
+        "value": 7.43,
+        "samples": 74
+      },
+      {
+        "label": "2020",
+        "value": 6.97,
+        "samples": 66
+      },
+      {
+        "label": "2021",
+        "value": 6.82,
+        "samples": 92
+      },
+      {
+        "label": "2022",
+        "value": 6.43,
+        "samples": 100
+      },
+      {
+        "label": "2023",
+        "value": 7.08,
+        "samples": 111
+      },
+      {
+        "label": "2024",
+        "value": 7.45,
+        "samples": 99
+      },
+      {
+        "label": "2025",
+        "value": 7.06,
+        "samples": 87
+      },
+      {
+        "label": "2026",
+        "value": 7.31,
+        "samples": 85
+      }
+    ],
+    "sekai-new-songs": [
+      {
+        "label": "2020",
+        "value": 12,
+        "samples": 50
+      },
+      {
+        "label": "2021",
+        "value": 18.52,
+        "samples": 54
+      },
+      {
+        "label": "2022",
+        "value": 17.91,
+        "samples": 67
+      },
+      {
+        "label": "2023",
+        "value": 27.84,
+        "samples": 97
+      },
+      {
+        "label": "2024",
+        "value": 37.84,
+        "samples": 74
+      },
+      {
+        "label": "2025",
+        "value": 36.9,
+        "samples": 84
+      },
+      {
+        "label": "2026",
+        "value": 30.34,
+        "samples": 89
+      }
+    ],
+    "sekai-song-years": [
+      {
+        "label": "2007",
+        "value": 7,
+        "samples": 7
+      },
+      {
+        "label": "2008",
+        "value": 18,
+        "samples": 18
+      },
+      {
+        "label": "2009",
+        "value": 20,
+        "samples": 20
+      },
+      {
+        "label": "2010",
+        "value": 23,
+        "samples": 23
+      },
+      {
+        "label": "2011",
+        "value": 23,
+        "samples": 23
+      },
+      {
+        "label": "2012",
+        "value": 22,
+        "samples": 22
+      },
+      {
+        "label": "2013",
+        "value": 27,
+        "samples": 27
+      },
+      {
+        "label": "2014",
+        "value": 27,
+        "samples": 27
+      },
+      {
+        "label": "2015",
+        "value": 15,
+        "samples": 15
+      },
+      {
+        "label": "2016",
+        "value": 26,
+        "samples": 26
+      },
+      {
+        "label": "2017",
+        "value": 30,
+        "samples": 30
+      },
+      {
+        "label": "2018",
+        "value": 31,
+        "samples": 31
+      },
+      {
+        "label": "2019",
+        "value": 32,
+        "samples": 32
+      },
+      {
+        "label": "2020",
+        "value": 22,
+        "samples": 22
+      },
+      {
+        "label": "2021",
+        "value": 34,
+        "samples": 34
+      },
+      {
+        "label": "2022",
+        "value": 35,
+        "samples": 35
+      },
+      {
+        "label": "2023",
+        "value": 45,
+        "samples": 45
+      },
+      {
+        "label": "2024",
+        "value": 30,
+        "samples": 30
+      },
+      {
+        "label": "2025",
+        "value": 29,
+        "samples": 29
+      },
+      {
+        "label": "2026",
+        "value": 17,
+        "samples": 17
+      }
+    ],
+    "mirai-first": [
+      {
+        "label": "2014",
+        "value": 20,
+        "samples": 25
+      },
+      {
+        "label": "2015",
+        "value": 62.96,
+        "samples": 27
+      },
+      {
+        "label": "2016",
+        "value": 61.54,
+        "samples": 26
+      },
+      {
+        "label": "2017",
+        "value": 71.43,
+        "samples": 35
+      },
+      {
+        "label": "2018",
+        "value": 48.48,
+        "samples": 33
+      },
+      {
+        "label": "2019",
+        "value": 59.46,
+        "samples": 37
+      },
+      {
+        "label": "2020",
+        "value": 68.97,
+        "samples": 29
+      },
+      {
+        "label": "2021",
+        "value": 44.12,
+        "samples": 34
+      },
+      {
+        "label": "2022",
+        "value": 39.47,
+        "samples": 38
+      },
+      {
+        "label": "2023",
+        "value": 38.46,
+        "samples": 39
+      },
+      {
+        "label": "2024",
+        "value": 50,
+        "samples": 32
+      },
+      {
+        "label": "2025",
+        "value": 45.45,
+        "samples": 33
+      },
+      {
+        "label": "2026",
+        "value": 45.45,
+        "samples": 33
+      }
+    ],
+    "mirai-age": [
+      {
+        "label": "2013",
+        "value": 2,
+        "samples": 24
+      },
+      {
+        "label": "2014",
+        "value": 3,
+        "samples": 25
+      },
+      {
+        "label": "2015",
+        "value": 3,
+        "samples": 27
+      },
+      {
+        "label": "2016",
+        "value": 4,
+        "samples": 26
+      },
+      {
+        "label": "2017",
+        "value": 5,
+        "samples": 35
+      },
+      {
+        "label": "2018",
+        "value": 6,
+        "samples": 33
+      },
+      {
+        "label": "2019",
+        "value": 3,
+        "samples": 37
+      },
+      {
+        "label": "2020",
+        "value": 3,
+        "samples": 29
+      },
+      {
+        "label": "2021",
+        "value": 6.5,
+        "samples": 34
+      },
+      {
+        "label": "2022",
+        "value": 5.5,
+        "samples": 38
+      },
+      {
+        "label": "2023",
+        "value": 5,
+        "samples": 39
+      },
+      {
+        "label": "2024",
+        "value": 6,
+        "samples": 32
+      },
+      {
+        "label": "2025",
+        "value": 8,
+        "samples": 33
+      },
+      {
+        "label": "2026",
+        "value": 6,
+        "samples": 33
+      }
+    ]
+  },
+  "mostViewed": [
+    {
+      "songId": "senbonzakura",
+      "views": 18871836
+    },
+    {
+      "songId": "miku-miku",
+      "views": 17354452
+    },
+    {
+      "songId": "melt",
+      "views": 17272736
+    },
+    {
+      "songId": "worlds-end-dancehall",
+      "views": 16304371
+    },
+    {
+      "songId": "matryoshka",
+      "views": 15575016
+    },
+    {
+      "songId": "unknown-mother-goose",
+      "views": 14859301
+    },
+    {
+      "songId": "rolling-girl",
+      "views": 13886794
+    },
+    {
+      "songId": "mosaic-roll",
+      "views": 13362263
+    },
+    {
+      "songId": "asu-no-yozora-shoukaihan",
+      "views": 13202803
+    },
+    {
+      "songId": "ghost-rule",
+      "views": 12930010
+    }
+  ],
+  "mostCoveredPerView": [
+    {
+      "songId": "sarishinohara",
+      "count": 2787,
+      "rate": 1356
+    },
+    {
+      "songId": "sayoko",
+      "count": 1180,
+      "rate": 1128
+    },
+    {
+      "songId": "scissorhands",
+      "count": 1056,
+      "rate": 885
+    },
+    {
+      "songId": "sainou-sampler",
+      "count": 929,
+      "rate": 880
+    },
+    {
+      "songId": "yurufuwa-jukai-girl",
+      "count": 1531,
+      "rate": 818
+    },
+    {
+      "songId": "nekomimi-archive",
+      "count": 946,
+      "rate": 818
+    },
+    {
+      "songId": "shinzou-democracy",
+      "count": 902,
+      "rate": 801
+    },
+    {
+      "songId": "suki-kirai",
+      "count": 1338,
+      "rate": 789
+    },
+    {
+      "songId": "pierrot",
+      "count": 1184,
+      "rate": 785
+    },
+    {
+      "songId": "magnet",
+      "count": 3366,
+      "rate": 782
+    }
+  ]
+}

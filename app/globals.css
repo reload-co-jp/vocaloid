@@ -999,6 +999,72 @@ h2 small {
   color: var(--muted);
   font-size: 0.75rem;
 }
+.theme-songs {
+  counter-reset: theme;
+  list-style: none;
+}
+.theme-songs > li {
+  border-bottom: 1px solid var(--line);
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: 200px 1fr;
+  padding: 1.25rem 0;
+}
+.theme-songs__title {
+  font-size: 1.1rem;
+}
+.theme-songs__title::before {
+  color: var(--muted);
+  content: counter(theme) ". ";
+  counter-increment: theme;
+}
+.theme-songs__reason {
+  color: var(--strong);
+  font-weight: 700;
+  margin: 0.35rem 0;
+}
+@media (max-width: 480px) {
+  .theme-songs > li {
+    gap: 0.9rem;
+    grid-template-columns: 110px 1fr;
+  }
+}
+.report-figure {
+  margin: 1.5rem 0;
+}
+.report-figure img {
+  border: 1px solid var(--line);
+  height: auto;
+  width: 100%;
+}
+.report-figure figcaption {
+  color: var(--muted);
+  font-size: 0.8rem;
+  margin: 0.4rem 0;
+}
+.report-figure summary {
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+.report-figure table {
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+  margin: 0.5rem 0 1rem;
+}
+.report-figure th,
+.report-figure td {
+  border-bottom: 1px solid var(--line);
+  padding: 0.25rem 0.9rem;
+  text-align: right;
+}
+.report-figure pre {
+  background: var(--soft);
+  font-size: 0.75rem;
+  overflow-x: auto;
+  padding: 0.75rem;
+  user-select: all;
+}
 .pager__pages {
   display: flex;
   flex-wrap: wrap;
@@ -1322,6 +1388,14 @@ h2 small {
 }
 .prose p {
   margin: 1rem 0;
+}
+.prose > ul:not([class]) {
+  list-style: disc;
+  margin: 1rem 0;
+  padding-left: 1.4em;
+}
+.prose > ul:not([class]) > li + li {
+  margin-top: 0.4rem;
 }
 .prose a {
   color: var(--link);
