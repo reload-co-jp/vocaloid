@@ -87,7 +87,8 @@ const definitions: ChartDefinition[] = [
     id: "cover-first-week",
     slug: COVERS,
     title: "歌ってみたがある曲の8割は、1週間以内に歌われた",
-    subtitle: "投稿年ごとの、最初の歌ってみたが7日以内に投稿された曲の割合（歌ってみたがある曲のみ）",
+    subtitle:
+      "投稿年ごとの、最初の歌ってみたが7日以内に投稿された曲の割合（歌ってみたがある曲のみ）",
     source: COVER_SOURCE,
     rowLabel: "投稿年",
     ticks: [0, 20, 40, 60, 80, 100],
