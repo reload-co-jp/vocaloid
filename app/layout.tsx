@@ -32,6 +32,8 @@ export const metadata: Metadata = {
   },
   twitter: { card: "summary_large_image" },
   applicationName: site.name,
+  // 検索結果や Google Discover で大きい画像を使えるようにする
+  robots: { "max-image-preview": "large" },
   formatDetection: { telephone: false },
 }
 
@@ -77,6 +79,9 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
                 </li>
                 <li>
                   <Link href="/producer/">ボカロP図鑑</Link>
+                </li>
+                <li>
+                  <Link href="/ranking/">人気曲ランキング</Link>
                 </li>
                 <li>
                   <Link href="/genre/">ジャンル別一覧</Link>

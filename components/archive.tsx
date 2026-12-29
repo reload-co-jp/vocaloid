@@ -17,7 +17,14 @@ import {
   watchUrl,
   youtubeThumbnail,
 } from "@/lib/format"
-import type { Duet, HistoryEvent, Producer, Song, Video } from "@/lib/types"
+import type {
+  DerivativeKind,
+  Duet,
+  HistoryEvent,
+  Producer,
+  Song,
+  Video,
+} from "@/lib/types"
 
 export const songPath = (id: string) => `/song/${id}/`
 export const producerPath = (id: string) => `/producer/${id}/`
@@ -28,6 +35,7 @@ export const genreProducerPath = (id: string) => `/genre/${id}/producer/`
 export const voicebankPath = (id: string, page = 1) =>
   page > 1 ? `/voicebank/${id}/page/${page}/` : `/voicebank/${id}/`
 export const duetPath = (id: string) => `/duet/${id}/`
+export const rankingPath = (kind: DerivativeKind) => `/ranking/${kind}/`
 export const eraPath = (year: number) => `/era/${year}/`
 export const specialPath = (slug: string) => `/special/${slug}/`
 

@@ -3,9 +3,11 @@ import {
   duetPath,
   genrePath,
   genreProducerPath,
+  rankingPath,
   voicebankPath,
 } from "@/components/archive"
 import { SONGS_PAGE_SIZE, pageCount, repo } from "@/lib/data"
+import { rankingKinds } from "@/lib/derivatives"
 import { site } from "@/lib/site"
 import { getSpecialSlugs } from "@/lib/specials"
 
@@ -17,12 +19,14 @@ const sitemap = (): MetadataRoute.Sitemap => {
     "/history/",
     "/song/",
     "/producer/",
+    "/ranking/",
     "/genre/",
     "/voicebank/",
     "/duet/",
     "/special/",
     "/search/",
     "/privacy/",
+    ...rankingKinds.map((k) => rankingPath(k.key)),
     ...repo.getEras().map((e) => `/era/${e.year}/`),
     ...repo.getProducerYears().map((y) => `/producer/year/${y}/`),
     ...repo.getGenres().flatMap((g) => [

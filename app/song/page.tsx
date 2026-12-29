@@ -11,10 +11,11 @@ import {
   YearCards,
 } from "@/components/archive"
 import { SearchForm } from "@/components/search-form"
+import { RankingNav } from "@/components/song-ranking"
 import { repo } from "@/lib/data"
 
 export const metadata: Metadata = pageMetadata({
-  title: "楽曲データベース",
+  title: "ボカロ曲一覧・楽曲データベース",
   description:
     "2007〜2026年のボーカロイド代表曲を年代別に一覧。動画・ボカロP・関連楽曲へ移動できます。",
   path: "/song/",
@@ -29,6 +30,13 @@ const Page = () => (
       曲を掲載しています。曲名・ボカロP名で検索するか、ジャンル・歌声・投稿年を選んでください。
     </p>
     <SearchForm />
+    <Section
+      title="人気曲から探す"
+      id="ranking"
+      more={{ href: "/ranking/", label: "人気曲ランキング" }}
+    >
+      <RankingNav />
+    </Section>
     <Section title="ジャンルから探す" id="genre">
       <GenreNav path={genrePath} />
     </Section>

@@ -12,7 +12,7 @@ import { SearchForm } from "@/components/search-form"
 import { repo } from "@/lib/data"
 
 export const metadata: Metadata = pageMetadata({
-  title: "ボカロP図鑑",
+  title: "ボカロP一覧・ボカロP図鑑",
   description:
     "ryo（supercell）、ハチ、wowaka、DECO*27、じん など、2007〜2026年に活躍したボカロPのプロフィールと代表曲を紹介するボカロP図鑑。",
   path: "/producer/",

@@ -22,6 +22,7 @@ import {
   VideoEmbed,
 } from "@/components/archive"
 import { repo, yearOf } from "@/lib/data"
+import { popularSongs } from "@/lib/derivatives"
 import { formatDate } from "@/lib/format"
 import { getSpecialsByProducer } from "@/lib/specials"
 
@@ -37,9 +38,19 @@ export const generateMetadata = async ({
 }: Props): Promise<Metadata> => {
   const p = repo.getProducer((await params).id)
   if (!p) return {}
+  const songs = repo.getSongsByProducer(p.id).filter((s) => !s.explicit)
+  const popular = popularSongs(songs, "utattemita", 4).map((x) => x.song)
+  const examples = [...new Set([...popular, ...songs])]
+    .slice(0, 4)
+    .map((s) => `「${s.title}」`)
+    .join("")
   return pageMetadata({
-    title: `${p.name}（ボカロP）のプロフィールと代表曲`,
-    description: p.profile,
+    title: `${p.name}（ボカロP）の代表曲一覧とプロフィール`,
+    description: `${p.profile}${
+      examples
+        ? `${examples}${songs.length > 4 ? "など" : "の"}掲載曲と動画を紹介。`
+        : ""
+    }`,
     path: producerPath(p.id),
     image: `${producerPath(p.id)}og.png`,
     type: "profile",

@@ -10,6 +10,9 @@ export const truncate = (text: string, max: number): string =>
 export const absoluteUrl = (path: string): string =>
   new URL(path, site.url).toString()
 
+/** サイト名を付けた title がこれを超えると検索結果で切れやすい */
+const TITLE_MAX = 42
+
 /**
  * ページ共通のメタデータを組み立てる。
  * openGraph はレイアウトとシャローマージされるため、ここで毎回フルに指定する。
@@ -43,9 +46,11 @@ export const pageMetadata = ({
   const ogTitle = title
     ? `${title} | ${site.name}`
     : `${site.name} | ${site.tagline}`
+  // 長い title はサイト名を省き、曲名・作者名が検索結果で切れないようにする
+  const omitSiteName = ogTitle.length > TITLE_MAX
   const ogType = type === "music.song" ? "music.song" : type
   return {
-    ...(title ? { title } : {}),
+    ...(title ? { title: omitSiteName ? { absolute: title } : title } : {}),
     description: truncate(description, 120),
     alternates: { canonical: path },
     openGraph: {
@@ -66,6 +71,10 @@ export const pageMetadata = ({
     },
   }
 }
+
+/** 一覧や title に載せる歌声の表記。人数が多い曲は先頭だけを残して短くする */
+export const voicebankLabel = (voicebanks: string[], max = 2): string =>
+  voicebanks.length <= max ? voicebanks.join("・") : `${voicebanks[0]}ほか`
 
 type JsonLdValue = Record<string, unknown>
 

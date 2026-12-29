@@ -5,6 +5,7 @@ import {
   serializeJsonLd,
   truncate,
   videoJsonLd,
+  voicebankLabel,
 } from "./seo"
 
 describe("pageMetadata", () => {
@@ -23,6 +24,20 @@ describe("pageMetadata", () => {
     })
     expect(m.twitter).toMatchObject({ card: "summary_large_image" })
     expect(JSON.stringify(m.openGraph)).toContain("/song/melt/og.png")
+  })
+
+  it("drops the site name from titles that would be cut off", () => {
+    const base = { description: "説明", path: "/" }
+    expect(pageMetadata({ ...base, title: "メルト" }).title).toBe("メルト")
+    const long = "あ".repeat(40)
+    expect(pageMetadata({ ...base, title: long }).title).toEqual({
+      absolute: long,
+    })
+  })
+
+  it("shortens the voicebank list of songs with many singers", () => {
+    expect(voicebankLabel(["初音ミク", "GUMI"])).toBe("初音ミク・GUMI")
+    expect(voicebankLabel(["初音ミク", "GUMI", "IA"])).toBe("初音ミクほか")
   })
 
   it("truncates long descriptions", () => {
