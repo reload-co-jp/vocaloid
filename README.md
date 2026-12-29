@@ -63,6 +63,7 @@
 │   ├── tieups.json
 │   ├── themes.json       # 目的・気分別の選曲
 │   ├── song-notes.json   # 主要曲の詳しい解説
+│   ├── report-2026.json  # ボカロ白書2026の集計結果（scripts/build-report.mjs で生成。公開後は値を固定）
 │   ├── video-stats.json  # 本家動画の再生数・長さ（scripts/fetch-video-stats.mjs で更新）
 │   ├── voicebanks.json
 │   ├── duets.json

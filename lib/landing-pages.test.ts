@@ -1,8 +1,9 @@
+import { readFileSync } from "node:fs"
 import { describe, expect, it } from "vitest"
 import sitemap from "@/app/sitemap"
 import { concertLabel, dataset, repo } from "./data"
 import { gameUnits } from "./games"
-import { median, reportCharts } from "./report"
+import { reportCharts } from "./report"
 import { getSongNote, getVideoStats } from "./song-facts"
 import { themes } from "./themes"
 import notes from "@/data/song-notes.json"
@@ -70,9 +71,7 @@ describe("concert and game pages", () => {
 })
 
 describe("report", () => {
-  it("computes the median and keeps every value inside the axis", () => {
-    expect(median([3, 1, 2])).toBe(2)
-    expect(median([4, 1, 2, 3])).toBe(2.5)
+  it("keeps every value inside the axis", () => {
     reportCharts.forEach((c) =>
       c.rows.forEach((r) => {
         expect(r.value).toBeGreaterThanOrEqual(0)
@@ -81,5 +80,12 @@ describe("report", () => {
         )
       })
     )
+  })
+
+  it("shows every chart in the article it links to", () => {
+    reportCharts.forEach((c) => {
+      const mdx = readFileSync(`content/specials/${c.slug}.mdx`, "utf8")
+      expect(mdx, c.id).toContain(`<ReportFigure id="${c.id}" />`)
+    })
   })
 })

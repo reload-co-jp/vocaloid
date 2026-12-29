@@ -1389,6 +1389,14 @@ h2 small {
 .prose p {
   margin: 1rem 0;
 }
+.prose > ul:not([class]) {
+  list-style: disc;
+  margin: 1rem 0;
+  padding-left: 1.4em;
+}
+.prose > ul:not([class]) > li + li {
+  margin-top: 0.4rem;
+}
 .prose a {
   color: var(--link);
   text-decoration: underline;
