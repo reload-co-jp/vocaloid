@@ -84,6 +84,15 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
                   <Link href="/ranking/">人気曲ランキング</Link>
                 </li>
                 <li>
+                  <Link href="/theme/">目的別おすすめ曲</Link>
+                </li>
+                <li>
+                  <Link href="/concert/">マジカルミライ セットリスト</Link>
+                </li>
+                <li>
+                  <Link href="/game/">ゲーム収録曲</Link>
+                </li>
+                <li>
                   <Link href="/genre/">ジャンル別一覧</Link>
                 </li>
                 <li>

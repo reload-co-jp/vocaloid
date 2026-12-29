@@ -18,6 +18,7 @@ import {
   specialPath,
 } from "@/components/archive"
 import { HeroCarousel, type HeroSlide } from "@/components/hero-carousel"
+import { ThemeNav } from "@/components/themes"
 import { jacketBackground } from "@/lib/colors"
 import { dataset, repo } from "@/lib/data"
 import { popularSongs } from "@/lib/derivatives"
@@ -120,6 +121,15 @@ const Page = async () => {
             more={{ href: "/ranking/", label: "人気曲ランキング" }}
           >
             <SongGrid songs={popular} />
+          </Section>
+
+          <Section
+            en="THEME"
+            title="目的・気分から探す"
+            id="theme"
+            more={{ href: "/theme/", label: "目的別おすすめ曲" }}
+          >
+            <ThemeNav />
           </Section>
 
           {specials.length > 0 && (

@@ -5,6 +5,7 @@ import { ConcertSetlists, MostPerformedSongs } from "@/components/concerts"
 import { DerivativeRanking } from "@/components/derivatives"
 import { GameSongs } from "@/components/games"
 import { InArticleAd } from "@/components/in-article-ad"
+import { MostViewedSongs, ReportFigure } from "@/components/report"
 import { TieupSongs } from "@/components/tieups"
 
 const components: MDXComponents = {
@@ -18,6 +19,8 @@ const components: MDXComponents = {
   AlbumTracks,
   MostReleasedSongs,
   TieupSongs,
+  ReportFigure,
+  MostViewedSongs,
   InArticleAd,
 }
 

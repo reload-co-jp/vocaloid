@@ -1,6 +1,7 @@
 import { AddToPlaylistButton } from "@/components/add-to-playlist-button"
 import { JsonLd } from "@/components/json-ld"
 import { InArticleAd } from "@/components/in-article-ad"
+import { SongFacts } from "@/components/song-facts"
 import { SongCovers } from "@/components/covers"
 import { SongDerivativesPanel } from "@/components/derivatives"
 import {
@@ -15,8 +16,10 @@ import { notFound } from "next/navigation"
 import { Fragment } from "react"
 import {
   Breadcrumbs,
+  concertPath,
   eraPath,
   ExplicitBadge,
+  gamePath,
   GenreName,
   Jacket,
   ProducerNames,
@@ -25,7 +28,6 @@ import {
   SongGrid,
   songPath,
   specialPath,
-  Tags,
   Timeline,
   VideoEmbed,
   VoicebankName,
@@ -33,6 +35,7 @@ import {
 import { getCovers } from "@/lib/covers"
 import { repo, yearOf } from "@/lib/data"
 import { formatDate, platformLabel, watchUrl } from "@/lib/format"
+import { getSongNote } from "@/lib/song-facts"
 import { getSpecialsBySong } from "@/lib/specials"
 import { getDerivatives } from "@/lib/derivatives"
 
@@ -75,6 +78,7 @@ const Page = async ({ params }: Props) => {
   const albums = repo.getAlbumsBySong(song.id)
   const tieups = repo.getTieupsBySong(song.id)
   const covers = getCovers(song.id)
+  const note = getSongNote(song.id)
   const track = repo.getPlaylistTrack(song)
 
   const producers = repo.getProducersByIds(song.producerIds)
@@ -195,9 +199,7 @@ const Page = async ({ params }: Props) => {
                   <ul className="info__games">
                     {games.map((g) => (
                       <li key={g.id}>
-                        <Link href={specialPath(g.specialSlug)}>
-                          {g.shortName}
-                        </Link>
+                        <Link href={gamePath(g.id)}>{g.shortName}</Link>
                       </li>
                     ))}
                   </ul>
@@ -211,9 +213,7 @@ const Page = async ({ params }: Props) => {
                   <ul className="info__games">
                     {concerts.map((c) => (
                       <li key={c.id}>
-                        <Link href={`${specialPath(c.specialSlug)}#${c.id}`}>
-                          {c.shortName}
-                        </Link>
+                        <Link href={concertPath(c.id)}>{c.shortName}</Link>
                       </li>
                     ))}
                   </ul>
@@ -287,6 +287,19 @@ const Page = async ({ params }: Props) => {
               {song.genres.join("・")}。
             </p>
             <p>{song.description}</p>
+            {note && (
+              <p>
+                {note.text}{" "}
+                <a
+                  className="producer-source"
+                  href={watchUrl("niconico", note.sourceVideoId)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  参考: 投稿者による動画説明文
+                </a>
+              </p>
+            )}
             {song.descriptionSource && (
               <p>
                 <a
@@ -319,6 +332,7 @@ const Page = async ({ params }: Props) => {
                 </figcaption>
               </figure>
             )}
+            <SongFacts song={song} />
             {era && (
               <>
                 <h3 className="song-about__title">
@@ -329,8 +343,6 @@ const Page = async ({ params }: Props) => {
                   {" ― "}
                   {era.summary}
                 </p>
-                <p>{era.description}</p>
-                <Tags items={era.trends} label={`${year}年の流行`} />
                 <p className="song-about__more">
                   <Link href={eraPath(year)}>{year}年のボカロ史を見る →</Link>
                 </p>

@@ -36,6 +36,10 @@ export const voicebankPath = (id: string, page = 1) =>
   page > 1 ? `/voicebank/${id}/page/${page}/` : `/voicebank/${id}/`
 export const duetPath = (id: string) => `/duet/${id}/`
 export const rankingPath = (kind: DerivativeKind) => `/ranking/${kind}/`
+export const themePath = (id: string) => `/theme/${id}/`
+export const concertPath = (id: string) => `/concert/${id}/`
+export const gamePath = (id: string, unitId?: string) =>
+  unitId ? `/game/${id}/${unitId}/` : `/game/${id}/`
 export const eraPath = (year: number) => `/era/${year}/`
 export const specialPath = (slug: string) => `/special/${slug}/`
 

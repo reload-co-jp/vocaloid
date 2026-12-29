@@ -10,7 +10,7 @@ const fontCache = new Map<string, Promise<ArrayBuffer | null>>()
  * 画像内で使う文字だけを含む Noto Sans JP のサブセットを Google Fonts から取得する。
  * 取得できなかった場合は null（英字のみのレイアウトにフォールバック）。
  */
-const loadFont = (text: string): Promise<ArrayBuffer | null> => {
+export const loadFont = (text: string): Promise<ArrayBuffer | null> => {
   const chars = [...new Set(text)].sort().join("")
   const cached = fontCache.get(chars)
   if (cached) return cached

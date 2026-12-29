@@ -31,6 +31,10 @@
 | `/voicebank/[id]/`       | 歌声ライブラリの説明・定番曲・デュエット曲・楽曲一覧（60曲ごとに `page/[n]/` へ分割）                    |
 | `/ranking/`              | 人気曲ランキング（歌ってみた・踊ってみたなどの件数順）と年ごとの人気曲                                   |
 | `/ranking/[kind]/`       | カテゴリ別の人気曲 TOP100                                                                                |
+| `/theme/[id]/`           | 目的・気分別のおすすめ曲（選曲理由つき）                                                                 |
+| `/concert/[id]/`         | マジカルミライの開催年ごとのセットリスト                                                                 |
+| `/game/[id]/`            | ゲームの収録曲一覧。プロセカはユニット別の書き下ろし曲 `/game/project-sekai/[unit]/` も                  |
+| `/report/[id]/chart.png` | ボカロ白書のグラフ画像                                                                                   |
 | `/duet/`                 | デュエット曲の組み合わせ一覧                                                                             |
 | `/duet/[id]/`            | 2人の歌声によるデュエット曲の一覧                                                                        |
 | `/special/`              | 特集一覧                                                                                                 |
@@ -57,6 +61,9 @@
 │   ├── concerts.json
 │   ├── albums.json
 │   ├── tieups.json
+│   ├── themes.json       # 目的・気分別の選曲
+│   ├── song-notes.json   # 主要曲の詳しい解説
+│   ├── video-stats.json  # 本家動画の再生数・長さ（scripts/fetch-video-stats.mjs で更新）
 │   ├── voicebanks.json
 │   ├── duets.json
 │   └── eras.json

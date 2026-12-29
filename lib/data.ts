@@ -94,8 +94,18 @@ export const songStats = (songs: Song[]) => ({
   producers: tally(songs.flatMap((s) => s.producerIds)),
 })
 
+/** ライブの開催年（年をまたぐ巡回公演は初日の年） */
+export const concertYear = (concert: Concert): number =>
+  yearOf(concert.venues[0].startAt)
+
+/** 「2025」「2022（10th Anniversary）」のような、年が必ず分かる表記 */
+export const concertLabel = (concert: Concert): string => {
+  const year = String(concertYear(concert))
+  return concert.shortName === year ? year : `${year}（${concert.shortName}）`
+}
+
 /** そのライブで披露された楽曲の ID（日替わり曲を含む・重複なし） */
-const concertSongIds = (concert: Concert): Set<string> =>
+export const concertSongIds = (concert: Concert): Set<string> =>
   new Set(concert.setlists.flatMap((l) => l.songs.map((t) => t.songId)))
 
 const sortConcerts = (concerts: Concert[]): Concert[] =>
@@ -384,6 +394,7 @@ export const createRepository = (data: Dataset) => {
     getEventsByProducer: (producerId: string) =>
       byDate(data.events.filter((e) => e.producerIds.includes(producerId))),
 
+    getGames: () => data.games,
     getGame: (id: string) => data.games.find((g) => g.id === id),
     /** その楽曲を収録しているゲーム（発売・配信開始日順） */
     getGamesBySong: (songId: string) =>

@@ -197,6 +197,34 @@ export type Concert = {
   setlists: { label?: string; songs: SetlistTrack[] }[]
 }
 
+/** 目的・気分別の選曲ページ */
+export type Theme = {
+  id: string
+  /** ナビゲーションに並べる短い名前 */
+  name: string
+  title: string
+  description: string
+  /** 選曲の基準 */
+  criteria: string
+  songs: { songId: string; reason: string }[]
+}
+
+/** 楽曲の詳しい解説。制作情報は sourceVideoId の動画の説明文による */
+export type SongNote = {
+  songId: string
+  text: string
+  sourceVideoId: string
+}
+
+/** 本家動画の再生数など（scripts/fetch-video-stats.mjs で生成） */
+export type VideoStats = {
+  songId: string
+  videoId: string
+  views: number
+  mylists: number
+  seconds: number
+}
+
 /** CD の収録曲。当サイトに掲載していない曲は songId を省略する */
 export type AlbumTrack = {
   /** CD での曲名（別バージョンの表記を含む） */

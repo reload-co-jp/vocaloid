@@ -1,0 +1,447 @@
+[
+  {
+    "id": "karaoke",
+    "name": "カラオケの定番",
+    "title": "カラオケで歌いたいボカロ定番曲20選",
+    "description": "「歌ってみた」の投稿が多い曲を中心に、カラオケで歌いたいボカロの定番曲を20曲選びました。年代を散らし、みんなが知っている曲、2人で歌える曲、早口に挑む曲を織り交ぜています。",
+    "criteria": "ニコニコ動画の「歌ってみた」の件数（当サイト集計）が多い曲を中心に、投稿年と歌い方が偏らないように選んでいます。カラオケ各社の利用ランキングではありません。配信の有無は店舗や機種によって異なります。",
+    "songs": [
+      {
+        "songId": "senbonzakura",
+        "reason": "世代を問わず知られ、サビをみんなで歌える。最初の1曲に"
+      },
+      {
+        "songId": "charles",
+        "reason": "言葉がはっきりしていて、別れの気持ちを乗せやすいロック"
+      },
+      {
+        "songId": "melt",
+        "reason": "ボカロを知らない世代にも通じる、2007年からの王道"
+      },
+      {
+        "songId": "karakuri-pierrot",
+        "reason": "「歌ってみた」の件数がサイト内で最も多い定番中の定番"
+      },
+      {
+        "songId": "tengaku",
+        "reason": "和の旋律を力いっぱい歌い上げたいときに"
+      },
+      {
+        "songId": "matryoshka",
+        "reason": "2人で騒ぎながら歌うと楽しい。合いの手も決めどころ"
+      },
+      {
+        "songId": "roki",
+        "reason": "男女のデュエットの定番。掛け合いで盛り上がる"
+      },
+      {
+        "songId": "magnet",
+        "reason": "声の重なりを聴かせる、しっとりしたデュエット"
+      },
+      {
+        "songId": "ii-aru-fanclub",
+        "reason": "掛け合いが多く、2人で役を分けて歌える"
+      },
+      {
+        "songId": "romeo-cinderella",
+        "reason": "物語の主人公になりきって歌える、甘めのロック"
+      },
+      {
+        "songId": "king-kanaria",
+        "reason": "低めの声でも格好がつく、2020年代の定番"
+      },
+      {
+        "songId": "amanojaku",
+        "reason": "素直になれない気持ちをまっすぐ歌うギターロック"
+      },
+      {
+        "songId": "rolling-girl",
+        "reason": "速い曲に慣れたら挑みたい、感情をぶつける1曲"
+      },
+      {
+        "songId": "telecaster-b-boy",
+        "reason": "元の曲が短く、掛け声が決まると気持ちいい"
+      },
+      {
+        "songId": "kokoronashi",
+        "reason": "声の表情で聴かせたい人に向くバラード"
+      },
+      {
+        "songId": "inochi-ni-kirawarete-iru",
+        "reason": "語りかけるような歌で、言葉を伝えたいときに"
+      },
+      {
+        "songId": "kami-ppoi-na",
+        "reason": "リズムに言葉を置く歌い方が楽しい、近年の人気曲"
+      },
+      {
+        "songId": "goodbye-sengen",
+        "reason": "軽快なリズムで、短い時間に盛り上がれる"
+      },
+      {
+        "songId": "buriki-no-dance",
+        "reason": "早口の腕試しに。言い切れたときの達成感が大きい"
+      },
+      {
+        "songId": "happy-synthesizer",
+        "reason": "明るい2人の掛け合い。踊りを覚えている人がいればなお楽しい"
+      }
+    ]
+  },
+  {
+    "id": "sad",
+    "name": "泣ける・切ない",
+    "title": "泣ける・切ないボカロ曲20選",
+    "description": "失恋、別れ、孤独、伝えられなかった言葉。静かなバラードから疾走するロックまで、切なさの残るボカロ曲を20曲選び、どんな気持ちのときに聴きたいかを添えました。",
+    "criteria": "歌詞の題材が失恋・別れ・孤独などで、当サイトの楽曲解説でも切なさに触れている曲から、投稿年と歌声が偏らないように選んでいます。",
+    "songs": [
+      {
+        "songId": "calc",
+        "reason": "別れたあとも引きずる気持ちを、無理に前へ向かせない"
+      },
+      {
+        "songId": "sarishinohara",
+        "reason": "失恋のあとの静かな強がりを描くミドルテンポ"
+      },
+      {
+        "songId": "uta-ni-katachi",
+        "reason": "穏やかなピアノバラード。大切な思い出をしまうように"
+      },
+      {
+        "songId": "hajimete-no-koi",
+        "reason": "冬の別れ際に聴きたい、言えなかった言葉の歌"
+      },
+      {
+        "songId": "glow",
+        "reason": "ささやく声と厚みを増す音で、消えない後悔を描く"
+      },
+      {
+        "songId": "yoake-to-hotaru",
+        "reason": "夏の終わりの寂しさを、静かなギターとともに"
+      },
+      {
+        "songId": "meru",
+        "reason": "灯籠流しを題材に、見送る側の気持ちを歌う"
+      },
+      {
+        "songId": "ikanaide",
+        "reason": "引き止めたいのに言えない、帰り道のような情景"
+      },
+      {
+        "songId": "kokoronashi",
+        "reason": "心のありかを問う、息づかいまで聴きたいバラード"
+      },
+      {
+        "songId": "shinpakusuu",
+        "reason": "生きてきた時間を鼓動で数える、あたたかい涙の曲"
+      },
+      {
+        "songId": "pierrot",
+        "reason": "「大丈夫」と笑ってしまう人に寄り添う"
+      },
+      {
+        "songId": "hello-how-are-you",
+        "reason": "人付き合いに疲れた日に、そっと隣に座ってくれる"
+      },
+      {
+        "songId": "karakuri-pierrot",
+        "reason": "来ない相手を待ち続ける、片思いの代表曲"
+      },
+      {
+        "songId": "torinoko-city",
+        "reason": "街の中で感じる、ひとりだけ取り残された寂しさ"
+      },
+      {
+        "songId": "just-be-friends",
+        "reason": "終わる関係を大人びた声で歌う、巡音ルカの名曲"
+      },
+      {
+        "songId": "hello-planet",
+        "reason": "かわいいドット絵の奥に広がる、優しくて寂しい世界"
+      },
+      {
+        "songId": "umiyuri-kaiteitan",
+        "reason": "深海の生き物に自分を重ねる、痛みを抱えたギターロック"
+      },
+      {
+        "songId": "dareka-no-shinzou",
+        "reason": "誰かのために生きたいという願いを歌う、ユリイ・カノンの代表曲"
+      },
+      {
+        "songId": "hanataba",
+        "reason": "孤独を否定せず、焦らなくていいと語りかける"
+      },
+      {
+        "songId": "lagtrain",
+        "reason": "乗り遅れたような毎日を、ゆっくり走る列車に重ねる"
+      }
+    ]
+  },
+  {
+    "id": "cool",
+    "name": "かっこいい",
+    "title": "かっこいいボカロ曲20選",
+    "description": "鋭いギター、踊れる低音、息もつかせぬ早口。聴いた瞬間に引き込まれる、かっこいいボカロ曲を20曲選びました。ロックからダンスミュージックまで、2008年から2022年の曲をそろえています。",
+    "criteria": "疾走感のあるロックと、低音やリズムが際立つ曲から選んでいます。作者が偏らないように、同じボカロPの曲は2曲までにしました。",
+    "songs": [
+      {
+        "songId": "ghost-rule",
+        "reason": "BPM210で嘘を重ねていく、息の抜けないロック"
+      },
+      {
+        "songId": "unknown-mother-goose",
+        "reason": "wowaka が最後に残した、初音ミクへの切実なロック"
+      },
+      {
+        "songId": "ura-omote-lovers",
+        "reason": "膨大な言葉を3分に詰めた、高速ロックの原点"
+      },
+      {
+        "songId": "lost-one-no-goukoku",
+        "reason": "将来への不安を叩きつける、鏡音リンの叫び"
+      },
+      {
+        "songId": "black-rock-shooter",
+        "reason": "アニメにもなった、まっすぐ前へ進む力強い曲"
+      },
+      {
+        "songId": "rokuchounen",
+        "reason": "和の気配をまとった速弾きと、孤独な子どもの物語"
+      },
+      {
+        "songId": "venom",
+        "reason": "2分16秒を駆け抜ける、毒のある高速ロック"
+      },
+      {
+        "songId": "fixer",
+        "reason": "抑えた出だしから切り替わる瞬間がたまらない"
+      },
+      {
+        "songId": "king-kanaria",
+        "reason": "暗さと覚えやすさが同居する、王者の風格"
+      },
+      {
+        "songId": "vampire-deco",
+        "reason": "低音のきいた踊れるサウンドで、甘く迫る"
+      },
+      {
+        "songId": "hibikase",
+        "reason": "れをるの詞とギガの音による、中毒性の高いダンス曲"
+      },
+      {
+        "songId": "shanti",
+        "reason": "KAITO の低い声で聴く、中華街の闇とエレクトロスウィング"
+      },
+      {
+        "songId": "donut-hole",
+        "reason": "生演奏のバンドがぶつかり合う、疾走する記憶の歌"
+      },
+      {
+        "songId": "dramaturgy",
+        "reason": "人前で演じる自分を、踊れるロックで描く"
+      },
+      {
+        "songId": "babylon",
+        "reason": "架空の都市へ引きずり込む、情報量の多い変則ロック"
+      },
+      {
+        "songId": "wave",
+        "reason": "Lily の力強い声が波のように押し寄せる"
+      },
+      {
+        "songId": "iroha-uta",
+        "reason": "和の旋律と激しいギターが絡む、初期の名曲"
+      },
+      {
+        "songId": "teikoku-shoujo",
+        "reason": "夜の都会に似合う、洗練された大人の音"
+      },
+      {
+        "songId": "netsu-ijou",
+        "reason": "終末の景色を駆ける、足立レイのエレクトロ・ロック"
+      },
+      {
+        "songId": "children-record",
+        "reason": "物語の幕開けを告げる、仲間と立ち向かう歌"
+      }
+    ]
+  },
+  {
+    "id": "party",
+    "name": "盛り上がる・踊れる",
+    "title": "盛り上がる・踊れるボカロ曲20選",
+    "description": "ドライブや文化祭、運動のおともに。手拍子したくなる曲、振り付けを覚えて踊りたい曲、みんなで声を出せる曲を20曲選びました。",
+    "criteria": "「踊ってみた」の件数（当サイト集計）が多い曲と「マジカルミライ」で歌われてきた曲を中心に、近年の人気曲を加えて選んでいます。",
+    "songs": [
+      {
+        "songId": "happy-synthesizer",
+        "reason": "「踊ってみた」の件数がサイト内で最も多い、踊れる曲の代名詞"
+      },
+      {
+        "songId": "luka-luka",
+        "reason": "24時間フィーバータイムの、王道ダンスナンバー"
+      },
+      {
+        "songId": "kinyoubi-no-ohayou",
+        "reason": "朝から元気になれる、振り付けも人気の片思いソング"
+      },
+      {
+        "songId": "kimagure-mercy",
+        "reason": "弾む電子音で踊りたくなる、かわいい振り回され系"
+      },
+      {
+        "songId": "yomosugara-kimi-omou",
+        "reason": "和風のリズムで、振りをそろえると映える"
+      },
+      {
+        "songId": "renai-saiban",
+        "reason": "身ぶりをつけて演じたくなる、にぎやかな法廷劇"
+      },
+      {
+        "songId": "dance-robot-dance",
+        "reason": "ロボットの動きをまねて踊れるダンスロック"
+      },
+      {
+        "songId": "alien-alien",
+        "reason": "宇宙人の恋を、跳ねるリズムで"
+      },
+      {
+        "songId": "kyoufuu-all-back",
+        "reason": "間奏のリコーダーまで楽しい、日常を歌った脱力ソング"
+      },
+      {
+        "songId": "override",
+        "reason": "耳に残る言葉を次々に浴びる、重音テトの人気曲"
+      },
+      {
+        "songId": "mesmerizer",
+        "reason": "ミクとテトの掛け合いを2人で踊りたい"
+      },
+      {
+        "songId": "tetoris",
+        "reason": "おなじみのゲームを思わせる旋律に、つい体が動く"
+      },
+      {
+        "songId": "hand-in-hand",
+        "reason": "「マジカルミライ」で最も多く歌われてきた、手をつなぐ歌"
+      },
+      {
+        "songId": "39-music",
+        "reason": "「ありがとう」をにぎやかに伝える、ライブの定番"
+      },
+      {
+        "songId": "green-lights-serenade",
+        "reason": "ペンライトを振りたくなる、前向きなアンセム"
+      },
+      {
+        "songId": "freely-tomorrow",
+        "reason": "自然な歌声で、明日へ背中を押してくれる"
+      },
+      {
+        "songId": "rettou-joutou",
+        "reason": "リンとレンが挑発し合う、攻めたダンス曲"
+      },
+      {
+        "songId": "hiasobi",
+        "reason": "電子音とスウィングが弾ける、遊び心いっぱいの曲"
+      },
+      {
+        "songId": "viva-happy",
+        "reason": "歌声も振りも弾けっぱなしの、とびきり明るいダンス曲"
+      },
+      {
+        "songId": "suki-yuki-maji-magic",
+        "reason": "冬の恋を踊りで伝える、振り付けの人気曲"
+      }
+    ]
+  },
+  {
+    "id": "beginner",
+    "name": "初心者向け",
+    "title": "ボカロ初心者におすすめの曲20選 ― 年代順に聴く入門編",
+    "description": "何から聴けばいいかわからない人へ。2007年から2024年まで、時代を代表する20曲を投稿順に並べました。上から順に聴くだけで、ボカロの歴史と音の移り変わりがひととおりわかります。",
+    "criteria": "時代の転換点になった曲と、その時期によく聴かれた曲を、できるだけ違うボカロPと歌声で選び、投稿順に並べています。",
+    "songs": [
+      {
+        "songId": "miku-miku",
+        "reason": "初音ミクが自己紹介する、ブームの始まりの曲"
+      },
+      {
+        "songId": "melt",
+        "reason": "キャラクターの歌から、恋の歌へ。流れを変えた1曲"
+      },
+      {
+        "songId": "shoushitsu",
+        "reason": "人間には歌えない速さで、機械の歌の可能性を示した"
+      },
+      {
+        "songId": "world-is-mine",
+        "reason": "強気な「お姫様」で、ミクの人物像を印象づけた"
+      },
+      {
+        "songId": "double-lariat",
+        "reason": "巡音ルカの声を知る最初の1曲に"
+      },
+      {
+        "songId": "luka-luka",
+        "reason": "「踊ってみた」とともに広がったダンス曲"
+      },
+      {
+        "songId": "magnet",
+        "reason": "2人の歌声が重なる楽しさがわかるデュエット"
+      },
+      {
+        "songId": "matryoshka",
+        "reason": "米津玄師がハチとして生んだ、混沌の代表作"
+      },
+      {
+        "songId": "senbonzakura",
+        "reason": "ボカロの枠を越えて、国民的に知られた和風ロック"
+      },
+      {
+        "songId": "kagerou-days",
+        "reason": "曲をつないで物語を読む楽しみ方を広めた"
+      },
+      {
+        "songId": "rokuchounen",
+        "reason": "IA の声と物語性で、2010年代前半を象徴する"
+      },
+      {
+        "songId": "lost-one-no-goukoku",
+        "reason": "10代の息苦しさを歌った、共感のロック"
+      },
+      {
+        "songId": "asu-no-yozora-shoukaihan",
+        "reason": "さわやかな夏の音で、新しい世代の聴き手をつかんだ"
+      },
+      {
+        "songId": "charles",
+        "reason": "v flower と本人歌唱の両方で広まった、2016年の大ヒット"
+      },
+      {
+        "songId": "suna-no-wakusei",
+        "reason": "10周年の節目に、ボカロシーンの今を問いかけた"
+      },
+      {
+        "songId": "roki",
+        "reason": "作者自身がリンと歌う、熱いデュエット"
+      },
+      {
+        "songId": "king-kanaria",
+        "reason": "2020年代の幕開けを告げた、短く濃い1曲"
+      },
+      {
+        "songId": "kyuukurarin",
+        "reason": "新しい歌声「可不」と、いよわの繊細な世界に触れる"
+      },
+      {
+        "songId": "hito-mania",
+        "reason": "重音テトの再ブームを代表する、実験的なポップ"
+      },
+      {
+        "songId": "mesmerizer",
+        "reason": "ミクとテトの共演で、2024年に大きく広がった"
+      }
+    ]
+  }
+]

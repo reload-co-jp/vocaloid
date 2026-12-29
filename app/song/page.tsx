@@ -12,6 +12,7 @@ import {
 } from "@/components/archive"
 import { SearchForm } from "@/components/search-form"
 import { RankingNav } from "@/components/song-ranking"
+import { ThemeNav } from "@/components/themes"
 import { repo } from "@/lib/data"
 
 export const metadata: Metadata = pageMetadata({
@@ -36,6 +37,13 @@ const Page = () => (
       more={{ href: "/ranking/", label: "人気曲ランキング" }}
     >
       <RankingNav />
+    </Section>
+    <Section
+      title="目的・気分から探す"
+      id="theme"
+      more={{ href: "/theme/", label: "目的別おすすめ曲" }}
+    >
+      <ThemeNav />
     </Section>
     <Section title="ジャンルから探す" id="genre">
       <GenreNav path={genrePath} />
