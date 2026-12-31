@@ -119,12 +119,33 @@ const sungBy =
   (song) =>
     song.voicebanks.some((v) => names.includes(v))
 const withoutCrypton = (song) => !sungBy(...CRYPTON)(song)
-const voiceShare = (test) =>
+/** 投稿年ごとの、条件に合う曲の割合 */
+const songShare = (test, items = songs) =>
   byYear(
-    songs,
+    items,
     (s) => yearOf(s.date),
     (v) => percent(v, test)
   )
+
+// ボカロPの活動年数（合作は最も長い人。活動開始より前の曲は0年とする）
+const activeFrom = new Map(read("producers").map((p) => [p.id, p.activeFrom]))
+const career = (song) =>
+  Math.max(
+    0,
+    yearOf(song.date) -
+      Math.min(...song.producerIds.map((id) => activeFrom.get(id)))
+  )
+const isNewcomer = (song) => career(song) <= 1
+const isVeteran = (song) => career(song) >= 10
+
+// ジャンル（複数のジャンルの曲は、それぞれのジャンルで1曲と数える）
+const inGenre = (name) => (song) => song.genres.includes(name)
+
+// 投稿日（年月までしかわからない曲は除く）
+const dated = songs.filter((s) => s.date.length === 10)
+const weekday = (song) => new Date(`${song.date}T00:00:00Z`).getUTCDay()
+const isFriday = (song) => weekday(song) === 5
+const isWeekend = (song) => [5, 6, 0].includes(weekday(song))
 
 // プロセカの既存曲
 const sekaiExisting = sekai.groups.flatMap((g) =>
@@ -174,10 +195,22 @@ const charts = {
     (s) => yearOf(s.date),
     (v) => average(v.map(titleLength))
   ),
-  "voice-miku": voiceShare(sungBy("初音ミク")),
-  "voice-others": voiceShare(withoutCrypton),
-  "voice-gumi": voiceShare(sungBy("GUMI")),
-  "voice-teto": voiceShare(sungBy("重音テト")),
+  "voice-miku": songShare(sungBy("初音ミク")),
+  "voice-others": songShare(withoutCrypton),
+  "voice-gumi": songShare(sungBy("GUMI")),
+  "voice-teto": songShare(sungBy("重音テト")),
+  "producer-career": byYear(
+    songs,
+    (s) => yearOf(s.date),
+    (v) => median(v.map(career))
+  ),
+  "producer-new": songShare(isNewcomer),
+  "producer-veteran": songShare(isVeteran),
+  "genre-rock": songShare(inGenre("ロック")),
+  "genre-electro": songShare(inGenre("エレクトロ")),
+  "genre-ballad": songShare(inGenre("バラード")),
+  "date-friday": songShare(isFriday, dated),
+  "date-weekend": songShare(isWeekend, dated),
   "sekai-new-songs": byYear(
     sekaiExisting,
     (t) => t.addedYear,
@@ -248,6 +281,62 @@ const soloViews = (name) => {
     .flatMap((s) => viewsOf.get(s.id) ?? [])
   return { name, songs: views.length, views: median(views) }
 }
+const countBy = (values) => {
+  const counts = new Map()
+  values.forEach((v) => counts.set(v, (counts.get(v) ?? 0) + 1))
+  return [...counts].sort((a, b) => b[1] - a[1])
+}
+const songsByProducer = countBy(songs.flatMap((s) => s.producerIds))
+const prolific = new Set(
+  songsByProducer.filter(([, n]) => n >= 10).map(([id]) => id)
+)
+const producerYears = songsByProducer.map(([id]) => {
+  const years = songs
+    .filter((s) => s.producerIds.includes(id))
+    .map((s) => yearOf(s.date))
+  return {
+    id,
+    span: Math.max(...years) - Math.min(...years),
+    years: new Set(years).size,
+  }
+})
+const genreNames = countBy(songs.flatMap((s) => s.genres))
+/** ジャンルごとの本家動画の再生数と長さの中央値 */
+const genreStats = genreNames.slice(0, 8).map(([name]) => {
+  const videos = stats.items.filter((v) =>
+    inGenre(name)(songById.get(v.songId))
+  )
+  return {
+    name,
+    videos: videos.length,
+    views: median(videos.map((v) => v.views)),
+    seconds: median(videos.map((v) => v.seconds)),
+  }
+})
+/** ライブとゲームの影響を確かめるための、マジカルミライとプロセカの曲を除いた曲 */
+const eventSongs = new Set([
+  ...concerts.flatMap((c) => [
+    c.themeSongId,
+    c.contestSongId,
+    ...c.setlists.flatMap((l) => l.songs.map((t) => t.songId)),
+  ]),
+  ...sekai.groups.flatMap((g) => g.songs.map((t) => t.songId)),
+])
+const shares = (group) => {
+  const days = group.filter((s) => dated.includes(s))
+  return {
+    songs: group.length,
+    career: median(group.map(career)),
+    newcomer: round(percent(group, isNewcomer)),
+    veteran: round(percent(group, isVeteran)),
+    rock: round(percent(group, inGenre("ロック"))),
+    electro: round(percent(group, inGenre("エレクトロ"))),
+    ballad: round(percent(group, inGenre("バラード"))),
+    story: round(percent(group, inGenre("物語音楽"))),
+    friday: round(percent(days, isFriday)),
+    weekend: round(percent(days, isWeekend)),
+  }
+}
 const times = new Map()
 performed.forEach((p) => times.set(p.songId, (times.get(p.songId) ?? 0) + 1))
 console.log(
@@ -285,6 +374,45 @@ console.log(
         soloViews: ["IA", "GUMI", "v flower", "鏡音リン", "初音ミク"].map(
           soloViews
         ),
+      },
+      byPeriod: [
+        [2007, 2010],
+        [2011, 2015],
+        [2016, 2020],
+        [2021, 2026],
+      ].map(([from, to]) => ({
+        period: `${from}-${to}`,
+        all: shares(period(from, to)),
+        withoutEvents: shares(
+          period(from, to).filter((s) => !eventSongs.has(s.id))
+        ),
+      })),
+      producers: {
+        total: songsByProducer.length,
+        once: songsByProducer.filter(([, n]) => n === 1).length,
+        prolific: prolific.size,
+        prolificSongs: songs.filter((s) =>
+          s.producerIds.some((id) => prolific.has(id))
+        ).length,
+        top: songsByProducer.slice(0, 10),
+        span10: producerYears.filter((p) => p.span >= 10).length,
+        mostYears: [...producerYears]
+          .sort((a, b) => b.years - a.years)
+          .slice(0, 5),
+        newcomers: songs.filter(isNewcomer).length,
+        newcomersTop100: top100Songs.filter(isNewcomer).length,
+        activeFrom: countBy(activeFrom.values()).slice(0, 3),
+      },
+      genres: {
+        counts: genreNames,
+        stats: genreStats,
+        rockTop100: top100Songs.filter(inGenre("ロック")).length,
+      },
+      dates: {
+        songs: dated.length,
+        weekdays: countBy(dated.map(weekday)),
+        months: countBy(dated.map((s) => s.date.slice(5, 7))),
+        days: countBy(dated.map((s) => s.date)).slice(0, 5),
       },
       miraiSongs: times.size,
       miraiOnce: [...times.values()].filter((n) => n === 1).length,
