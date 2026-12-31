@@ -25,11 +25,18 @@ const percent = (value: number): string => `${Math.round(value)}%`
 const GENERAL = "vocaloid-report-2026"
 const COVERS = "vocaloid-report-covers-2026"
 const TITLES = "vocaloid-report-titles-2026"
+const VOICES = "vocaloid-report-voices-2026"
+const PRODUCERS = "vocaloid-report-producers-2026"
+const GENRES = "vocaloid-report-genres-2026"
+const DATES = "vocaloid-report-dates-2026"
 const SEKAI = "vocaloid-report-project-sekai-2026"
 const MIRAI = "vocaloid-report-magical-mirai-2026"
 
 const VIDEO_SOURCE = "ニコニコ動画の本家動画1,554本（2026-12-29 集計）"
 const TITLE_SOURCE = "ボカロアーカイブの掲載曲1,680曲（2026-12-29 集計）"
+const SONG_SOURCE = "ボカロアーカイブの掲載曲1,680曲（2026-12-31 集計）"
+const DATE_SOURCE =
+  "ボカロアーカイブの掲載曲のうち、投稿日のわかる1,678曲（2026-12-31 集計）"
 const COVER_SOURCE =
   "ニコニコ動画のタグ検索（2026-12-24 集計、件数が参考値の曲を除く）"
 const SEKAI_SOURCE =
@@ -133,6 +140,130 @@ const definitions: ChartDefinition[] = [
     rowLabel: "投稿年",
     ticks: [0, 2, 4, 6, 8, 10],
     format: (v) => (Number.isInteger(v) ? `${v}字` : `${v.toFixed(1)}字`),
+  },
+  {
+    id: "voice-miku",
+    slug: VOICES,
+    title: "初音ミクの割合は、2013年を底に再び増えた",
+    subtitle: "投稿年ごとの、初音ミクが歌う曲の割合（ほかの歌声との曲を含む）",
+    source: SONG_SOURCE,
+    rowLabel: "投稿年",
+    ticks: [0, 20, 40, 60, 80, 100],
+    format: percent,
+  },
+  {
+    id: "voice-others",
+    slug: VOICES,
+    title: "ミクたち6人以外の歌声だけの曲は、2012年が最も多い",
+    subtitle:
+      "投稿年ごとの、ミク・リン・レン・ルカ・KAITO・MEIKO が歌わない曲の割合",
+    source: SONG_SOURCE,
+    rowLabel: "投稿年",
+    ticks: PERCENT_50,
+    format: percent,
+  },
+  {
+    id: "voice-gumi",
+    slug: VOICES,
+    title: "GUMI の曲は2011〜2014年に集まっている",
+    subtitle: "投稿年ごとの、GUMI が歌う曲の割合（ほかの歌声との曲を含む）",
+    source: SONG_SOURCE,
+    rowLabel: "投稿年",
+    ticks: [0, 10, 20, 30],
+    format: percent,
+  },
+  {
+    id: "voice-teto",
+    slug: VOICES,
+    title: "重音テトの曲は2023年から急に増えた",
+    subtitle: "投稿年ごとの、重音テトが歌う曲の割合（ほかの歌声との曲を含む）",
+    source: SONG_SOURCE,
+    rowLabel: "投稿年",
+    ticks: [0, 5, 10, 15, 20],
+    format: percent,
+  },
+  {
+    id: "producer-career",
+    slug: PRODUCERS,
+    title: "ボカロPの活動年数は、20年で0年から7年へ延びた",
+    subtitle: "投稿年ごとの、曲を投稿したときの活動年数の中央値",
+    source: SONG_SOURCE,
+    rowLabel: "投稿年",
+    ticks: [0, 2, 4, 6, 8],
+    format: (v) => `${v}年`,
+  },
+  {
+    id: "producer-new",
+    slug: PRODUCERS,
+    title: "活動2年目までのボカロPの曲は、2026年に1割を切った",
+    subtitle: "投稿年ごとの、活動を始めた年か翌年に投稿された曲の割合",
+    source: SONG_SOURCE,
+    rowLabel: "投稿年",
+    ticks: [0, 20, 40, 60, 80, 100],
+    format: percent,
+  },
+  {
+    id: "producer-veteran",
+    slug: PRODUCERS,
+    title: "2020年以降の曲の3割は、活動10年以上のボカロPの曲",
+    subtitle: "投稿年ごとの、活動を始めてから10年以上たって投稿された曲の割合",
+    source: SONG_SOURCE,
+    rowLabel: "投稿年",
+    ticks: PERCENT_50,
+    format: percent,
+  },
+  {
+    id: "genre-rock",
+    slug: GENRES,
+    title: "ロックの割合は2017年が最も高い",
+    subtitle:
+      "投稿年ごとの、ロックの曲の割合（ほかのジャンルを兼ねる曲を含む）",
+    source: SONG_SOURCE,
+    rowLabel: "投稿年",
+    ticks: [0, 20, 40, 60, 80, 100],
+    format: percent,
+  },
+  {
+    id: "genre-electro",
+    slug: GENRES,
+    title: "エレクトロの曲は2020年代に増えた",
+    subtitle:
+      "投稿年ごとの、エレクトロの曲の割合（ほかのジャンルを兼ねる曲を含む）",
+    source: SONG_SOURCE,
+    rowLabel: "投稿年",
+    ticks: PERCENT_50,
+    format: percent,
+  },
+  {
+    id: "genre-ballad",
+    slug: GENRES,
+    title: "バラードの曲は2011年から1割を下回っている",
+    subtitle:
+      "投稿年ごとの、バラードの曲の割合（ほかのジャンルを兼ねる曲を含む）",
+    source: SONG_SOURCE,
+    rowLabel: "投稿年",
+    ticks: [0, 10, 20, 30],
+    format: percent,
+  },
+  {
+    id: "date-friday",
+    slug: DATES,
+    title: "金曜日に投稿される曲は、2026年に4割を超えた",
+    subtitle: "投稿年ごとの、金曜日に投稿された曲の割合",
+    source: DATE_SOURCE,
+    rowLabel: "投稿年",
+    ticks: PERCENT_50,
+    format: percent,
+  },
+  {
+    id: "date-weekend",
+    slug: DATES,
+    title: "投稿は金・土・日の3日間に集まるようになった",
+    subtitle: "投稿年ごとの、金・土・日曜日に投稿された曲の割合",
+    source: DATE_SOURCE,
+    rowLabel: "投稿年",
+    ticks: [0, 20, 40, 60, 80],
+    format: percent,
   },
   {
     id: "sekai-new-songs",
