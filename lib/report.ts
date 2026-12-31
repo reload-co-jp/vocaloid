@@ -25,11 +25,13 @@ const percent = (value: number): string => `${Math.round(value)}%`
 const GENERAL = "vocaloid-report-2026"
 const COVERS = "vocaloid-report-covers-2026"
 const TITLES = "vocaloid-report-titles-2026"
+const VOICES = "vocaloid-report-voices-2026"
 const SEKAI = "vocaloid-report-project-sekai-2026"
 const MIRAI = "vocaloid-report-magical-mirai-2026"
 
 const VIDEO_SOURCE = "ニコニコ動画の本家動画1,554本（2026-12-29 集計）"
 const TITLE_SOURCE = "ボカロアーカイブの掲載曲1,680曲（2026-12-29 集計）"
+const VOICE_SOURCE = "ボカロアーカイブの掲載曲1,680曲（2026-12-31 集計）"
 const COVER_SOURCE =
   "ニコニコ動画のタグ検索（2026-12-24 集計、件数が参考値の曲を除く）"
 const SEKAI_SOURCE =
@@ -133,6 +135,47 @@ const definitions: ChartDefinition[] = [
     rowLabel: "投稿年",
     ticks: [0, 2, 4, 6, 8, 10],
     format: (v) => (Number.isInteger(v) ? `${v}字` : `${v.toFixed(1)}字`),
+  },
+  {
+    id: "voice-miku",
+    slug: VOICES,
+    title: "初音ミクの割合は、2013年を底に再び増えた",
+    subtitle: "投稿年ごとの、初音ミクが歌う曲の割合（ほかの歌声との曲を含む）",
+    source: VOICE_SOURCE,
+    rowLabel: "投稿年",
+    ticks: [0, 20, 40, 60, 80, 100],
+    format: percent,
+  },
+  {
+    id: "voice-others",
+    slug: VOICES,
+    title: "ミクたち6人以外の歌声だけの曲は、2012年が最も多い",
+    subtitle:
+      "投稿年ごとの、ミク・リン・レン・ルカ・KAITO・MEIKO が歌わない曲の割合",
+    source: VOICE_SOURCE,
+    rowLabel: "投稿年",
+    ticks: PERCENT_50,
+    format: percent,
+  },
+  {
+    id: "voice-gumi",
+    slug: VOICES,
+    title: "GUMI の曲は2011〜2014年に集まっている",
+    subtitle: "投稿年ごとの、GUMI が歌う曲の割合（ほかの歌声との曲を含む）",
+    source: VOICE_SOURCE,
+    rowLabel: "投稿年",
+    ticks: [0, 10, 20, 30],
+    format: percent,
+  },
+  {
+    id: "voice-teto",
+    slug: VOICES,
+    title: "重音テトの曲は2023年から急に増えた",
+    subtitle: "投稿年ごとの、重音テトが歌う曲の割合（ほかの歌声との曲を含む）",
+    source: VOICE_SOURCE,
+    rowLabel: "投稿年",
+    ticks: [0, 5, 10, 15, 20],
+    format: percent,
   },
   {
     id: "sekai-new-songs",

@@ -105,6 +105,27 @@ const isKatakana = (song) =>
   /^[ァ-ヴー]+$/.test(titleChars(song.title).replace(/\p{N}/gu, ""))
 const titleLength = (song) => [...titleChars(song.title)].length
 
+// 歌声（複数の歌声の曲は、それぞれの歌声で1曲と数える）
+const CRYPTON = [
+  "初音ミク",
+  "鏡音リン",
+  "鏡音レン",
+  "巡音ルカ",
+  "KAITO",
+  "MEIKO",
+]
+const sungBy =
+  (...names) =>
+  (song) =>
+    song.voicebanks.some((v) => names.includes(v))
+const withoutCrypton = (song) => !sungBy(...CRYPTON)(song)
+const voiceShare = (test) =>
+  byYear(
+    songs,
+    (s) => yearOf(s.date),
+    (v) => percent(v, test)
+  )
+
 // プロセカの既存曲
 const sekaiExisting = sekai.groups.flatMap((g) =>
   g.songs
@@ -153,6 +174,10 @@ const charts = {
     (s) => yearOf(s.date),
     (v) => average(v.map(titleLength))
   ),
+  "voice-miku": voiceShare(sungBy("初音ミク")),
+  "voice-others": voiceShare(withoutCrypton),
+  "voice-gumi": voiceShare(sungBy("GUMI")),
+  "voice-teto": voiceShare(sungBy("重音テト")),
   "sekai-new-songs": byYear(
     sekaiExisting,
     (t) => t.addedYear,
@@ -211,6 +236,18 @@ const periods = [
     length: round(average(group.map(titleLength))),
   }
 })
+const voiceCounts = new Map()
+songs.forEach((s) =>
+  s.voicebanks.forEach((v) => voiceCounts.set(v, (voiceCounts.get(v) ?? 0) + 1))
+)
+const top100Songs = mostViewed.map((v) => songById.get(v.songId))
+/** 1つの歌声だけの曲の、本家動画の再生数の中央値 */
+const soloViews = (name) => {
+  const views = songs
+    .filter((s) => s.voicebanks.length === 1 && s.voicebanks[0] === name)
+    .flatMap((s) => viewsOf.get(s.id) ?? [])
+  return { name, songs: views.length, views: median(views) }
+}
 const times = new Map()
 performed.forEach((p) => times.set(p.songId, (times.get(p.songId) ?? 0) + 1))
 console.log(
@@ -233,6 +270,21 @@ console.log(
         firstCovers: firstCovers.length,
         within1: round(percent(firstCovers, (d) => d.days <= 1)),
         within7: round(percent(firstCovers, (d) => d.days <= 7)),
+      },
+      voices: {
+        kinds: voiceCounts.size,
+        once: [...voiceCounts.values()].filter((n) => n === 1).length,
+        counts: [...voiceCounts].sort((a, b) => b[1] - a[1]).slice(0, 10),
+        withoutCrypton: songs.filter(withoutCrypton).length,
+        multiple: songs.filter((s) => s.voicebanks.length > 1).length,
+        top100: ["初音ミク", "GUMI", "IA"].map((name) => [
+          name,
+          top100Songs.filter(sungBy(name)).length,
+        ]),
+        top100WithoutCrypton: top100Songs.filter(withoutCrypton).length,
+        soloViews: ["IA", "GUMI", "v flower", "鏡音リン", "初音ミク"].map(
+          soloViews
+        ),
       },
       miraiSongs: times.size,
       miraiOnce: [...times.values()].filter((n) => n === 1).length,
